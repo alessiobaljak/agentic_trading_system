@@ -1,0 +1,5 @@
+ora_utc,versione,seme,esito,operazioni,sharpe,rendimento_annuo,discesa_max,t_robusto,probabilita,nota
+2027-01-01T10:43:35,A,1,interrotta nel controllo a mano,1,,,,,,errore mio: interessi contati senza passare le 17 di New York; corretto prima del calcolo intero
+2027-01-01T10:43:47,A,1,calcolata,624,0.2426,0.01434,-0.12566,0.700,0.5017,esame intero: no (anni in perdita 2016; 2018; t robusto 0.70 sotto 3; probabilità 0.50 sotto 0;80)
+2027-01-01T10:43:47,B,1,calcolata,1248,0.5302,0.04249,-0.14022,1.488,0.7913,esame intero: no (anni in perdita 2018; t robusto 1.49 sotto 3; probabilità 0.79 sotto 0;80)
+2027-01-01T10:43:48,C,1,calcolata,644,-0.0353,-0.00398,-0.20450,-0.101,0.2137,esame intero: no (netto non positivo; anni in perdita 2018; 2019; 2020; 2021; 2023; 2024; t robusto -0.10 sotto 3; probabilità 0.21 sotto 0;80)

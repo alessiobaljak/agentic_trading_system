@@ -1,0 +1,975 @@
+{
+ "A": {
+  "esame": {
+   "passa": false,
+   "motivi": [
+    "anni in perdita 2016, 2018, 2022",
+    "t robusto 0.54 sotto 3",
+    "probabilit\u00e0 0.52 sotto 0,80"
+   ],
+   "scritta": "esame intero: no (anni in perdita 2016, 2018, 2022; t robusto 0.54 sotto 3; probabilit\u00e0 0.52 sotto 0,80)",
+   "sharpe": 0.18089152088135665,
+   "t_robusto": 0.5422105398463966,
+   "probabilita": 0.5228257788200797,
+   "versioni": 3,
+   "giorni": 2336,
+   "giorni_efficaci": 2336,
+   "rendimento_annuo": 0.014712580641806694,
+   "discesa_max": -0.25077139420885874,
+   "per_anno": {
+    "2016": -0.08295084672167952,
+    "2017": 0.0025513722885928125,
+    "2018": -0.1182112003589848,
+    "2019": 0.099040941487891,
+    "2020": 0.10429549615206013,
+    "2021": 0.04653545843234075,
+    "2022": -0.13077900113932184,
+    "2023": 0.13920895818607537,
+    "2024": 0.11825093516148599
+   },
+   "anni_in_perdita": [
+    2016,
+    2018,
+    2022
+   ]
+  },
+  "n": 465,
+  "fine": 11402.230566938422,
+  "voci": {
+   "gross": 0.4738417199343068,
+   "diff": 0.12896288643019785,
+   "scarto": 0.018603972978854737,
+   "int_pag": -0.17437666816915043,
+   "int_inc": 0.02036095906478836
+  },
+  "coppia": {
+   "AUDCAD": {
+    "operazioni": 103,
+    "contributo": 0.12798,
+    "medio": 0.00119,
+    "peggiore": -0.043981,
+    "lordo_medio": 0.001891
+   },
+   "AUDNZD": {
+    "operazioni": 96,
+    "contributo": -0.117472,
+    "medio": -0.001268,
+    "peggiore": -0.03569,
+    "lordo_medio": -0.000611
+   },
+   "EURCHF": {
+    "operazioni": 87,
+    "contributo": -0.001427,
+    "medio": -6e-05,
+    "peggiore": -0.032361,
+    "lordo_medio": 0.000503
+   },
+   "EURGBP": {
+    "operazioni": 97,
+    "contributo": 0.251747,
+    "medio": 0.002503,
+    "peggiore": -0.066276,
+    "lordo_medio": 0.00304
+   },
+   "NZDCAD": {
+    "operazioni": 82,
+    "contributo": -0.063069,
+    "medio": -0.000806,
+    "peggiore": -0.05718,
+    "lordo_medio": -1.1e-05
+   }
+  },
+  "valuta": {
+   "AUD": 0.01050756469980009,
+   "NZD": -0.18054106662595504,
+   "CAD": 0.06491106231987112,
+   "EUR": 0.25031953133753676,
+   "GBP": 0.2517466947880148,
+   "CHF": -0.0014271634504780728
+  },
+  "anni": {
+   "2016": {
+    "rendimento": -0.08295084672167952,
+    "operazioni": 48,
+    "per_coppia": {}
+   },
+   "2017": {
+    "rendimento": 0.0025513722885928125,
+    "operazioni": 51,
+    "per_coppia": {}
+   },
+   "2018": {
+    "rendimento": -0.1182112003589848,
+    "operazioni": 52,
+    "per_coppia": {}
+   },
+   "2019": {
+    "rendimento": 0.099040941487891,
+    "operazioni": 60,
+    "per_coppia": {}
+   },
+   "2020": {
+    "rendimento": 0.10429549615206013,
+    "operazioni": 60,
+    "per_coppia": {}
+   },
+   "2021": {
+    "rendimento": 0.04653545843234075,
+    "operazioni": 52,
+    "per_coppia": {}
+   },
+   "2022": {
+    "rendimento": -0.13077900113932184,
+    "operazioni": 53,
+    "per_coppia": {}
+   },
+   "2023": {
+    "rendimento": 0.13920895818607537,
+    "operazioni": 31,
+    "per_coppia": {}
+   },
+   "2024": {
+    "rendimento": 0.11825093516148599,
+    "operazioni": 58,
+    "per_coppia": {}
+   }
+  },
+  "extra": {
+   "differenza doppia": {
+    "rend": 0.00024620802518393603,
+    "t": 0.18832179133846966,
+    "p": 0.3834442068251124,
+    "scritta": "esame intero: no (anni in perdita 2016, 2017, 2018, 2022; t robusto 0.19 sotto 3; probabilit\u00e0 0.38 sotto 0,80)",
+    "anni": [
+     2016,
+     2017,
+     2018,
+     2022
+    ]
+   },
+   "differenza e scarto per 3": {
+    "rend": -0.018108635403287887,
+    "t": -0.26898510733223246,
+    "p": 0.22542764537779053,
+    "scritta": "esame intero: no (netto non positivo; anni in perdita 2016, 2017, 2018, 2022; t robusto -0.27 sotto 3; probabilit\u00e0 0.23 sotto 0,80)",
+    "anni": [
+     2016,
+     2017,
+     2018,
+     2022
+    ]
+   },
+   "senza differenza e scarto": {
+    "rend": 0.03150497458583734,
+    "t": 0.9457898594489779,
+    "p": 0.6772961284062505,
+    "scritta": "esame intero: no (anni in perdita 2016, 2018, 2022; t robusto 0.95 sotto 3; probabilit\u00e0 0.68 sotto 0,80)",
+    "anni": [
+     2016,
+     2018,
+     2022
+    ]
+   }
+  },
+  "giorni_brutti": {
+   "2016-06-24": -0.005559279107067655,
+   "2016-10-07": -0.018634366387988953,
+   "2019-01-03": -0.00462692355307888,
+   "2024-08-05": -0.013262456049867349
+  },
+  "posizioni": {
+   "2016-06-24": [
+    "AUDNZD +1",
+    "AUDCAD -1",
+    "NZDCAD -1",
+    "EURGBP -1",
+    "EURCHF +1"
+   ],
+   "2016-10-07": [
+    "AUDNZD -1",
+    "AUDCAD -1",
+    "NZDCAD +1",
+    "EURGBP -1"
+   ],
+   "2019-01-03": [
+    "AUDNZD +1",
+    "AUDCAD +1",
+    "NZDCAD +1",
+    "EURCHF +1"
+   ],
+   "2024-08-05": [
+    "AUDNZD +1",
+    "AUDCAD +1",
+    "EURGBP -1",
+    "EURCHF +1"
+   ]
+  },
+  "peggior_giorno": [
+   "2020-03-18",
+   -0.046579101260953694
+  ],
+  "peggiore_op": {
+   "coppia": "EURGBP",
+   "lato": "-1",
+   "entrata_utc": "2020-02-27 16:01:00",
+   "uscita_utc": "2020-03-26 15:01:00",
+   "netto": "-0.06627551187777178"
+  },
+  "leva_max": 5.366556244130157,
+  "espo_max": {
+   "EUR": 2.1127009927192657,
+   "CHF": 1.0707997198253671,
+   "AUD": 2.1773822752199496,
+   "CAD": 2.2060156524277823,
+   "GBP": 1.0702169872484415,
+   "NZD": 2.176269854970868
+  },
+  "motivi": {
+   "ritorno": 360,
+   "durata": 102,
+   "fine periodo": 3
+  },
+  "durata_media": 11.90752688172043,
+  "vinte": 0.6430107526881721,
+  "conte": {
+   "AUDNZD": {
+    "senza_p": 65,
+    "entrate_perse": 5,
+    "uscite_ritardate": 1
+   },
+   "AUDCAD": {
+    "senza_p": 52,
+    "entrate_perse": 5,
+    "uscite_ritardate": 3
+   },
+   "NZDCAD": {
+    "senza_p": 64,
+    "entrate_perse": 6,
+    "uscite_ritardate": 1
+   },
+   "EURGBP": {
+    "senza_p": 64,
+    "entrate_perse": 5,
+    "uscite_ritardate": 0
+   },
+   "EURCHF": {
+    "senza_p": 55,
+    "entrate_perse": 7,
+    "uscite_ritardate": 1
+   }
+  },
+  "per_anno_coppia": {
+   "2016.0": {
+    "AUDCAD": -0.05193525661835697,
+    "AUDNZD": -0.023771182599138133,
+    "EURCHF": -0.0011087978072255303,
+    "EURGBP": -0.0058498968282773844,
+    "NZDCAD": -0.0021542718674465652
+   },
+   "2017.0": {
+    "AUDCAD": 0.0606528016110715,
+    "AUDNZD": -0.0006271906942469456,
+    "EURCHF": -0.01332713953515535,
+    "EURGBP": -0.03104279611625179,
+    "NZDCAD": 0.007790101457942941
+   },
+   "2018.0": {
+    "AUDCAD": -0.036178897019451484,
+    "AUDNZD": -0.00020721438152194148,
+    "EURCHF": -0.021154612145186096,
+    "EURGBP": 0.0646752796423963,
+    "NZDCAD": -0.12550199423828365
+   },
+   "2019.0": {
+    "AUDCAD": 0.05404369315245654,
+    "AUDNZD": 0.0004193726346576887,
+    "EURCHF": 0.009259099043285717,
+    "EURGBP": -0.012922749098360723,
+    "NZDCAD": 0.04121815409911747
+   },
+   "2020.0": {
+    "AUDCAD": 0.05892343773256675,
+    "AUDNZD": -0.016399388106811755,
+    "EURCHF": 0.014404319044204802,
+    "EURGBP": -0.0006751064221060879,
+    "NZDCAD": 0.07959032050722122
+   },
+   "2021.0": {
+    "AUDCAD": -0.020708355375920823,
+    "AUDNZD": -0.004573721268630789,
+    "EURCHF": -0.03907078554701861,
+    "EURGBP": 0.06250731425247327,
+    "NZDCAD": 0.035790277419360875
+   },
+   "2022.0": {
+    "AUDCAD": -0.05421112446635334,
+    "AUDNZD": -0.07207059891303833,
+    "EURCHF": 0.014195782589792188,
+    "EURGBP": 0.11153252247450152,
+    "NZDCAD": -0.12125059180034065
+   },
+   "2023.0": {
+    "AUDCAD": 0.04600971512660087,
+    "AUDNZD": 0.018137285525525525,
+    "EURCHF": 0.026331093114798556,
+    "EURGBP": 0.015283037807990077,
+    "NZDCAD": 0.015021638024675281
+   },
+   "2024.0": {
+    "AUDCAD": 0.07138383268020007,
+    "AUDNZD": -0.01837964431980839,
+    "EURCHF": 0.009043877792026235,
+    "EURGBP": 0.04823908907564965,
+    "NZDCAD": 0.006427581894811067
+   }
+  }
+ },
+ "B": {
+  "esame": {
+   "passa": false,
+   "motivi": [
+    "anni in perdita 2018, 2019, 2022, 2023",
+    "t robusto 1.42 sotto 3"
+   ],
+   "scritta": "esame intero: no (anni in perdita 2018, 2019, 2022, 2023; t robusto 1.42 sotto 3)",
+   "sharpe": 0.4749040505957036,
+   "t_robusto": 1.4234939282622592,
+   "probabilita": 0.8267871095672947,
+   "versioni": 3,
+   "giorni": 2336,
+   "giorni_efficaci": 2336,
+   "rendimento_annuo": 0.05065784618559066,
+   "discesa_max": -0.20113773853963446,
+   "per_anno": {
+    "2016": 0.07464750313868485,
+    "2017": 0.10462440100095671,
+    "2018": -0.06819075280036768,
+    "2019": -0.04580062982525057,
+    "2020": 0.2011426456459644,
+    "2021": 0.07197167436510954,
+    "2022": -0.019585736466209758,
+    "2023": -0.025495067567472662,
+    "2024": 0.20061352717083492
+   },
+   "anni_in_perdita": [
+    2018,
+    2019,
+    2022,
+    2023
+   ]
+  },
+  "n": 201,
+  "fine": 15589.11996527819,
+  "voci": {
+   "gross": 0.7021125095055497,
+   "diff": 0.05528340133478363,
+   "scarto": 0.008041519994661218,
+   "int_pag": -0.16452920492527284,
+   "int_inc": 0.022455930723311902
+  },
+  "coppia": {
+   "AUDCAD": {
+    "operazioni": 45,
+    "contributo": 0.197106,
+    "medio": 0.004337,
+    "peggiore": -0.048823,
+    "lordo_medio": 0.005516
+   },
+   "AUDNZD": {
+    "operazioni": 35,
+    "contributo": 0.014573,
+    "medio": 0.000315,
+    "peggiore": -0.036225,
+    "lordo_medio": 0.001438
+   },
+   "EURCHF": {
+    "operazioni": 41,
+    "contributo": 0.076178,
+    "medio": 0.001854,
+    "peggiore": -0.04502,
+    "lordo_medio": 0.002656
+   },
+   "EURGBP": {
+    "operazioni": 46,
+    "contributo": 0.261421,
+    "medio": 0.005533,
+    "peggiore": -0.059226,
+    "lordo_medio": 0.006335
+   },
+   "NZDCAD": {
+    "operazioni": 34,
+    "contributo": -0.041822,
+    "medio": -0.001176,
+    "peggiore": -0.044488,
+    "lordo_medio": 9.7e-05
+   }
+  },
+  "valuta": {
+   "AUD": 0.21167977723614972,
+   "NZD": -0.027248986440472835,
+   "CAD": 0.15528389242223206,
+   "EUR": 0.3375991950563323,
+   "GBP": 0.261421489642195,
+   "CHF": 0.07617770541413728
+  },
+  "anni": {
+   "2016": {
+    "rendimento": 0.07464750313868485,
+    "operazioni": 19,
+    "per_coppia": {}
+   },
+   "2017": {
+    "rendimento": 0.10462440100095671,
+    "operazioni": 20,
+    "per_coppia": {}
+   },
+   "2018": {
+    "rendimento": -0.06819075280036768,
+    "operazioni": 25,
+    "per_coppia": {}
+   },
+   "2019": {
+    "rendimento": -0.04580062982525057,
+    "operazioni": 24,
+    "per_coppia": {}
+   },
+   "2020": {
+    "rendimento": 0.2011426456459644,
+    "operazioni": 24,
+    "per_coppia": {}
+   },
+   "2021": {
+    "rendimento": 0.07197167436510954,
+    "operazioni": 24,
+    "per_coppia": {}
+   },
+   "2022": {
+    "rendimento": -0.019585736466209758,
+    "operazioni": 26,
+    "per_coppia": {}
+   },
+   "2023": {
+    "rendimento": -0.025495067567472662,
+    "operazioni": 12,
+    "per_coppia": {}
+   },
+   "2024": {
+    "rendimento": 0.20061352717083492,
+    "operazioni": 27,
+    "per_coppia": {}
+   }
+  },
+  "extra": {
+   "differenza doppia": {
+    "rend": 0.04426558231721511,
+    "t": 1.2697838724312145,
+    "p": 0.7843826266666731,
+    "scritta": "esame intero: no (anni in perdita 2018, 2019, 2022, 2023; t robusto 1.27 sotto 3; probabilit\u00e0 0.78 sotto 0,80)",
+    "anni": [
+     2018,
+     2019,
+     2022,
+     2023
+    ]
+   },
+   "differenza e scarto per 3": {
+    "rend": 0.03606190426418232,
+    "t": 1.0710135756140113,
+    "p": 0.7215624343597087,
+    "scritta": "esame intero: no (anni in perdita 2018, 2019, 2022, 2023; t robusto 1.07 sotto 3; probabilit\u00e0 0.72 sotto 0,80)",
+    "anni": [
+     2018,
+     2019,
+     2022,
+     2023
+    ]
+   },
+   "senza differenza e scarto": {
+    "rend": 0.0580222983689207,
+    "t": 1.599277778729047,
+    "p": 0.8682833923305189,
+    "scritta": "esame intero: no (anni in perdita 2018, 2019, 2022, 2023; t robusto 1.60 sotto 3)",
+    "anni": [
+     2018,
+     2019,
+     2022,
+     2023
+    ]
+   }
+  },
+  "giorni_brutti": {
+   "2016-06-24": -0.005999459850789615,
+   "2016-10-07": -0.029811143595302014,
+   "2019-01-03": 0.0027577818011837196,
+   "2024-08-05": -0.0024037836773638187
+  },
+  "posizioni": {
+   "2016-06-24": [
+    "AUDNZD +1",
+    "NZDCAD -1",
+    "EURGBP -1",
+    "EURCHF +1"
+   ],
+   "2016-10-07": [
+    "AUDCAD -1",
+    "NZDCAD -1",
+    "EURGBP -1"
+   ],
+   "2019-01-03": [
+    "AUDCAD -1",
+    "NZDCAD -1",
+    "EURGBP -1",
+    "EURCHF +1"
+   ],
+   "2024-08-05": [
+    "AUDCAD +1",
+    "NZDCAD +1",
+    "EURGBP -1",
+    "EURCHF +1"
+   ]
+  },
+  "peggior_giorno": [
+   "2020-03-18",
+   -0.046480627200109606
+  ],
+  "peggiore_op": {
+   "coppia": "EURGBP",
+   "lato": "-1",
+   "entrata_utc": "2016-06-24 15:01:00",
+   "uscita_utc": "2016-08-19 15:01:00",
+   "netto": "-0.05922646809655115"
+  },
+  "leva_max": 5.429512217198929,
+  "espo_max": {
+   "EUR": 2.1310451171254767,
+   "GBP": 1.0870326626603142,
+   "NZD": 2.413973488874589,
+   "CAD": 2.358276037996502,
+   "AUD": 2.077768857098499,
+   "CHF": 1.1877023458606
+  },
+  "motivi": {
+   "ritorno": 134,
+   "durata": 64,
+   "fine periodo": 3
+  },
+  "durata_media": 25.696517412935325,
+  "vinte": 0.681592039800995,
+  "conte": {
+   "AUDNZD": {
+    "senza_p": 65,
+    "entrate_perse": 3,
+    "uscite_ritardate": 0
+   },
+   "AUDCAD": {
+    "senza_p": 52,
+    "entrate_perse": 2,
+    "uscite_ritardate": 1
+   },
+   "NZDCAD": {
+    "senza_p": 64,
+    "entrate_perse": 13,
+    "uscite_ritardate": 0
+   },
+   "EURGBP": {
+    "senza_p": 64,
+    "entrate_perse": 16,
+    "uscite_ritardate": 0
+   },
+   "EURCHF": {
+    "senza_p": 55,
+    "entrate_perse": 11,
+    "uscite_ritardate": 0
+   }
+  },
+  "per_anno_coppia": {
+   "2016.0": {
+    "AUDCAD": 0.005175674213534908,
+    "AUDNZD": 0.021716212107563825,
+    "EURCHF": 0.027803898175569487,
+    "EURGBP": -0.003475293725318176,
+    "NZDCAD": 0.036419894541486184
+   },
+   "2017.0": {
+    "AUDCAD": 0.09257238520831068,
+    "AUDNZD": -0.015737148254667703,
+    "EURCHF": -0.03593671098525649,
+    "EURGBP": 0.016223718665156678,
+    "NZDCAD": 0.04283807365050581
+   },
+   "2018.0": {
+    "AUDCAD": -0.0539778220416893,
+    "AUDNZD": -0.03868463601040262,
+    "EURCHF": 0.039705337280923556,
+    "EURGBP": 0.06440012477371192,
+    "NZDCAD": -0.05638750248024208
+   },
+   "2019.0": {
+    "AUDCAD": 0.0507086976275598,
+    "AUDNZD": 0.008392589131541848,
+    "EURCHF": 0.003543278117274966,
+    "EURGBP": -0.033374276593523156,
+    "NZDCAD": -0.04711079174983969
+   },
+   "2020.0": {
+    "AUDCAD": 0.09216062182578937,
+    "AUDNZD": 0.00023067509368564394,
+    "EURCHF": -0.009090459582406476,
+    "EURGBP": 0.08568527853739083,
+    "NZDCAD": 0.015354875834430376
+   },
+   "2021.0": {
+    "AUDCAD": -0.0035784978857271443,
+    "AUDNZD": 0.021417828517388854,
+    "EURCHF": -0.027239522765233514,
+    "EURGBP": 0.01778274541638461,
+    "NZDCAD": 0.02378249984774806
+   },
+   "2022.0": {
+    "AUDCAD": 0.023380468505453233,
+    "AUDNZD": -0.03726946938420066,
+    "EURCHF": 0.029134749403642413,
+    "EURGBP": 0.08173800575247213,
+    "NZDCAD": -0.031810719279268394
+   },
+   "2023.0": {
+    "AUDCAD": -0.05765398639209442,
+    "AUDNZD": 0.009333913196764892,
+    "EURCHF": 0.036622184882193154,
+    "EURGBP": 0.011532941295243048,
+    "NZDCAD": -0.045102215210544236
+   },
+   "2024.0": {
+    "AUDCAD": 0.0483187869882902,
+    "AUDNZD": 0.04517348478904833,
+    "EURCHF": 0.011634950887430181,
+    "EURGBP": 0.020908245520677153,
+    "NZDCAD": 0.020193449218528718
+   }
+  }
+ },
+ "C": {
+  "esame": {
+   "passa": false,
+   "motivi": [
+    "anni in perdita 2016, 2018, 2022",
+    "t robusto 0.36 sotto 3",
+    "probabilit\u00e0 0.45 sotto 0,80"
+   ],
+   "scritta": "esame intero: no (anni in perdita 2016, 2018, 2022; t robusto 0.36 sotto 3; probabilit\u00e0 0.45 sotto 0,80)",
+   "sharpe": 0.12023914415934685,
+   "t_robusto": 0.3604089951129787,
+   "probabilita": 0.45046905001569437,
+   "versioni": 3,
+   "giorni": 2336,
+   "giorni_efficaci": 2336,
+   "rendimento_annuo": 0.0071463261734141525,
+   "discesa_max": -0.2252037481463156,
+   "per_anno": {
+    "2016": -0.0472099967483226,
+    "2017": 0.0816987766569015,
+    "2018": -0.1022872397351573,
+    "2019": 0.0550574513717379,
+    "2020": 0.03225695065995038,
+    "2021": 0.05829024384544357,
+    "2022": -0.15627208017521388,
+    "2023": 0.09253299586844044,
+    "2024": 0.08452345504937075
+   },
+   "anni_in_perdita": [
+    2016,
+    2018,
+    2022
+   ]
+  },
+  "n": 616,
+  "fine": 10660.696456273752,
+  "voci": {
+   "gross": 0.5100247545727614,
+   "diff": 0.17052449351624085,
+   "scarto": 0.02463343584985473,
+   "int_pag": -0.22296805953869941,
+   "int_inc": 0.025130028459153502
+  },
+  "coppia": {
+   "AUDCAD": {
+    "operazioni": 128,
+    "contributo": -0.001749,
+    "medio": -7.9e-05,
+    "peggiore": -0.043981,
+    "lordo_medio": 0.000637
+   },
+   "AUDNZD": {
+    "operazioni": 126,
+    "contributo": -0.071625,
+    "medio": -0.000593,
+    "peggiore": -0.03569,
+    "lordo_medio": 3.2e-05
+   },
+   "EURCHF": {
+    "operazioni": 116,
+    "contributo": 0.028634,
+    "medio": 0.000202,
+    "peggiore": -0.032592,
+    "lordo_medio": 0.000762
+   },
+   "EURGBP": {
+    "operazioni": 129,
+    "contributo": 0.246978,
+    "medio": 0.001842,
+    "peggiore": -0.066276,
+    "lordo_medio": 0.002381
+   },
+   "NZDCAD": {
+    "operazioni": 117,
+    "contributo": -0.056225,
+    "medio": -0.000506,
+    "peggiore": -0.05718,
+    "lordo_medio": 0.000247
+   }
+  },
+  "valuta": {
+   "AUD": -0.07337450021634091,
+   "NZD": -0.12784998974191672,
+   "CAD": -0.05797381586521534,
+   "EUR": 0.27561170459523987,
+   "GBP": 0.24697779740400191,
+   "CHF": 0.028633907191237967
+  },
+  "anni": {
+   "2016": {
+    "rendimento": -0.0472099967483226,
+    "operazioni": 67,
+    "per_coppia": {}
+   },
+   "2017": {
+    "rendimento": 0.0816987766569015,
+    "operazioni": 72,
+    "per_coppia": {}
+   },
+   "2018": {
+    "rendimento": -0.1022872397351573,
+    "operazioni": 65,
+    "per_coppia": {}
+   },
+   "2019": {
+    "rendimento": 0.0550574513717379,
+    "operazioni": 81,
+    "per_coppia": {}
+   },
+   "2020": {
+    "rendimento": 0.03225695065995038,
+    "operazioni": 75,
+    "per_coppia": {}
+   },
+   "2021": {
+    "rendimento": 0.05829024384544357,
+    "operazioni": 71,
+    "per_coppia": {}
+   },
+   "2022": {
+    "rendimento": -0.15627208017521388,
+    "operazioni": 65,
+    "per_coppia": {}
+   },
+   "2023": {
+    "rendimento": 0.09253299586844044,
+    "operazioni": 45,
+    "per_coppia": {}
+   },
+   "2024": {
+    "rendimento": 0.08452345504937075,
+    "operazioni": 75,
+    "per_coppia": {}
+   }
+  },
+  "extra": {
+   "differenza doppia": {
+    "rend": -0.011802481477908522,
+    "t": -0.06138589741219642,
+    "p": 0.2924739317838465,
+    "scritta": "esame intero: no (netto non positivo; anni in perdita 2016, 2018, 2022; t robusto -0.06 sotto 3; probabilit\u00e0 0.29 sotto 0,80)",
+    "anni": [
+     2016,
+     2018,
+     2022
+    ]
+   },
+   "differenza e scarto per 3": {
+    "rend": -0.03572733351878987,
+    "t": -0.6069785280228004,
+    "p": 0.13752657895380244,
+    "scritta": "esame intero: no (netto non positivo; anni in perdita 2016, 2018, 2020, 2022; t robusto -0.61 sotto 3; probabilit\u00e0 0.14 sotto 0,80)",
+    "anni": [
+     2016,
+     2018,
+     2020,
+     2022
+    ]
+   },
+   "senza differenza e scarto": {
+    "rend": 0.029251929656591624,
+    "t": 0.8411862895779796,
+    "p": 0.639158522024095,
+    "scritta": "esame intero: no (anni in perdita 2016, 2018, 2022; t robusto 0.84 sotto 3; probabilit\u00e0 0.64 sotto 0,80)",
+    "anni": [
+     2016,
+     2018,
+     2022
+    ]
+   }
+  },
+  "giorni_brutti": {
+   "2016-06-24": -0.005516937540553858,
+   "2016-10-07": -0.018884906989362314,
+   "2019-01-03": -0.006119005175912455,
+   "2024-08-05": -0.01337149663658976
+  },
+  "posizioni": {
+   "2016-06-24": [
+    "AUDNZD +1",
+    "AUDCAD -1",
+    "NZDCAD -1",
+    "EURGBP -1",
+    "EURCHF +1"
+   ],
+   "2016-10-07": [
+    "AUDNZD -1",
+    "AUDCAD -1",
+    "NZDCAD +1",
+    "EURGBP -1"
+   ],
+   "2019-01-03": [
+    "AUDNZD +1",
+    "AUDCAD +1",
+    "NZDCAD +1",
+    "EURCHF +1"
+   ],
+   "2024-08-05": [
+    "AUDNZD +1",
+    "AUDCAD +1",
+    "EURGBP -1",
+    "EURCHF +1"
+   ]
+  },
+  "peggior_giorno": [
+   "2020-03-18",
+   -0.04663364616279816
+  ],
+  "peggiore_op": {
+   "coppia": "EURGBP",
+   "lato": "-1",
+   "entrata_utc": "2020-02-27 16:01:00",
+   "uscita_utc": "2020-03-26 15:01:00",
+   "netto": "-0.06627551187777178"
+  },
+  "leva_max": 5.460481549427668,
+  "espo_max": {
+   "AUD": 2.1870885670890554,
+   "NZD": 2.1799150319476333,
+   "CAD": 2.221270607123526,
+   "EUR": 2.1710438754445684,
+   "CHF": 1.089329084694797,
+   "GBP": 1.1002983168674516
+  },
+  "motivi": {
+   "ritorno": 487,
+   "durata": 126,
+   "fine periodo": 3
+  },
+  "durata_media": 11.113636363636363,
+  "vinte": 0.6655844155844156,
+  "conte": {
+   "AUDNZD": {
+    "senza_p": 65,
+    "entrate_perse": 16,
+    "uscite_ritardate": 1
+   },
+   "AUDCAD": {
+    "senza_p": 52,
+    "entrate_perse": 11,
+    "uscite_ritardate": 4
+   },
+   "NZDCAD": {
+    "senza_p": 64,
+    "entrate_perse": 13,
+    "uscite_ritardate": 1
+   },
+   "EURGBP": {
+    "senza_p": 64,
+    "entrate_perse": 19,
+    "uscite_ritardate": 1
+   },
+   "EURCHF": {
+    "senza_p": 55,
+    "entrate_perse": 20,
+    "uscite_ritardate": 1
+   }
+  },
+  "per_anno_coppia": {
+   "2016.0": {
+    "AUDCAD": -0.03299522872252192,
+    "AUDNZD": 0.027542937494557846,
+    "EURCHF": 0.009606212566275963,
+    "EURGBP": -0.033143734528368,
+    "NZDCAD": 0.0011547302058889136
+   },
+   "2017.0": {
+    "AUDCAD": 0.05588721687777064,
+    "AUDNZD": 0.007337762598935101,
+    "EURCHF": -0.009549178276478706,
+    "EURGBP": 0.002077330332894628,
+    "NZDCAD": 0.028296909632967274
+   },
+   "2018.0": {
+    "AUDCAD": -0.04153509196969968,
+    "AUDNZD": 0.0005578533832868507,
+    "EURCHF": -0.036224068219901776,
+    "EURGBP": 0.08526750196831913,
+    "NZDCAD": -0.10631304122224781
+   },
+   "2019.0": {
+    "AUDCAD": 0.05435800580189064,
+    "AUDNZD": -0.007249070906078337,
+    "EURCHF": -0.010147541608374715,
+    "EURGBP": -0.014763271629187356,
+    "NZDCAD": 0.03821245025010406
+   },
+   "2020.0": {
+    "AUDCAD": 0.01605802767783098,
+    "AUDNZD": -0.029438784907651692,
+    "EURCHF": 0.0066220196981624044,
+    "EURGBP": -0.014683079212761645,
+    "NZDCAD": 0.08424657393759566
+   },
+   "2021.0": {
+    "AUDCAD": -0.033819775300855226,
+    "AUDNZD": 0.008653115405736675,
+    "EURCHF": -0.02479384077305307,
+    "EURGBP": 0.06935425467588771,
+    "NZDCAD": 0.03782819777412848
+   },
+   "2022.0": {
+    "AUDCAD": -0.09016886897941301,
+    "AUDNZD": -0.06753869775860413,
+    "EURCHF": 0.04303934602366458,
+    "EURGBP": 0.09290532217893828,
+    "NZDCAD": -0.1354735943175352
+   },
+   "2023.0": {
+    "AUDCAD": 0.012805744332749662,
+    "AUDNZD": 0.0067547390727468026,
+    "EURCHF": 0.0229502464492575,
+    "EURGBP": 0.00861806695088356,
+    "NZDCAD": 0.02464270973030907
+   },
+   "2024.0": {
+    "AUDCAD": 0.057660807112428165,
+    "AUDNZD": -0.01824519142945027,
+    "EURCHF": 0.02713071133168578,
+    "EURGBP": 0.05134540666739561,
+    "NZDCAD": -0.028819588686606043
+   }
+  }
+ }
+}
