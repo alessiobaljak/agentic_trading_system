@@ -1,6 +1,6 @@
 {
  "nota": "Le domande della sessione crypto per il proprietario, mostrate in dashboard («Domande per te»). Regole in domande/README.md.",
- "aggiornato": "2027-01-01T22:20:00Z",
+ "aggiornato": "2027-01-01T22:25:00Z",
  "domande": [
   {
    "id": "leva-conto-vero",
@@ -11,7 +11,8 @@
     "Mesi e anni in guadagno sono uguali: F5 50 mesi su 72 e 6 anni su 6, sia al 200% sia al 300%.",
     "Caduta più grande di F5: −29% al 200%, −45% al 300%. F5 con la tendenza e il tetto: −27% e −53%.",
     "Lo stop al 200% non è mai scattato; al 300% 3 volte con F5 e 5 con la tendenza.",
-    "Con 300% i soldi finali sono molti di più quando va bene: F5 da 1.000 a 102.000 invece di 29.000."
+    "Con 300% i soldi finali sono molti di più quando va bene: F5 da 1.000 a 102.000 invece di 29.000.",
+    "Nell'ora peggiore (14 febbraio 2021) le posizioni di F5 valevano 7 volte il conto al 300% e 4 volte al 200%: senza lo stop, un altro 11% contro chiudeva il conto al 300%, il 21% al 200%."
    ],
    "consiglio": "200% per i primi tre mesi, poi 300% se le soglie tengono.",
    "seNo": "resta il 300% che hai già scelto a dicembre.",
