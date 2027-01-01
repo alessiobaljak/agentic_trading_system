@@ -300,7 +300,7 @@ def portafoglio(cand, funding, filtri, n=N, severa=False, capitale=CAPITALE):
                for k, tasso, pc, pb in funding(chi, t, u)]
         lordo = q * (x["px"] - x["L"]) - qb * (x["bx"] - x["b0"])
         fnd = sum(v for _, v in reg)
-        op = dict(x, q=q, qb=qb, pb0=x["b0"], spese_in=spese_in, reg=reg, lordo=lordo, spese=-(spese_in + spese_out),
+        op = dict(x, q=q, qb=qb, pb0=x["b0"], cap=float(E[t // M5]), coperta=qb * x["b0"] / (q * x["L"]), spese_in=spese_in, reg=reg, lordo=lordo, spese=-(spese_in + spese_out),
                   funding=fnd, netto=lordo - spese_in - spese_out + fnd, valore=q * x["L"])
         ops.append(op)
         aperte.append(op)
@@ -409,13 +409,16 @@ def riassunto(E, ops, saltate):
     giorni = pd.Series(E, index=idx)
     lun = np.arange(sc.giorno(2021, 1, 4), sc.giorno(2024, 12, 30), 7)
     w = pd.Series([giorni[g + 7] / giorni[g] - 1 for g in lun], index=lun)
-    d = pd.DataFrame([{k: op[k] for k in ("s", "t", "u", "tipo", "lordo", "spese", "funding", "netto", "valore")} for op in ops])
+    d = pd.DataFrame([{k: op[k] for k in ("s", "t", "u", "tipo", "L", "px", "lordo", "spese", "funding", "netto", "valore",
+                                                "cap", "coperta")} for op in ops])
     if len(d):
         d["giorno"] = d.t // M5 + G0
         d["anno"] = [int(sc.data(int(g))[:4]) for g in d.giorno]
         d["ore"] = (d.u - d.t) / 12
         ora = d.t // 12
         d["insieme"] = ora.map(ora.value_counts()) - 1
+        d["giorno_uscita"] = d.u // M5 + G0
+        d["quota_netto"] = d.netto / d.cap
     anni = {}
     for a, x in (d.groupby("anno") if len(d) else []):
         anni[int(a)] = dict(entrate=len(x), lordo=x.lordo.sum(), spese=x.spese.sum(), funding=x.funding.sum(), netto=x.netto.sum(),
@@ -423,9 +426,33 @@ def riassunto(E, ops, saltate):
                             perdita=x.netto[x.netto <= 0].mean(), uscite=x.tipo.value_counts().to_dict(),
                             con_altre_5=int((x.insieme >= 5).sum()))
     g = giorni.dropna()
-    return w, giorni, d, dict(anni=anni, finale=float(g.iloc[-1]), discesa=float((g / g.cummax() - 1).min()), saltate=saltate,
+    gg = pd.Series(g.values[1:] / g.values[:-1] - 1, index=idx[:-1])          # il rendimento del giorno d (00:00 - 00:00)
+    anno_g = np.array([int(sc.data(int(k))[:4]) for k in gg.index])
+    anno_w = np.array([int(sc.data(int(k))[:4]) for k in w.index])
+    for a, x in anni.items():
+        y = d[d.anno == a]
+        eq = (1 + gg[anno_g == a]).cumprod()
+        x.update(netto_settimane=float(w[anno_w == a].sum()), netto_composto=float((1 + w[anno_w == a]).prod() - 1),
+                 discesa=float((eq / np.maximum(eq.cummax(), 1.0) - 1).min()), lordo_q=float((y.lordo / y.cap).sum()),
+                 spese_q=float((y.spese / y.cap).sum()), funding_q=float((y.funding / y.cap).sum()),
+                 vincita_q=float(y.quota_netto[y.netto > 0].mean()), perdita_q=float(y.quota_netto[y.netto <= 0].mean()))
+    extra = {}
+    if len(d):
+        tot = float(gg.sum())
+        extra = dict(quota_primi_10_giorni=float(gg.nlargest(10).sum() / tot) if tot > 0 else None,
+                     somma_giorni=tot, somma_primi_10=float(gg.nlargest(10).sum()), coperta_media=float(d.coperta.mean()),
+                     peggiori=[dict(moneta=r.s, data=sc.data(int(r.giorno)), quota=float(r.netto / r.valore),
+                                    sul_conto=float(r.quota_netto), tipo=r.tipo) for r in d.nsmallest(10, "quota_netto").itertuples()])
+    return w, giorni, d, dict(anni=anni, **extra, annuo=float(w.mean() * 52), finale=float(g.iloc[-1]), discesa=float((g / g.cummax() - 1).min()), saltate=saltate,
                               netto_composto=float((1 + w).prod() - 1),
                               sharpe=float(w.mean() / w.std() * 52**0.5) if w.std() > 0 else 0.0)
+
+
+def salva(w, g, d, var):
+    w.rename("netto").rename_axis("lunedi").to_csv(RIS / f"settimane_{var}.csv.gz")
+    idx = g.index[:-1]
+    pd.Series(g.values[1:] / g.values[:-1] - 1, index=idx, name="netto").rename_axis("giorno").to_csv(RIS / f"giorni_{var}.csv.gz")
+    d.set_index("giorno_uscita").to_csv(RIS / f"operazioni_{var}.csv.gz")
 
 
 def esegui():
@@ -440,10 +467,10 @@ def esegui():
             w, g, d, r = riassunto(*calcola(var, False, pan, u, filtri))
             vault.controlla_serie(w, "settimane")
             vault.controlla_serie(g.iloc[:-1], "giorni")   # l'ultimo punto è il 31/12/2024 a mezzanotte
-            w.to_csv(RIS / f"{var}_settimane.csv")
-            d.to_csv(RIS / f"{var}_operazioni.csv", index=False)
+            salva(w, g, d, var)
             r["esame"] = ast.esame({f"p348_{var}": w}, [f"p348_{var}"])["candidate"][f"p348_{var}"]["in_vigore"]
-            r["severa"] = riassunto(*calcola(var, True, pan, u, filtri))[3]
+            ws, gs, ds, r["severa"] = riassunto(*calcola(var, True, pan, u, filtri))
+            vault.controlla_serie(ws, "settimane")
         except Exception as e:
             prove.registra(ID, f"{var}_errore", parametri, "5m", 0, {}, "errore", note=repr(e)[:300], seme=SEME)
             raise
