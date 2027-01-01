@@ -14,12 +14,12 @@ def diario(*a):
 
 
 def chiedi(**p):
-    for k in range(8):
+    for k in range(200):
         time.sleep(max(0.0, PAUSA - (time.time() - _ultima[0]))); _ultima[0] = time.time()
         try: r = requests.get(URL, params=p, headers=UA, timeout=90)
-        except requests.RequestException as e: diario("errore", type(e).__name__); time.sleep(60 * (k + 1)); continue
+        except requests.RequestException as e: diario("errore", type(e).__name__); time.sleep(min(1800, 60 * (k + 1))); continue
         if r.status_code == 200 and r.json().get("msg") == "success": return pd.DataFrame(r.json()["data"])
-        diario("risposta", r.status_code, r.text[:120].replace("\n", " ")); time.sleep(900 if r.status_code in (402, 403, 429) else 60 * (k + 1))
+        diario("risposta", r.status_code, r.text[:120].replace("\n", " ")); time.sleep(600 if r.status_code in (402, 429) else min(1800, 60 * (k + 1)))
     raise RuntimeError("la fonte non risponde: mi fermo")
 
 
