@@ -5,5 +5,5 @@ Gli autori dello studio stanno sempre nella riga: chi cerca idee vede solo i nom
 
 | N. | Data | Idea | Tipo | Famiglia | Regole | Stato | Esito |
 |---|---|---|---|---|---|---|---|
-| 1 | 2027-01-01 | I giorni delle scadenze giapponesi: dollaro contro yen comprato prima del cambio di riferimento di Tokyo delle 9:55 | in giornata | cambio di riferimento di Tokyo, flussi degli importatori; autori: Ito, Yamada, Bessho, Sugimoto, Suzuki | `ricerca/prova_001/REGOLE.md` | regole salvate | — |
-| 2 | 2027-01-01 | Le valute di economie gemelle che si allontanano e tornano: cinque incroci, ogni giorno | a settimana | ritorno alla media fra valute parenti; fonte: Robot Wealth, idea nostra | `ricerca/prova_002/REGOLE.md` | regole salvate | — |
+| 1 | 2027-01-01 | I giorni delle scadenze giapponesi: dollaro contro yen comprato prima del cambio di riferimento di Tokyo delle 9:55 | in giornata | cambio di riferimento di Tokyo, flussi degli importatori; autori: Ito, Yamada, Bessho, Sugimoto, Suzuki | `ricerca/prova_001/REGOLE.md` (salvate in 89f8792e) | in calcolo dal 1° gennaio | — |
+| 2 | 2027-01-01 | Le valute di economie gemelle che si allontanano e tornano: cinque incroci, ogni giorno | a settimana | ritorno alla media fra valute parenti; fonte: Robot Wealth, idea nostra | `ricerca/prova_002/REGOLE.md` (salvate in 89f8792e) | in calcolo dal 1° gennaio | — |
