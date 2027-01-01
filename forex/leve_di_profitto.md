@@ -35,3 +35,14 @@ Guadagno atteso = guadagno se riesce × probabilità di passare l'esame. **Sono 
 | 29 | Medie mobili in giornata | in giornata | Neely, Weller 2003 non trovano guadagno dopo le spese | 0-2%, 0,02 | da scrivere |
 | 30 | Posizioni dei grandi operatori sui contratti a termine | a settimana | chi è affollato dalla stessa parte; ente americano dei future, dato mai usato | 3%, 0,05 | da scrivere |
 | 31 | Tendenza fra valute, ogni mese | al mese | chi reagisce lentamente; Menkhoff, Sarno, Schmeling, Schrimpf 2012 | 4%, 0,04 | da scrivere |
+| 32 | Rottura del canale di 55 candele, 1-4 ore | a settimana | chi frena il movimento e chi ha la protezione oltre; Faith 2007, Osler 2003 | 2-3%, 0,07 | prova 15 |
+| 33 | Primo ritorno in una tendenza forte, 1-4 ore | a settimana | chi vende il ritorno; Raschke, Connors 1995 | 2%, 0,07 | prova 16 |
+| 34 | Candela di rifiuto sull'estremo della settimana prima, 1-4 ore | in giornata | chi ha comprato la rottura; Nison 1991, Osler 2000 | 4%, 0,08 | prova 17 |
+| 35 | Valuta più forte contro più debole a Londra | in giornata | chi resiste troppo presto; Evans, Lyons 2002 | 2%, 0,05 | prova 18 |
+| 36 | Tre schermi: tendenza del giorno, ritorno a ore | a settimana | chi vende il ritorno; Elder 1993 | 2%, 0,07 | da scrivere |
+| 37 | Ritorno dentro le bande quando la tendenza è debole, 1-4 ore | in giornata | chi ha fretta; Bollinger 2001, forum | 1-2%, 0,06 | da scrivere |
+| 38 | Indicatore di forza a 2 candele nel verso della tendenza | a settimana | chi vende il ritorno; Connors, Alvarez 2009 | 2%, 0,06 | da scrivere |
+| 39 | Incrocio di medie sulle 4 ore | a settimana | chi frena la tendenza; Schulmeister 2008 | 0-2%, 0,04 | da scrivere |
+| 40 | Rottura della prima candela di 4 ore di New York | in giornata | chi è dal lato sbagliato; video | 1%, 0,04 | da scrivere |
+| 41 | Candela che ingloba la precedente, su un livello e con la tendenza | a settimana | chi è intrappolato; Nison 1991 | 1%, 0,04 | da scrivere |
+| 42 | Candela interna rotta nel verso della tendenza | a settimana | ordini di protezione; forum e video | 1%, 0,04 | da scrivere |
