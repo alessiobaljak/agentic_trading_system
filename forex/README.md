@@ -90,6 +90,7 @@ risultati delle altre, nemmeno di crypto e azioni; vede prima il **2016-2024** (
 * Nel 2023 solo 142 giorni hanno per tutte le sette principali sia il prezzo prima delle 15:00 del giorno prima sia quello delle 8:14 di New York (1° gennaio 2027).
 * Da luglio 2022 la banca centrale europea annuncia alle 14:15 di Francoforte, di norma le 8:15 di New York: chi entra alle 8:20 sta sul bordo della finestra con la spesa per 3 (1° gennaio 2027).
 * In 124 giorni su 2.336 (116 nel 2023) almeno una delle nove coppie col dollaro non ha prezzi fra le 11:30 e le 11:59 di New York (1° gennaio 2027).
+* Cambi legati, 2016-2024 (1° gennaio 2027): EURDKK e USDHKD costano 1,4-2,9 punti base a giro (mediane annue, ore 9, 16 e 19 di New York). I tassi ufficiali di euro e Danimarca differiscono al più di 0,65 punti: con il margine di 0,75% l'interesse si paga in tutti e due i versi.
 * Un buco può andare dal venerdì al lunedì (EURHUF, 19-22 maggio 2023): anche chi chiude in giornata può ritrovarsi con una notte da pagare (1° gennaio 2027).
 * Nel 2023 mancano spesso anche il venerdì fra le 15 e le 16 e la domenica fra le 18 e le 19 di New York (642 e 411 coppie-settimana su 2.544); in quelle ore EURHUF, EURTRY e USDTRY non hanno prezzi in molte settimane di tutti gli anni (1° gennaio 2027).
 * Nelle settimane in cui l'ora legale di New York e di Londra non coincide, le 3:00 di New York sono le 7:00 di Londra: lì la spesa va per 3 (1° gennaio 2027).
