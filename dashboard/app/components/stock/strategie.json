@@ -16219,9 +16219,14 @@
   {
    "numero": 333,
    "nome": "Comprare i titoli difficili da prestare prima della data che dà il voto in assemblea",
-   "esito": "in corso",
-   "perche": "in calcolo",
-   "motivi": [],
+   "esito": "no",
+   "perche": "F (la data non si prevede abbastanza bene: nessun guadagno calcolato)",
+   "motivi": [
+    {
+     "lettera": "F",
+     "frase": "Non misurabile"
+    }
+   ],
    "con_numeri": false,
    "riga_tabella": null,
    "versione": null,
@@ -16259,7 +16264,7 @@
    "numero": 334,
    "nome": "Scommettere sul rimbalzo dei movimenti dei tre giorni prima dei conti",
    "esito": "in corso",
-   "perche": "in coda",
+   "perche": "in calcolo",
    "motivi": [],
    "con_numeri": false,
    "riga_tabella": null,

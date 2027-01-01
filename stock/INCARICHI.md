@@ -25,6 +25,7 @@ Prima era strategy-scout, che ora è solo delle crypto (`REGOLE_COMUNI.md`, sezi
 > scritte prima le idee che, se lo studio ha ragione, ci arrivano (molte occasioni piccole, o poche ma grandi, o soldi usati più volte nella stessa settimana); quelle che non ci arrivano nemmeno così si scrivono lo stesso, ma in fondo alla fila e dicendolo.
 > Vincoli: scrivi solo in `stock/ricerca/prova_[NNN]/`, percorsi assoluti; per la SEC lo User-Agent generico del codice (`ricerca-azioni contatto@example.com`), al massimo 2 richieste al secondo **in tutto**, contando gli altri agenti che lavorano insieme (di solito 1 ciascuno); nessuna registrazione, nessuna mail, nessun
 > ordine, nessuna scrittura verso Alpaca, nessuna credenziale letta o stampata, nessun salvataggio in git, nessuna lettura della storia di git. Se un blocco ferma un comando, non aggirarlo con un altro strumento: scrivilo nel rapporto.
+> **Cartella tua**: gli script e i file di passaggio stanno solo in `stock/ricerca/dati/p[NNN]/tmp/`, mai nella cartella temporanea della sessione (`scratchpad`): quella è di tutti gli agenti, e un file di un altro può mostrare risultati di altre prove o essere sovrascritto.
 > Rapporto: al massimo 20 righe.
 
 ## Ricercatore (strategy-researcher-azioni, dal 31 dicembre 2026)
@@ -38,6 +39,7 @@ Prima era strategy-researcher, che ora è solo delle crypto. Stessa regola se no
 > git, nessuna lettura della storia di git; script brevi, al massimo 20 righe a schermo. I file si scrivono fin dalla prima volta con lo strumento Write o Edit e il percorso assoluto intero (il controllo delle aree legge male i percorsi corti, le variabili e i testi con `:` o `>` nei comandi). Se un blocco ferma un comando, non rifarlo con un altro strumento: fermati su quel passo, vai avanti col resto se si può e scrivilo nel rapporto.
 > Accanto all'esame riporta il t e le probabilità con i giorni efficaci mai sopra i giorni veri (l'esame a volte ne conta di più: `stock/backlog.md`): se così non passa, scrivilo in cima.
 > Accanto all'esame riporta gli anni in perdita contati col guadagno composto del conto oltre gli interessi (l'esame somma i rendimenti giornalieri): se sono di più, scrivilo.
+> **Cartella tua**: gli script e i file di passaggio stanno solo in `stock/ricerca/dati/p[NNN]/tmp/`, mai nella cartella temporanea della sessione (`scratchpad`): quella è di tutti gli agenti, e un file di un altro può mostrare risultati di altre prove o essere sovrascritto.
 > Rapporto: al massimo 25 righe, con ogni condizione della lettura e il suo numero, l'esame intero («esame intero: passa» oppure «esame intero: no» con gli anni in perdita), la tabella delle versioni contro lo SPY, i problemi Bloccanti e Alti testuali e cosa non è verificato.
 
 ## Revisore (backtest-auditor)

@@ -350,8 +350,8 @@ proprietario del 21 dicembre: rendere più della borsa senza scendere di più, i
 | 330 | Scommettere sul ritorno indietro dei movimenti fatti da tanti piccoli scambi | no | E (11,2% contro 14,6% l'anno, discesa −58%: il segnale c'è, ma scende troppo e vive solo senza scarto di prezzo) | non aperto |
 | 331 | Vendere dopo i grandi regali di azioni fatti dai dirigenti | no | B, E (−5,2% contro 14,4% l'anno: dopo i regali i titoli salgono, non scendono) | non aperto |
 | 332 | Comprare i titoli difficili da prestare poco prima della cedola, quando chi li ha prestati li richiama | in corso | in calcolo | non aperto |
-| 333 | Comprare i titoli difficili da prestare prima della data che dà il voto in assemblea | in corso | in calcolo | non aperto |
-| 334 | Scommettere sul rimbalzo dei movimenti dei tre giorni prima dei conti | in corso | in coda | non aperto |
+| 333 | Comprare i titoli difficili da prestare prima della data che dà il voto in assemblea | no | F (la data non si prevede abbastanza bene: nessun guadagno calcolato) | non aperto |
+| 334 | Scommettere sul rimbalzo dei movimenti dei tre giorni prima dei conti | in corso | in calcolo | non aperto |
 | 335 | Comprare i titoli di moda prima dei conti e venderli allo scoperto dopo | in corso | in coda | non aperto |
 | 336 | Scommettere contro la reazione che la società aveva avuto ai conti precedenti | in corso | in coda | non aperto |
 
