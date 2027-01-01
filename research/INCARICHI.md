@@ -13,7 +13,7 @@ copiano così come sono e si cambiano solo le parti fra parentesi quadre.
 ## Chi calcola (strategy-researcher)
 > Area **crypto** del repository /home/user/agentic_trading_system. Rispondi in italiano.
 > Prova **[NNN]**, regole salvate in `research/programma7/[NOME].md`. Segui il tuo file (`.claude/agents/strategy-researcher.md`). [Modalità verifica: solo le ambiguità, con la tua proposta. / Via al calcolo: i punti sono chiusi in fondo alle regole.]
-> Solo il 2021-2024. Niente commit. Mai aprire a mano `research/data`. Se una versione passa l'esame rileggi al minuto i dieci giorni peggiori: puoi scaricare solo i minuti che mancano.
+> Solo il 2021-2024. Niente commit. Mai aprire a mano `research/data`. File temporanei solo in una cartella tua, creata con `mktemp -d` dentro quella temporanea della sessione: la radice è di tutti e ci restano i file di altre prove. Se una versione passa l'esame rileggi al minuto i dieci giorni peggiori: puoi scaricare solo i minuti che mancano.
 > [Se è una compagna: la base e i criteri sono nelle regole della prova; la serie della base è `[percorso]`.]
 > Finisci entro le [HH:MM] UTC.
 
