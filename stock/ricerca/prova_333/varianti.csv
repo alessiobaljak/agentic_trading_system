@@ -1,0 +1,4 @@
+ora_utc,versione,descrizione,stato,operazioni,rendimento_annuo,discesa_massima,sharpe,note
+2027-01-01 09:16,V1,"da D-10 a D-2, primo 10% (fissata)",non eseguita,,,,,"fermata al primo passo: data prevista entro 5 giorni nel 68,5% (minimo 70%)"
+2027-01-01 09:16,V2,"da D-15 a D-2, primo 10%",non eseguita,,,,,fermata al primo passo
+2027-01-01 09:16,V3,"da D-10 a D-2, primo 20%",non eseguita,,,,,fermata al primo passo

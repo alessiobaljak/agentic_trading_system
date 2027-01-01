@@ -338,7 +338,7 @@ proprietario del 21 dicembre: rendere più della borsa senza scendere di più, i
 | 318 | Vendere le società che annunciano di cercare un compratore | no | F (le frasi cercate trovano soprattutto altro: 20 annunci veri su 50) | non aperto |
 | 319 | Vendere le società che scrivono di essere sotto indagine della SEC | no | C, E (3,7% contro 14,4% l'anno: il segnale non sembra a caso, ma i casi sono troppo pochi) | non aperto |
 | 320 | Vendere le azioni delle società appena entrate in fallimento | no | F, E (solo 7 casi in nove anni: la borsa le sospende subito) | non aperto |
-| 321 | Comprare i titoli che la legge ha appena protetto dalle vendite allo scoperto e vendere quelli rimasti senza protezione | in corso | in calcolo | non aperto |
+| 321 | Comprare i titoli che la legge ha appena protetto dalle vendite allo scoperto e vendere quelli rimasti senza protezione | no | A, B, E (−15,7% contro 14,4% l'anno: il divieto non aiuta il titolo, nemmeno senza spese) | non aperto |
 | 322 | Comprare i titoli nominati nelle stesse notizie di altri che sono appena saliti | no | B, E (−14,0% contro 14,4% l'anno: perde anche senza spese) | non aperto |
 | 323 | Comprare chi viene acquistato con azioni invece che con soldi | no | F (doppione della 247, non calcolata) | non aperto |
 | 324 | Vendere quando i grandi compratori privati ricevono il permesso di rivendere le loro azioni | no | C, E (5,7% contro 14,4% l'anno, discesa più piccola; perde in quattro anni) | non aperto |
@@ -350,9 +350,9 @@ proprietario del 21 dicembre: rendere più della borsa senza scendere di più, i
 | 330 | Scommettere sul ritorno indietro dei movimenti fatti da tanti piccoli scambi | no | E (11,2% contro 14,6% l'anno, discesa −58%: il segnale c'è, ma scende troppo e vive solo senza scarto di prezzo) | non aperto |
 | 331 | Vendere dopo i grandi regali di azioni fatti dai dirigenti | no | B, E (−5,2% contro 14,4% l'anno: dopo i regali i titoli salgono, non scendono) | non aperto |
 | 332 | Comprare i titoli difficili da prestare poco prima della cedola, quando chi li ha prestati li richiama | in corso | in calcolo | non aperto |
-| 333 | Comprare i titoli difficili da prestare prima della data che dà il voto in assemblea | in corso | in calcolo | non aperto |
-| 334 | Scommettere sul rimbalzo dei movimenti dei tre giorni prima dei conti | in corso | in coda | non aperto |
-| 335 | Comprare i titoli di moda prima dei conti e venderli allo scoperto dopo | in corso | in coda | non aperto |
+| 333 | Comprare i titoli difficili da prestare prima della data che dà il voto in assemblea | no | F (la data non si prevede abbastanza bene: nessun guadagno calcolato) | non aperto |
+| 334 | Scommettere sul rimbalzo dei movimenti dei tre giorni prima dei conti | in corso | in calcolo | non aperto |
+| 335 | Comprare i titoli di moda prima dei conti e venderli allo scoperto dopo | in corso | in calcolo | non aperto |
 | 336 | Scommettere contro la reazione che la società aveva avuto ai conti precedenti | in corso | in coda | non aperto |
 
 

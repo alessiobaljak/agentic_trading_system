@@ -657,6 +657,8 @@ Video: due ricerche su youtube.com, nessuna regola completa.
 * 282 (comprare dopo la pausa di borsa per crollo) **non misurabile** prima del 2020: nessun rendimento calcolato. Motivo in `REGISTRO.md`.
 * 287 (vendere le azioni ferme prima dei conti) **non passa il 2016-2024**: il segnale va al contrario. Numeri in `REGISTRO.md`.
 * 318 (chi cerca un compratore) **non misurabile**: il segnale cercato nei testi è sbagliato più di una volta su due.
+* 321 (divieto di vendita allo scoperto dopo −10%) **non passa il 2016-2024**: il divieto non sostiene il prezzo. Numeri in `REGISTRO.md`.
+* 333 (richiamo prima del voto in assemblea) **non misurabile**: la data prevista sbaglia troppo spesso. Dettagli in `REGISTRO.md`.
 * 331 (regali di azioni dei dirigenti) **non passa il 2016-2024**: dopo i regali i titoli non scendono. Numeri in `REGISTRO.md`.
 * 330 (movimenti fatti da piccoli scambi) **non passa il 2016-2024**: la grandezza degli scambi dice qualcosa di vero, ma la discesa è quasi il doppio di quella della borsa. Numeri in `REGISTRO.md`.
 * 327 (assemblea dei soci) **non passa il 2016-2024**: il vantaggio sulle altre piccole è di mezzo punto a operazione. Numeri in `REGISTRO.md`.
