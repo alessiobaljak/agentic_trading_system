@@ -657,6 +657,7 @@ Video: due ricerche su youtube.com, nessuna regola completa.
 * 282 (comprare dopo la pausa di borsa per crollo) **non misurabile** prima del 2020: nessun rendimento calcolato. Motivo in `REGISTRO.md`.
 * 287 (vendere le azioni ferme prima dei conti) **non passa il 2016-2024**: il segnale va al contrario. Numeri in `REGISTRO.md`.
 * 318 (chi cerca un compratore) **non misurabile**: il segnale cercato nei testi è sbagliato più di una volta su due.
+* 335 (titoli di moda attorno ai conti) **non passa il 2016-2024**: la vendita dopo i conti non rende. Numeri in `REGISTRO.md`.
 * 336 (contro la reazione ai conti di tre mesi prima) **non passa il 2016-2024**. Numeri in `REGISTRO.md`.
 * 337 (notte contro la spinta dei fondi a leva di settore) **non passa il 2016-2024**: il segno è al contrario. Numeri in `REGISTRO.md`.
 * 334 (rimbalzo prima dei conti) **non passa il 2016-2024**: il segnale c'è, ma rende un terzo della borsa. Numeri in `REGISTRO.md`.

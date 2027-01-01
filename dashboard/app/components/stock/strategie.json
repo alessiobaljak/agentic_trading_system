@@ -16333,9 +16333,14 @@
   {
    "numero": 335,
    "nome": "Comprare i titoli di moda prima dei conti e venderli allo scoperto dopo",
-   "esito": "in corso",
-   "perche": "in calcolo",
-   "motivi": [],
+   "esito": "no",
+   "perche": "E (5,1% contro 14,6% l'anno; perde in due anni: venderli dopo i conti non rende)",
+   "motivi": [
+    {
+     "lettera": "E",
+     "frase": "Perde soldi in qualche anno"
+    }
+   ],
    "con_numeri": false,
    "riga_tabella": null,
    "versione": null,
@@ -16543,7 +16548,7 @@
    "numero": 340,
    "nome": "Comprare dopo l'annuncio di una cedola straordinaria",
    "esito": "in corso",
-   "perche": "in coda",
+   "perche": "in calcolo",
    "motivi": [],
    "con_numeri": false,
    "riga_tabella": null,

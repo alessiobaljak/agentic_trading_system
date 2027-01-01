@@ -352,12 +352,12 @@ proprietario del 21 dicembre: rendere più della borsa senza scendere di più, i
 | 332 | Comprare i titoli difficili da prestare poco prima della cedola, quando chi li ha prestati li richiama | no | A, B, E (−2,5% contro 14,8% l'anno: il rialzo prima della cedola è troppo piccolo) | non aperto |
 | 333 | Comprare i titoli difficili da prestare prima della data che dà il voto in assemblea | no | F (la data non si prevede abbastanza bene: nessun guadagno calcolato) | non aperto |
 | 334 | Scommettere sul rimbalzo dei movimenti dei tre giorni prima dei conti | no | E (5,0% contro 14,4% l'anno: il rimbalzo c'è ma è troppo piccolo) | non aperto |
-| 335 | Comprare i titoli di moda prima dei conti e venderli allo scoperto dopo | in corso | in calcolo | non aperto |
+| 335 | Comprare i titoli di moda prima dei conti e venderli allo scoperto dopo | no | E (5,1% contro 14,6% l'anno; perde in due anni: venderli dopo i conti non rende) | non aperto |
 | 336 | Scommettere contro la reazione che la società aveva avuto ai conti precedenti | no | E (2,8% contro 14,4% l'anno, discesa −50%; perde in tre anni) | non aperto |
 | 337 | Scommettere di notte contro la spinta che i fondi a leva danno ai settori in chiusura | no | B, E (−11,5% contro 14,4% l'anno: di notte il movimento continua invece di tornare indietro) | non aperto |
 | 338 | Scegliere le società americane di elettronica dai ricavi mensili dei fornitori di Taiwan | in corso | in coda (scarico dei dati) | non aperto |
 | 339 | Comprare le società che qualcuno ha proposto di comprare, prima del contratto | in corso | in calcolo | non aperto |
-| 340 | Comprare dopo l'annuncio di una cedola straordinaria | in corso | in coda | non aperto |
+| 340 | Comprare dopo l'annuncio di una cedola straordinaria | in corso | in calcolo | non aperto |
 | 341 | Seguire le notizie ufficiali uscite a borsa aperta, fino alla chiusura | in corso | in calcolo | non aperto |
 
 
