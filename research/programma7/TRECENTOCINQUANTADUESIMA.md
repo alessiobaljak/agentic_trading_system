@@ -56,5 +56,19 @@ Il contratto scende insieme al perpetuo e non da solo; il tocco in un minuto non
 
 ## Adottata dalla sessione principale (1° gennaio 2027, prima di ogni calcolo)
 Regole com'erano, nessun cambio. 
-## Chiuso prima del calcolo
-Lo riempie la sessione principale dopo la verifica.
+## Chiuso prima del calcolo (sessione principale, 1° gennaio 2027, dopo la verifica di strategy-researcher; nessun rendimento calcolato)
+1. **Differenza oraria**: per ogni ora d'orologio, l'ultimo minuto in cui contratto e perpetuo hanno tutti e due scambi. M = mediana delle 24 ore finite prima dell'ora di t (almeno 20 valide), solo dello stesso contratto; cambia una volta l'ora. «Quotato da 24 ore» parte dalla prima candela con scambi.
+2. **Minuto mancante**: se a t−1 il perpetuo manca o non ha scambi, niente ordine. Se manca t+1 per la copertura, si esegue alla prima apertura con scambi.
+3. **Uscita di C**: la soglia è M com'era all'entrata, senza il minimo con zero.
+4. C guarda l'uscita dalla chiusura del minuto t+1, sui minuti con scambi in tutti e due; si esce al primo minuto dopo con scambi in tutti e due; la scadenza prevale; rientro dal minuto dopo l'uscita.
+5. **Quantità**: 25% del valore del conto alle 00:00 del giorno diviso L, in giù al passo; per le due gambe valgono passo e minimo del perpetuo; scarto a mercato 0,01% anche sul contratto a tre mesi.
+6. **Scadenza**: se alle 07:59 il contratto non ha scambi, la sua ultima chiusura con scambi prima delle 08:00, e il perpetuo allo stesso minuto. Il funding delle 08:00 è compreso.
+7. **Cambio di contratto**: nelle ultime 24 ore niente ordini sul contratto che scade; con una posizione aperta sul vecchio niente ordini sul nuovo; si riparte dal minuto dopo le 08:00.
+8. Quello che è aperto il 31 dicembre 2024 si chiude all'ultima chiusura del giorno, con spese a mercato.
+9. Con il contratto fermo si valuta all'ultima chiusura con scambi; il funding del perpetuo continua.
+10. **Filtro di prezzo**: si contano soltanto i livelli sotto il 97% della chiusura del perpetuo a t−1, senza scartare ordini.
+11. **Controllo a caso**: 200 estrazioni, seme 352: stesso numero di entrate per moneta e contratto, minuto a caso, acquisto a mercato, stesse uscite.
+12. **Controlli**: riempimento severo sotto L × 0,999; copertura all'apertura di t+2 e di t+61, stessa quantità; senza le cinque migliori = il loro guadagno azzerato e il conto rifatto; una moneta da sola sempre al 25% per gamba; quota di tempo con una posizione aperta accanto al rendimento annuo.
+13. **Discesa**: conto intero minuto per minuto alle chiusure, più la perdita aperta peggiore di una singola coppia.
+I conteggi scritti nelle regole si rifanno nel programma (metodo, punto 51).
+
