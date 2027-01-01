@@ -61,5 +61,13 @@ Lo stop stretto colpito quasi sempre lo stesso giorno o il successivo; il guadag
 ## Adottata dalla sessione principale (1° gennaio 2027, prima di ogni calcolo)
 Regole com'erano, nessun cambio.
 
-## Chiuso prima del calcolo
-Lo riempie la sessione principale dopo la verifica.
+## Chiuso prima del calcolo (sessione principale, 1° gennaio 2027, dopo la verifica di strategy-researcher; nessun rendimento calcolato)
+1. **Ora dello stop**: si cerca con le candele a 1 ora (`lettori.ore`), la prima che tocca il livello; il funding si conta uno per uno fino a quell'ora compresa. Il prezzo d'uscita resta quello del metodo, punto 33, con l'apertura di quell'ora.
+2. **Somma oltre il 100%**: il nuovo ordine si riduce allo spazio libero; sotto il minimo si salta e si conta.
+3. **Più ordini che posti**: i posti si assegnano prima per volume; chi salta lascia la quota in contanti, senza sostituto.
+4. **Giorno con tutti e due i segnali**: nessun ordine anche in B e in C.
+5. **A** è un conto proprio, con una posizione per moneta su un lato qualsiasi; la somma nella tabella dei casi è indicativa.
+6. **Ritardo di un giorno**: entrata all'apertura di d+2, uscita a d+7, stop invariato, stesse operazioni della versione; si salta solo se quell'apertura è oltre lo stop.
+7. **Controllo a caso**: per ogni giorno e lato tante monete quante le entrate vere, fra quelle dell'universo con scambi in d e d+1, non già in posizione nell'estrazione e con l'apertura di d+1 dalla parte buona dello stop; stop = minimo o massimo di d della moneta estratta; le monete con il segnale vero non si escludono.
+8. **Risultato per lato**: il contributo di comprato e venduto dentro A.
+9. Un segnale del 31 dicembre 2020 entra il 1° gennaio 2021; senza scambi in d+1 l'entrata si perde; se l'apertura di d+6 è oltre lo stop l'uscita è «a tempo»; dopo uno stop nel giorno g un segnale dello stesso giorno può entrare in g+1; la classifica per volume è quella dell'universo.
