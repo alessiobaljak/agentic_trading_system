@@ -1,0 +1,66 @@
+{
+ "regole (pannello_sviluppo)": {
+  "monete_media": 95.72596153846153,
+  "monete_minimo": 76,
+  "lunedi_sotto_60": 0,
+  "per_anno": {
+   "2021": [
+    95.1,
+    76
+   ],
+   "2022": [
+    97.3,
+    87
+   ],
+   "2023": [
+    98.5,
+    96
+   ],
+   "2024": [
+    92.1,
+    87
+   ]
+  },
+  "c1_D_S": 0.5637737328845506,
+  "c2_D_F5": -0.07617694835422266,
+  "c2_comuni": 0.18233934873713317,
+  "prezzo_pronti_lontano_oltre_5": {
+   "casi": 0,
+   "monete": [],
+   "primi": []
+  },
+  "ultimo_giorno_dati": "2024-12-31"
+ },
+ "pannello_pieno (proposta)": {
+  "monete_media": 96.30288461538461,
+  "monete_minimo": 76,
+  "lunedi_sotto_60": 0,
+  "per_anno": {
+   "2021": [
+    95.1,
+    76
+   ],
+   "2022": [
+    99.6,
+    98
+   ],
+   "2023": [
+    98.5,
+    96
+   ],
+   "2024": [
+    92.1,
+    87
+   ]
+  },
+  "c1_D_S": 0.5613927723376901,
+  "c2_D_F5": -0.07805370463590758,
+  "c2_comuni": 0.18231813832989333,
+  "prezzo_pronti_lontano_oltre_5": {
+   "casi": 0,
+   "monete": [],
+   "primi": []
+  },
+  "ultimo_giorno_dati": "2024-12-31"
+ }
+}

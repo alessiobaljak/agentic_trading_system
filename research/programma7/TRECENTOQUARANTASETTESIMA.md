@@ -77,3 +77,15 @@ entrate, durata media, quota vinte, peggiore discesa, i due lati separati, i can
 ## Adottata dalla sessione principale (1° gennaio 2027, prima di ogni calcolo)
 1. Regole come scritte, con i tre cancelli prima dei rendimenti. Parente in più: prova 335 (il flusso degli acquisti a mercato di tutto il mercato, non fra le monete): domanda diversa.
 2. Il giudizio è sul 2021-2024; un anno in perdita basta per il no.
+
+## Chiuso prima del calcolo (sessione principale, 1° gennaio 2027, dopo la verifica di strategy-researcher; nessun rendimento calcolato)
+Cancelli passati (A, 2021-2024): somiglianza col flusso a pronti 0,561 (soglia 0,80); con il segnale di F5 −0,078 (soglia 0,60); monete sullo stesso lato di F5 18,2% (soglia 50%); monete ogni lunedì minimo 76, media 96.
+1. Pannello con i giorni mancanti del 2022 riempiti (`pannello_pieno.sviluppo()`).
+2. Universo: prima si tolgono gli esclusi, poi i 100 per volume medio (30 giorni sopra zero, apertura del lunedì), poi chi ha il pronti, senza sostituti; tutti i giorni della finestra con volume in tutti e due i mercati.
+3. Stabili: USDC, BUSD, TUSD, USDP, FDUSD, DAI, EUR, GBP, UST e la lista della prova 30; oltre a `1000` e `1000000` si toglie anche il prefisso `1M`.
+4. Posti: n/5 per lato, per difetto; resta chi è entro il 40%, al massimo n/5; a parità di differenza passa chi ha più volume.
+5. Pesi: 50% diviso i posti; costi sulla differenza dal peso portato dai prezzi. In C, nei giorni diversi dal lunedì, si muovono solo uscite ed entrate.
+6. Moneta sparita o a volume zero: chiusa all'ultima chiusura. 208 settimane da lunedì a lunedì, tutto chiuso il 30 dicembre 2024.
+7. Cancello 2: quota delle posizioni della prova che F5, col suo universo, ha sullo stesso lato.
+8. Lo scarico a pronti del 2025-2026 si aggiunge solo dopo un'apertura scritta, senza toccare segnale e conto.
+9. Se si salva un file delle operazioni, il giorno d'uscita è la prima colonna (`tests/test_vault.py` controlla le date).
