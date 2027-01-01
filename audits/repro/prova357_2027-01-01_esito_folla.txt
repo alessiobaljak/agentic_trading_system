@@ -1,0 +1,21 @@
+posti 10 [giorno]                                           332.4%  -28.8% Sh 3.04 t 4.74 |   +798%   +141%   +267%   +334% | lordo 3.79 netto 3.79 | entrate 577 {'posti': 1102, 'riposo': 654, 'minimi': 17, 'tolti': 46, 'guardate': 594} stop 0 []
+      19 maggio 2021: fondo 2021-05-19 13:10 dal massimo -24.1%, lordo 2.00 insieme 10
+posti 15 [giorno]                                           364.5%  -27.6% Sh 3.12 t 4.85 |   +930%   +142%   +280%   +384% | lordo 3.78 netto 3.78 | entrate 709 {'posti': 840, 'riposo': 780, 'minimi': 21, 'tolti': 95, 'guardate': 730} stop 0 []
+      19 maggio 2021: fondo 2021-05-19 13:10 dal massimo -30.2%, lordo 2.30 insieme 15
+posti 20 [giorno]                                           360.5%  -39.1% Sh 2.98 t 4.69 |   +726%   +150%   +294%   +444% | lordo 3.79 netto 3.79 | entrate 806 {'posti': 615, 'riposo': 858, 'minimi': 22, 'tolti': 164, 'guardate': 829} stop 1 ['2021-05-19 13:10:00']
+      19 maggio 2021: fondo 2021-05-19 13:10 dal massimo -36.0%, lordo 2.67 insieme 20
+posti 30 [giorno]                                           408.8%  -41.3% Sh 3.05 t 4.87 |   +803%   +163%   +322%   +557% | lordo 3.84 netto 3.79 | entrate 977 {'posti': 219, 'riposo': 909, 'margine': 2, 'minimi': 31, 'tolti': 318, 'guardate': 1010} stop 1 ['2021-05-19 12:54:00']
+      19 maggio 2021: fondo 2021-05-19 12:54 dal massimo -38.6%, lordo 3.30 insieme 30
+posti 50 [giorno]                                           446.4%  -38.6% Sh 3.12 t 5.01 |   +909%   +166%   +348%   +629% | lordo 4.17 netto 3.93 | entrate 1103 {'riposo': 989, 'margine': 2, 'minimi': 44, 'tolti': 467, 'guardate': 1149} stop 1 ['2021-05-19 12:51:00']
+      19 maggio 2021: fondo 2021-05-19 12:54 dal massimo -49.1%, lordo 4.52 insieme 46
+posti 10 [settimana]                                        316.8%  -36.8% Sh 2.91 t 4.65 |   +722%   +146%   +268%   +299% | lordo 6.18 netto 6.18 | entrate 546 {'posti': 1076, 'riposo': 624, 'margine': 44, 'minimi': 15, 'tolti': 123, 'guardate': 605} stop 1 ['2021-02-13 04:38:00']
+      19 maggio 2021: fondo 2021-05-19 13:14 dal massimo -25.4%, lordo 2.13 insieme 10
+posti 15 [settimana]                                        342.4%  -37.0% Sh 3.00 t 4.77 |   +795%   +147%   +282%   +347% | lordo 6.45 netto 6.45 | entrate 664 {'posti': 830, 'riposo': 747, 'margine': 46, 'minimi': 19, 'tolti': 162, 'guardate': 729} stop 1 ['2021-02-14 02:10:00']
+      19 maggio 2021: fondo 2021-05-19 13:10 dal massimo -31.2%, lordo 2.31 insieme 15
+posti 20 [settimana]                                        334.4%  -38.4% Sh 2.86 t 4.63 |   +582%   +156%   +296%   +407% | lordo 6.45 netto 6.45 | entrate 756 {'posti': 611, 'riposo': 825, 'margine': 46, 'minimi': 19, 'tolti': 211, 'guardate': 822} stop 2 ['2021-02-14 02:10:00', '2021-05-19 13:09:00']
+      19 maggio 2021: fondo 2021-05-19 13:10 dal massimo -37.0%, lordo 2.68 insieme 20
+posti 30 [settimana]                                        382.1%  -38.5% Sh 2.96 t 4.83 |   +674%   +169%   +324%   +502% | lordo 6.45 netto 6.45 | entrate 923 {'posti': 221, 'riposo': 874, 'margine': 48, 'minimi': 28, 'tolti': 340, 'guardate': 999} stop 2 ['2021-02-14 02:10:00', '2021-05-19 12:53:00']
+      19 maggio 2021: fondo 2021-05-19 12:54 dal massimo -39.3%, lordo 3.32 insieme 30
+posti 50 [settimana]                                        409.0%  -38.5% Sh 2.98 t 4.93 |   +717%   +171%   +347%   +565% | lordo 6.45 netto 6.45 | entrate 1049 {'riposo': 956, 'margine': 48, 'minimi': 41, 'tolti': 485, 'guardate': 1138} stop 2 ['2021-02-14 02:10:00', '2021-05-19 12:51:00']
+      19 maggio 2021: fondo 2021-05-19 12:54 dal massimo -49.5%, lordo 4.55 insieme 46
+19 maggio 2021, crolli ogni 5 minuti: minimo -14.08 % alla candela 157 = 2021-05-19 13:05

@@ -20,6 +20,7 @@ Da 1.000 USDT, dal 4 gennaio 2021 al 13 dicembre 2026, con lo stop del conto a �
 * **Più leva non dà più mesi né più anni in guadagno.** Dà più soldi quando va bene e cadute molto più grandi quando va male.
 * **Lo stop al 300% costa**: quasi sempre vende vicino al fondo. A F5 con la tendenza toglie metà del guadagno; a F5 un quinto. Al 200% non è mai scattato.
 * **−35% non è la perdita massima**: quando scatta il conto ha in mano da 3 a 6 volte il suo valore, e ogni 1% di prezzo peggiore nella vendita costa 3-6 punti in più.
+* **Dentro la settimana la leva cresce da sola**, perché le posizioni restano ferme mentre il conto scende. Ora peggiore, 14 febbraio 2021: F5 al 300% arriva a posizioni per 7,2 volte il conto (4,2 volte al 200%; G1 3,9 e 2,6). Da lì, senza lo stop, basta un altro 11% contro su tutte le posizioni per la chiusura forzata (21% al 200%). Al 300% sono 53 le ore oltre le 5 volte, al 200% nessuna (`audits/repro/lordo_soglie_2027-01-01.txt`, misurato dopo la revisione della 357).
 * **Un primo mese normale può essere in perdita**: F5 circa 1 volta su 3 (il peggiore −20% al 200%, −29% al 300%); con la tendenza circa 1 su 4 (−17% e −24%).
 * **Se in futuro F5 rendesse la metà**, chiuderebbe un anno in perdita circa 1 volta su 3, con qualunque leva. Per questo servono strategie diverse insieme, non più leva.
 * **Una moneta sola**: F5 è arrivata al 66% del conto su una moneta; con il tetto, mai oltre il 50%.

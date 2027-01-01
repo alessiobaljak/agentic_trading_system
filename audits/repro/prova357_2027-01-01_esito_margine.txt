@@ -1,0 +1,2 @@
+[giorno] margine libero con le sole posizioni: minimo 24.2% (2021-02-11 14), ore sotto zero 0; con tutti i 50 ordini in attesa, alla maniera di Binance: minimo -7.1%, ore in cui non ci stanno 46 (0.13%)
+[settimana] margine libero con le sole posizioni: minimo -30.5% (2021-02-14 01), ore sotto zero 53; con tutti i 50 ordini in attesa, alla maniera di Binance: minimo -62.2%, ore in cui non ci stanno 677 (1.94%)

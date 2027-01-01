@@ -1,0 +1,24 @@
+[giorno, riparte prova] base: A 332.4% / -28.83%, F5TL 234.1% / -33.33% -> criterio 1 True; F5TL alla stessa discesa (quota 0.83): 177.0% -> criterio 3 True; anni meno F5TL [374.6, 20.9, 53.3, 93.0]
+      senza le 4 settimane dal 2021-02-08: A 327.5% / -28.8%, F5TL 241.8% / -33.3% -> True
+      senza i 10 giorni migliori dei crolli: A 294.0% / -28.8%, F5TL 234.1% / -33.3% -> True
+[giorno, riparte prova] un passo di ritardo (F5 alle 01:00 a mercato, crolli col Bitcoin vecchio): A 292.8% / -27.65%, F5TL 234.1% / -33.33% -> criterio 1 True; F5TL alla stessa discesa (quota 0.79): 164.3% -> criterio 3 True; anni meno F5TL [240.8, -7.6, 31.9, 78.0]
+[giorno, riparte prova] un passo di ritardo, anche F5TL: A 292.8% / -27.65%, F5TL 205.9% / -31.49% -> criterio 1 True; F5TL alla stessa discesa (quota 0.87): 169.6% -> criterio 3 True; anni meno F5TL [335.9, 6.8, 56.0, 79.1]
+[giorno, riparte prova] spese doppie: A 302.1% / -29.71%, F5TL 211.6% / -34.12% -> criterio 1 True; F5TL alla stessa discesa (quota 0.84): 164.6% -> criterio 3 True; anni meno F5TL [347.2, 19.2, 50.9, 84.0]
+[giorno, riparte bot] base: A 332.4% / -28.83%, F5TL 234.1% / -33.33% -> criterio 1 True; F5TL alla stessa discesa (quota 0.83): 177.0% -> criterio 3 True; anni meno F5TL [374.6, 20.9, 53.3, 93.0]
+      senza le 4 settimane dal 2021-02-08: A 327.5% / -28.8%, F5TL 241.8% / -33.3% -> True
+      senza i 10 giorni migliori dei crolli: A 294.0% / -28.8%, F5TL 234.1% / -33.3% -> True
+[giorno, riparte bot] un passo di ritardo (F5 alle 01:00 a mercato, crolli col Bitcoin vecchio): A 292.8% / -27.65%, F5TL 234.1% / -33.33% -> criterio 1 True; F5TL alla stessa discesa (quota 0.79): 164.3% -> criterio 3 True; anni meno F5TL [240.8, -7.6, 31.9, 78.0]
+[giorno, riparte bot] un passo di ritardo, anche F5TL: A 292.8% / -27.65%, F5TL 205.9% / -31.49% -> criterio 1 True; F5TL alla stessa discesa (quota 0.87): 169.6% -> criterio 3 True; anni meno F5TL [335.9, 6.8, 56.0, 79.1]
+[giorno, riparte bot] spese doppie: A 302.1% / -29.71%, F5TL 211.6% / -34.12% -> criterio 1 True; F5TL alla stessa discesa (quota 0.84): 164.6% -> criterio 3 True; anni meno F5TL [347.2, 19.2, 50.9, 84.0]
+[settimana, riparte prova] base: A 316.8% / -36.82%, F5TL 230.3% / -36.78% -> criterio 1 False; F5TL alla stessa discesa (quota 1.0): 230.3% -> criterio 3 True; anni meno F5TL [291.7, 21.3, 57.4, 81.7]
+      senza le 4 settimane dal 2024-02-19: A 332.7% / -36.8%, F5TL 254.8% / -36.8% -> False
+      senza i 10 giorni migliori dei crolli: A 280.9% / -38.2%, F5TL 230.3% / -36.8% -> False
+[settimana, riparte prova] un passo di ritardo (F5 alle 01:00 a mercato, crolli col Bitcoin vecchio): A 284.2% / -37.92%, F5TL 230.3% / -36.78% -> criterio 1 False; F5TL alla stessa discesa (quota 1.05): 247.0% -> criterio 3 True; anni meno F5TL [207.5, -14.9, 44.5, 73.0]
+[settimana, riparte prova] un passo di ritardo, anche F5TL: A 284.2% / -37.92%, F5TL 206.2% / -38.11% -> criterio 1 True; F5TL alla stessa discesa (quota 1.05): 223.9% -> criterio 3 True; anni meno F5TL [280.0, 8.9, 62.0, 68.5]
+[settimana, riparte prova] spese doppie: A 292.7% / -37.18%, F5TL 210.8% / -37.10% -> criterio 1 False; F5TL alla stessa discesa (quota 1.0): 210.8% -> criterio 3 True; anni meno F5TL [275.3, 19.6, 54.2, 79.9]
+[settimana, riparte bot] base: A 315.2% / -37.73%, F5TL 223.6% / -41.84% -> criterio 1 True; F5TL alla stessa discesa (quota 0.9): 199.1% -> criterio 3 True; anni meno F5TL [320.6, 21.3, 57.4, 81.7]
+      senza le 4 settimane dal 2024-02-19: A 331.0% / -37.7%, F5TL 247.4% / -41.8% -> True
+      senza i 10 giorni migliori dei crolli: A 277.4% / -41.7%, F5TL 223.6% / -41.8% -> True
+[settimana, riparte bot] un passo di ritardo (F5 alle 01:00 a mercato, crolli col Bitcoin vecchio): A 284.6% / -37.54%, F5TL 223.6% / -41.84% -> criterio 1 True; F5TL alla stessa discesa (quota 0.9): 199.1% -> criterio 3 True; anni meno F5TL [252.4, -14.9, 44.5, 73.0]
+[settimana, riparte bot] un passo di ritardo, anche F5TL: A 284.6% / -37.54%, F5TL 201.4% / -41.75% -> criterio 1 True; F5TL alla stessa discesa (quota 0.87): 171.5% -> criterio 3 True; anni meno F5TL [310.8, 8.9, 62.0, 68.5]
+[settimana, riparte bot] spese doppie: A 291.1% / -38.15%, F5TL 205.2% / -42.18% -> criterio 1 True; F5TL alla stessa discesa (quota 0.9): 184.5% -> criterio 3 True; anni meno F5TL [302.8, 19.6, 54.2, 76.9]

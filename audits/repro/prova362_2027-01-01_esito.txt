@@ -1,0 +1,265 @@
+Audit della 362, 1° gennaio 2027: uscite di prova362_2027-01-01.py (solo 2021-2024)
+== motore
+scartate per il prezzo: []
+A giorni, differenza massima 7.5e-16 | settimane 1.4e-15 | conto finale 2722.2057 2722.2057 | spese 273.285 funding 67.3 {'t': 2.75, 'sharpe': 1.36, 'composto': 1.724, 'anni': [0.269, 0.295, 0.362, 0.156]}
+B giorni, differenza massima 8.7e-16 | settimane 1.2e-15 | conto finale 1376.8449 1376.8449 | spese 115.651 funding -21.219 {'t': 0.76, 'sharpe': 0.41, 'composto': 0.378, 'anni': [0.617, -0.163, 0.286, -0.241]}
+C giorni, differenza massima 6.9e-16 | settimane 9.5e-16 | conto finale 1882.5664 1882.5664 | spese 122.585 funding 170.154 {'t': 1.49, 'sharpe': 0.79, 'composto': 0.884, 'anni': [0.298, 0.2, 0.117, 0.121]}
+== sensi
+5/45 1/5                                       {'t': 1.87, 'sharpe': 0.83, 'composto': 0.89, 'anni': [0.26, 0.093, 0.23, 0.151], 'discesa': -0.219}
+5/60 1/5                                       {'t': 1.83, 'sharpe': 0.93, 'composto': 0.94, 'anni': [0.239, 0.083, 0.316, 0.105], 'discesa': -0.318}
+5/90 1/5                                       {'t': 1.59, 'sharpe': 0.77, 'composto': 0.721, 'anni': [0.162, 0.216, 0.079, 0.167], 'discesa': -0.316}
+7/45 1/5                                       {'t': 1.93, 'sharpe': 0.92, 'composto': 0.997, 'anni': [-0.008, 0.217, 0.27, 0.306], 'discesa': -0.27}
+7/60 1/5                                       {'t': 2.75, 'sharpe': 1.36, 'composto': 1.724, 'anni': [0.269, 0.295, 0.362, 0.156], 'discesa': -0.319}
+7/90 1/5                                       {'t': 2.59, 'sharpe': 1.3, 'composto': 1.519, 'anni': [0.245, 0.222, 0.219, 0.312], 'discesa': -0.167}
+10/45 1/5                                      {'t': 1.83, 'sharpe': 0.83, 'composto': 0.905, 'anni': [-0.09, 0.326, 0.242, 0.268], 'discesa': -0.276}
+10/60 1/5                                      {'t': 3.02, 'sharpe': 1.61, 'composto': 2.375, 'anni': [0.44, 0.287, 0.286, 0.286], 'discesa': -0.32}
+10/90 1/5                                      {'t': 1.57, 'sharpe': 0.83, 'composto': 0.793, 'anni': [0.181, 0.238, 0.129, 0.115], 'discesa': -0.226}
+5/45 1/4                                       {'t': 2.14, 'sharpe': 0.97, 'composto': 0.989, 'anni': [0.155, 0.125, 0.338, 0.149], 'discesa': -0.224}
+5/60 1/4                                       {'t': 2.61, 'sharpe': 1.22, 'composto': 1.209, 'anni': [0.189, 0.186, 0.344, 0.136], 'discesa': -0.243}
+5/90 1/4                                       {'t': 2.09, 'sharpe': 1.09, 'composto': 1.12, 'anni': [0.408, 0.17, 0.066, 0.178], 'discesa': -0.262}
+7/45 1/4                                       {'t': 2.65, 'sharpe': 1.18, 'composto': 1.212, 'anni': [0.231, 0.15, 0.21, 0.271], 'discesa': -0.164}
+7/60 1/4                                       {'t': 2.94, 'sharpe': 1.47, 'composto': 1.69, 'anni': [0.237, 0.224, 0.286, 0.308], 'discesa': -0.249}
+7/90 1/4                                       {'t': 1.72, 'sharpe': 0.97, 'composto': 0.961, 'anni': [0.328, 0.126, 0.088, 0.205], 'discesa': -0.265}
+10/45 1/4                                      {'t': 1.58, 'sharpe': 0.69, 'composto': 0.568, 'anni': [-0.054, 0.232, 0.167, 0.177], 'discesa': -0.192}
+10/60 1/4                                      {'t': 2.4, 'sharpe': 1.29, 'composto': 1.346, 'anni': [0.294, 0.247, 0.082, 0.293], 'discesa': -0.243}
+10/90 1/4                                      {'t': 1.72, 'sharpe': 0.9, 'composto': 0.78, 'anni': [0.329, 0.173, 0.044, 0.094], 'discesa': -0.194}
+6/60 1/5                                       {'t': 2.69, 'sharpe': 1.37, 'composto': 1.863, 'anni': [0.414, 0.173, 0.371, 0.18], 'discesa': -0.32}
+8/60 1/5                                       {'t': 2.89, 'sharpe': 1.36, 'composto': 1.678, 'anni': [0.312, 0.267, 0.279, 0.203], 'discesa': -0.321}
+7/48 1/5                                       {'t': 2.42, 'sharpe': 1.18, 'composto': 1.465, 'anni': [0.044, 0.241, 0.377, 0.33], 'discesa': -0.263}
+7/54 1/5                                       {'t': 1.72, 'sharpe': 0.85, 'composto': 0.933, 'anni': [-0.033, 0.198, 0.374, 0.22], 'discesa': -0.263}
+7/66 1/5                                       {'t': 3.1, 'sharpe': 1.45, 'composto': 1.853, 'anni': [0.37, 0.293, 0.254, 0.208], 'discesa': -0.321}
+7/72 1/5                                       {'t': 3.19, 'sharpe': 1.51, 'composto': 2.25, 'anni': [0.47, 0.294, 0.298, 0.205], 'discesa': -0.318}
+14/60 1/5                                      {'t': 2.16, 'sharpe': 1.12, 'composto': 1.273, 'anni': [0.292, 0.274, 0.083, 0.255], 'discesa': -0.322}
+3/60 1/5                                       {'t': 2.73, 'sharpe': 1.45, 'composto': 1.8, 'anni': [0.544, 0.185, 0.358, 0.016], 'discesa': -0.323}
+28/60 1/5                                      {'t': 1.52, 'sharpe': 0.89, 'composto': 1.072, 'anni': [0.474, 0.263, -0.008, 0.104], 'discesa': -0.341}
+7/30 1/5                                       {'t': 0.82, 'sharpe': 0.36, 'composto': 0.266, 'anni': [-0.042, 0.142, 0.158, 0.105], 'discesa': -0.321}
+7/60 1/3                                       {'t': 2.61, 'sharpe': 1.22, 'composto': 1.01, 'anni': [0.266, 0.193, 0.127, 0.16], 'discesa': -0.184}
+7/60 1/6                                       {'t': 2.52, 'sharpe': 1.39, 'composto': 2.053, 'anni': [0.537, 0.234, 0.311, 0.129], 'discesa': -0.401}
+7/60 1/8                                       {'t': 2.25, 'sharpe': 1.21, 'composto': 1.995, 'anni': [0.521, 0.303, 0.282, 0.119], 'discesa': -0.529}
+7/60 1/10                                      {'t': 2.12, 'sharpe': 1.16, 'composto': 2.288, 'anni': [0.391, 0.405, 0.441, 0.123], 'discesa': -0.279}
+universo 50                                    {'t': 2.41, 'sharpe': 1.25, 'composto': 1.609, 'anni': [0.203, 0.276, 0.201, 0.367], 'discesa': -0.221}
+universo 80                                    {'t': 3.54, 'sharpe': 1.66, 'composto': 2.303, 'anni': [0.149, 0.36, 0.418, 0.344], 'discesa': -0.126}
+universo 90                                    {'t': 3.22, 'sharpe': 1.61, 'composto': 2.328, 'anni': [0.305, 0.312, 0.48, 0.187], 'discesa': -0.355}
+universo 110                                   {'t': 2.22, 'sharpe': 1.08, 'composto': 1.24, 'anni': [0.273, 0.223, 0.237, 0.157], 'discesa': -0.294}
+universo 120                                   {'t': 1.72, 'sharpe': 0.81, 'composto': 0.752, 'anni': [0.173, 0.124, 0.271, 0.07], 'discesa': -0.272}
+universo 150                                   {'t': 1.17, 'sharpe': 0.54, 'composto': 0.395, 'anni': [0.139, 0.051, 0.213, -0.0], 'discesa': -0.297}
+universo 400                                   {'t': 0.73, 'sharpe': 0.33, 'composto': 0.189, 'anni': [0.139, 0.051, 0.082, -0.035], 'discesa': -0.297}
+almeno 10 monete                               {'t': 2.28, 'sharpe': 1.1, 'composto': 1.34, 'anni': [0.137, 0.277, 0.377, 0.151], 'discesa': -0.32}
+almeno 20 monete                               {'t': 2.28, 'sharpe': 1.1, 'composto': 1.34, 'anni': [0.137, 0.277, 0.377, 0.151], 'discesa': -0.32}
+almeno 30 monete                               {'t': 2.52, 'sharpe': 1.23, 'composto': 1.311, 'anni': [0.102, 0.274, 0.376, 0.154], 'discesa': -0.319}
+almeno 40 monete                               {'t': 2.57, 'sharpe': 1.25, 'composto': 1.318, 'anni': [0.105, 0.273, 0.376, 0.154], 'discesa': -0.32}
+decisione 1 giorni dopo il lunedì              {'t': 3.04, 'sharpe': 1.5, 'composto': 2.166, 'anni': [0.341, 0.317, 0.452, 0.128], 'discesa': -0.25}
+decisione 2 giorni dopo il lunedì              {'t': 1.69, 'sharpe': 0.87, 'composto': 0.978, 'anni': [0.259, -0.016, 0.342, 0.205], 'discesa': -0.296}
+decisione 3 giorni dopo il lunedì              {'t': 2.62, 'sharpe': 1.01, 'composto': 1.137, 'anni': [0.217, 0.144, 0.27, 0.216], 'discesa': -0.306}
+decisione 4 giorni dopo il lunedì              {'t': 2.81, 'sharpe': 1.31, 'composto': 1.492, 'anni': [0.313, 0.122, 0.255, 0.295], 'discesa': -0.324}
+decisione 5 giorni dopo il lunedì              {'t': 2.43, 'sharpe': 1.18, 'composto': 1.282, 'anni': [0.225, 0.135, 0.259, 0.281], 'discesa': -0.323}
+decisione 6 giorni dopo il lunedì              {'t': 2.77, 'sharpe': 1.28, 'composto': 1.485, 'anni': [0.265, 0.229, 0.271, 0.222], 'discesa': -0.299}
+volumi noti 1 giorni dopo                      {'t': 2.82, 'sharpe': 1.23, 'composto': 1.391, 'anni': [0.254, 0.323, 0.254, 0.115], 'discesa': -0.32}
+volumi noti 2 giorni dopo                      {'t': 1.82, 'sharpe': 0.84, 'composto': 0.791, 'anni': [0.064, 0.223, 0.176, 0.197], 'discesa': -0.323}
+volumi noti 3 giorni dopo                      {'t': 1.92, 'sharpe': 0.9, 'composto': 0.883, 'anni': [0.147, 0.209, 0.072, 0.283], 'discesa': -0.353}
+alle 01:00                                     {'t': 2.72, 'sharpe': 1.33, 'composto': 1.69, 'anni': [0.273, 0.291, 0.342, 0.165], 'discesa': -0.312}
+scarto 0.00%                                   {'t': 2.87, 'sharpe': 1.42, 'composto': 1.865, 'anni': [0.284, 0.305, 0.381, 0.163], 'discesa': -0.319}
+scarto 0.05%                                   {'t': 2.6, 'sharpe': 1.28, 'composto': 1.55, 'anni': [0.25, 0.275, 0.357, 0.133], 'discesa': -0.32}
+scarto 0.10%                                   {'t': 2.31, 'sharpe': 1.13, 'composto': 1.279, 'anni': [0.215, 0.248, 0.332, 0.109], 'discesa': -0.32}
+scarto 0.20%                                   {'t': 1.75, 'sharpe': 0.85, 'composto': 0.825, 'anni': [0.175, 0.187, 0.265, 0.053], 'discesa': -0.321}
+senza minimi                                   {'t': 2.73, 'sharpe': 1.34, 'composto': 1.687, 'anni': [0.281, 0.267, 0.363, 0.157], 'discesa': -0.32}
+capitale 300                                   {'t': 2.27, 'sharpe': 1.14, 'composto': 1.269, 'anni': [0.192, 0.275, 0.279, 0.151], 'discesa': -0.241}
+capitale 10000                                 {'t': 2.75, 'sharpe': 1.37, 'composto': 1.76, 'anni': [0.294, 0.261, 0.384, 0.156], 'discesa': -0.32}
+senza funding                                  {'t': 2.94, 'sharpe': 1.42, 'composto': 1.834, 'anni': [0.279, 0.316, 0.359, 0.166], 'discesa': -0.321}
+== lati
+A, due lati                              {'t': 2.75, 'sharpe': 1.36, 'composto': 1.724, 'anni': [0.269, 0.295, 0.362, 0.156]} media a settimana 0.0052
+solo comprate, Bitcoin venduto (la B)    {'t': 0.76, 'sharpe': 0.41, 'composto': 0.378, 'anni': [0.617, -0.163, 0.286, -0.241]} media a settimana 0.00241
+solo vendute, Bitcoin comprato           {'t': 1.18, 'sharpe': 0.52, 'composto': 0.548, 'anni': [-0.281, 0.435, 0.055, 0.395]} media a settimana 0.00291
+solo comprate, scoperte                  {'t': 1.0, 'sharpe': 0.51, 'composto': 0.66, 'anni': [0.578, -0.582, 0.745, 0.139]} media a settimana 0.00423
+solo vendute, scoperte                   {'t': 0.15, 'sharpe': 0.07, 'composto': -0.214, 'anni': [-0.344, 0.846, -0.392, 0.009]} media a settimana 0.00057
+settimane con il segnale 202
+   comprate meno la media delle ammesse       media a settimana +0.0073, t 2.70, per anno {2021: 0.0178, 2022: 0.0032, 2023: 0.0099, 2024: -0.0004}
+   media delle ammesse meno vendute           media a settimana +0.0054, t 2.59, per anno {2021: -0.0033, 2022: 0.0094, 2023: 0.0061, 2024: 0.0086}
+   comprate meno Bitcoin                      media a settimana +0.0052, t 0.79, per anno {2021: 0.0289, 2022: -0.0066, 2023: 0.0105, 2024: -0.0091}
+   Bitcoin meno vendute                       media a settimana +0.0075, t 1.42, per anno {2021: -0.0144, 2022: 0.0191, 2023: 0.0056, 2024: 0.0172}
+   media delle ammesse meno Bitcoin           media a settimana -0.0021, t -0.41, per anno {2021: 0.0111, 2022: -0.0097, 2023: 0.0006, 2024: -0.0087}
+   comprate meno vendute                      media a settimana +0.0127, t 3.36, per anno {2021: 0.0144, 2022: 0.0126, 2023: 0.016, 2024: 0.0081}
+   ordine intero (correlazione di rango)      media a settimana +0.0387, t 4.27, per anno {2021: 0.0503, 2022: 0.0519, 2023: 0.0262, 2024: 0.0277}
+   quinti dal più alto al più basso, media a settimana {'q1': 0.0073, 'q2': 0.0006, 'q3': -0.002, 'q4': -0.0005, 'q5': -0.005}
+   A contro Bitcoin e media delle ammesse: costante a settimana 0.00562 t 2.93 | sensibilità [-0.055  0.023] t [-1.17  0.76]
+== concentra
+A {'t': 2.75, 'sharpe': 1.36, 'composto': 1.724, 'anni': [0.269, 0.295, 0.362, 0.156]} somma delle settimane 1.082
+   senza le 1 settimane migliori {'t': 2.45, 'sharpe': 1.26, 'composto': 1.445, 'anni': [0.269, 0.295, 0.362, 0.042]} | senza le peggiori 2.89 | senza le une e le altre 2.59 1.633
+   senza le 2 settimane migliori {'t': 2.31, 'sharpe': 1.17, 'composto': 1.211, 'anni': [0.164, 0.295, 0.362, 0.042]} | senza le peggiori 3.08 | senza le une e le altre 2.65 1.536
+   senza le 3 settimane migliori {'t': 2.11, 'sharpe': 1.07, 'composto': 1.021, 'anni': [0.069, 0.295, 0.362, 0.042]} | senza le peggiori 3.21 | senza le une e le altre 2.66 1.449
+   senza le 5 settimane migliori {'t': 1.96, 'sharpe': 0.9, 'composto': 0.749, 'anni': [0.069, 0.295, 0.212, 0.042]} | senza le peggiori 3.52 | senza le une e le altre 3.02 1.362
+   senza le 10 settimane migliori {'t': 1.02, 'sharpe': 0.49, 'composto': 0.299, 'anni': [-0.116, 0.295, 0.149, -0.016]} | senza le peggiori 4.29 | senza le une e le altre 3.13 1.23
+   settimana migliore 2024-11-18 0.114
+   monete toccate 136 | in guadagno 75 | migliori {'FILUSDT': 0.156, 'BCHUSDT': 0.144, 'IOTXUSDT': 0.142, 'SNXUSDT': 0.121, 'AAVEUSDT': 0.111, 'YFIUSDT': 0.107, 'AVAXUSDT': 0.102, 'CRVUSDT': 0.098, 'UNFIUSDT': 0.092, 'SUIUSDT': 0.091} | peggiori {'COMPUSDT': -0.112, 'ZRXUSDT': -0.11, 'STORJUSDT': -0.096, 'ETCUSDT': -0.075, 'GMTUSDT': -0.064, 'ANKRUSDT': -0.064, 'OMGUSDT': -0.06, 'ZECUSDT': -0.049, 'COTIUSDT': -0.048, 'UNIUSDT': -0.045} | somma 1.183
+   senza le 5 monete migliori: quota in contanti {'t': 1.03, 'sharpe': 0.51, 'composto': 0.389, 'anni': [-0.174, 0.188, 0.26, 0.132]} | tolte dalla scelta {'t': 2.27, 'sharpe': 1.07, 'composto': 1.045, 'anni': [0.038, 0.248, 0.257, 0.24]}
+   senza le 5 monete peggiori: quota in contanti {'t': 3.86, 'sharpe': 2.02, 'composto': 3.305, 'anni': [0.545, 0.411, 0.444, 0.135]} | tolte dalla scelta {'t': 3.2, 'sharpe': 1.63, 'composto': 2.346, 'anni': [0.332, 0.329, 0.457, 0.17]}
+   senza le 5 monete migliori e peggiori: quota in contanti {'t': 2.37, 'sharpe': 1.22, 'composto': 1.209, 'anni': [0.097, 0.304, 0.342, 0.111]} | tolte dalla scelta {'t': 2.67, 'sharpe': 1.29, 'composto': 1.489, 'anni': [0.041, 0.314, 0.334, 0.296]}
+   senza le 10 monete migliori: quota in contanti {'t': 0.04, 'sharpe': 0.02, 'composto': -0.055, 'anni': [-0.244, 0.167, 0.143, -0.052]} | tolte dalla scelta {'t': 1.76, 'sharpe': 0.86, 'composto': 0.786, 'anni': [-0.039, 0.299, 0.265, 0.127]}
+   senza le 10 monete peggiori: quota in contanti {'t': 4.42, 'sharpe': 2.32, 'composto': 4.632, 'anni': [0.786, 0.405, 0.396, 0.223]} | tolte dalla scelta {'t': 3.59, 'sharpe': 1.81, 'composto': 2.917, 'anni': [0.276, 0.412, 0.432, 0.328]}
+   senza le 10 monete migliori e peggiori: quota in contanti {'t': 2.31, 'sharpe': 1.08, 'composto': 0.968, 'anni': [0.269, 0.276, 0.175, 0.015]} | tolte dalla scelta {'t': 2.85, 'sharpe': 1.49, 'composto': 2.091, 'anni': [0.133, 0.444, 0.362, 0.275]}
+   cinque giorni migliori {'2022-06-08': 0.305, '2021-11-10': 0.054, '2021-04-16': 0.054, '2021-04-18': 0.049, '2021-02-15': 0.045} senza: {'t': 1.44, 'sharpe': 0.7, 'composto': 0.713, 'anni': [0.064, 0.073, 0.362, 0.156]}
+   senza i 5 migliori e i 5 peggiori {'2022-06-07': -0.311, '2021-11-26': -0.05, '2021-05-06': -0.043, '2021-02-20': -0.043, '2021-04-23': -0.037} {'t': 3.16, 'sharpe': 1.57, 'composto': 1.969, 'anni': [0.239, 0.401, 0.362, 0.156]}
+   mesi positivi 29 su 48 | tre migliori {'2023-12': 0.213, '2021-04': 0.185, '2023-10': 0.14} | tre peggiori {'2024-03': -0.083, '2021-10': -0.066, '2022-06': -0.045} | composto senza i tre migliori 0.661
+   operazioni: le 5 migliori 587.1 USDT su 1722.2 | profit factor 1.131 | media per operazione sul valore 0.0107 mediana 0.0057
+   Sortino su 365 1.46 | volatilità annua 0.297
+   discesa più lunga, giorni sotto il massimo: 241
+   solo 2021-01-04 2021-12-31 {'t': 1.21, 'sharpe': 1.11, 'composto': 0.272, 'anni': [0.269]}
+   solo 2022-01-01 2024-12-31 {'t': 2.47, 'sharpe': 1.48, 'composto': 1.142, 'anni': [0.295, 0.362, 0.156]}
+   solo 2021-07-01 2024-12-31 {'t': 2.63, 'sharpe': 1.37, 'composto': 1.375, 'anni': [0.238, 0.295, 0.362, 0.156]}
+== unfi
+senza toccare niente {'t': 2.75, 'sharpe': 1.36, 'composto': 1.724, 'anni': [0.269, 0.295, 0.362, 0.156]}
+   2022-06-06 conto -1.2% UNFI apertura 2.474 massimo 3.753 chiusura 3.415 quota -0.070 guadagno -1.9%
+   2022-06-07 conto -31.1% UNFI apertura 3.415 massimo 43.9 chiusura 18.782 quota -0.558 guadagno -31.3%
+   2022-06-08 conto +30.5% UNFI apertura 18.784 massimo 20.8 chiusura 8.085 quota -0.184 guadagno +31.7%
+   2022-06-09 conto -1.7% UNFI apertura 8.086 massimo 10.13 chiusura 9.017 quota -0.209 guadagno -2.1%
+   2022-06-10 conto +2.0% UNFI apertura 9.017 massimo 9.573 chiusura 7.909 quota -0.179 guadagno +2.6%
+   2022-06-11 conto +2.3% UNFI apertura 7.91 massimo 8.574 chiusura 7.045 quota -0.156 guadagno +2.0%
+   2022-06-12 conto +3.9% UNFI apertura 7.044 massimo 7.198 chiusura 5.269 quota -0.113 guadagno +3.9%
+   settimana -0.0539 | peggiori settimane {'2021-10-25': -0.071, '2023-03-13': -0.061, '2021-12-20': -0.054, '2022-06-06': -0.054, '2024-12-09': -0.052}
+   se quella settimana finisse a -35%: {'t': 1.5, 'sharpe': 0.74, 'composto': 0.871, 'anni': [0.269, -0.001, 0.362, 0.156]}
+   se quella settimana finisse a -40%: {'t': 1.32, 'sharpe': 0.65, 'composto': 0.727, 'anni': [0.269, -0.051, 0.362, 0.156]}
+   se quella settimana finisse a -79%: {'t': 0.39, 'sharpe': 0.2, 'composto': -0.395, 'anni': [0.269, -0.441, 0.362, 0.156]}
+   se quella settimana finisse a -100%: {'t': 0.13, 'sharpe': 0.06, 'composto': -1.0, 'anni': [0.269, -0.651, 0.362, 0.156]}
+   senza UNFI in tutto il periodo: {'t': 2.88, 'sharpe': 1.41, 'composto': 1.791, 'anni': [0.269, 0.352, 0.325, 0.158]}
+== liquida
+leva 1: conto a mezzanotte 1530.35, a fine giorno 1054.20 (-31.1%), ai prezzi peggiori 181.84 (-88.1%); posizioni 20
+    UNFIUSDT quota -0.0699 O H L C 3.415 43.9 3.148 18.782
+   mark, chiusure                   conto minimo    329.62 (-78.5%) alle 23:18; margine di mantenimento lì 51.91; NON liquidato (distanza minima 18.1% del conto)
+   mark, caso peggiore del minuto   conto minimo    319.22 (-79.1%) alle 23:19; margine di mantenimento lì 52.09; NON liquidato (distanza minima 17.5% del conto)
+   scambi, chiusure                 conto minimo    300.85 (-80.3%) alle 23:18; margine di mantenimento lì 52.64; NON liquidato (distanza minima 16.2% del conto)
+   scambi, caso peggiore            conto minimo    260.39 (-83.0%) alle 23:18; margine di mantenimento lì 53.51; NON liquidato (distanza minima 13.5% del conto)
+   mantenimento 5% su tutto, mark caso peggiore: no
+   mantenimento 10% su tutto, mark caso peggiore: no
+   mantenimento 25% su tutto, mark caso peggiore: liquidato alle 20:41
+   UNFI mark massimo 42.04587619 alle 23 19 chiusura massima del minuto 41.81882437
+   UNFI scambi massimo 43.9 alle 23 18 chiusura massima del minuto 42.732
+   minuti col mark oltre 3 volte l'apertura: 220 [1220 1221 1222] | margini UNFI oggi [(0, 25000, 0.025, 0), (25000, 100000, 0.05, 625), (100000, 250000, 0.1, 5625), (250000, 1000000, 0.125, 11875), (1000000, 1500000, 0.25, 136875), (1500000, 3000000, 0.5, 511875)]
+leva 2: conto a mezzanotte 2157.59, a fine giorno 795.35 (-63.1%), ai prezzi peggiori -1696.02 (-178.6%); posizioni 20
+    UNFIUSDT quota -0.1416 O H L C 3.415 43.9 3.148 18.782
+   mark, chiusure                   conto minimo  -1274.53 (-159.1%) alle 23:18; margine di mantenimento lì 148.75; liquidato alle 20:40
+   mark, caso peggiore del minuto   conto minimo  -1304.41 (-160.5%) alle 23:19; margine di mantenimento lì 149.25; liquidato alle 20:40
+   scambi, chiusure                 conto minimo  -1356.74 (-162.9%) alle 23:18; margine di mantenimento lì 150.81; liquidato alle 20:40
+   scambi, caso peggiore            conto minimo  -1472.27 (-168.2%) alle 23:18; margine di mantenimento lì 153.31; liquidato alle 20:38
+   mantenimento 5% su tutto, mark caso peggiore: liquidato alle 20:38
+   mantenimento 10% su tutto, mark caso peggiore: liquidato alle 20:38
+   mantenimento 25% su tutto, mark caso peggiore: liquidato alle 20:21
+leva 3: conto a mezzanotte 2881.83, a fine giorno 116.61 (-96.0%), ai prezzi peggiori -4940.40 (-271.4%); posizioni 20
+    UNFIUSDT quota -0.2153 O H L C 3.415 43.9 3.148 18.782
+   mark, chiusure                   conto minimo  -4085.60 (-241.8%) alle 23:18; margine di mantenimento lì 301.91; liquidato alle 20:37
+   mark, caso peggiore del minuto   conto minimo  -4146.26 (-243.9%) alle 23:19; margine di mantenimento lì 302.94; liquidato alle 20:36
+   scambi, chiusure                 conto minimo  -4252.50 (-247.6%) alle 23:18; margine di mantenimento lì 306.11; liquidato alle 20:37
+   scambi, caso peggiore            conto minimo  -4486.99 (-255.7%) alle 23:18; margine di mantenimento lì 311.18; liquidato alle 20:21
+   mantenimento 5% su tutto, mark caso peggiore: liquidato alle 20:21
+   mantenimento 10% su tutto, mark caso peggiore: liquidato alle 20:21
+   mantenimento 25% su tutto, mark caso peggiore: liquidato alle 20:16
+== fermata
+A leva 0.5: conto minimo sul mark -39.3% | liquidata no | stop -35% alle 23:18, conto -37.0% sul giorno, -37.4% dal massimo
+     settimana -0.374 ripartenza il lunedì dopo: {'t': 0.44, 'sharpe': 0.21, 'composto': 0.071, 'anni': [0.143, -0.209, 0.169, 0.08]} | base {'t': 2.7, 'sharpe': 1.31, 'composto': 0.665, 'anni': [0.143, 0.139, 0.169, 0.08]}
+A leva 1.0: conto minimo sul mark -79.1% | liquidata no | stop -35% alle 20:38, conto -41.3% sul giorno, -42.0% dal massimo
+     settimana -0.42 ripartenza il lunedì dopo: {'t': 1.25, 'sharpe': 0.62, 'composto': 0.671, 'anni': [0.269, -0.071, 0.362, 0.156]} | base {'t': 2.75, 'sharpe': 1.36, 'composto': 1.724, 'anni': [0.269, 0.295, 0.362, 0.156]}
+A leva 1.1: conto minimo sul mark -87.2% | liquidata no | stop -35% alle 20:37, conto -44.0% sul giorno, -44.8% dal massimo
+A leva 1.2: conto minimo sul mark -95.2% | liquidata no | stop -35% alle 20:36, conto -43.4% sul giorno, -44.3% dal massimo
+A leva 1.3: conto minimo sul mark -103.3% | liquidata alle 23:18 | stop -35% alle 20:33, conto -34.3% sul giorno, -35.4% dal massimo
+A leva 1.5: conto minimo sul mark -119.4% | liquidata alle 20:41 | stop -35% alle 20:22, conto -36.9% sul giorno, -38.0% dal massimo
+C leva 0.5: conto minimo sul mark -43.8% | liquidata no | stop -35% alle 22:50, conto -35.8% sul giorno, -36.9% dal massimo
+C leva 1.0: conto minimo sul mark -88.3% | liquidata no | stop -35% alle 20:36, conto -40.4% sul giorno, -41.8% dal massimo
+C leva 1.1: conto minimo sul mark -97.3% | liquidata alle 23:18 | stop -35% alle 20:34, conto -32.9% sul giorno, -34.9% dal massimo
+C leva 1.2: conto minimo sul mark -106.3% | liquidata alle 23:18 | stop -35% alle 20:22, conto -32.9% sul giorno, -37.2% dal massimo
+C leva 1.3: conto minimo sul mark -115.3% | liquidata alle 23:17 | stop -35% alle 20:21, conto -33.7% sul giorno, -39.3% dal massimo
+C leva 1.5: conto minimo sul mark -133.5% | liquidata alle 20:41 | stop -35% alle 20:20, conto -35.3% sul giorno, -43.3% dal massimo
+== sotto_meta
+A leva 1: conto finale 2722 (fino al 2024-12-31), discesa a mezzanotte -31.9%; giorni sotto la metà ai prezzi peggiori: 1 [('2022-06-07', -0.88, -0.31)]
+A leva 2: conto finale 6416 (fino al 2024-12-31), discesa a mezzanotte -64.1%; giorni sotto la metà ai prezzi peggiori: 3 [('2021-05-06', -0.52, -0.09), ('2021-05-19', -0.6, -0.05), ('2022-06-07', -1.79, -0.63)]
+A leva 3: conto finale 13096 (fino al 2024-12-31), discesa a mezzanotte -96.1%; giorni sotto la metà ai prezzi peggiori: 6 [('2021-05-06', -0.79, -0.13), ('2021-05-19', -0.86, -0.06), ('2021-05-24', -0.54, -0.01), ('2021-09-07', -0.64, 0.06), ('2022-06-07', -2.71, -0.96), ('2022-06-08', -6.64, 16.0)]
+B leva 1: conto finale 1377 (fino al 2024-12-31), discesa a mezzanotte -36.8%; giorni sotto la metà ai prezzi peggiori: 0 []
+B leva 2: conto finale 1214 (fino al 2024-12-31), discesa a mezzanotte -62.9%; giorni sotto la metà ai prezzi peggiori: 1 [('2021-05-19', -0.56, -0.21)]
+B leva 3: conto finale 792 (fino al 2024-12-31), discesa a mezzanotte -81.0%; giorni sotto la metà ai prezzi peggiori: 3 [('2021-05-19', -0.79, -0.29), ('2021-07-26', -0.56, -0.05), ('2021-09-07', -0.58, -0.12)]
+C leva 1: conto finale 1883 (fino al 2024-12-31), discesa a mezzanotte -36.3%; giorni sotto la metà ai prezzi peggiori: 1 [('2022-06-07', -0.98, -0.35)]
+C leva 2: conto finale 2619 (fino al 2024-12-31), discesa a mezzanotte -75.1%; giorni sotto la metà ai prezzi peggiori: 3 [('2021-05-19', -0.58, 0.04), ('2022-06-07', -1.98, -0.71), ('2022-06-08', -0.65, 1.64)]
+C leva 3: conto finale -135 (fino al 2022-06-07), discesa a mezzanotte -105.3%; giorni sotto la metà ai prezzi peggiori: 4 [('2021-04-18', -0.55, 0.09), ('2021-05-19', -0.87, 0.05), ('2021-09-07', -0.55, 0.04), ('2022-06-07', -3.03, -1.07)]
+2022-06-07 prezzi peggiori -88.1% | al minuto: mark -79.1%, scambi -83.0%, dal massimo del conto -79.4% | fine giorno -31.1% | liquidata False | margine minimo 17% | peggiore UNFIUSDT venduta | senza mark []
+2021-05-19 prezzi peggiori -29.8% | al minuto: mark -2.8%, scambi -4.2%, dal massimo del conto -7.9% | fine giorno -1.8% | liquidata False | margine minimo 97% | peggiore SUSHIUSDT comprata | senza mark []
+2021-05-06 prezzi peggiori -25.9% | al minuto: mark -18.4%, scambi -18.4%, dal massimo del conto -23.1% | fine giorno -4.3% | liquidata False | margine minimo 80% | peggiore ETCUSDT venduta | senza mark []
+2021-09-07 prezzi peggiori -20.9% | al minuto: mark -0.8%, scambi -2.6%, dal massimo del conto -8.6% | fine giorno +1.6% | liquidata False | margine minimo 97% | peggiore CHZUSDT comprata | senza mark []
+2021-05-24 prezzi peggiori -17.6% | al minuto: mark -1.6%, scambi -1.7%, dal massimo del conto -10.6% | fine giorno -0.4% | liquidata False | margine minimo 97% | peggiore ETCUSDT venduta | senza mark []
+2024-01-03 prezzi peggiori -16.4% | al minuto: mark -4.9%, scambi -6.4%, dal massimo del conto -5.8% | fine giorno +0.7% | liquidata False | margine minimo 94% | peggiore GMTUSDT comprata | senza mark []
+2024-12-09 prezzi peggiori -16.3% | al minuto: mark -5.0%, scambi -5.9%, dal massimo del conto -5.5% | fine giorno -2.6% | liquidata False | margine minimo 94% | peggiore TRBUSDT comprata | senza mark []
+2024-03-05 prezzi peggiori -15.7% | al minuto: mark -5.2%, scambi -6.1%, dal massimo del conto -9.2% | fine giorno -2.4% | liquidata False | margine minimo 94% | peggiore CRVUSDT comprata | senza mark []
+2021-04-18 prezzi peggiori -15.2% | al minuto: mark -0.7%, scambi -0.9%, dal massimo del conto -3.6% | fine giorno +4.9% | liquidata False | margine minimo 98% | peggiore ETCUSDT comprata | senza mark []
+2022-11-08 prezzi peggiori -14.8% | al minuto: mark -2.3%, scambi -2.8%, dal massimo del conto -2.3% | fine giorno -0.7% | liquidata False | margine minimo 97% | peggiore UNFIUSDT comprata | senza mark []
+2024-04-12 prezzi peggiori -14.6% | al minuto: mark -4.2%, scambi -5.2%, dal massimo del conto -15.1% | fine giorno +1.3% | liquidata False | margine minimo 95% | peggiore ONDOUSDT comprata | senza mark []
+2021-02-20 prezzi peggiori -14.0% | al minuto: mark -0.0%, scambi -6.3%, dal massimo del conto -0.0% | fine giorno -4.3% | liquidata False | margine minimo 99% | peggiore UNIUSDT venduta | senza mark ['ATOMUSDT', 'BALUSDT', 'DASHUSDT', 'ETCUSDT', 'LRCUSDT', 'MKRUSDT', 'UNIUSDT', 'XTZUSDT', 'YFIUSDT', 'ZECUSDT']
+== dati
+      universo  mai su Coinbase = resto  con 7 giorni  con il segnale  quota volume
+anno                                                                               
+2021     100.0                     46.0          44.0            38.5         0.780
+2022     100.0                     63.5          62.0            56.0         0.855
+2023     100.0                     69.0          67.0            65.0         0.886
+2024     100.0                     57.0          55.0            53.5         0.834
+giorni senza candela di Coinbase dentro la vita della coppia: 1392 {'XRPUSDT': 904, 'STGUSDT': 483, 'POWRUSDT': 3, 'RPLUSDT': 2}
+   prezzo lontano più del 10%: 1000SHIBUSDT 1 giorni, dal 2021-09-09 al 2021-09-09 rapporto 7.76 7.76
+   prezzo lontano più del 10%: BLZUSDT 2 giorni, dal 2024-12-18 al 2024-12-23 rapporto 0.9 1.34
+   prezzo lontano più del 10%: ENJUSDT 22 giorni, dal 2023-11-30 al 2024-05-13 rapporto 1.1 1.19
+   prezzo lontano più del 10%: ETCUSDT 35 giorni, dal 2020-09-04 al 2022-03-22 rapporto 1.11 1.46
+   prezzo lontano più del 10%: IOTXUSDT 528 giorni, dal 2021-11-03 al 2024-12-31 rapporto 1.1 2.93
+   prezzo lontano più del 10%: KAVAUSDT 1 giorni, dal 2023-05-23 al 2023-05-23 rapporto 1.11 1.11
+   prezzo lontano più del 10%: KNCUSDT 2 giorni, dal 2021-06-01 al 2022-01-07 rapporto 1.16 1.36
+   prezzo lontano più del 10%: LPTUSDT 1 giorni, dal 2023-08-07 al 2023-08-07 rapporto 1.1 1.1
+   prezzo lontano più del 10%: MOVEUSDT 1 giorni, dal 2024-12-09 al 2024-12-09 rapporto 1.21 1.21
+   prezzo lontano più del 10%: OGNUSDT 1 giorni, dal 2023-09-30 al 2023-09-30 rapporto 1.1 1.1
+   prezzo lontano più del 10%: OMGUSDT 3 giorni, dal 2021-11-08 al 2021-11-11 rapporto 1.13 1.31
+   prezzo lontano più del 10%: PERPUSDT 1 giorni, dal 2023-09-09 al 2023-09-09 rapporto 1.15 1.15
+   prezzo lontano più del 10%: RLCUSDT 1 giorni, dal 2021-05-09 al 2021-05-09 rapporto 1.58 1.58
+   prezzo lontano più del 10%: SOLUSDT 1 giorni, dal 2022-11-09 al 2022-11-09 rapporto 1.19 1.19
+   prezzo lontano più del 10%: TRBUSDT 1 giorni, dal 2023-12-31 al 2023-12-31 rapporto 1.22 1.22
+   prezzo lontano più del 10%: UNFIUSDT 1 giorni, dal 2022-05-12 al 2022-05-12 rapporto 1.12 1.12
+   prezzo lontano più del 10%: XRPUSDT 1 giorni, dal 2020-12-11 al 2020-12-11 rapporto 1.11 1.11
+   prezzo lontano più del 10%: ZENUSDT 2 giorni, dal 2021-12-06 al 2021-12-07 rapporto 1.13 1.42
+volume al giorno delle monete scelte: Coinbase, 5° su 100 e mediana [ 131359. 3367455.] | Binance [24609385. 93345724.]
+funding stimato nelle posizioni 0
+== fonte
+giorni-moneta controllati 420 | differenza massima: prezzi 0.0e+00 volume 4.4e-16 funding del giorno 1.6e-03 | giorni con meno di 24 ore nell'archivio [] | funding diversi 8 [('BTCUSDT', '2021-10-31', 0.000928, 0.001253), ('ICPUSDT', '2021-08-16', 0, 0.001307), ('ICPUSDT', '2021-08-17', 0, 0.000658), ('ICPUSDT', '2021-08-18', 0, 0.0003), ('ICPUSDT', '2021-08-19', 0, 0.000374), ('ICPUSDT', '2021-08-20', 0, 0.001017)]
+== perche
+   quota (A)                                            {'t': 2.75, 'sharpe': 1.36, 'composto': 1.724, 'anni': [0.269, 0.295, 0.362, 0.156]} posizioni in comune con la A 100%
+   solo crescita del volume di Coinbase                 {'t': 1.22, 'sharpe': 0.65, 'composto': 0.667, 'anni': [0.363, -0.214, 0.329, 0.146]} posizioni in comune con la A 34%
+   solo crescita del volume di Binance, al contrario    {'t': -1.26, 'sharpe': -0.63, 'composto': -0.516, 'anni': [-0.431, 0.258, -0.24, -0.193]} posizioni in comune con la A 34%
+   solo crescita del volume di Binance                  {'t': 0.75, 'sharpe': 0.38, 'composto': 0.282, 'anni': [0.379, -0.319, 0.169, 0.131]} posizioni in comune con la A 11%
+   rendimento dei 7 giorni                              {'t': -0.09, 'sharpe': -0.05, 'composto': -0.134, 'anni': [0.036, -0.248, -0.032, 0.199]} posizioni in comune con la A 18%
+   rendimento dei 7 giorni, al contrario                {'t': -0.87, 'sharpe': -0.48, 'composto': -0.418, 'anni': [-0.153, 0.137, -0.083, -0.337]} posizioni in comune con la A 23%
+   rendimento dei 60 giorni                             {'t': -0.76, 'sharpe': -0.38, 'composto': -0.411, 'anni': [0.04, -0.533, 0.185, -0.086]} posizioni in comune con la A 23%
+   legame di rango del segnale con: rendimento dei 7 giorni -0.05 | crescita del volume di Binance -0.28 | crescita del volume di Coinbase 0.26
+   capacità di ordinare le monete: segnale 0.0387 t 4.27 | tolti rendimento dei 7 giorni e volume di Binance 0.0373 t 3.67
+== clima
+   media200 sopra settimane 121 media 0.0069 t 2.49 composto 1.167
+   media200 sotto settimane 87 media 0.0029 t 1.26 composto 0.257
+   mese laterale settimane 97 media 0.0069 t 2.86 composto 0.902
+   mese rialzo settimane 70 media 0.007 t 1.77 composto 0.574
+   mese ribasso settimane 41 media -0.002 t -0.63 composto -0.09
+   correlazione settimanale con il Bitcoin -0.082 | correlazione con la settimana prima 0.04
+   asimmetria 0.61 | t con 0, 4, 8, 13 ritardi [2.72, 2.75, 2.99, 3.06]
+   ricampionamento a blocchi di 4 settimane: media sotto zero nel 0.0028 dei casi
+== altri_nomi
+   CELOUSDT giorni con volume 1583 | settimane comprata 28 venduta 42
+   LUNAUSDT giorni con volume 289 | settimane comprata 6 venduta 0
+   con CELO e LUNA: {'t': 2.8, 'sharpe': 1.37, 'composto': 1.65, 'anni': [0.266, 0.288, 0.333, 0.161]} | scartate []
+   con il solo CELO: {'t': 2.78, 'sharpe': 1.36, 'composto': 1.65, 'anni': [0.269, 0.29, 0.331, 0.16]}
+== finto
+   segnale di 1 settimane prima {'t': 1.52, 'sharpe': 0.85, 'composto': 0.803, 'anni': [0.067, 0.222, 0.143, 0.235]}
+   segnale di 2 settimane prima {'t': 1.69, 'sharpe': 0.88, 'composto': 0.856, 'anni': [0.169, 0.116, 0.277, 0.132]}
+   segnale di 4 settimane prima {'t': 0.16, 'sharpe': 0.08, 'composto': -0.013, 'anni': [0.32, -0.15, -0.004, -0.094]}
+   segnale di 8 settimane prima {'t': -2.0, 'sharpe': -0.94, 'composto': -0.588, 'anni': [-0.44, -0.223, -0.202, 0.074]}
+   segnale di 13 settimane prima {'t': 0.03, 'sharpe': 0.02, 'composto': -0.066, 'anni': [-0.139, 0.193, -0.139, 0.098]}
+   200 a caso: voto mediano -0.54 95° su 100 0.93 massimo 1.73 | da 2,75 in su: 0
+== disturbo
+   domenica fino a 0,5% in meno     voto: mediana 2.76, da 2.75 a 3.09 | posizioni uguali 100.0%
+   domenica fino a 5% in meno       voto: mediana 2.86, da 2.52 a 3.37 | posizioni uguali 99.3%
+   ogni giorno ±1%                  voto: mediana 2.92, da 2.61 a 3.30 | posizioni uguali 99.3%
+   ogni giorno ±5%                  voto: mediana 2.82, da 2.38 a 3.36 | posizioni uguali 96.7%
+== dati di Coinbase (prova362_coinbase_2027-01-01.py)
+scarica: 390 sigle, 207 con coppia in dollari nell'elenco di oggi (che comprende 99 coppie tolte), 183 con dati, 0 sigle fuori elenco con dati; 174.147 righe uguali a quelle della prova (differenza 0, 207 impronte uguali)
+ore: 240 giorni-moneta 2021-2024, 234 uguali entro 0,1% alla somma delle 24 ore; il peggiore 6,8% (LIT, 12 ottobre 2023)
+latenza (1 gennaio 2027, 21:45-22:04 UTC, 8 coppie): candele da 1 ora definitive da 1,7 a 4,7 secondi dopo la chiusura, BTC dopo 151 (a 1 secondo mancava l'1,5%); da 5 minuti 7 su 26 prima incomplete, definitive entro 182 secondi
+== forza
+   vantaggio intero: il criterio passa nel 83% dei casi
+   vantaggio a metà: il criterio passa nel 46% dei casi
+   vantaggio nullo: il criterio passa nel 12% dei casi

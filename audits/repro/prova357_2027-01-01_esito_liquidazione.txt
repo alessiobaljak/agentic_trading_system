@@ -1,0 +1,40 @@
+A giorno: minuti 83520; lordo massimo 3.66 (2021-02-12 22:38); mantenimento massimo 6.7% del conto (2023-08-17 21:40), al 2,5% fisso 9.1%; manca alla liquidazione, nel minuto peggiore: 26.4% di movimento contrario su tutto (2021-02-12 22:38), al 2,5% fisso 24.9%; conto ancora da perdere 93.3%
+     2021-02-12 22:38: lordo 3.66, dal massimo -18.6%, mantenimento 3.5% del conto, manca 26.4%
+     2021-02-21 23:59: lordo 3.59, dal massimo -22.8%, mantenimento 4.2% del conto, manca 26.7%
+     2021-02-18 23:55: lordo 3.49, dal massimo -20.8%, mantenimento 4.2% del conto, manca 27.5%
+     2021-02-24 08:57: lordo 3.48, dal massimo -16.8%, mantenimento 3.7% del conto, manca 27.7%
+     2021-02-13 23:58: lordo 3.47, dal massimo -20.8%, mantenimento 3.4% del conto, manca 27.9%
+     2021-05-20 07:41: lordo 3.43, dal massimo -2.8%, mantenimento 3.8% del conto, manca 28.1%
+     2021-05-19, minuto piu' basso 2021-05-19 13:10: dal massimo -24.1%, nel giorno -19.4%, lordo 2.00, mantenimento 2.1%, manca 49.0%
+     2022-05-11, minuto piu' basso 2022-05-11 12:59: dal massimo -22.6%, nel giorno -11.1%, lordo 2.93, mantenimento 4.8%, manca 32.5%
+     2024-01-03, minuto piu' basso 2024-01-03 00:10: dal massimo -22.5%, nel giorno -0.7%, lordo 3.07, mantenimento 4.3%, manca 31.2%
+A settimana: minuti 83520; lordo massimo 6.66 (2021-02-14 02:11); mantenimento massimo 6.6% del conto (2021-02-14 02:11), al 2,5% fisso 16.7%; manca alla liquidazione, nel minuto peggiore: 14.0% di movimento contrario su tutto (2021-02-14 02:11), al 2,5% fisso 12.5%; conto ancora da perdere 93.4%
+     2021-02-14 02:11: lordo 6.66, dal massimo -35.7%, mantenimento 6.6% del conto, manca 14.0%
+     2021-02-13 05:13: lordo 6.43, dal massimo -35.3%, mantenimento 6.3% del conto, manca 14.6%
+     2021-02-12 22:17: lordo 5.31, dal massimo -25.0%, mantenimento 5.1% del conto, manca 17.9%
+     2021-01-07 01:03: lordo 4.54, dal massimo -25.1%, mantenimento 3.9% del conto, manca 21.2%
+     2024-01-12 12:28: lordo 3.66, dal massimo -29.6%, mantenimento 5.0% del conto, manca 26.0%
+     2024-01-11 13:24: lordo 3.62, dal massimo -29.0%, mantenimento 4.9% del conto, manca 26.3%
+     2021-05-19, minuto piu' basso 2021-05-19 13:14: dal massimo -25.4%, nel giorno -20.2%, lordo 2.13, mantenimento 2.1%, manca 45.9%
+     2022-05-11, minuto piu' basso 2022-05-11 12:59: dal massimo -17.0%, nel giorno -7.1%, lordo 2.51, mantenimento 4.0%, manca 38.2%
+     2024-01-03, minuto piu' basso 2024-01-03 00:10: dal massimo -23.9%, nel giorno -0.7%, lordo 3.24, mantenimento 4.5%, manca 29.5%
+A giorno, tutti i riempimenti, senza stop: minuti 83520; lordo massimo 5.36 (2021-05-19 13:10); mantenimento massimo 7.9% del conto (2023-08-17 21:40), al 2,5% fisso 13.4%; manca alla liquidazione, nel minuto peggiore: 17.6% di movimento contrario su tutto (2021-05-19 13:10), al 2,5% fisso 16.2%; conto ancora da perdere 92.1%
+     2021-05-19 13:10: lordo 5.36, dal massimo -58.8%, mantenimento 5.6% del conto, manca 17.6%
+     2023-08-17 21:40: lordo 4.20, dal massimo -8.6%, mantenimento 7.9% del conto, manca 22.0%
+     2024-01-03 12:10: lordo 4.09, dal massimo -20.9%, mantenimento 5.3% del conto, manca 23.1%
+     2021-05-20 00:57: lordo 4.11, dal massimo -29.1%, mantenimento 4.5% del conto, manca 23.2%
+     2024-03-05 19:55: lordo 3.90, dal massimo -1.1%, mantenimento 4.7% del conto, manca 24.5%
+     2021-09-07 15:10: lordo 3.83, dal massimo -18.8%, mantenimento 5.6% del conto, manca 24.6%
+     2021-05-19, minuto piu' basso 2021-05-19 13:10: dal massimo -58.8%, nel giorno -55.7%, lordo 5.36, mantenimento 5.6%, manca 17.6%
+     2022-05-11, minuto piu' basso 2022-05-11 12:51: dal massimo -24.4%, nel giorno -13.1%, lordo 3.73, mantenimento 5.9%, manca 25.2%
+     2024-01-03, minuto piu' basso 2024-01-03 12:10: dal massimo -20.9%, nel giorno -4.4%, lordo 4.09, mantenimento 5.3%, manca 23.1%
+A settimana, tutti i riempimenti, senza stop: minuti 83520; lordo massimo 6.59 (2021-02-14 02:11); mantenimento massimo 6.9% del conto (2023-08-17 21:40), al 2,5% fisso 16.5%; manca alla liquidazione, nel minuto peggiore: 14.2% di movimento contrario su tutto (2021-02-14 02:11), al 2,5% fisso 12.7%; conto ancora da perdere 93.1%
+     2021-02-14 02:11: lordo 6.59, dal massimo -35.2%, mantenimento 6.5% del conto, manca 14.2%
+     2021-02-13 05:13: lordo 6.36, dal massimo -34.9%, mantenimento 6.2% del conto, manca 14.7%
+     2021-05-19 13:10: lordo 5.42, dal massimo -59.4%, mantenimento 5.6% del conto, manca 17.4%
+     2021-02-12 22:17: lordo 5.26, dal massimo -24.6%, mantenimento 5.1% del conto, manca 18.0%
+     2021-01-07 01:03: lordo 4.54, dal massimo -25.1%, mantenimento 3.9% del conto, manca 21.2%
+     2024-01-03 12:10: lordo 4.22, dal massimo -22.2%, mantenimento 5.4% del conto, manca 22.4%
+     2021-05-19, minuto piu' basso 2021-05-19 13:10: dal massimo -59.4%, nel giorno -56.4%, lordo 5.42, mantenimento 5.6%, manca 17.4%
+     2022-05-11, minuto piu' basso 2022-05-11 12:51: dal massimo -19.0%, nel giorno -9.3%, lordo 3.28, mantenimento 5.1%, manca 28.9%
+     2024-01-03, minuto piu' basso 2024-01-03 12:10: dal massimo -22.2%, nel giorno -4.2%, lordo 4.22, mantenimento 5.4%, manca 22.4%

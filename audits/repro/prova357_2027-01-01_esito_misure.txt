@@ -1,0 +1,12 @@
+[giorno] giorno medio 0.439%, Sortino 5.35, discesa piu' lunga 149 giorni, 5 giorni migliori = 11.3% del logaritmo, 3 mesi migliori 29.5% ['2023-05', '2021-03', '2021-04'], mesi in perdita 12 su 48, senza i 5 giorni migliori 266.3% l'anno
+      crolli: 577 operazioni, somma 103.6% del conto, media per operazione 5.52% netta contro costo 0.069%, vinte 78.0%, 5 migliori 3.7%, 20 migliori 12.7%; per anno [55.2, 8.5, 16.1, 23.8] punti; su monete vendute da F5: 152
+      crolli aperti nel 10.0% delle ore, in media 0.95% del conto; lordo medio 3.00; spese F5 7.1% l'anno, crolli 0.32%
+      Bitcoin 30 giorni prima oltre +10%: 463 giorni, A 0.431% al giorno, F5TL 0.323%
+      fra -10 e +10%: 644 giorni, A 0.493% al giorno, F5TL 0.445%
+      sotto -10%: 319 giorni, A 0.305% al giorno, F5TL 0.244%
+[settimana] giorno medio 0.431%, Sortino 5.01, discesa piu' lunga 146 giorni, 5 giorni migliori = 11.9% del logaritmo, 3 mesi migliori 30.7% ['2023-05', '2021-03', '2021-04'], mesi in perdita 12 su 48, senza i 5 giorni migliori 251.8% l'anno
+      crolli: 546 operazioni, somma 97.1% del conto, media per operazione 5.46% netta contro costo 0.069%, vinte 78.0%, 5 migliori 4.0%, 20 migliori 13.5%; per anno [49.2, 8.5, 17.3, 22.0] punti; su monete vendute da F5: 146
+      crolli aperti nel 9.4% delle ore, in media 0.91% del conto; lordo medio 2.95; spese F5 5.8% l'anno, crolli 0.31%
+      Bitcoin 30 giorni prima oltre +10%: 463 giorni, A 0.400% al giorno, F5TL 0.309%
+      fra -10 e +10%: 644 giorni, A 0.468% al giorno, F5TL 0.420%
+      sotto -10%: 319 giorni, A 0.361% al giorno, F5TL 0.305%
