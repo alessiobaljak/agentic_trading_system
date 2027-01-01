@@ -10,7 +10,7 @@ Scritta il 1° gennaio 2027, prima di ogni calcolo sui cambi. Nessun rendimento 
 * **Parenti** (solo i nomi): prova 030 (stesso tipo di flusso, ma a fine mese e sul distacco di un mese; studio diverso). Domanda diversa: lo stesso succede ogni giorno, dopo un distacco forte di un giorno?
 
 ## Dati e coppie
-* Come la prova 030 (stessa tabella di indici Yahoo, controllata il 1° gennaio 2027), salvati in `forex/ricerca/dati/p031/`. PLN, HUF e CZK senza indice: coppie escluse.
+* Prezzi a un minuto 2016-2024 (`dati.minuti`), spese di `spese.py`. Indici di borsa giornalieri di Yahoo, gratis: la tabella è in `INDICI.csv`, in questa cartella. Si scaricano piano (una richiesta al secondo), fine del periodo non oltre il 1° gennaio 2025, in `forex/ricerca/dati/p031/`. Data = data locale della borsa. PLN, HUF e CZK senza indice: coppie escluse.
 * **Gruppo che si giudica** (9, deciso ora): EURUSD GBPUSD USDJPY USDCHF AUDUSD NZDUSD USDCAD USDSEK USDNOK. Si calcolano anche le altre coppie con i due indici (42 su 48) e ognuna da sola.
 
 ## Segnale, entrata, uscita
@@ -51,3 +51,7 @@ Stesso codice, versione A, gruppo: guadagno netto positivo, Sharpe almeno la met
 
 ## Cosa la fa fallire
 Un criterio dell'esame non passato; guadagno lordo medio per operazione sotto la spesa.
+
+## Aggiunta del 1° gennaio 2027, prima di ogni calcolo
+La prima stesura rimandava alla prova 030 per la tabella degli indici, e chi calcola non può aprire un'altra prova: si è fermato senza scaricare né calcolare niente. La tabella ora è in `INDICI.csv`; la domanda, le versioni e l'esame non cambiano.
+Controllo degli indici: si segnalano un anno con meno di 230 giorni dal 2015, un salto giornaliero oltre il 15% e un buco oltre 12 giorni. Un salto che la borsa ha avuto davvero resta. Un numero sbagliato della fonte si toglie (quel giorno manca) e si scrive. Ci si ferma solo se a una delle dieci valute del gruppo manca più di un anno.

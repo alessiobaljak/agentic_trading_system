@@ -13,6 +13,7 @@ Si copiano così come sono e si cambiano solo le parti fra parentesi quadre. **N
 > Doppioni solo con `python3 -m research.src.registro --doppioni <parola>`: la radice della parola e ogni cognome. Un'idea provata su crypto o azioni si può proporre se il mercato delle valute ha un motivo suo: scrivi il nome della parente e la domanda diversa, mai i suoi numeri.
 > **Il conto a mente, nelle regole**: quante operazioni l'anno, per il guadagno medio dello studio, per la quota del conto, meno la differenza fra i prezzi (`spese.differenza`, la puoi leggere) e gli interessi, quanto fa l'anno. E in una riga: come può chiudere in guadagno ogni anno. Le idee che non ci arrivano nemmeno se lo studio ha ragione vanno in fondo.
 > Le regole dicono anche: gruppo di coppie deciso prima; ora del segnale e dell'entrata (di quale città, con l'ora legale); cosa si fa se manca il prezzo; leva e quote; al massimo tre versioni, una fissata; cosa deve succedere nel 2025-2026; cosa la farebbe fallire.
+> Le regole bastano da sole: niente «come la prova X», nemmeno per una tabella. Chi calcola non può aprire le altre prove.
 > I prezzi si usano solo per contare i casi, mai per guardare un rendimento, e solo fino al 31/12/2024. Scrivi solo in `forex/ricerca/prova_[NNN]/`; file di passaggio in `forex/ricerca/dati/p[NNN]/tmp/`. Niente commit, registrazioni, ordini. Finisci entro le [HH:MM] UTC. Rapporto al massimo 20 righe.
 
 ## Chi calcola (strategy-researcher-forex)

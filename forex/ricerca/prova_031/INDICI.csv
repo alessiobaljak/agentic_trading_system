@@ -1,0 +1,18 @@
+# Indici di borsa giornalieri, Yahoo (query1.finance.yahoo.com/v8/finance/chart/<simbolo>, interval=1d). Danimarca dal 2017. Polonia, Ungheria e Cechia non ci sono alla fonte.
+valuta,simbolo
+USD,^GSPC
+EUR,^STOXX50E
+GBP,^FTSE
+JPY,^N225
+CHF,^SSMI
+AUD,^AXJO
+NZD,^NZ50
+CAD,^GSPTSE
+SEK,^OMX
+NOK,OBX.OL
+DKK,^OMXC25
+MXN,^MXX
+HKD,^HSI
+SGD,^STI
+TRY,XU100.IS
+ZAR,^J200.JO
