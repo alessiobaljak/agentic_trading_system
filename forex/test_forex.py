@@ -23,6 +23,7 @@ def test_gli_incarichi_non_portano_risultati():
 def test_periodo_chiuso(tmp_path, monkeypatch):
     reg, ap, rev = tmp_path / "R.md", tmp_path / "a.json", tmp_path / "rev.md"
     monkeypatch.setattr(V, "REGISTRO", reg); monkeypatch.setattr(V, "APERTURE", ap)
+    st = tmp_path / "strumenti.md"; monkeypatch.setattr(V, "STRUMENTI", st); st.write_text("Verdetto: PASS")
     s = pd.Series(0.0, index=pd.to_datetime(["2024-12-31", "2025-01-02"])); assert len(V.taglia(s)) == 1
     with pytest.raises(V.PeriodoChiuso): V.controlla_serie(s, 1)
     with pytest.raises(V.PeriodoChiuso): dati.minuti("EURUSD", [2025], prova=1)
@@ -30,7 +31,9 @@ def test_periodo_chiuso(tmp_path, monkeypatch):
     with pytest.raises(V.PeriodoChiuso): V.segna_apertura(1, "m", str(rev))                  # esame non passato, e la 11 non vale per la 1
     reg.write_text("| 1 | x | esame intero: passa |\n"); rev.write_text("Verdetto: INCONCLUSIVE, non PASS")
     with pytest.raises(V.PeriodoChiuso): V.segna_apertura(1, "m", str(rev))
-    rev.write_text("**Verdetto: PASS**"); V.segna_apertura(1, "m", str(rev)); V.controlla_serie(s, 1)
+    rev.write_text("**Verdetto: PASS**"); st.write_text("Verdetto: FAIL")
+    with pytest.raises(V.PeriodoChiuso): V.segna_apertura(1, "m", str(rev))                  # strumenti comuni non approvati
+    st.write_text("Verdetto: PASS"); V.segna_apertura(1, "m", str(rev)); V.controlla_serie(s, 1)
     with pytest.raises(V.PeriodoChiuso): V.segna_apertura(1, "m", str(rev))                  # una volta sola
     assert not V.puo_entrare_nel_paper(1); reg.write_text("| 1 | x | esame intero: passa; 2025-2026: passa |\n"); assert V.puo_entrare_nel_paper(1)
 
@@ -69,7 +72,15 @@ def test_esame_passa_e_boccia():
 def test_giorni_efficaci_e_sconto():
     v = np.random.default_rng(1).normal(0, 1, 2000); assert E.giorni_efficaci(v) <= 2000
     lenta = np.convolve(v, np.ones(10) / 10, "valid"); assert E.giorni_efficaci(lenta) < 500          # una serie che si trascina vale meno giorni
-    assert E.soglia_versioni([1.0]) == 0 and E.soglia_versioni([0.5, 1.0, 1.5]) > 0
+    assert E.soglia_versioni([1.0]) == 0 and E.soglia_versioni([0.5, 0.7, 0.9]) > 0
+    tante = [0.1, -0.1, 0.2] + [-5.0, -9.0, -20.0] * 15; piatte = [0.1, -0.1, 0.2] + [0.0] * 45            # le perdite sicure non gonfiano lo sconto, ma contano nel numero
+    assert 0 < E.soglia_versioni(tante) < 1 and E.soglia_versioni(tante) > E.soglia_versioni([0.1, -0.1, 0.2])
+    assert E.soglia_versioni([-5.0] * 48) == pytest.approx(E.soglia_versioni([-9.0] * 48)) and E.soglia_versioni([-5.0] * 48) > 0.5
+
+
+def test_mesi_in_guadagno():
+    x = pd.Series(0.0, index=GIORNI); x[x.index.month <= 6] = 0.001; x[x.index.month > 6] = -0.001
+    assert E.mesi_in_guadagno(x) == pytest.approx(50) and E.esame(x, [0.0])["mesi_in_guadagno"] == pytest.approx(50)
 
 
 # --- le spese

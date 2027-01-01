@@ -11,6 +11,7 @@ import pandas as pd
 INIZIO, FINE_SVILUPPO = pd.Timestamp("2016-01-01"), pd.Timestamp("2024-12-31")
 APERTURE = Path(__file__).with_name("aperture.json")
 REGISTRO = Path(__file__).parents[1] / "REGISTRO.md"
+STRUMENTI = Path(__file__).parents[1] / "revisioni" / "2027-01-01-strumenti-comuni.md"      # il revisore su prezzi, spese, interessi, esame e blocco
 
 
 class PeriodoChiuso(Exception):
@@ -51,6 +52,8 @@ def riga_registro(prova: int) -> str:
 def segna_apertura(prova: int, motivo: str, revisione: str) -> None:
     """Una volta sola per prova, dalla sessione principale: serve «esame intero: passa» nel registro e il PASS del revisore."""
     prova = int(prova)
+    if not STRUMENTI.is_file() or not revisione_passata(STRUMENTI.read_text(encoding="utf-8")):
+        raise PeriodoChiuso("il revisore non ha ancora dato PASS agli strumenti comuni (forex/revisioni/): nessuna prova si apre")
     if not re.search(r"\besame intero: passa\b", riga_registro(prova), re.I):
         raise PeriodoChiuso(f"nel registro la prova {prova} non ha «esame intero: passa»")
     f = Path(revisione)
