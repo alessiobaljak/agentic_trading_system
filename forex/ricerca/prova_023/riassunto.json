@@ -1,0 +1,634 @@
+{
+ "A": {
+  "esame": {
+   "passa": false,
+   "motivi": [
+    "netto non positivo",
+    "anni in perdita 2016, 2017, 2020, 2021, 2023, 2024",
+    "t robusto -0.28 sotto 3",
+    "probabilit\u00e0 0.02 sotto 0,80"
+   ],
+   "scritta": "esame intero: no (netto non positivo; anni in perdita 2016, 2017, 2020, 2021, 2023, 2024; t robusto -0.28 sotto 3; probabilit\u00e0 0.02 sotto 0,80)",
+   "sharpe": -0.10581117128478451,
+   "t_robusto": -0.2794111610235475,
+   "probabilita": 0.024836374232227693,
+   "versioni": 3,
+   "giorni": 2336,
+   "giorni_efficaci": 1813,
+   "rendimento_annuo": -0.029529780348809487,
+   "discesa_max": -0.4314555122481244,
+   "per_anno": {
+    "2016": -0.1693204081307158,
+    "2017": -0.010907387111427247,
+    "2018": 0.012904823992104797,
+    "2019": 0.16487408966978268,
+    "2020": -0.21739899607368984,
+    "2021": -0.10066234240466732,
+    "2022": 0.28047668292758243,
+    "2023": -0.044732287630596446,
+    "2024": -0.0847028436329973
+   },
+   "anni_in_perdita": [
+    2016,
+    2017,
+    2020,
+    2021,
+    2023,
+    2024
+   ],
+   "mesi_in_guadagno": 37.96296296296296
+  },
+  "operazioni": 1970,
+  "operazioni_anno": 218.88888888888889,
+  "netto_medio_operazione": -6.580299967746306e-05,
+  "lordo_medio_operazione": 0.0001319528810990714,
+  "vinte_su_100": 47.30964467005076,
+  "voci_anno": {
+   "lordo": 0.026291626470900317,
+   "differenza": -0.016058726973572968,
+   "scarto": -0.002562311251909701,
+   "interessi_pagati": -0.030251277966431456,
+   "interessi_incassati": 0.005569006120067066
+  },
+  "voci_per_anno": {
+   "2016": {
+    "lordo": -0.11979,
+    "differenza": -0.01533,
+    "scarto": -0.00266,
+    "interessi_pagati": -0.02655,
+    "interessi_incassati": 0.00673
+   },
+   "2017": {
+    "lordo": 0.04416,
+    "differenza": -0.01603,
+    "scarto": -0.00264,
+    "interessi_pagati": -0.03155,
+    "interessi_incassati": 0.00483
+   },
+   "2018": {
+    "lordo": 0.06575,
+    "differenza": -0.01745,
+    "scarto": -0.00272,
+    "interessi_pagati": -0.02952,
+    "interessi_incassati": 0.00779
+   },
+   "2019": {
+    "lordo": 0.18841,
+    "differenza": -0.01082,
+    "scarto": -0.00177,
+    "interessi_pagati": -0.01923,
+    "interessi_incassati": 0.00587
+   },
+   "2020": {
+    "lordo": -0.19415,
+    "differenza": -0.02102,
+    "scarto": -0.00331,
+    "interessi_pagati": -0.01266,
+    "interessi_incassati": 0.00268
+   },
+   "2021": {
+    "lordo": -0.05783,
+    "differenza": -0.01753,
+    "scarto": -0.00283,
+    "interessi_pagati": -0.0211,
+    "interessi_incassati": 0.00035
+   },
+   "2022": {
+    "lordo": 0.31452,
+    "differenza": -0.0147,
+    "scarto": -0.00201,
+    "interessi_pagati": -0.03393,
+    "interessi_incassati": 0.00199
+   },
+   "2023": {
+    "lordo": 0.01738,
+    "differenza": -0.01507,
+    "scarto": -0.00238,
+    "interessi_pagati": -0.04507,
+    "interessi_incassati": 0.00727
+   },
+   "2024": {
+    "lordo": -0.02223,
+    "differenza": -0.01633,
+    "scarto": -0.00271,
+    "interessi_pagati": -0.05219,
+    "interessi_incassati": 0.01251
+   }
+  },
+  "per_valuta": {
+   "EUR": [
+    -0.03473,
+    0.227
+   ],
+   "USD": [
+    0.11827,
+    -0.774
+   ],
+   "AUD": [
+    -0.18434,
+    1.206
+   ],
+   "CAD": [
+    0.12044,
+    -0.788
+   ],
+   "CHF": [
+    -0.09382,
+    0.614
+   ],
+   "GBP": [
+    -0.20395,
+    1.334
+   ],
+   "JPY": [
+    -0.00593,
+    0.039
+   ],
+   "NZD": [
+    0.13121,
+    -0.858
+   ]
+  },
+  "per_coppia_gruppo": {
+   "EURUSD": -0.0004771792416626378,
+   "GBPUSD": -0.0006115260991953001,
+   "USDJPY": 0.0013766927628329245,
+   "USDCHF": 0.003566556147004491,
+   "AUDUSD": -0.005873606409405134,
+   "NZDUSD": 0.008185461678370622,
+   "USDCAD": 0.004628480049340563,
+   "AUDCAD": -0.0029295412654155918,
+   "AUDCHF": -0.009158288522686995,
+   "AUDJPY": 0.0018504722685768285,
+   "AUDNZD": 0.0005752026148094815,
+   "CADCHF": -0.0007473138591986036,
+   "CADJPY": 0.0037824117610058753,
+   "CHFJPY": -0.0029343631452649318,
+   "EURAUD": -0.00458097880470918,
+   "EURCAD": 0.00021010435246125706,
+   "EURCHF": -0.0007343866584751566,
+   "EURGBP": -0.0027927027393231892,
+   "EURJPY": -0.0046841781454493425,
+   "EURNZD": 0.0009506155500624354,
+   "GBPAUD": -0.0034634840282278317,
+   "GBPCAD": -0.0039778938373130675,
+   "GBPCHF": -0.005477799420756366,
+   "GBPJPY": -0.002140467119280975,
+   "GBPNZD": -0.003234903566694705,
+   "NZDCAD": 0.004253842734682449,
+   "NZDCHF": 0.0025723882007295073,
+   "NZDJPY": 0.004854701142235841
+  },
+  "differenza_doppia": {
+   "rendimento_annuo": -0.04501213996034614,
+   "sharpe": -0.2053491077270031,
+   "scritta": "esame intero: no (netto non positivo; anni in perdita 2016, 2017, 2018, 2020, 2021, 2023, 2024; t robusto -0.54 sotto 3; probabilit\u00e0 0.01 sotto 0,80)"
+  },
+  "giorni_speciali": {
+   "2016-10-07": 0.009677054815235203,
+   "2019-01-03": 0.0,
+   "2024-08-05": 0.025710974746599943
+  },
+  "dentro": -0.15687920679600828,
+  "dentro_giorno": "2016-06-24 00:00:00",
+  "peggior_giorno": -0.11126307489804194,
+  "peggior_giorno_data": "2016-06-24 00:00:00",
+  "leva_max": 3.701281278829992,
+  "netta_max": {
+   "EUR": 3.1218163862975423,
+   "USD": 3.134897671707284,
+   "AUD": 3.1930339645019448,
+   "CAD": 3.0639635610834635,
+   "CHF": 3.1894972297963995,
+   "GBP": 3.7012812788299927,
+   "JPY": 3.2855069659826324,
+   "NZD": 3.2042712759958354
+  },
+  "segni_vecchi": 408,
+  "saltati": 1,
+  "saltati_con_peso": 0,
+  "saltati_per_anno": {
+   "2022": 1
+  }
+ },
+ "B": {
+  "esame": {
+   "passa": false,
+   "motivi": [
+    "anni in perdita 2016, 2023",
+    "t robusto 1.94 sotto 3",
+    "probabilit\u00e0 0.51 sotto 0,80"
+   ],
+   "scritta": "esame intero: no (anni in perdita 2016, 2023; t robusto 1.94 sotto 3; probabilit\u00e0 0.51 sotto 0,80)",
+   "sharpe": 0.6482068538405203,
+   "t_robusto": 1.9429577817719925,
+   "probabilita": 0.5135648108000613,
+   "versioni": 3,
+   "giorni": 2336,
+   "giorni_efficaci": 2336,
+   "rendimento_annuo": 0.09448013460318183,
+   "discesa_max": -0.21635426932895863,
+   "per_anno": {
+    "2016": -0.08048383363818201,
+    "2017": 0.2339096650462491,
+    "2018": 0.13939396707946528,
+    "2019": 0.13197877021969906,
+    "2020": 0.12187462615828526,
+    "2021": 0.20286562287257626,
+    "2022": 0.16547265306461068,
+    "2023": -0.051371638686040444,
+    "2024": 0.030749630530275462
+   },
+   "anni_in_perdita": [
+    2016,
+    2023
+   ],
+   "mesi_in_guadagno": 53.70370370370371
+  },
+  "operazioni": 992,
+  "operazioni_anno": 110.22222222222223,
+  "netto_medio_operazione": 0.0008907367289422201,
+  "lordo_medio_operazione": 0.0011893244741306094,
+  "vinte_su_100": 55.141129032258064,
+  "voci_anno": {
+   "lordo": 0.13594239830009,
+   "differenza": -0.008691550232616375,
+   "scarto": -0.0013563828579707588,
+   "interessi_pagati": -0.029134108767801262,
+   "interessi_incassati": 0.006151013252091011
+  },
+  "voci_per_anno": {
+   "2016": {
+    "lordo": -0.01654,
+    "differenza": -0.00983,
+    "scarto": -0.00171,
+    "interessi_pagati": -0.02878,
+    "interessi_incassati": 0.00682
+   },
+   "2017": {
+    "lordo": 0.24875,
+    "differenza": -0.0085,
+    "scarto": -0.00134,
+    "interessi_pagati": -0.02818,
+    "interessi_incassati": 0.00665
+   },
+   "2018": {
+    "lordo": 0.17345,
+    "differenza": -0.00855,
+    "scarto": -0.00118,
+    "interessi_pagati": -0.03145,
+    "interessi_incassati": 0.00868
+   },
+   "2019": {
+    "lordo": 0.14725,
+    "differenza": -0.00882,
+    "scarto": -0.00143,
+    "interessi_pagati": -0.01293,
+    "interessi_incassati": 0.00569
+   },
+   "2020": {
+    "lordo": 0.14866,
+    "differenza": -0.0078,
+    "scarto": -0.00123,
+    "interessi_pagati": -0.01175,
+    "interessi_incassati": 0.00409
+   },
+   "2021": {
+    "lordo": 0.22495,
+    "differenza": -0.0088,
+    "scarto": -0.00136,
+    "interessi_pagati": -0.02249,
+    "interessi_incassati": 0.00025
+   },
+   "2022": {
+    "lordo": 0.20647,
+    "differenza": -0.00853,
+    "scarto": -0.00117,
+    "interessi_pagati": -0.02833,
+    "interessi_incassati": 0.00081
+   },
+   "2023": {
+    "lordo": 0.00112,
+    "differenza": -0.00976,
+    "scarto": -0.00152,
+    "interessi_pagati": -0.04344,
+    "interessi_incassati": 0.01055
+   },
+   "2024": {
+    "lordo": 0.08728,
+    "differenza": -0.0075,
+    "scarto": -0.00125,
+    "interessi_pagati": -0.05443,
+    "interessi_incassati": 0.01172
+   }
+  },
+  "per_valuta": {
+   "EUR": [
+    0.00566,
+    0.006
+   ],
+   "USD": [
+    0.05063,
+    0.055
+   ],
+   "JPY": [
+    0.15157,
+    0.164
+   ],
+   "AUD": [
+    0.21778,
+    0.236
+   ],
+   "CAD": [
+    0.14818,
+    0.16
+   ],
+   "CHF": [
+    0.13068,
+    0.141
+   ],
+   "GBP": [
+    0.03037,
+    0.033
+   ],
+   "NZD": [
+    0.18976,
+    0.205
+   ]
+  },
+  "per_coppia_gruppo": {
+   "EURUSD": 0.001028135561124231,
+   "GBPUSD": 0.00379552973806287,
+   "USDJPY": -0.0036017184721604603,
+   "USDCHF": 0.0029424110551960463,
+   "AUDUSD": 0.001759921369221169,
+   "NZDUSD": 0.0068321769791026,
+   "USDCAD": 0.004450742504700847,
+   "AUDCAD": 0.0017527311211415753,
+   "AUDCHF": 0.00906355947381996,
+   "AUDJPY": 0.014818294825545251,
+   "AUDNZD": 0.004535033372093324,
+   "CADCHF": 0.004295925008138313,
+   "CADJPY": 0.013719561144539736,
+   "CHFJPY": -2.3259762228615754e-05,
+   "EURAUD": 0.0072907832061743115,
+   "EURCAD": 0.004034267101196497,
+   "EURCHF": 0.0004051696200878879,
+   "EURGBP": 0.0034728821919463985,
+   "EURJPY": -0.002169704068196356,
+   "EURNZD": 0.004310551167858586,
+   "GBPAUD": 0.0026228949828914667,
+   "GBPCAD": -0.0006008060906047604,
+   "GBPCHF": 0.00039301228794234346,
+   "GBPJPY": 0.0028166842134397874,
+   "GBPNZD": -0.0003870549317955623,
+   "NZDCAD": 0.004574033062405615,
+   "NZDCHF": 0.0033562237490285004,
+   "NZDJPY": 0.007423389283121076
+  },
+  "differenza_doppia": {
+   "rendimento_annuo": 0.0850048248827846,
+   "sharpe": 0.5931783850055071,
+   "scritta": "esame intero: no (anni in perdita 2016, 2023; t robusto 1.78 sotto 3; probabilit\u00e0 0.45 sotto 0,80)"
+  },
+  "giorni_speciali": {
+   "2016-10-07": -0.04109904263049971,
+   "2019-01-03": 0.0,
+   "2024-08-05": 0.013039133038165564
+  },
+  "dentro": -0.1587703402945033,
+  "dentro_giorno": "2016-06-24 00:00:00",
+  "peggior_giorno": -0.10196199256135695,
+  "peggior_giorno_data": "2016-06-24 00:00:00",
+  "leva_max": 3.24941614687598,
+  "netta_max": {
+   "EUR": 3.0586655124768862,
+   "USD": 3.089359530085676,
+   "JPY": 3.1368568329772812,
+   "AUD": 3.1540055539126843,
+   "CAD": 3.1334410890976323,
+   "CHF": 3.127777098985184,
+   "GBP": 3.112805457326177,
+   "NZD": 3.0822971743245304
+  },
+  "segni_vecchi": 448,
+  "saltati": 1,
+  "saltati_con_peso": 0,
+  "saltati_per_anno": {
+   "2022": 1
+  }
+ },
+ "C": {
+  "esame": {
+   "passa": false,
+   "motivi": [
+    "netto non positivo",
+    "anni in perdita 2016, 2017, 2018, 2020, 2021, 2023, 2024",
+    "t robusto -2.50 sotto 3",
+    "probabilit\u00e0 0.00 sotto 0,80"
+   ],
+   "scritta": "esame intero: no (netto non positivo; anni in perdita 2016, 2017, 2018, 2020, 2021, 2023, 2024; t robusto -2.50 sotto 3; probabilit\u00e0 0.00 sotto 0,80)",
+   "sharpe": -0.8451674275669939,
+   "t_robusto": -2.504430781140266,
+   "probabilita": 4.949330423827314e-06,
+   "versioni": 3,
+   "giorni": 2336,
+   "giorni_efficaci": 2283,
+   "rendimento_annuo": -0.10743667383958799,
+   "discesa_max": -0.6790841634765994,
+   "per_anno": {
+    "2016": -0.19941552439506482,
+    "2017": -0.018740210912862487,
+    "2018": -0.14582315482717445,
+    "2019": 0.11445775523770485,
+    "2020": -0.21688219606006354,
+    "2021": -0.12997913632438252,
+    "2022": 0.02656887531916463,
+    "2023": -0.13235765384169407,
+    "2024": -0.20636177676511347
+   },
+   "anni_in_perdita": [
+    2016,
+    2017,
+    2018,
+    2020,
+    2021,
+    2023,
+    2024
+   ],
+   "mesi_in_guadagno": 40.74074074074074
+  },
+  "operazioni": 5298,
+  "operazioni_anno": 588.6666666666666,
+  "netto_medio_operazione": -0.00018015346496861397,
+  "lordo_medio_operazione": -9.802128219741045e-05,
+  "vinte_su_100": 46.16836542091355,
+  "voci_anno": {
+   "lordo": -0.05721402302338004,
+   "differenza": -0.02373044465029841,
+   "scarto": -0.003769504378216485,
+   "interessi_pagati": -0.031020067863935886,
+   "interessi_incassati": 0.009947935683571075
+  },
+  "voci_per_anno": {
+   "2016": {
+    "lordo": -0.16391,
+    "differenza": -0.02131,
+    "scarto": -0.0036,
+    "interessi_pagati": -0.02936,
+    "interessi_incassati": 0.0102
+   },
+   "2017": {
+    "lordo": 0.03602,
+    "differenza": -0.02099,
+    "scarto": -0.0035,
+    "interessi_pagati": -0.03033,
+    "interessi_incassati": 0.0067
+   },
+   "2018": {
+    "lordo": -0.10149,
+    "differenza": -0.02466,
+    "scarto": -0.00396,
+    "interessi_pagati": -0.03032,
+    "interessi_incassati": 0.00962
+   },
+   "2019": {
+    "lordo": 0.15236,
+    "differenza": -0.01961,
+    "scarto": -0.0033,
+    "interessi_pagati": -0.02502,
+    "interessi_incassati": 0.00768
+   },
+   "2020": {
+    "lordo": -0.1783,
+    "differenza": -0.02659,
+    "scarto": -0.0041,
+    "interessi_pagati": -0.02474,
+    "interessi_incassati": 0.0018
+   },
+   "2021": {
+    "lordo": -0.08406,
+    "differenza": -0.02404,
+    "scarto": -0.00401,
+    "interessi_pagati": -0.02288,
+    "interessi_incassati": 0.00059
+   },
+   "2022": {
+    "lordo": 0.09025,
+    "differenza": -0.02914,
+    "scarto": -0.00387,
+    "interessi_pagati": -0.03268,
+    "interessi_incassati": 0.00914
+   },
+   "2023": {
+    "lordo": -0.08515,
+    "differenza": -0.0229,
+    "scarto": -0.00361,
+    "interessi_pagati": -0.04078,
+    "interessi_incassati": 0.0173
+   },
+   "2024": {
+    "lordo": -0.17976,
+    "differenza": -0.02397,
+    "scarto": -0.00392,
+    "interessi_pagati": -0.04258,
+    "interessi_incassati": 0.02635
+   }
+  },
+  "per_valuta": {
+   "EUR": [
+    -0.15957,
+    0.168
+   ],
+   "USD": [
+    -0.08153,
+    0.086
+   ],
+   "JPY": [
+    -0.13609,
+    0.143
+   ],
+   "CHF": [
+    -0.09682,
+    0.102
+   ],
+   "AUD": [
+    -0.18167,
+    0.191
+   ],
+   "NZD": [
+    -0.06669,
+    0.07
+   ],
+   "CAD": [
+    -0.06114,
+    0.064
+   ],
+   "GBP": [
+    -0.16693,
+    0.176
+   ]
+  },
+  "per_coppia_gruppo": {
+   "EURUSD": -0.00315752848593901,
+   "GBPUSD": -0.006410226989140147,
+   "USDJPY": 8.527242308592044e-05,
+   "USDCHF": 0.004160819963828748,
+   "AUDUSD": -0.004907455963968345,
+   "NZDUSD": -0.0024114204126667784,
+   "USDCAD": -0.004774328803680654,
+   "AUDCAD": -0.0017831068033633587,
+   "AUDCHF": -0.00736464880374887,
+   "AUDJPY": -0.005213041674439903,
+   "AUDNZD": -0.0011415652636613195,
+   "CADCHF": -0.002788874222329447,
+   "CADJPY": -0.005833637450901401,
+   "CHFJPY": -0.0017276500647956231,
+   "EURAUD": -0.010688112178345574,
+   "EURCAD": -0.006163306007310517,
+   "EURCHF": -0.0013644173590459307,
+   "EURGBP": -0.002834211619807935,
+   "EURJPY": -0.0036671488490442002,
+   "EURNZD": -0.006895628454197511,
+   "GBPAUD": -0.005160639303488501,
+   "GBPCAD": -0.004275988382181797,
+   "GBPCHF": -0.006380423173499939,
+   "GBPJPY": -0.00444444065890298,
+   "GBPNZD": -0.0015242557985039962,
+   "NZDCAD": 0.0019685555849966747,
+   "NZDCHF": -0.004173941509541161,
+   "NZDJPY": -0.006914753971666188
+  },
+  "differenza_doppia": {
+   "rendimento_annuo": -0.12842647381021144,
+   "sharpe": -1.0329733820925506,
+   "scritta": "esame intero: no (netto non positivo; anni in perdita 2016, 2017, 2018, 2020, 2021, 2022, 2023, 2024; t robusto -3.06 sotto 3; probabilit\u00e0 0.00 sotto 0,80)"
+  },
+  "giorni_speciali": {
+   "2016-10-07": 0.016223465961307866,
+   "2019-01-03": 0.0,
+   "2024-08-05": 0.01664317476890647
+  },
+  "dentro": -0.05411053131552142,
+  "dentro_giorno": "2020-03-09 00:00:00",
+  "peggior_giorno": -0.04453257993682663,
+  "peggior_giorno_data": "2020-03-09 00:00:00",
+  "leva_max": 3.2653321140045044,
+  "netta_max": {
+   "EUR": 0.8909818675124821,
+   "USD": 0.8779385568489322,
+   "JPY": 0.8733464146837653,
+   "CHF": 0.8770543831925481,
+   "AUD": 0.8724782383733504,
+   "NZD": 0.879268704560833,
+   "CAD": 0.8670911403062594,
+   "GBP": 0.8798225399627049
+  },
+  "segni_vecchi": 939,
+  "saltati": 1,
+  "saltati_con_peso": 1,
+  "saltati_per_anno": {
+   "2022": 1
+  }
+ }
+}

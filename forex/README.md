@@ -64,7 +64,7 @@ risultati delle altre, nemmeno di crypto e azioni; vede prima il **2016-2024** (
 | Prezzi a un minuto 2016-2024 | HistData, `ricerca/scarica.py`, letti con `ricerca/dati.py` | è il prezzo di **vendita**: chi compra paga `prezzo × (1 + differenza)` |
 | Prezzi di acquisto e vendita a ogni scambio | HistData, archivi tick, mese per mese (fino a 100 MB l'uno) | solo se la prova ne ha bisogno, pochi mesi |
 | Tassi ufficiali | Banca dei regolamenti internazionali, Banca centrale europea, FRED | `spese.tassi()` li sposta di un giorno: nessuno sguardo avanti |
-| Posizioni dei grandi operatori | CFTC, `publicreporting.cftc.gov` (gratis, senza chiave) | fotografia del martedì, **pubblicata il venerdì alle 15:30** di New York |
+| Posizioni dei grandi operatori | CFTC, `publicreporting.cftc.gov` (gratis, senza chiave) | fotografia del martedì, **pubblicata il venerdì alle 15:30** di New York. Nelle settimane di festa il rapporto porta la data del lunedì: si sceglie per data, non cercando il martedì. In ritardo: dicembre 2018 - 8 marzo 2019 e 31 gennaio - 21 marzo 2023 (1° gennaio 2027) |
 | Decisioni delle banche centrali 2016-2024 | `ricerca/banche_centrali.csv` (banca, data, ora locale, pagina): Stati Uniti, area euro, Inghilterra, Giappone, Australia, Svizzera, Svezia, Norvegia; 543 riunioni programmate | date controllate a campione; le ore di Australia, Svizzera, Svezia e Norvegia no. Canada e Nuova Zelanda da qui rifiutano la richiesta. Nell'ora dopo l'annuncio la valuta si muove oltre il doppio del normale in 68 casi su 100 (1° gennaio 2027) |
 | Prezzi di adesso | Swissquote, quotazioni pubbliche con i due prezzi | per il paper |
 | Dukascopy | da qui non risponde o dice «troppe richieste» | non contarci |
