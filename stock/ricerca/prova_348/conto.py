@@ -44,6 +44,13 @@ def pronta(Z, p=None):
     return P[P.g < FINE]
 
 
+def aste_spy():
+    """Prezzi ufficiali d'asta dello SPY (dati/aste1500), fino al 31/12/2024."""
+    d = pd.concat([pd.read_parquet(f, columns=["sim", "g", "ap", "ch"], filters=[("sim", "==", "SPY")]) for f in sorted((DATI / "aste1500").glob("*.parquet"))])
+    d = d.assign(g=pd.to_datetime(d.g)).drop_duplicates("g", keep="last").set_index("g").sort_index()
+    return d[d.index <= FINE]
+
+
 def spy_dati():
     y = pd.read_csv(DATI / "SPY.csv", parse_dates=["Date"]).set_index("Date")
     y = y[y.index <= FINE]
@@ -51,8 +58,10 @@ def spy_dati():
     d = prima - y.Close * y["Adj Close"].shift(1) / y["Adj Close"]
     d = d.where(d >= .05, 0.0)
     vietata = (y.Low / prima - 1) <= -.10
-    return pd.DataFrame({"chiusura": y.Close, "prima": prima, "dividendo": d,
-                         "notte": (y.Open.shift(-1) + d.shift(-1)) / y.Close - 1,
+    A = aste_spy().reindex(y.index)
+    return pd.DataFrame({"chiusura": A.ch, "prima": prima, "dividendo": d,
+                         "notte": (A.ap.shift(-1) + d.shift(-1)) / A.ch - 1,
+                         "notte_yahoo": (y.Open.shift(-1) + d.shift(-1)) / y.Close - 1,
                          "vietata": vietata | vietata.shift(1, fill_value=False),
                          "cc": y["Adj Close"].shift(-1) / y["Adj Close"] - 1})
 
@@ -146,20 +155,22 @@ def parita():
     scarto = float(np.abs(x.to_numpy() - salvata.reindex(x.index).to_numpy()).max())
     ok1 = bool(stessi and scarto <= 1e-8)
     print(f"parita' 1: stessi giorni {stessi} ({len(x)}), differenza massima {scarto:.2e}: {'OK' if ok1 else 'FALLITA'}")
-    # SPY: Yahoo con dividendo contro nspy della tavola
+    # SPY (Nota della sessione): asta in tutte le notti, nessuna oltre 1% da Yahoo senza spiegazione; Yahoo e nspy per informazione
     cal = x.index
+    n = S0.notte.reindex(cal)
     nspy = f.groupby("g").nspy.first().reindex(cal)
-    d = (S0.notte.reindex(cal) - nspy)
-    fuori = d[d.abs() > .001]
+    info = {"notti": len(cal), "notti_senza_asta": int(n.isna().sum())}
+    for nome, altra in (("yahoo", S0.notte_yahoo.reindex(cal)), ("nspy", nspy)):
+        d = altra - n
+        info[nome] = {"oltre_0,10%": int((d.abs() > .001).sum()), "oltre_1%": int((d.abs() > .01).sum()), "massima_differenza": float(d.abs().max()), "somma_con_segno": float(d.sum())}
+    grandi = (S0.notte_yahoo.reindex(cal) - n)
+    info["notti_oltre_1%_da_yahoo"] = {str(g.date()): round(float(v), 5) for g, v in grandi[grandi.abs() > .01].items()}
     stacchi = S0.dividendo.shift(-1).reindex(cal) > 0
-    ok = len(fuori) <= .01 * len(cal) and abs(fuori.sum()) <= .01 and nspy.notna().all()
-    info = {"notti": len(cal), "nspy_mancanti": int(nspy.isna().sum()), "mediana_differenza_assoluta": float(d.abs().median()),
-            "massima_differenza": float(d.abs().max()), "notti_oltre_0,10%": int(len(fuori)), "di_cui_di_stacco": int(stacchi.reindex(fuori.index).sum()),
-            "somma_con_segno_oltre_soglia": float(fuori.sum()), "somma_con_segno_tutte": float(d.sum()), "stacchi_trovati": int(stacchi.sum()),
-            "differenza_media_notti_di_stacco": float(d[stacchi].mean()), "notti_SEC201": [str(g.date()) for g in cal[S0.vietata.reindex(cal).to_numpy(bool)]]}
-    pd.DataFrame({"yahoo": S0.notte.reindex(cal), "nspy": nspy, "differenza": d, "stacco": stacchi}).loc[fuori.index].to_csv(TMP / "spy_fuori.csv")
+    info["stacchi_trovati"] = int(stacchi.sum())
+    info["notti_SEC201"] = [str(g.date()) for g in cal[S0.vietata.reindex(cal).to_numpy(bool)]]
+    ok = info["notti_senza_asta"] == 0 and not info["notti_oltre_1%_da_yahoo"]
     (QUI / "parita.json").write_text(json.dumps({"parita_1": {"stessi_giorni": stessi, "differenza_massima": scarto, "passa": ok1}, "spy": {**info, "passa": bool(ok)}}, indent=1))
-    print("SPY contro nspy:", json.dumps(info), "OK" if ok else "FALLITA")
+    print("SPY d'asta:", json.dumps(info), "OK" if ok else "FALLITA")
     # parita' 2: i comprati di V0, V1, V2 sono quelli dell'originale (stesso codice, stessa tabella f)
     base = conto(f, S0, "originale")[1]
     for v in ("V0", "V1", "V2"):

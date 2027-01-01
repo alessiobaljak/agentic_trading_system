@@ -1,0 +1,196 @@
+{
+ "originale": {
+  "misure": {
+   "giorni": 1760,
+   "annuo_somma": 0.1896668817560283,
+   "annuo_composto": 0.20354248047137768,
+   "volatilita": 0.09327302852518107,
+   "sharpe": 2.0334590262052408,
+   "discesa_max": -0.09038152810268951,
+   "asimmetria": 0.9288842889182841,
+   "curtosi": 14.97591301732051,
+   "giorni_in_guadagno": 0.5505681818181818,
+   "media_per_notte": 0.0007526463561747155
+  },
+  "in_vigore": {
+   "ritardi": 20,
+   "rapporto": 0.49460975568318816,
+   "giorni_efficaci": 871,
+   "t_robusto": 3.7804563937773934,
+   "probabilita": 0.9999519908743493,
+   "t_semplice": 5.373923618989879
+  },
+  "sconto": {
+   "versioni": 3,
+   "probabilita": 0.9996644075507245,
+   "probabilita_senza": 0.9999519908743493
+  },
+  "giudizio": {
+   "passa": false,
+   "motivi": [
+    "1 anni in perdita (2018), al massimo 0"
+   ],
+   "anni_in_perdita": [
+    2018
+   ],
+   "scritta": "esame intero: no (1 anni in perdita (2018), al massimo 0)"
+  },
+  "giorni_veri": {
+   "giorni_efficaci": 871,
+   "t": 3.7804563937773934,
+   "probabilita_senza_sconto": 0.9999519908743493,
+   "prob_battere_spy": 0.996361786835682
+  },
+  "anni_in_perdita_composto": [
+   2018
+  ]
+ },
+ "V0": {
+  "misure": {
+   "giorni": 1760,
+   "annuo_somma": 0.13050699311778916,
+   "annuo_composto": 0.13517312201459686,
+   "volatilita": 0.08617606549462285,
+   "sharpe": 1.5144227387119737,
+   "discesa_max": -0.14519103276900014,
+   "asimmetria": 1.485685623625502,
+   "curtosi": 13.746912053263646,
+   "giorni_in_guadagno": 0.5096590909090909,
+   "media_per_notte": 0.0005178848933245602
+  },
+  "in_vigore": {
+   "ritardi": 20,
+   "rapporto": 0.43021477709827616,
+   "giorni_efficaci": 757,
+   "t_robusto": 2.624791380422544,
+   "probabilita": 0.9973212281064261,
+   "t_semplice": 4.0022405270133
+  },
+  "sconto": {
+   "versioni": 3,
+   "probabilita": 0.9894450322635164,
+   "probabilita_senza": 0.9973212281064261
+  },
+  "giudizio": {
+   "passa": false,
+   "motivi": [
+    "t robusto 2.62 sotto 3",
+    "3 anni in perdita (2018, 2019, 2022), al massimo 0"
+   ],
+   "anni_in_perdita": [
+    2018,
+    2019,
+    2022
+   ],
+   "scritta": "esame intero: no (t robusto 2.62 sotto 3; 3 anni in perdita (2018, 2019, 2022), al massimo 0)"
+  },
+  "giorni_veri": {
+   "giorni_efficaci": 757,
+   "t": 2.624791380422544,
+   "probabilita_senza_sconto": 0.9973212281064261,
+   "prob_battere_spy": 0.9472236033096796
+  },
+  "anni_in_perdita_composto": [
+   2018,
+   2019,
+   2022
+  ]
+ },
+ "V1": {
+  "misure": {
+   "giorni": 1760,
+   "annuo_somma": 0.15927779274305487,
+   "annuo_composto": 0.1682966461922566,
+   "volatilita": 0.08603919031884195,
+   "sharpe": 1.8512237522553046,
+   "discesa_max": -0.10020936447805806,
+   "asimmetria": 1.1130848605789858,
+   "curtosi": 16.49215946763872,
+   "giorni_in_guadagno": 0.5278409090909091,
+   "media_per_notte": 0.0006320547331073606
+  },
+  "in_vigore": {
+   "ritardi": 20,
+   "rapporto": 0.4414193098028005,
+   "giorni_efficaci": 777,
+   "t_robusto": 3.250642078803122,
+   "probabilita": 0.999639651478211,
+   "t_semplice": 4.892321368700029
+  },
+  "sconto": {
+   "versioni": 3,
+   "probabilita": 0.9981698188723414,
+   "probabilita_senza": 0.999639651478211
+  },
+  "giudizio": {
+   "passa": false,
+   "motivi": [
+    "1 anni in perdita (2018), al massimo 0"
+   ],
+   "anni_in_perdita": [
+    2018
+   ],
+   "scritta": "esame intero: no (1 anni in perdita (2018), al massimo 0)"
+  },
+  "giorni_veri": {
+   "giorni_efficaci": 777,
+   "t": 3.250642078803122,
+   "probabilita_senza_sconto": 0.999639651478211,
+   "prob_battere_spy": 0.9868943717756314
+  },
+  "anni_in_perdita_composto": [
+   2018
+  ]
+ },
+ "V2": {
+  "misure": {
+   "giorni": 1760,
+   "annuo_somma": 0.10304727224881466,
+   "annuo_composto": 0.10473792896115519,
+   "volatilita": 0.08298111070611316,
+   "sharpe": 1.2418160153793079,
+   "discesa_max": -0.17689399170111442,
+   "asimmetria": 1.7396527703688955,
+   "curtosi": 15.647725913837968,
+   "giorni_in_guadagno": 0.4875,
+   "media_per_notte": 0.00040891774701910577
+  },
+  "in_vigore": {
+   "ritardi": 20,
+   "rapporto": 0.39455267010142037,
+   "giorni_efficaci": 694,
+   "t_robusto": 2.0608041552826926,
+   "probabilita": 0.985643301319638,
+   "t_semplice": 3.281809138756259
+  },
+  "sconto": {
+   "versioni": 3,
+   "probabilita": 0.9580807022400256,
+   "probabilita_senza": 0.985643301319638
+  },
+  "giudizio": {
+   "passa": false,
+   "motivi": [
+    "t robusto 2.06 sotto 3",
+    "3 anni in perdita (2018, 2019, 2022), al massimo 0"
+   ],
+   "anni_in_perdita": [
+    2018,
+    2019,
+    2022
+   ],
+   "scritta": "esame intero: no (t robusto 2.06 sotto 3; 3 anni in perdita (2018, 2019, 2022), al massimo 0)"
+  },
+  "giorni_veri": {
+   "giorni_efficaci": 694,
+   "t": 2.0608041552826926,
+   "probabilita_senza_sconto": 0.985643301319638,
+   "prob_battere_spy": 0.8577465207593609
+  },
+  "anni_in_perdita_composto": [
+   2018,
+   2019,
+   2022
+  ]
+ }
+}

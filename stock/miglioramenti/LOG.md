@@ -13,3 +13,4 @@
 | 2027-01-01 | voce A (prova 344) | calcolo fatto (`../ricerca/prova_344/RISULTATI.md`), originale ritrovato prima | non passa: 13,0% l'anno contro 17,3% dell'originale e 14,4% dello SPY; l'originale resta; voce C tolta, prossima la B |
 | 2027-01-01 | voce D (prova 348) | doppioni controllati per nome e scritte le regole della notte con lo SPY al posto dei venduti, 3 versioni; la B resta dopo | in attesa di salvataggio e riga nel registro; nessun calcolo |
 | 2027-01-01 | voce D (prova 348) | parità: originale rifatto uguale; controllo dei prezzi dello SPY fallito, calcolo fermato (`../ricerca/prova_348/RISULTATI.md`) | nessun risultato; serve decidere la fonte dei prezzi dello SPY (proposte le aste ufficiali) |
+| 2027-01-01 | voce D (prova 348) | calcolo fatto con i prezzi d'asta dello SPY (`../ricerca/prova_348/RISULTATI.md`) | non passa: 16,2% l'anno contro 23,2% dell'originale; l'originale resta; prossima la B |

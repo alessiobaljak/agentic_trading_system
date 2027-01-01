@@ -60,7 +60,7 @@ Si apre solo se passano **tutte** le sette condizioni e il revisore scrive PASS;
 ## 8. Quando è fallita
 Manca una sola condizione. Niente ritocchi a numero di titoli, quota della copertura, soglie o finestre dopo il risultato.
 
-## Nota della sessione (1° gennaio 2027, 14:45 UTC, nessun rendimento delle varianti visto)
+## Nota della sessione (1° gennaio 2027, 14:31 UTC, nessun rendimento delle varianti visto)
 * **Fonte dei prezzi dello SPY** (cambia solo il punto «Notte dello SPY venduto» della sezione 3): la gamba venduta usa i prezzi ufficiali d'asta dello SPY di `dati/aste1500` (chiusura del giorno, apertura del giorno dopo), la stessa fonte dei titoli comprati, più il dividendo ricavato da `dati/SPY.csv`.
   È il prezzo a cui l'ordine si eseguirebbe davvero. Le chiusure di Yahoo e la colonna `nspy` della tavola (barre giornaliere) se ne discostano di oltre 0,10% in 10 e 29 notti su 1.760.
 * Il controllo prima del conto diventa: il prezzo d'asta c'è in tutte le notti del periodo, e nessuna notte d'asta dista oltre 1% da Yahoo senza una spiegazione scritta. Il confronto con Yahoo e con `nspy` resta come informazione.
