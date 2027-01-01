@@ -1,5 +1,6 @@
 """Nessun lettore comune lascia passare un dato del 2025 in poi (1° gennaio 2027). Dove i dati non ci sono (GitHub) si controlla solo il rifiuto."""
 import numpy as np
+import pandas as pd
 import pytest
 
 from research.src import lettori as le
@@ -30,22 +31,67 @@ def test_prezzi_e_funding_finiscono_con_il_2024():
 
 
 @con_i_dati
-def test_la_parte_vecchia_di_una_moneta_rilanciata_ha_solo_i_suoi_giorni():
+def test_ogni_colonna_ha_solo_i_suoi_giorni():
+    """Le monete rilanciate: due colonne, due monete. Anche quelle rilanciate dal 2025 (fino al 2024 la colonna `_prima_del_…` è la moneta normale)."""
     pan = le.giornaliere()
-    vecchie = [s for s in pan["simboli"] if s.startswith(("BNXUSDT_prima", "TLMUSDT_prima"))]
-    assert len(vecchie) == 2
-    for s in vecchie:
-        from research.programma6 import seconda as sc
-        base, _, al = sc.simbolo_base(s)
-        nuovo, vecchio = le.funding(base, pan.get("rilanci")), le.funding(s, pan.get("rilanci"))
-        assert nuovo["ts"].min() >= al * 86_400_000 and (not len(vecchio) or vecchio["ts"].max() < al * 86_400_000)
+    g = lambda s: (pd.Timestamp(s) - pd.Timestamp("1970-01-01")).days  # noqa: E731
+    for base, rilancio in (("BNXUSDT", "2023-02-22"), ("TLMUSDT", "2023-03-29")):
+        vecchia = f"{base}_prima_del_{rilancio}"
+        assert {base, vecchia} <= set(pan["simboli"])
+        for f, scala in ((lambda n: le.ore(n).index, 24), (lambda n: le.funding(n)["ts"], 86_400_000)):
+            assert f(base).min() >= g(rilancio) * scala and f(vecchia).max() < g(rilancio) * scala
+    v, k = le.volume_a_pronti(pan), {n: j for j, n in enumerate(pan["simboli"])}
+    assert np.isfinite(v[:, k["LITUSDT_prima_del_2025-12-23"]]).sum() > 1_000 and "LITUSDT" not in k
+    assert set(pan["rilanci"]) == {"BNXUSDT", "TLMUSDT"} and not [x for x in pan["non_monete"].values() if str(x) >= "2025"]
+    assert len(pan["simboli"]) == pan["close"].shape[1] == 392
+    assert le.minuti("LITUSDT_prima_del_2025-12-23", "2022-06") is not None
+
+
+@con_i_dati
+def test_i_buchi_sono_riempiti_con_i_dati_veri():
+    pan = le.giornaliere()
+    k, t0 = {n: j for j, n in enumerate(pan["simboli"])}, pan["t0"]
+    bnx = pan["close"][:, k["BNXUSDT_prima_del_2023-02-22"]]
+    fine = np.flatnonzero(np.isfinite(bnx))[-1]
+    assert bnx[fine] == pytest.approx(119.93) and fine + t0 == 19399                       # 11 febbraio 2023, non 31 gennaio a 85,59
+    assert pan["funding_stimato"].sum() <= 5
+    for n in ("BSVUSDT", "ETHUSDT", "ANCUSDT", "BNXUSDT_prima_del_2023-02-22"):             # le ore coprono ogni giornaliera, con la stessa chiusura
+        o, j = le.ore(n)["close"].dropna(), k[n]
+        giorni = np.flatnonzero(np.isfinite(pan["close"][:, j]) & (pan["quote_volume"][:, j] > 0))[1:-1]
+        ultima = o.groupby(o.index // 24).agg(["size", "last"])
+        x = ultima.reindex(giorni + t0)
+        assert (x["size"] == 24).mean() > 0.995, n
+        assert np.nanmax(np.abs(x["last"].to_numpy() / pan["close"][giorni, j] - 1)) < 1e-6, n
+
+
+@con_i_dati
+def test_il_funding_del_pannello_e_la_somma_dei_regolamenti_senza_il_primo_gennaio():
+    pan = le.giornaliere()
+    for n in ("BTCUSDT", "ICPUSDT", "SOLUSDT"):
+        d, j = le.funding(n), pan["simboli"].index(n)
+        somma = d.groupby((d["ts"] // 60_000 - 1) // 1440)["tasso"].sum()
+        mio = pan["funding"][:, j]
+        for g in (somma.index[5], somma.index[len(somma) // 2], vault.GIORNO_FINE):
+            assert mio[g - pan["t0"]] == pytest.approx(somma[g], abs=1e-12), (n, g)
+    assert pan["funding"][-1, pan["simboli"].index("BTCUSDT")] == pytest.approx(0.0002, abs=5e-5)
+
+
+@con_i_dati
+def test_quello_che_manca_si_dice():
+    for f in (le.ore, le.funding, le.cinque_minuti, le.trimestrali_deribit):
+        with pytest.raises(le.DatoMancante):
+            f("NONESISTE")
+    with pytest.raises(le.DatoMancante):
+        le.trimestrali("BTCUSD_230331")                                                    # in moneta: vuole mercato="cm"
+    with pytest.raises(le.DatoMancante):
+        le.coinmetrics("valore_al_costo", "nonesiste")
 
 
 @con_i_dati
 def test_i_dati_nuovi_finiscono_con_il_2024():
     for t in ("quotazione", "rimozione", "monitoraggio"):
         a = le.annunci(t)
-        assert a and max(x[0] for x in a) < le.MS_FINE
+        assert a and max(x[0] for x in a) < le.MS_FINE and all(len(x[1]) > 10 and not x[1].isdigit() for x in a)
     testi = le.testi_annunci()
     assert len(testi) > 2_500 and max(x["ms"] for x in testi) < le.MS_FINE
     s, t = le.saldi_ethereum(), le.tassi_ethereum()
@@ -55,6 +101,10 @@ def test_i_dati_nuovi_finiscono_con_il_2024():
     nomi = [c for c in le.contratti_trimestrali() if c.startswith("BTCUSDT_")]
     d = le.trimestrali(nomi[0])
     assert len(nomi) >= 12 and len(d) > 500 and d["ts"].max() < le.MS_FINE
+    d = le.trimestrali("BTCUSDT_230929")
+    assert pd.Timestamp(d["ts"].max(), unit="ms") == pd.Timestamp("2023-09-29 07:00")        # scade alle 08:00
+    assert 0.0 < t["compound_v2|USDC"].median() < 0.2 and [x["ms"] for x in testi] == sorted(x["ms"] for x in testi)
+    assert le.trimestrali_deribit("BTC-10DEC21")["ts"].max() < pd.Timestamp("2021-12-10 08:00").value // 10 ** 6
 
 
 @con_i_dati

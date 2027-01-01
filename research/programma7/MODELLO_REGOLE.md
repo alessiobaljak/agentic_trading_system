@@ -18,7 +18,7 @@ Quali, da quando, con quale funzione di `research/src/lettori.py`; se vanno scar
 ## Versioni (al massimo tre, fisse; una è la principale)
 
 ## Casi contati (solo conteggi, 2021-2024)
-Per anno e per versione. Sotto 30 l'anno la versione non si giudica.
+Per anno e per versione. Sotto 30 l'anno si scrive «pochi casi» accanto al verdetto.
 
 ## Esame
 Come da metodo.

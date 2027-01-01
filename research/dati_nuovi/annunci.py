@@ -2,7 +2,10 @@
 Nessun prezzo. Uso: python3 annunci.py   (riprendibile). Esce in grezzi/annunci/elenco.jsonl e testi_fino_2024.jsonl, testi_chiuso.jsonl"""
 import json, re, sys
 from concurrent.futures import ThreadPoolExecutor
-import comune as c
+try:
+    from research.dati_nuovi import comune as c
+except ImportError:                          # lanciato dalla sua cartella
+    import comune as c
 
 OUT = c.GREZZI / "annunci"
 LISTA = "https://www.binance.com/bapi/composite/v1/public/cms/article/list/query?type=1&catalogId={s}&pageNo={p}&pageSize=50"

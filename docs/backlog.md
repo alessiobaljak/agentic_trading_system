@@ -1479,9 +1479,9 @@ Da `audits/reports/2027-01-01-PROVA_348.md`. (1) La quota per posizione: al 10% 
 Dalla ricerca dei dati mai usati. Le liquidazioni di Gate si possono rileggere solo per 180 giorni, le cautele di Upbit (`api.upbit.com/v1/market/all?is_details=true`) solo nel giorno, gli scambi di opzioni di Deribit prima del 21 novembre 2024 sono già spariti. Nessuna idea pronta li chiede oggi
 e il guadagno stimato delle opzioni è circa 1 USDT l'anno su 1.000: non si fa subito. Da decidere entro marzo 2027 (le liquidazioni di Gate di ottobre 2026 scadono ad aprile).
 
-### P82 — Il funding vero al posto della media per ICP, TLM e BNX (1° gennaio 2027)
-995 giorni-moneta del 2021-2022 nel pannello sono una media (`funding_stimato`); il dato vero risponde su `www.binance.com/fapi/v1/fundingRate` (provato con tre richieste). Va messo in `pannello_pieno.py` come le candele dei cinque giorni, con il controllo che le prove già fatte non cambiano di esito.
-Nello stesso passo: le ore vuote dei cinque giorni del 2022, che nei file giornalieri di Binance ci sono.
+### P82 — I dati pieni anche per le strategie in corso (1° gennaio 2027)
+Fatto per le prove nuove: `research/src/lettori.py` ha i tassi veri di ICP, TLM e BNX (995 giorni-moneta che nel pannello comune sono una media), la fine vera di BNX (119,93 l'11 febbraio 2023 e non 85,59 il 31 gennaio), i cinque giorni del 2022 e 1.414 giorni-moneta a 1 ora. Il pannello comune (`seconda.pannello`), che calcola F5, G1 e le altre in corso, non è stato toccato.
+Da decidere con la misura dell'effetto (in corso il 1° gennaio): se cambia qualcosa che conta, si propone il pannello pieno anche per loro, con i numeri di prima accanto.
 
 ### P83 — Le cose rimandate dalla revisione degli agenti (1° gennaio 2027)
 Rapporto `audits/reports/2027-01-01-REVISIONE_AGENTI.md`. Rimandate apposta (un progetto grande alla volta):
