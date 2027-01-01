@@ -31,7 +31,7 @@ Una cosa non si può cancellare: sappiamo già com'è andato il mercato nel 2025
 
 ## Le regole (prove dalla 184 in poi)
 1. Calcolo, varianti, esame (`research/programma6/asticella.py`), controlli e revisione di backtest-auditor si fanno **solo sul periodo di
-   sviluppo**. I dati si leggono con `research/src/vault.py`: `pannello_sviluppo()`, `ore_sviluppo(simbolo)`; prima di salvare una serie,
+   sviluppo**. I dati si leggono con `research/src/vault.py`: `pannello_sviluppo()`, `ore_sviluppo(simbolo)`, e con `research/src/lettori.py` per tutti gli altri dati; prima di salvare una serie,
    `controlla_serie`. Le serie che l'esame legge (`settimane_*`, `giorni_*`, ...) restano sempre nel periodo di sviluppo
    (`tests/test_vault.py`).
 2. Anche i confronti con le altre strategie (la correlazione, la miscela) si fanno solo sui giorni del periodo di sviluppo.

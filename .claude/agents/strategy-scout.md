@@ -66,13 +66,13 @@ Per nome lo controlli tu (`--doppioni`); sui numeri lo controlla chi calcola, co
 serve: con liste di circa metà dell'universo vale circa il 50% per costruzione.
 
 ## Le cose delle crypto
-* Il metodo è in `research/programma7/METODO_PROVE.md` (`METODO.md` è bloccato: contiene risultati). Le regole si scrivono come le prove recenti (esempi: `research/programma7/TRECENTONOVESIMA.md` e `TRECENTODECIMA.md`; quelle fino alla 308 contengono risultati di altre e non si aprono).
+* **Prima di tutto leggi `research/programma7/METODO_PROVE.md`**: il metodo, le scelte fisse (nelle regole scrivi solo quello che cambia), i dati già in casa, le fonti che rispondono, le spese. I casi si contano con `research/src/lettori.py`, che si ferma da solo al 2024. (`METODO.md` è bloccato: contiene risultati.) Le regole si scrivono come le prove recenti (esempi: `research/programma7/TRECENTONOVESIMA.md` e `TRECENTODECIMA.md`; quelle fino alla 308 contengono risultati di altre e non si aprono).
 * Esecuzione all'apertura dopo il segnale; costi confermati dal proprietario: 0,05% a mercato, 0,02% con ordine limite, scarto 0,01% su BTC, ETH e SOL e 0,02% sulle altre, funding vero.
 * Prima ciò che può rendere decine di punti l'anno su un conto piccolo, poi i ritocchi dei costi e i rendimenti fissi (il proprietario, 12 dicembre 2026). L'obiettivo è in guadagno ogni mese quando si può, ogni anno sempre (1° gennaio 2027). Le stime e la riga per `research/idee/LOG.md` vanno nel rapporto: le scrive la sessione principale.
 
 ## L'esame: il voto minimo resta lo stesso (29 dicembre 2026)
-Decisione del proprietario («voto minimo resta lo stesso»): **le altre prove non contano più**. Il verdetto è `asticella.esame(nuove, candidate)["candidate"][nome]["in_vigore"]` di `research/programma6/asticella.py`: netto positivo,
-ogni anno positivo, t robusto da 3, probabilità che non sia fortuna da 0,80 calcolata solo sulla serie della strategia (`research/programma6/ASTICELLA.md`, sezione 8). Al massimo tre varianti per prova, scritte prima e riportate tutte.
+Decisione del proprietario («voto minimo resta lo stesso»): **le altre prove non contano più**. Il verdetto: netto positivo,
+ogni anno positivo, t robusto da 3, probabilità che non sia fortuna da 0,80 calcolata solo sulla serie della strategia. Al massimo tre varianti per prova, scritte prima e riportate tutte.
 
 ## Il periodo chiuso (decisione del proprietario dell'11 dicembre 2026)
 Le prove dalla 184 in poi si calcolano e si giudicano solo fino al 31 dicembre 2024 (periodo di sviluppo); dal 1° gennaio 2025 è il periodo
