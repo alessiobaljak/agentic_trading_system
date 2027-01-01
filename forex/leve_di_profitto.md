@@ -78,7 +78,7 @@ Guadagno atteso = guadagno se riesce × probabilità di passare l'esame. **Sono 
 | 72 | Dopo un crollo della borsa americana, vendere gli incroci dello yen a Tokyo | a eventi | piccoli risparmiatori giapponesi costretti a chiudere; idea nostra | 3%, 0,02 | da scrivere |
 | 73 | Giorni delle tasse degli esportatori per fiorino, zloty e corona ceca | a eventi | chi deve comprare valuta di casa; idea nostra | 2%, 0,02 | da scrivere, in fondo |
 | 74 | Attrazione verso le opzioni in scadenza alle 10:00 di New York | in giornata | chi copre le opzioni | non si può provare: manca lo storico delle scadenze, costo non verificato | ferma per il dato |
-| 75 | La valuta mossa con pochi scambi torna indietro il giorno dopo | ogni giorno | chi converte quando scambiano in pochi; Cespa, Gargano, Riddiough, Sarno 2022 | da -4% a +4%, 0,05 | prova 36 |
+| 75 | La valuta mossa con pochi scambi torna indietro il giorno dopo | ogni giorno | chi converte quando scambiano in pochi; Cespa, Gargano, Riddiough, Sarno 2022 | da -4% a +4%, 0,05 | prova 36, ferma: manca un volume giusto (serve una registrazione, costo non verificato) |
 | 76 | Tendenza del dollaro e della differenza dei tassi | al mese | fondi e imprese lenti; Zhang 2022 | 2%, 0,02 | prova 37 |
 | 77 | Cifra tonda superata, si segue, 48 coppie | in giornata | protezioni raccolte lì; Osler 2005 | da -2% a +2%, 0,02 | da scrivere |
 | 78 | Yen in giornata: la prima parte del giorno continua | in giornata | chi si copre tardi; Seeck | 1-3%, 0,03 | da scrivere |
