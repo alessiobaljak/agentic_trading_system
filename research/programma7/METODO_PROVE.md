@@ -103,7 +103,7 @@ Chi calcola legge anche `research/programma7/CHI_CALCOLA.md` (errori di programm
 54. **Lati**: un quinto, un decimo e simili si arrotondano per difetto; servono almeno 5 monete per lato, altrimenti si chiude tutto e si resta in contanti fino alla decisione dopo.
 55. **Pesi**: fra due decisioni le quantità non cambiano; alla decisione si torna al peso voluto e le spese si pagano sulla sola differenza.
 56. **Copertura in Bitcoin, quando**: insieme alle posizioni se sono a mercato, un ordine solo per tutte. **Con ordini limite** l'ordine si mette lo stesso; dopo ogni riempimento, all'apertura della candela dopo, il Bitcoin si porta alla somma delle posizioni riempite, in giù al passo di 0,001. Quello che manca resta scoperto e si scrive quanto.
-57. **Un'ora che manca**: nessun segnale e nessuna entrata; le posizioni restano, valutate all'ultima chiusura.
+57. **Un dato che manca**: un'ora senza candela non dà segnali né entrate, e le posizioni restano, valutate all'ultima chiusura. Se alla decisione il segnale di una moneta fissa non si può calcolare si tiene la posizione di prima; all'inizio si resta in contanti. Si conta.
 58. **«Fa meglio» del riferimento**: conto composto più alto **e** Sharpe settimanale più alto, sugli stessi giorni; il pari non basta.
 59. **«Senza i giorni migliori»**: cinque, se le regole non dicono quanti. Nella serie giornaliera quei giorni valgono zero e il conto si rifà.
 60. **Conto severo**: scarto 0,10% per lato su ogni ordine a mercato, in entrata e in uscita; gli ordini limite si riempiono solo se il prezzo passa il livello di almeno 0,10%. Il funding resta quello vero.

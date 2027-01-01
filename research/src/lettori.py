@@ -320,7 +320,7 @@ def coinmetrics(tipo: str, moneta: str) -> pd.DataFrame:
 
 def contratti_coinmetrics(tipo: str) -> list:
     """I nomi delle serie di CoinMetrics in casa (alcune hanno la coda della rete: «matic_eth»)."""
-    return sorted(f.name.split(".")[0] for f in (NUOVI / "coinmetrics" / tipo / "fino_2024").glob("*.csv.gz"))
+    return sorted({f.name.split(".")[0] for p in _parti() for f in (NUOVI / "coinmetrics" / tipo / p).glob("*.csv.gz")})
 
 
 def trimestrali(contratto: str, passo: str = "1h", mercato: str = "um") -> pd.DataFrame:
@@ -338,7 +338,7 @@ def trimestrali(contratto: str, passo: str = "1h", mercato: str = "um") -> pd.Da
 
 def contratti_trimestrali(mercato: str = "um") -> list:
     """I nomi dei contratti a tre mesi che ci sono in casa."""
-    return sorted({f.name.split("-")[0] for f in (NUOVI / "trimestrali" / "binance" / "fino_2024" / mercato / "1h").glob("*.zip")})
+    return sorted({f.name.split("-")[0] for p in _parti() for f in (NUOVI / "trimestrali" / "binance" / p / mercato / "1h").glob("*.zip")})
 
 
 def trimestrali_deribit(contratto: str, passo: str = "1D") -> pd.DataFrame:
