@@ -54,4 +54,5 @@ Si legge dopo `METODO_PROVE.md` (metodo, scelte fisse, dati, spese), con le stes
    Si passano insieme tutte le versioni: il voto di ognuna non cambia. Con una versione sola si passa la stessa serie con due nomi.
 9. `asticella` tiene solo le settimane dal 4 gennaio 2021 e toglie gli zeri iniziali: una serie del 2018-2020 lì dentro si svuota. Per quegli anni si passa in `base`: `esame(None, nomi, base=(serie, []))`; è un controllo, non un voto.
 10. Si stampano al massimo 20 righe; il resto va su file. Prima di consegnare: `python3 -m pytest tests/test_vault.py tests/test_prove_indipendenti.py -q`.
-11. Chi calcola chiude il rapporto con «Fatti per la scheda»: al massimo tre righe, senza esiti. Le aggiunge la sessione principale.
+11. **Cartella temporanea solo tua** (`mktemp -d` dentro quella della sessione): nella radice comune restano i programmi di altre prove, e un nome corto come `c.py` può esserci già. Non si legge e non si lancia niente che non hai scritto tu.
+12. Chi calcola chiude il rapporto con «Fatti per la scheda»: al massimo tre righe, senza esiti. Le aggiunge la sessione principale.

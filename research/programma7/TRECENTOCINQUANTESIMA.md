@@ -49,5 +49,15 @@ Il costo sulla catena non è il costo di chi scambia (monete ferme, borse, contr
 
 ## Adottata dalla sessione principale (1° gennaio 2027, prima di ogni calcolo)
 Regole com'erano, nessun cambio. 
-## Chiuso prima del calcolo
-Lo riempie la sessione principale dopo la verifica.
+## Chiuso prima del calcolo (sessione principale, 1° gennaio 2027, dopo la verifica di strategy-researcher; nessun rendimento calcolato)
+1. **Universo**: prima le 100 del metodo fra tutte le monete, poi solo quelle con la serie. Conteggi rifatti, uguali (mediana del 2021: 31,5).
+2. **183 chiusure**: tutti i giorni da d−183 a d−1 con chiusura e volume sopra zero. Se il lunedì la moneta non scambia si salta, senza sostituta.
+3. **Valore che manca il sabato** (buchi in BSV e LPT; serie finite: XTZ 28 aprile 2022, DOT 3 giugno 2022, BSV 7 agosto 2023, ANT 7 novembre 2024): la moneta è fuori quella settimana, senza riportare il valore vecchio; se era in posizione si chiude il lunedì a mercato.
+4. **Primi 180 giorni**: dal primo valore della serie in casa, anche se è il 1° gennaio 2018, dove la serie è tagliata.
+5. **Classifiche e parità**: posizioni in ordine crescente fra le sole ammesse, valori a 12 decimali, a parità il primo in ordine alfabetico del contratto ha la posizione più bassa. B usa le stesse monete ammesse di A. Terzo = n diviso 3 per difetto; sotto 5 per lato si resta in contanti.
+6. **C e Bitcoin**: la vendita di Bitcoin vale quanto le comprate davvero aperte, in giù a 0,001. Se Bitcoin è fra le comprate si tiene una sola posizione netta, con spese e funding sul netto.
+7. **200 classifiche a caso**: per ogni versione, ogni settimana si mescola il segnale fra le ammesse (seme 350), stessi posti e stesse spese; in C il Bitcoin venduto resta.
+8. **Senza Bitcoin ed Ether**: restano nella classifica e nella regressione ma non si operano; la loro quota resta in contanti.
+9. **Un giorno di ritardo in più**: solo g usa d−3; r4 e r26 uguali.
+10. **Lati da soli**: ogni lato con il suo 50% e un conto composto suo.
+11. **2018-2020**: dal 2 luglio 2018 (primo lunedì con almeno 20 monete), come da metodo.
