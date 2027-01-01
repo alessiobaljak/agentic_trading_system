@@ -54,5 +54,13 @@ Coppie in Bitcoin troppo sottili, dove un solo operatore sposta la quota; la quo
 ## Adottata dalla sessione principale (1° gennaio 2027, prima di ogni calcolo)
 Regole com'erano, nessun cambio.
 
-## Chiuso prima del calcolo
-Lo riempie la sessione principale dopo la verifica.
+## Chiuso prima del calcolo (sessione principale, 1° gennaio 2027, dopo la verifica di strategy-researcher; nessun rendimento calcolato)
+1. **Volume in dollari**: volume in Bitcoin × chiusura del **perpetuo** BTCUSDT.
+2. **Classifica e universo**: con i giorni fino alla domenica compresa.
+3. **Abbinamento**: giorni comuni = volume sopra zero su tutti e due i mercati; vale la mediana dei rapporti nei primi 7; colonne rilanciate ciascuna da sé; nessun filtro dopo.
+4. **Quinti**: un quinto, per difetto, delle monete con il segnale; segnale a 12 decimali; a parità prima il volume mediano di 30 giorni più alto, poi il nome.
+5. **Copertura di B**: Bitcoin venduto per il valore delle monete davvero comprate, in giù a 0,001, minimo 50 USDT, ritoccato ogni lunedì sulla sola differenza; nessuna copertura in contanti.
+6. **Lati separati**: ogni lato da solo con il suo 50%, senza altra copertura; per B le monete comprate da sole e il Bitcoin venduto da solo.
+7. **Controllo a caso**: fra le monete con il segnale di quella versione, stesso numero per lato, 200 estrazioni, seme 365; in B si estraggono solo le comprate e la copertura segue.
+8. **Periodo chiuso**: solo a prova aperta, lo stesso programma estende lo scarico alle date nuove.
+9. **Conteggi corretti**: C nel 2021 ha 51 settimane su 52 con almeno 25 monete; monete-settimana in posizione: A 1.194, 1.322, 1.242, 1.056; B 597, 661, 621, 528; C 1.050, 1.272, 1.182, 972.
