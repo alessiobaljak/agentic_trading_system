@@ -1,0 +1,68 @@
+"""Il periodo chiuso del forex (forex/VAULT.md): le prove vedono solo i giorni fino al 31 dicembre 2024.
+
+    from forex.ricerca.vault import taglia, controlla_serie
+    controlla_serie(serie, prova=1)    # prima di salvare: errore se passa la data, salvo la prova aperta
+"""
+from __future__ import annotations
+import json, re
+from pathlib import Path
+import pandas as pd
+
+INIZIO, FINE_SVILUPPO = pd.Timestamp("2016-01-01"), pd.Timestamp("2024-12-31")
+APERTURE = Path(__file__).with_name("aperture.json")
+REGISTRO = Path(__file__).parents[1] / "REGISTRO.md"
+
+
+class PeriodoChiuso(Exception):
+    pass
+
+
+def _date(o) -> pd.DatetimeIndex:
+    i = pd.DatetimeIndex(o.index if hasattr(o, "index") and not callable(o.index) else o)
+    return i.tz_convert("UTC").tz_localize(None) if i.tz is not None else i
+
+
+def taglia(o):
+    """Tiene solo le righe fino al 31 dicembre 2024 compreso."""
+    return o[_date(o).normalize() <= FINE_SVILUPPO]
+
+
+def aperta(prova: int) -> bool:
+    return APERTURE.exists() and str(int(prova)) in json.loads(APERTURE.read_text(encoding="utf-8"))
+
+
+def controlla_serie(o, prova: int | None = None) -> None:
+    d = _date(o)
+    if len(d) and d.normalize().max() > FINE_SVILUPPO and not (prova is not None and aperta(prova)):
+        raise PeriodoChiuso(f"la serie arriva a {d.max().date()}: il periodo chiuso comincia il 1° gennaio 2025 (forex/VAULT.md)")
+
+
+def revisione_passata(testo: str) -> bool:
+    """Vero solo se c'è una riga di verdetto con PASS e nessuna con FAIL o INCONCLUSIVE."""
+    r = [x for x in testo.splitlines() if re.search(r"\bverdetto\b", x, re.I) and re.search(r"\b(PASS|FAIL|INCONCLUSIVE)\b", x)]
+    return bool(r) and all("PASS" in x and not re.search(r"\b(FAIL|INCONCLUSIVE)\b", x) for x in r)
+
+
+def riga_registro(prova: int) -> str:
+    righe = REGISTRO.read_text(encoding="utf-8").splitlines() if REGISTRO.exists() else []
+    return next((r for r in righe if re.match(rf"\|\s*{int(prova)}\s*\|", r)), "")
+
+
+def segna_apertura(prova: int, motivo: str, revisione: str) -> None:
+    """Una volta sola per prova, dalla sessione principale: serve «esame intero: passa» nel registro e il PASS del revisore."""
+    prova = int(prova)
+    if not re.search(r"\besame intero: passa\b", riga_registro(prova), re.I):
+        raise PeriodoChiuso(f"nel registro la prova {prova} non ha «esame intero: passa»")
+    f = Path(revisione)
+    if not f.is_file() or not revisione_passata(f.read_text(encoding="utf-8")):
+        raise PeriodoChiuso(f"la prova {prova} si apre solo con il PASS del revisore")
+    d = json.loads(APERTURE.read_text(encoding="utf-8")) if APERTURE.exists() else {}
+    if str(prova) in d: raise PeriodoChiuso(f"la prova {prova} è già stata aperta")
+    d[str(prova)] = {"motivo": motivo, "revisione": str(revisione), "data": pd.Timestamp.now(tz="UTC").isoformat()}
+    APERTURE.write_text(json.dumps(d, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
+
+
+def puo_entrare_nel_paper(prova: int) -> bool:
+    """Regola di pietra: aperta, e nel registro sia l'esame sia il 2025-2026 passati."""
+    r = riga_registro(prova)
+    return bool(aperta(prova) and re.search(r"\besame intero: passa\b", r, re.I) and re.search(r"\b2025-2026: passa\b", r, re.I))
