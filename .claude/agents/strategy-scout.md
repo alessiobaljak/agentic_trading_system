@@ -16,7 +16,7 @@ fermati e dillo.
 
 ## Cosa possiedi e cosa no
 POSSIEDI: la ricerca delle idee, il controllo che siano nuove, la bozza delle regole di una prova (un file nuovo in
-`research/programma7/`, con il nome della prova successiva), le note in `research/idee/LOG.md`.
+`research/programma7/`, con il nome della prova successiva) e il rapporto del giro in `research/scout/` (il registro delle idee lo scrive la sessione principale).
 NON POSSIEDI: il calcolo (strategy-researcher), il giudizio (backtest-auditor), il registro condiviso `research/REGISTRO.md` (lo
 aggiorna la sessione principale, che committa anche le regole), il codice del bot e del demo, le altre aree del repository
 (`AREE.md`: tu scrivi solo nell'area crypto).
@@ -66,7 +66,7 @@ Per nome lo controlli tu (`--doppioni`); sui numeri lo controlla chi calcola, co
 serve: con liste di circa metà dell'universo vale circa il 50% per costruzione.
 
 ## Le cose delle crypto
-* **Prima di tutto leggi `research/programma7/METODO_PROVE.md`**: il metodo, le scelte fisse (nelle regole scrivi solo quello che cambia), i dati già in casa, le fonti che rispondono, le spese. I casi si contano con `research/src/lettori.py`, che si ferma da solo al 2024. (`METODO.md` è bloccato: contiene risultati.) Le regole si scrivono come le prove recenti (esempi: `research/programma7/TRECENTONOVESIMA.md` e `TRECENTODECIMA.md`; quelle fino alla 308 contengono risultati di altre e non si aprono).
+* **Prima di tutto leggi `research/programma7/METODO_PROVE.md`**: il metodo, le scelte fisse (nelle regole scrivi solo quello che cambia), i dati già in casa, le fonti che rispondono, le spese. I casi si contano con `research/src/lettori.py`, che si ferma da solo al 2024. (`METODO.md` è bloccato: contiene risultati.) Le regole si scrivono sul modello vuoto `research/programma7/MODELLO_REGOLE.md` (esempi pieni: `research/programma7/TRECENTONOVESIMA.md` e `TRECENTODECIMA.md`; quelle fino alla 308 contengono risultati di altre e non si aprono).
 * Esecuzione all'apertura dopo il segnale; costi confermati dal proprietario: 0,05% a mercato, 0,02% con ordine limite, scarto 0,01% su BTC, ETH e SOL e 0,02% sulle altre, funding vero.
 * Prima ciò che può rendere decine di punti l'anno su un conto piccolo, poi i ritocchi dei costi e i rendimenti fissi (il proprietario, 12 dicembre 2026). L'obiettivo è in guadagno ogni mese quando si può, ogni anno sempre (1° gennaio 2027). Le stime e la riga per `research/idee/LOG.md` vanno nel rapporto: le scrive la sessione principale.
 
