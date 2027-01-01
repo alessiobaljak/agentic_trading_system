@@ -1,0 +1,9 @@
+ora_utc,versione,stato,dettaglio
+2027-01-01 08:26:17,V1,avviata,"fissata: 4 scesi comprati e 4 saliti venduti della folla, primi 500"
+2027-01-01 08:26:17,V2,avviata,"2+2 folla, 2+2 grossi nel verso del movimento"
+2027-01-01 08:26:17,V3,avviata,"come V1, posti 501-1500"
+2027-01-01 08:26:48,V1,calcolata,"annuo 0.1122; discesa -0.5822; sharpe 0.496; operazioni 17574; spese 5696 $; SPY 0.1464 -0.3372; esame intero: no (t robusto 1.27 sotto 3; probabilita' con lo sconto per 3 versioni 0.75 sotto 0,80; 3 anni in perdita (2019, 2021, 2023), al massimo 0)"
+2027-01-01 08:26:48,V2,calcolata,"annuo 0.0111; discesa -0.6180; sharpe 0.194; operazioni 17329; spese 3774 $; SPY 0.1464 -0.3372; esame intero: no (t robusto 0.42 sotto 3; probabilita' con lo sconto per 3 versioni 0.41 sotto 0,80; 5 anni in perdita (2016, 2017, 2018, 2022, 2023), al massimo 0)"
+2027-01-01 08:26:48,V3,calcolata,"annuo 0.1763; discesa -0.5959; sharpe 0.673; operazioni 17566; spese 15622 $; SPY 0.1464 -0.3372; esame intero: no (t robusto 1.90 sotto 3; 3 anni in perdita (2019, 2022, 2023), al massimo 0)"
+2027-01-01 08:26:48,V1 senza filtro (informazione),calcolata,annuo -0.2261; discesa -0.9274; sharpe -0.127
+2027-01-01 08:27:26,V1 rimescolata,calcolata,"100 giri, seme 330: passano 0; annuo mediano 0.0066"
