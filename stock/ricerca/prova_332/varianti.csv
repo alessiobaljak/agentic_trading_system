@@ -2,3 +2,6 @@ ora_utc,versione,descrizione,stato,esito
 2027-01-01 08:43,V1,"X-5 / X-1, primo 10%",non eseguita,"fermata al primo controllo dei dati; nessun rendimento"
 2027-01-01 08:43,V2,"X-10 / X-1, primo 10%",non eseguita,"fermata al primo controllo dei dati; nessun rendimento"
 2027-01-01 08:43,V3,"X-5 / X-1, primo 20%",non eseguita,"fermata al primo controllo dei dati; nessun rendimento"
+2027-01-01 09:52,V1,dopo la nota della sessione,eseguita,"annuo -0.0248; discesa -0.2503; SPY 0.1478; esame intero: no (netto non positivo; t robusto -1.73 sotto 3; probabilita' con lo sconto per 3 versioni 0.01 sotto 0,80; 5 anni in perdita (2016, 2018, 2020, 2023, 2024), al massimo 0)"
+2027-01-01 09:52,V2,dopo la nota della sessione,eseguita,"annuo -0.0213; discesa -0.2687; SPY 0.1478; esame intero: no (netto non positivo; t robusto -1.13 sotto 3; probabilita' con lo sconto per 3 versioni 0.05 sotto 0,80; 6 anni in perdita (2016, 2017, 2018, 2020, 2023, 2024), al massimo 0); non può passare (nota della sessione)"
+2027-01-01 09:52,V3,dopo la nota della sessione,eseguita,"annuo -0.0610; discesa -0.4258; SPY 0.1478; esame intero: no (netto non positivo; t robusto -2.36 sotto 3; probabilita' con lo sconto per 3 versioni 0.00 sotto 0,80; 6 anni in perdita (2016, 2018, 2019, 2020, 2023, 2024), al massimo 0)"

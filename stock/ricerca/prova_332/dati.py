@@ -1,6 +1,6 @@
 """Prova 332: scarico dei dati (cedole, elenco delle società di credito, due file di mancate consegne di fine 2015, IWM). Nessun rendimento.
 Uso: python3 -m stock.ricerca.prova_332.dati cedole | credito | ftd | iwm"""
-import io, sys, time
+import io, sys, threading, time
 from pathlib import Path
 import pandas as pd, requests
 
@@ -12,13 +12,15 @@ FINE = pd.Timestamp("2024-12-31")
 UA = {"User-Agent": "ricerca-azioni contatto@example.com"}
 PASSO = 1.6                      # meno di 40 richieste al minuto
 _ultima = [0.0]
+_turno = threading.Lock()
 
 
 def chiedi(via, par):
     for t in range(15):
-        attesa = _ultima[0] + PASSO - time.time()
-        if attesa > 0: time.sleep(attesa)
-        _ultima[0] = time.time()
+        with _turno:                                 # il passo vale per tutti i fili insieme
+            attesa = _ultima[0] + PASSO - time.time()
+            if attesa > 0: time.sleep(attesa)
+            _ultima[0] = time.time()
         try:
             r = requests.get("https://data.alpaca.markets/" + via, params=par, timeout=120)
         except requests.RequestException:

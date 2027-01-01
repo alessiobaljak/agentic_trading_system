@@ -16193,9 +16193,22 @@
   {
    "numero": 332,
    "nome": "Comprare i titoli difficili da prestare poco prima della cedola, quando chi li ha prestati li richiama",
-   "esito": "in corso",
-   "perche": "in calcolo",
-   "motivi": [],
+   "esito": "no",
+   "perche": "A, B, E (−2,5% contro 14,8% l'anno: il rialzo prima della cedola è troppo piccolo)",
+   "motivi": [
+    {
+     "lettera": "A",
+     "frase": "Il guadagno c'è ma i costi se lo mangiano"
+    },
+    {
+     "lettera": "B",
+     "frase": "Non c'è proprio un vantaggio"
+    },
+    {
+     "lettera": "E",
+     "frase": "Perde soldi in qualche anno"
+    }
+   ],
    "con_numeri": false,
    "riga_tabella": null,
    "versione": null,
@@ -16355,7 +16368,7 @@
    "numero": 336,
    "nome": "Scommettere contro la reazione che la società aveva avuto ai conti precedenti",
    "esito": "in corso",
-   "perche": "in coda",
+   "perche": "in calcolo",
    "motivi": [],
    "con_numeri": false,
    "riga_tabella": null,

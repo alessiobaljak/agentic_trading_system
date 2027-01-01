@@ -1,16 +1,39 @@
-"""Prova 332: primo controllo delle regole (copertura e numero di casi per anno). NESSUN RENDIMENTO: si contano solo i casi.
-Il conto dei casi usa due ripieghi non scritti nelle regole (data di stacco al posto della data di pagamento; elenco del 2024 per le società di credito): è solo un'informazione.
+"""Prova 332: universo, difficoltà, casi e loro numero per anno (secondo la «Nota della sessione» delle regole). NESSUN RENDIMENTO.
 Uso: python3 -m stock.ricerca.prova_332.casi"""
 import glob, re
 import numpy as np, pandas as pd
 
+import json, time
+import requests
 from stock.ricerca.serie_complete import attacca_serie, pulito
+from stock.ricerca.rettifiche import correggi
 from stock.ricerca.prova_332.dati import D, QUI, R, FINE
 
 DATI = R / "dati"
 NOMI = (r"\bETF|\bETN|\bETP\b|\bFunds?\b|iShares|ProShares|Direxion|SPDR|Vanguard|WisdomTree|VanEck|Global X|First Trust Exchange|Closed.?End|"
         r"Preferred|Depositary|\bADRs?\b|\bADS\b|\bNotes\b|Debentures|Warrant|\bRights?\b|When.?Issued")
 SOCI = r"\bL\.\s?P\b|\bL P\b|\bLP\b|\bLIMITED PARTNERSHIP\b"
+# società di credito alle imprese riconoscibili dal nome (oltre all'elenco SEC del 2024)
+CREDITO = (r"\bBDC\b|SPECIALTY LENDING|DIRECT LENDING|\bLENDING CORP|APOLLO INVESTMENT|SOLAR SENIOR|MEDLEY CAPITAL|TRIANGLE CAPITAL|AMERICAN CAPITAL,? ?(?:LTD|SENIOR)|"
+           r"ALCENTRA CAPITAL|GARRISON CAPITAL|KCAP FINANCIAL|THL CREDIT|TCP CAPITAL|CORPORATE CAPITAL TRUST|FULL CIRCLE CAPITAL|TICC CAPITAL|FIFTH STREET (?:FINANCE|SENIOR)|"
+           r"GOLUB CAPITAL|NEW MOUNTAIN FINANCE|MAIN STREET CAPITAL|HERCULES (?:CAPITAL|TECHNOLOGY GROWTH)")
+UA = {"User-Agent": "ricerca-azioni contatto@example.com"}
+
+
+def accomandanti(cik):
+    """Come la prova 296 (copiata): vero se i dati dei 10-K hanno voci di capitale degli accomandanti."""
+    f = D / "accomandanti.json"
+    m = json.loads(f.read_text()) if f.exists() else {}
+    if str(cik) not in m:
+        time.sleep(2.0)
+        r = requests.get(f"https://data.sec.gov/api/xbrl/companyfacts/CIK{cik:010d}.json", headers=UA, timeout=180)
+        if r.status_code == 404: m[str(cik)] = []
+        else:
+            r.raise_for_status()
+            voci = [n for s in r.json().get("facts", {}).values() for n, v in s.items() if "LimitedPartner" in n and any(str(x.get("form", "")).startswith("10-K") for L in v["units"].values() for x in L)]
+            m[str(cik)] = voci[:5]
+        f.write_text(json.dumps(m))
+    return bool(m[str(cik)])
 
 
 def calendario():
@@ -19,7 +42,7 @@ def calendario():
 
 
 def barre():
-    b = pd.read_parquet(DATI / "barre_tutte.parquet", columns=["col", "simbolo", "data", "c_r", "dollari"])
+    b = pd.read_parquet(DATI / "barre_tutte.parquet", columns=["col", "simbolo", "data", "o_a", "c_a", "c_r", "dollari"])
     b = b[b.data <= FINE]
     prova = b.simbolo.isin(["CBX", "IGZ", "ZBZX"]) | ((b.simbolo == "IBO") & (b.data.dt.year <= 2018))
     return b[~prova]
@@ -73,11 +96,18 @@ def universo(b, K):
     nome = b.groupby("col").simbolo.first(); u["simbolo"] = u.col.map(nome)
     titoli = pd.read_csv(DATI / "titoli_alpaca.csv", keep_default_na=False).drop_duplicates("simbolo").set_index("simbolo").nome
     bdc = set(pd.read_csv(D / "credito_bdc.csv").cik.astype(int))
-    fuori = (u.sic.astype(str).str[:4].isin(["6798", "6792"]) | u.cik.isin(bdc) | u.ragione.str.upper().str.contains(SOCI, regex=True)
-             | u.simbolo.map(titoli).fillna("").str.contains(NOMI, case=False, regex=True))
-    u = u[~fuori]
-    print("coppie con società:", tot, "| con 10-K degli ultimi 2 anni:", americane, "| dopo le esclusioni:", len(u), "| serie", u.col.nunique())
-    return u[["data", "col", "cik", "simbolo"]]
+    rag = u.ragione.str.upper(); sic = u.sic.astype(str).str[:4]
+    immobiliare = sic == "6798"; credito = u.cik.isin(bdc) | rag.str.contains(CREDITO, regex=True)
+    lp = rag.str.contains(SOCI, regex=True)
+    forse = rag.str.contains(r"\bPARTNERS\b", regex=True) & ~lp & ~rag.str.contains(r"\b(?:INC|CORP|CORPORATION)\b", regex=True) & (u.cik != 1777835)
+    si = {c for c in sorted(set(u.cik[forse])) if accomandanti(int(c))}
+    altro = (sic == "6792") | lp | (forse & u.cik.isin(si)) | u.simbolo.map(titoli).fillna("").str.contains(NOMI, case=False, regex=True)
+    u["gruppo"] = np.where(immobiliare | credito, "immobiliari_credito", "azioni")
+    u = u[~altro]
+    u[u.gruppo == "immobiliari_credito"].drop_duplicates("col")[["col", "simbolo", "ragione", "sic"]].to_csv(QUI / "immobiliari_e_credito.csv", index=False)
+    print("coppie con società:", tot, "| con 10-K degli ultimi 2 anni:", americane, "| azioni:", int((u.gruppo == "azioni").sum()), "| «Partners» con accomandanti", len(si),
+          "| serie di credito riconosciute dal solo nome", u[rag.reindex(u.index).str.contains(CREDITO, regex=True) & ~u.cik.isin(bdc)].col.nunique())
+    return u[["data", "col", "cik", "simbolo", "gruppo"]]
 
 
 def difficolta(u, b, K, legame):
@@ -104,15 +134,36 @@ def difficolta(u, b, K, legame):
     m = az.stack(); m.index.names = ["data", "col"]
     u["scambiate"] = m.reindex(pd.MultiIndex.from_frame(u[["data", "col"]])).to_numpy()
     u["diff"] = u.ftd / u.scambiate
-    u["rango"] = u.groupby("data")["diff"].rank(pct=True)
+    az_ = u.gruppo == "azioni"
+    u["rango"] = u[az_].groupby("data")["diff"].rank(pct=True)
+    soglia = u[az_ & (u.rango > 0.9)].groupby("data")["diff"].min()
+    u["alta"] = (u["diff"] >= u.data.map(soglia)) & (u["diff"] > 0)          # serve solo al controllo su immobiliari e credito
+    # frazionamento fra il periodo del file e la decisione: il rapporto corretto / non corretto cambia di oltre il 10%
+    R_ = rapporto(b, K)
+    inizio = {m: pd.Timestamp(m[:4] + "-" + m[4:6] + ("-01" if m[-1] == "a" else "-16")) for m in u.meta.unique()}
+    prima = K[np.clip(K.searchsorted(pd.DatetimeIndex(u.meta.map(inizio))), 0, len(K) - 1)]
+    r0 = R_.ffill().bfill()
+    ir, ic = r0.index.get_indexer(prima), r0.columns.get_indexer(u.col); jr = r0.index.get_indexer(u.data)
+    v = r0.to_numpy(); u["frazionato"] = np.abs(v[jr, ic] / v[ir, ic] - 1) > 0.10
     return u
 
 
-def main():
-    K = calendario(); b = barre()
-    legame = lega(b, K); print("CUSIP legati", legame.cusip.nunique(), "| serie", legame.col.nunique())
-    u = difficolta(universo(b, K), b, K, legame)
-    u.to_parquet(D / "universo.parquet", index=False)
+def rapporto(b, K):
+    """c_a (passato da correggi) / c_r per serie e giorno."""
+    A = b.pivot(index="data", columns="col", values="c_a").reindex(K); O = b.pivot(index="data", columns="col", values="o_a").reindex(K)
+    P = b.pivot(index="data", columns="col", values="c_r").reindex(K)
+    nome = b.groupby("col").simbolo.first(); giro = nome.groupby(nome).cumcount()
+    voluti = set(pd.read_csv(R / "rettifiche_sbagliate.csv", keep_default_na=False).simbolo)
+    for k in range(int(giro.max()) + 1):
+        cols = [c for c in A.columns if giro[c] == k and nome[c] in voluti]
+        if not cols: continue
+        s = [nome[c] for c in cols]
+        C_, O_ = correggi(A[cols].set_axis(s, axis=1), O[cols].set_axis(s, axis=1))
+        A[cols] = C_.to_numpy()
+    return (A / P).where(P > 0).astype("float64")
+
+
+def cedole_ordinarie():
     c = pd.read_parquet(D / "cedole.parquet")
     c = c[~c.foreign.astype(bool) & ~c.special.astype(bool) & (c.rate > 0)].drop_duplicates(["symbol", "ex_date"])
     cambi = {}
@@ -124,27 +175,49 @@ def main():
             if not dopo: break
             t, s = min(dopo)
         return s
-    c = c.assign(oggi=[oggi(s, t) for s, t in zip(c.symbol, c.ex_date)])
+    return c.assign(oggi=[oggi(s, t) for s, t in zip(c.symbol, c.ex_date)])
+
+
+def eventi(u, c, K, indietro):
+    """Cedole dell'universo, con la riga dell'universo del giorno di decisione (X-indietro) e le 3 cedole nei 400 giorni prima (data di stacco)."""
     cand = pd.concat([c.assign(simbolo=c.oggi, ordine=0), c.assign(simbolo=c.symbol, ordine=1)])[["symbol", "simbolo", "ex_date", "ordine"]]
-    # X-6: sei sedute prima dello stacco
-    pos = K.get_indexer(cand.ex_date); cand = cand[pos >= 6].copy(); cand["data"] = K[pos[pos >= 6] - 6].astype("datetime64[ns]")
+    pos = K.get_indexer(cand.ex_date); ok = pos >= indietro
+    cand = cand[ok].copy(); cand["data"] = K[pos[ok] - indietro].astype("datetime64[ns]"); cand["entrata"] = K[pos[ok] - indietro + 1]; cand["uscita"] = K[pos[ok] - 1]
     z = u.merge(cand, on=["data", "simbolo"]).sort_values(["symbol", "ex_date", "ordine"]).drop_duplicates(["symbol", "ex_date"]).drop_duplicates(["col", "ex_date"])
-    # almeno 3 cedole nei 400 giorni prima (qui: data di STACCO, perché la data di pagamento manca)
-    z = z.sort_values(["col", "ex_date"])
-    storia = {k: g.ex_date.to_numpy() for k, g in z.groupby("col")}
-    tutte = {k: g.ex_date.to_numpy() for k, g in c.groupby("oggi")}
+    tutte = {k: np.sort(g.ex_date.to_numpy()) for k, g in c.groupby("oggi")}
     tre = []
     for r in z.itertuples():
-        h = tutte.get(r.simbolo, storia[r.col]); t = np.datetime64(r.data)
+        h = tutte.get(r.simbolo)
+        if h is None: h = np.sort(z.ex_date[z.col == r.col].to_numpy())
+        t = np.datetime64(r.data)
         tre.append(((h <= t) & (h > t - np.timedelta64(400, "D"))).sum() >= 3)
-    y = z[np.array(tre)]
-    v1 = y[(y.rango > 0.9) & (y["diff"] > 0)]; v3 = y[(y.rango > 0.8) & (y["diff"] > 0)]
-    t = pd.DataFrame(dict(universo_al_giorno=u.groupby([u.data.dt.year, "data"]).size().groupby(level=0).median(),
-                          cedole_in_universo=z.groupby(z.data.dt.year).size(), con_3_cedole=y.groupby(y.data.dt.year).size(),
-                          casi_V1=v1.groupby(v1.data.dt.year).size(), casi_V3=v3.groupby(v3.data.dt.year).size(),
-                          quota_con_mancate_consegne=u.assign(s=u.ftd > 0).groupby(u.data.dt.year).s.mean().round(3)))
+    return z[np.array(tre)].reset_index(drop=True)
+
+
+def scelte(e, versione):
+    """I casi che passano il filtro di difficoltà."""
+    base = e[(e.gruppo == "azioni") & ~e.frazionato]
+    if versione in ("V1", "V2"): return base[(base.rango > 0.9) & (base["diff"] > 0)]
+    if versione == "V3": return base[(base.rango > 0.8) & (base["diff"] > 0)]
+    if versione == "meta_bassa": return base[base.rango <= 0.5]
+    if versione == "immobiliari_credito": return e[(e.gruppo == "immobiliari_credito") & e.alta & ~e.frazionato]
+    raise ValueError(versione)
+
+
+def main():
+    K = calendario(); b = barre()
+    legame = lega(b, K); print("CUSIP legati", legame.cusip.nunique(), "| serie", legame.col.nunique())
+    u = difficolta(universo(b, K), b, K, legame)
+    u.to_parquet(D / "universo.parquet", index=False)
+    c = cedole_ordinarie()
+    e5, e10 = eventi(u, c, K, 6), eventi(u, c, K, 11)
+    e5.to_parquet(D / "eventi_x5.parquet", index=False); e10.to_parquet(D / "eventi_x10.parquet", index=False)
+    anni = lambda x: x.groupby(x.entrata.dt.year).size()
+    t = pd.DataFrame(dict(universo_al_giorno=u[u.gruppo == "azioni"].groupby("data").size().pipe(lambda s: s.groupby(s.index.year).median()),
+                          cedole_in_universo=anni(e5[e5.gruppo == "azioni"]), saltati_frazionamento=anni(e5[(e5.gruppo == "azioni") & e5.frazionato & (e5.rango > 0.9)]),
+                          casi_V1=anni(scelte(e5, "V1")), casi_V2=anni(scelte(e10, "V2")), casi_V3=anni(scelte(e5, "V3")), immob_credito_alte=anni(scelte(e5, "immobiliari_credito"))))
     t.to_csv(QUI / "conteggio_casi.csv", index_label="anno")
-    print(t.to_string())
+    print(t.fillna(0).to_string()); print("prima operazione possibile (V1):", scelte(e5, "V1").entrata.min().date(), "| V2", scelte(e10, "V2").entrata.min().date(), "| V3", scelte(e5, "V3").entrata.min().date())
 
 
 if __name__ == "__main__":
