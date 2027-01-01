@@ -65,3 +65,10 @@ Stesso codice, versione A, dal 1° gennaio 2025 al 30 ottobre 2026: guadagno net
 
 ## Cosa la farebbe fallire
 Guadagno medio prima delle spese non oltre la spesa; un anno in perdita; C uguale o meglio di A (il ritardo non conta); guadagno solo nel 2020 o nel 2022, o solo su una delle due materie prime; il controllo contro il caso che rende quanto la versione A.
+
+## Aggiunta del 1° gennaio 2027, prima di ogni calcolo: il petrolio è il Brent
+Chi calcola si è fermato perché il petrolio americano (WTIUSD) di HistData finisce il 1° dicembre 2023 e il 2024 non si scarica. Nessun rendimento era stato calcolato. La domanda non cambia: la guida è il prezzo del petrolio.
+* **Guida petrolio: `BCOUSD`** (Brent, stessa fonte), per **tutto** il 2016-2024, senza mescolare i due. Dove sopra c'è scritto WTIUSD si legge BCOUSD.
+* Controllato dalla sessione principale (`controllo_brent.py`, `controllo_brent.csv`): 308-313 giorni con prezzi ogni anno; il mercoledì mattina il minuto più agitato è quello delle 10:30 di New York (10:31 a marzo 2017), l'ora delle scorte americane, ogni anno, d'inverno, d'estate e a marzo; si muove insieme al WTI allo stesso momento dove ci sono tutti e due. L'ora è giusta.
+* La pausa del Brent cade fra le 17 e le 20 di New York (fino alle 21 a marzo 2019), non solo fra le 17 e le 18: il controllo della pausa per BCOUSD si legge così. Le candele del segnale finiscono fra le 3:00 e le 12:00, quindi la pausa non le tocca. Per l'oro il controllo resta com'è.
+* Tutto il resto resta parola per parola.

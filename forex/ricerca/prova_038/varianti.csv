@@ -1,0 +1,4 @@
+ora_utc,versione,stato,operazioni,rendimento_annuo,sharpe,t_robusto,probabilita,nota
+2027-01-01 17:55,A,non eseguita,,,,,,controllo dei dati fallito: manca il petrolio da dicembre 2023 a dicembre 2024
+2027-01-01 17:55,B,non eseguita,,,,,,controllo dei dati fallito: manca il petrolio da dicembre 2023 a dicembre 2024
+2027-01-01 17:55,C,non eseguita,,,,,,controllo dei dati fallito: manca il petrolio da dicembre 2023 a dicembre 2024
