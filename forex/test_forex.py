@@ -113,6 +113,14 @@ def test_i_programmi_delle_prove_non_raccontano_i_risultati():
         assert not re.search(r"\bnon passa\b|\| no \||\bbocciata\b", f.read_text(encoding="utf-8")), f
 
 
+def test_il_registro_usa_le_parole_che_legge_la_dashboard():
+    """La sezione «Forex» legge l'esito dal registro (dashboard/app/lib/registroForex.ts): parole sempre uguali (1° gennaio 2027)."""
+    parole = r"esame intero: (passa|no)\b|2025-2026: (non )?passa|ferma per il dato|confermata"
+    for r in (F / "REGISTRO.md").read_text(encoding="utf-8").splitlines():
+        if re.match(r"\| \d+ \|", r) and not re.search(r"\| (in calcolo|in coda)[^|]*\| — \|$", r): assert re.search(parole, r), r[:120]
+    for d in json.loads((F.parent / "domande/forex.json").read_text(encoding="utf-8"))["domande"]: assert len(d["id"]) <= 36, d["id"]
+
+
 # --- l'esame
 def _serie(media, seme=0, vol=0.004):
     v = np.random.default_rng(seme).normal(0, vol, len(GIORNI)); return pd.Series(v - v.mean() + media, index=GIORNI)
