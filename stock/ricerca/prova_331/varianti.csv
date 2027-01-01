@@ -1,0 +1,7 @@
+ora,versione,stato,tenuta,annuo,discesa,sharpe,operazioni,esito
+2027-01-01 08:41:06,V1,avviata,126,,,,,
+2027-01-01 08:41:06,V2,avviata,126,,,,,
+2027-01-01 08:41:07,V3,avviata,63,,,,,
+2027-01-01 08:41:07,V1,finita,126,-5.16,-43.47,-0.604,463,"esame intero: no (netto non positivo; t robusto -2.61 sotto 3; probabilita' con lo sconto per 3 versioni 0.00 sotto 0,80; 8 anni in perdita (2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024), al massimo 0)"
+2027-01-01 08:41:07,V2,finita,126,-5.503,-45.99,-0.698,421,"esame intero: no (netto non positivo; t robusto -2.66 sotto 3; probabilita' con lo sconto per 3 versioni 0.00 sotto 0,80; 6 anni in perdita (2017, 2018, 2020, 2022, 2023, 2024), al massimo 0)"
+2027-01-01 08:41:07,V3,finita,63,-4.097,-39.09,-0.407,884,"esame intero: no (netto non positivo; t robusto -1.84 sotto 3; probabilita' con lo sconto per 3 versioni 0.01 sotto 0,80; 7 anni in perdita (2017, 2018, 2019, 2020, 2021, 2023, 2024), al massimo 0)"

@@ -16132,9 +16132,18 @@
   {
    "numero": 331,
    "nome": "Vendere dopo i grandi regali di azioni fatti dai dirigenti",
-   "esito": "in corso",
-   "perche": "in calcolo",
-   "motivi": [],
+   "esito": "no",
+   "perche": "B, E (−5,2% contro 14,4% l'anno: dopo i regali i titoli salgono, non scendono)",
+   "motivi": [
+    {
+     "lettera": "B",
+     "frase": "Non c'è proprio un vantaggio"
+    },
+    {
+     "lettera": "E",
+     "frase": "Perde soldi in qualche anno"
+    }
+   ],
    "con_numeri": false,
    "riga_tabella": null,
    "versione": null,
@@ -16211,7 +16220,7 @@
    "numero": 333,
    "nome": "Comprare i titoli difficili da prestare prima della data che dà il voto in assemblea",
    "esito": "in corso",
-   "perche": "in coda",
+   "perche": "in calcolo",
    "motivi": [],
    "con_numeri": false,
    "riga_tabella": null,
