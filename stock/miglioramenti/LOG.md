@@ -9,3 +9,4 @@
 | 2026-12-31 | 4 (prova 265) | controllo dei doppioni e regole della paura a breve con IEF al posto dei contanti, 3 versioni, fissata la leva 1,5 | in attesa di salvataggio; nessun calcolo |
 | 2026-12-31 | 6 (verifica della 176) | contate le società mancanti (24 su 31, 1.814 giorni-società su 23.751) e scritte le regole in `verifica_notte_prezzi_completi/REGOLE.md` | in attesa di salvataggio; nessun rendimento, nessuna richiesta |
 | 2026-12-31 | 6 (verifica della 176) | scarico e conto con le società mancanti (`verifica_notte_prezzi_completi/RISULTATI.md`) | dentro il caso: 30,17% contro 30,41% l'anno, discesa −8,58% contro −8,64%; la 176 resta com'è |
+| 2027-01-01 | piano + voce A (prova 344) | piano rifatto sulle quattro accese; scritte le regole della regola sul VIX con la quota decisa dalla variabilità, 3 versioni, fissata il tetto 1,5 | in attesa di salvataggio e riga nel registro; nessun calcolo |
