@@ -1,6 +1,7 @@
 """Scarica da HistData (gratuito, pubblico) e tiene solo quello che serve. I dati stanno in forex/ricerca/dati/ (mai nel repository).
 
   python3 -m forex.ricerca.scarica minuti            prezzi a un minuto 2016-2024 (solo prezzo di vendita), un file per coppia e anno
+  python3 -m forex.ricerca.scarica storia            2013-2015, solo per insegnare o dare storia a un segnale (niente spese misurate)
   python3 -m forex.ricerca.scarica differenze        i mesi a campione dagli archivi tick (hanno anche il prezzo d'acquisto); per la lira tutti i mesi
   python3 -m forex.ricerca.scarica chiuso NNN        2025-2026, solo se la prova NNN è aperta (forex/VAULT.md)
 
@@ -160,6 +161,7 @@ def main(a: list) -> None:
         try: fn(*x)
         except Exception as e: print("ERRORE", fn.__name__, *x, repr(e)[:200], flush=True)      # noqa: BLE001  si riprova rilanciando
     if a[0] == "minuti": lavori = [(minuti, c, y) for y in reversed(ANNI) for c in TUTTE]
+    elif a[0] == "storia": lavori = [(minuti, c, y) for y in (2015, 2014, 2013) for c in TUTTE]
     elif a[0] == "differenze": lavori = [(differenze, *l) for l in mesi_da_misurare(False)]
     elif a[0] == "chiuso": chiuso(int(a[1])); print("finito", a); return
     else: raise SystemExit(__doc__)

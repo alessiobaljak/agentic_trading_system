@@ -80,6 +80,9 @@ risultati delle altre, nemmeno di crypto e azioni; vede prima il **2016-2024** (
 * Un buco può andare dal venerdì al lunedì (EURHUF, 19-22 maggio 2023): anche chi chiude in giornata può ritrovarsi con una notte da pagare (1° gennaio 2027).
 * Nel 2023 mancano spesso anche il venerdì fra le 15 e le 16 e la domenica fra le 18 e le 19 di New York (642 e 411 coppie-settimana su 2.544); in quelle ore EURHUF, EURTRY e USDTRY non hanno prezzi in molte settimane di tutti gli anni (1° gennaio 2027).
 * Nelle settimane in cui l'ora legale di New York e di Londra non coincide, le 3:00 di New York sono le 7:00 di Londra: lì la spesa va per 3 (1° gennaio 2027).
+* Nel 2023 mancano spesso, anche dal lunedì al giovedì, i prezzi fra le 16 e le 17 di New York: un'uscita fissata alle 16:40 paga la notte circa 19 volte su 100. Lo stesso alle 11:50 di Londra: il primo prezzo arriva alle 12:00, dove la spesa va per 3 (1° gennaio 2027).
+* Le 15:00 di Tokyo, con l'ora legale britannica, sono le 7:00 di Londra: dal 2020 la spesa va per 3 (1° gennaio 2027).
+* **Anni 2013-2015**: prezzi di tutte le 48 coppie già scaricati, orologio controllato (144 file su 144; dati americani alle 8:30 anche nelle settimane fra i due cambi d'ora). Le spese non sono misurate prima del 2016: servono a insegnare o a dare storia a un segnale, non a giudicare.
 * `dati.pulisci` toglie i prezzi isolati che si staccano oltre il 2% e tornano indietro; un salto vero resta.
 
 ## Le scelte fisse: se le regole di una prova non dicono altro, vale questo (1° gennaio 2027)
