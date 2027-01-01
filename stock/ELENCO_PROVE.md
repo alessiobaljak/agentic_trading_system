@@ -356,6 +356,9 @@ proprietario del 21 dicembre: rendere più della borsa senza scendere di più, i
 | 336 | Scommettere contro la reazione che la società aveva avuto ai conti precedenti | no | E (2,8% contro 14,4% l'anno, discesa −50%; perde in tre anni) | non aperto |
 | 337 | Scommettere di notte contro la spinta che i fondi a leva danno ai settori in chiusura | no | B, E (−11,5% contro 14,4% l'anno: di notte il movimento continua invece di tornare indietro) | non aperto |
 | 338 | Scegliere le società americane di elettronica dai ricavi mensili dei fornitori di Taiwan | in corso | in coda (scarico dei dati) | non aperto |
+| 339 | Comprare le società che qualcuno ha proposto di comprare, prima del contratto | in corso | in calcolo | non aperto |
+| 340 | Comprare dopo l'annuncio di una cedola straordinaria | in corso | in coda | non aperto |
+| 341 | Seguire le notizie ufficiali uscite a borsa aperta, fino alla chiusura | in corso | in calcolo | non aperto |
 
 
 ## I numeri della versione migliore di ogni prova (2016-2024)
