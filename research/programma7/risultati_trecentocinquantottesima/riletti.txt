@@ -1,0 +1,120 @@
+[2021.0] Binance Will List RAMP (RAMP) in the Innovation Zone | cat=defi | apre=2021-03-22 09:00
+   V: will list RAMP (RAMP) in the Innovation Zone and will open trading for RAMP/BTC, RAMP/BUSD and RAMP/USDT trading pairs at 2021-03-22 9:00 AM (UTC). Users can now start de
+   C: What is RAMP (RAMP)? RAMP is a decentralized finance ecosystem that focuses on unlocking liquid capital from staked digital assets. Using the RAMP ecosystem, users with staked assets can continue to receive staking rewards, retain
+[2021.1] Binance Will List Internet Computer (ICP) | cat=reti | apre=nessuna
+   V: will list Internet Computer (ICP) and open trading for ICP/BTC, ICP/BNB, ICP/BUSD and ICP/USDT trading pairs once the liquidity conditions are met. The trading start time
+   C: What is Internet Computer (ICP)? Internet Computer (ICP) is a layer-1 protocol that is developing a decentralized public network for smart contracts to run at scale. The project aims to be the internet computer, providing the func
+[2021.2] Binance Will List Clover Finance (CLV) and Quant (QNT) | cat=defi | apre=2021-07-29 06:00
+   V: will list Clover Finance (CLV) and Quant (QNT) and will open trading for CLV/BTC, CLV/BNB, CLV/BUSD, CLV/USDT, QNT/BTC, QNT/BNB, QNT/BUSD and QNT/USDT trading pairs at 20
+   C: What is Clover Finance (CLV)? Clover Finance is an infrastructure platform that is focused on cross-chain compatibility, enabling users to bridge DeFi dApps between Ethereum and Polkadot seamlessly. CLV is the native token of the 
+[2021.3] Binance Will List Flow (FLOW) | cat=gioco | apre=2021-07-30 13:00
+   V: will list Flow (FLOW) and will open trading for FLOW/BTC, FLOW/BNB, FLOW/BUSD, FLOW/USDT trading pairs at 2021-07-30 13:00 (UTC). Users can now start depositing FLOW in p
+   C: What is Flow (FLOW)? Flow is a layer-1 protocol designed as the foundation for a new generation of games, apps, and the digital assets that power them. FLOW is the native utility token of the protocol and is used for staking, gove
+[2021.4] Binance Will List Alpaca Finance (ALPACA) and Harvest Finance (FARM) i | cat=defi | apre=2021-08-11 08:00
+   V: will list Alpaca Finance (ALPACA) and Harvest Finance (FARM) in the Innovation Zone and will open trading for ALPACA/BTC, ALPACA/BNB, ALPACA/BUSD, ALPACA/USDT, FARM/BTC,
+   C: What is Alpaca Finance (ALPACA)? Alpaca Finance is a lending protocol allowing leveraged yield farming on Binance Smart Chain. Borrowed assets on Alpaca Finance have to be used within its platform for leveraged yield farming. ALPA
+[2021.5] Binance Will List dYdX (DYDX) in the Innovation Zone | cat=reti | apre=2021-09-09 02:00
+   V: will list dYdX (DYDX) in the Innovation Zone and will open trading for DYDX/BNB, DYDX/BTC, DYDX/BUSD and DYDX/USDT trading pairs at 2021-09-09 02:00 (UTC). Users can now
+   C: What is dYdX (DYDX)? DYDX is the governance token of the dYdX layer 2 protocol. DYDX grants holders the right to propose and vote on changes to the protocol, earn staking rewards, and enjoy trading fee discounts. Reminder: The Inn
+[2021.6] Binance Will List Gala (GALA) | cat=gioco | apre=2021-09-13 06:00
+   V: will list Gala (GALA) and will open trading for GALA/BTC, GALA/BNB, GALA/BUSD, and GALA/USDT trading pairs at 2021-09-13 06:00 (UTC). Users can now start depositing GALA
+   C: What is Gala (GALA)? Gala is a gaming and NFT platform that aims to build an ecosystem of blockchain games. GALA is the platform utility token, and is used for node operator incentives, network governance, in-game rewards for play
+[2021.7] Binance Will List Illuvium (ILV) | cat=gioco | apre=2021-09-22 06:00
+   V: will list Illuvium (ILV) and will open trading for ILV/BTC, ILV/BNB, ILV/BUSD, and ILV/USDT trading pairs at 2021-09-22 06:00 (UTC). Users can now start depositing ILV in
+   C: What is Illuvium (ILV)? Illuvium is a 3D, RPG blockchain game that involves collecting creatures and battling. ILV can be staked to be used as in-game currency, receive game revenue and vote for governance proposals. ILV Listing F
+[2021.8] Binance Will List BENQI (QI) | cat=defi | apre=2021-11-15 08:00
+   V: will list BENQI (QI) and will open trading for QI/BTC, QI/BNB, QI/BUSD, and QI/USDT trading pairs at 2021-11-15 08:00 (UTC). Users can now start depositing QI in preparat
+   C: What is BENQI (QI)? BENQI is a lending and borrowing protocol built on Avalanche. QI is the governance token of the protocol, which enables users to participate in network governance, earning rewards for providing liquidity and st
+[2021.9] Binance Will List JOE (JOE) | cat=defi | apre=2021-12-28 11:00
+   V: will list JOE (JOE) and will open trading for JOE/BTC, JOE/BUSD and JOE/USDT trading pairs at 2021-12-28 11:00 (UTC). Users can now start depositing JOE in preparation fo
+   C: What is JOE (JOE)? JOE is the platform token of TraderJoe, a Decentralized Exchange (DEX) on Avalanche. TraderJoe also provides lending and borrowing services through BankerJoe. The JOE token can be staked to receive protocol fees
+[2022.10] Binance Will List Alchemy Pay (ACH) and Immutable X (IMX) | cat=reti | apre=2022-01-10 10:00
+   V: will list Alchemy Pay (ACH) and Immutable X (IMX) and will open trading for ACH/BTC, ACH/BUSD, ACH/USDT, IMX/BTC, IMX/BUSD, and IMX/USDT trading pairs at 2022-01-10 10:00
+   C: What is Alchemy Pay (ACH)? Alchemy Pay is a payment system focused on retail transactions at the Point-of-Sale and peer-to-peer remittance. Users can make payments in fiat, stablecoins and other cryptocurrencies on traditional pay
+[2022.11] Binance Will List Anchor Protocol (ANC) | cat=defi | apre=2022-01-25 11:00
+   V: will list Anchor Protocol (ANC) and will open trading for ANC/BTC, ANC/BUSD and ANC/USDT trading pairs at 2022-01-25 11:00 (UTC). Users can now start depositing ANC in pr
+   C: What is Anchor Protocol (ANC)? Anchor Protocol is a lending and borrowing protocol on the Terra blockchain. ANC is the protocol’s native utility and governance token, which allows users to participate in governance, lend, borrow, 
+[2022.12] Binance Will List WOO Network (WOO) | cat=defi | apre=2022-02-08 06:30
+   V: will list WOO Network (WOO) and will open trading for WOO/BNB, WOO/BTC, WOO/BUSD and WOO/USDT trading pairs at 2022-02-08 06:30 (UTC). Users can now start depositing WOO
+   C: What is WOO Network (WOO)? WOO Network is a liquidity network connecting traders, exchanges, institutions, and DeFi platforms through their suite of products including WOO X, Wootrade and WOOFi. WOO is the native token of the plat
+[2022.13] Binance Will List Astar (ASTR) in the Innovation Zone | cat=reti | apre=2022-02-28 11:30
+   V: will list Astar (ASTR) in the Innovation Zone and will open trading for ASTR/BUSD and ASTR/USDT trading pairs at 2022-02-28 11:30 (UTC). Users can now start depositing A
+   C: What is Astar (ASTR)? Astar Network is a multi-chain dApp hub on Polkadot that supports the Ethereum Virtual Machine, Web Assembly, and Layer 2 solutions. ASTR is the utility and governance token of the network. ASTR token holders
+[2022.14] Binance Will List Biswap (BSW) in the Innovation Zone | cat=defi | apre=2022-03-21 13:30
+   V: will list Biswap (BSW) in the Innovation Zone and will open trading for BSW/BNB, BSW/BUSD and BSW/USDT trading pairs at 2022-03-21 13:30 (UTC). Users can now start depos
+   C: What is Biswap (BSW)? Biswap is a Decentralized Exchange (DEX) built on the BNB Chain. Biswap offers low transaction fees and has a GameFi dapp. Part of Biswap’s revenue will be used to buy back and burn BSW, its native governance
+[2022.15] Binance Will List MobileCoin (MOB) and Nexo (NEXO) | cat=defi | apre=2022-04-29 10:00
+   V: will list MobileCoin (MOB) and Nexo (NEXO) at 2022-04-29 10:00 (UTC). Trading will open for MOB/BTC, MOB/BUSD, MOB/USDT, NEXO/BTC, NEXO/BUSD, and NEXO/USDT trading pairs.
+   C: What is MobileCoin (MOB)? MobileCoin is a blockchain that uses Federated Byzantine Agreement, based on the stellar consensus mechanism, which democratizes the digital payment system by enabling global end-to-end encrypted mobile p
+[2022.16] Binance Will List Optimism (OP) | cat=reti | apre=2022-06-01 04:00
+   V: will list Optimism (OP) at 2022-06-01 04:00 (UTC). Trading will open for OP/BTC, OP/BUSD, and OP/USDT trading pairs. Users can now start depositing OP in preparation for
+   C: What is Optimism (OP)? Optimism (OP) is a Layer 2 scaling solution for Ethereum that can support all Ethereum applications. It utilizes optimistic rollup technology to group batches of transactions to save on gas fees. OP is its n
+[2022.17] Binance Will List Aptos (APT) | cat=reti | apre=2022-10-19 01:00
+   V: will list Aptos (APT) and will open trading for these spot trading pairs at 2022-10-19 01:00 (UTC): New Spot Trading Pairs: APT/BTC, APT/BUSD and APT/USDT Users can now
+   C: What is Aptos (APT)? Aptos is a proof-of-stake (PoS) Layer 1 blockchain that uses the Move programming language and virtual machine (MoveVM) for dApp development. APT is the native token for network fees, validator staking and gov
+[2022.18] Binance Will List Osmosis (OSMO) in the Innovation Zone | cat=defi | apre=2022-10-28 10:00
+   V: will list Osmosis (OSMO) in the Innovation Zone and will open trading for these spot trading pairs at 2022-10-28 10:00 (UTC): New Spot Trading Pairs: OSMO/BTC, OSMO/BUSD
+   C: What is Osmosis (OSMO)? Osmosis is an interchain layer-1 automated market maker (AMM) decentralised exchange (DEX) on the Cosmos blockchain. OSMO is the native governance and utility token. Reminder: The Innovation Zone is a dedic
+[2022.19] Introducing Hashflow (HFT) on Binance Launchpool! Farm HFT by Staking  | cat=defi | apre=nessuna
+   V: open trading with HFT/BTC, HFT/BUSD and HFT/USDT trading pairs. HFT Launchpool Details: Token Name: Hashflow (HFT) Genesis Token Supply: 1,000,000,000 HFT (Planning a 5%
+   C: Fellow Binancians, Binance is excited to announce the 31st project on Binance Launchpool - Hashflow (HFT), a decentralized exchange connecting traders with professional market makers. Users will be able to stake their BNB and BUSD
+[2023.20] Binance Will List Rocket Pool (RPL) in the Innovation Zone | cat=defi | apre=2023-01-18 08:00
+   V: will list Rocket Pool (RPL) in the Innovation Zone and will open trading for these spot trading pairs at 2023-01-18 08:00 (UTC): New Spot Trading Pairs: RPL/BTC, RPL/BUS
+   C: What is Rocket Pool (RPL)? Rocket Pool is a decentralized ETH liquid staking derivative provider. Rocket Pool pairs smart node operators with stakers to pool ETH for staking, then returns rETH to stakers for maintaining liquidity 
+[2023.21] Binance Will List Arbitrum (ARB) | cat=reti | apre=2023-03-23 17:00
+   V: will list Arbitrum (ARB) and tentatively set to open trading for these spot trading pairs at 2023-03-23 17:00 (UTC): New Spot Trading Pairs: ARB/BTC, ARB/USDT Users can
+   C: What is Arbitrum (ARB)? Arbitrum is a Layer 2 scaling solution project for Ethereum that supports Ethereum applications. It utilizes optimistic rollup technology to group batches of transactions to save on gas fees. ARB is its nat
+[2023.22] Introducing Sui (SUI) on Binance Launchpool! Farm SUI by Staking BNB a | cat=defi | apre=nessuna
+   V: open trading with SUI/BTC, SUI/USDT, SUI/TUSD and SUI/BNB trading pairs. Exact date and timing will be announced once available. Users will enjoy zero maker fees on the
+   C: Fellow Binancians, Binance is excited to announce the 33rd project on Binance Launchpool - Sui (SUI), a DPoS layer 1 blockchain based on move programming language. The webpage is estimated to be available in 4 hours, before the La
+[2023.23] Binance Will List FLOKI (FLOKI) and Pepe (PEPE) in the Innovation Zone | cat=meme | apre=2023-05-05 16:00
+   V: will list FLOKI (FLOKI) and Pepe (PEPE) in the Innovation Zone and will open trading for these spot trading pairs at 2023-05-05 16:00 (UTC): New Spot Trading Pairs: FLOK
+   C: What is FLOKI (FLOKI)? FLOKI started as a memecoin project and has since developed multiple products such as a NFT-based game, NFT collections and a crypto debit card. FLOKI is the utility token for the product ecosystem. Details:
+[2023.24] Binance Will List Worldcoin (WLD) | cat=ia | apre=2023-07-24 09:00
+   V: will list Worldcoin (WLD) and tentatively set to open trading for these spot trading pairs at 2023-07-24 09:00 (UTC): New Spot Trading Pairs: WLD/BTC, WLD/USDT Users can
+   C: What is Worldcoin (WLD)? Worldcoin is a digital identity protocol aiming to support humanity in the age of AI. WLD is its native utility token with governance properties. Details: Worldcoin Website WLD Token Contract Addresses - E
+[2023.25] Introducing CyberConnect (CYBER) on Binance Launchpool! Farm CYBER by  | cat=defi | apre=nessuna
+   V: open trading with CYBER/BTC, CYBER/USDT and CYBER/BNB trading pairs. The Seed Tag will be applied to CYBER. CyberConnect Launchpool Details: Token Name: CyberConnect (CYB
+   C: Fellow Binancians, Binance is excited to announce the 37th project on Binance Launchpool - CyberConnect (CYBER), a Web3 social network that enables developers to create social applications. The webpage is estimated to be available
+[2023.26] Introducing Memecoin (MEME) on Binance Launchpool! Farm MEME by Stakin | cat=meme | apre=nessuna
+   V: open trading with MEME/USDT and MEME/BNB trading pairs. The Seed Tag will be applied to MEME. Memecoin Launchpool Details: Token Name: Memecoin (MEME) Total and Maximum T
+   C: Fellow Binancians, Binance is excited to announce the 39th project on Binance Launchpool – Memecoin (MEME), the native ecosystem token of Memeland. Memeland is the Web3 venture studio by 9GAG, the globally popular meme platform. T
+[2023.27] Binance Will List Jito (JTO) with Seed Tag Applied | cat=defi | apre=2023-12-07 16:00
+   V: will list Jito (JTO) and tentatively open trading for these spot trading pairs at 2023-12-07 16:00 (UTC). New Spot Trading Pairs: JTO/USDT, JTO/FDUSD and JTO/TRY. Users
+   C: What Is Jito (JTO)? JTO is a governance token of the Jito network, a service provider of Solana liquid staking with an open-source Solana validator client, allowing stakers to earn Solana staking reward and capture MEV via its MEV
+[2023.28] Binance Will List BRC-20 Sats (1000SATS) with Seed Tag Applied | cat=meme | apre=2023-12-12 12:00
+   V: will list BRC-20 Sats (1000SATS) and open trading for these spot trading pairs at 2023-12-12 12:00 (UTC). New Spot Trading Pairs: 1000SATS/USDT, 1000SATS/FDUSD and 1000SA
+   C: What Is Sats (1000SATS) SATS is a BRC-20 token that pays homage to satoshi. SATS is the abbreviation for satoshi, the smallest unit of Bitcoin. One satoshi equals to 0.00000001 BTC. Please note that the token is a meme token and i
+[2023.29] Introducing Sleepless AI (AI) on Binance Launchpool! Farm AI by Stakin | cat=ia | apre=nessuna
+   V: open trading with the AI/BTC, AI/USDT, AI/BNB, AI/FDUSD, AI/TUSD and AI/TRY trading pairs. The Seed Tag will be applied to AI. AI Launchpool Details: Token Name: Sleeples
+   C: Fellow Binancians, Binance is excited to announce the 42nd project on Binance Launchpool - Sleepless AI (AI), a Web3+AI gaming platform. The webpage is estimated to be available in 24 hours, before the Launchpool starts. Users wil
+[2024.30] Introducing Manta (MANTA) on Binance Launchpool! Farm MANTA by Staking | cat=defi | apre=nessuna
+   V: open trading with MANTA/BTC, MANTA/USDT, MANTA/BNB, MANTA/FDUSD and MANTA/TRY trading pairs. The Seed Tag will be applied to MANTA. Users who were previously distributed
+   C: Fellow Binancians, Binance is excited to announce the 44th project on Binance Launchpool - Manta (MANTA), the modular L2 for ZK applications. The webpage is estimated to be available in 5 hours, before the Launchpool starts. Users
+[2024.31] Introducing AltLayer (ALT) on Binance Launchpool! Farm ALT by Staking  | cat=reti | apre=nessuna
+   V: open trading with ALT/BTC, ALT/USDT, ALT/BNB, ALT/FDUSD and ALT/TRY trading pairs. The Seed Tag will be applied to ALT. ALT Launchpool Details: Token Name: AltLayer (ALT)
+   C: Fellow Binancians, Binance is excited to announce the 45th project on Binance Launchpool - AltLayer (ALT), a platform to launch native and restaked Rollups with both Optimistic and ZK Rollup Stacks. The webpage is estimated to be 
+[2024.32] Binance Will List Ronin (RONIN) with Seed Tag Applied | cat=gioco | apre=2024-02-05 13:30
+   V: will list Ronin (RONIN) and open trading for these spot trading pairs at 2024-02-05 13:30 (UTC). New Spot Trading Pairs: RONIN/BTC, RONIN/USDT, RONIN/FDUSD and RONIN/TRY.
+   C: What Is Ronin (RONIN) Ronin is an EVM-compatible blockchain specifically designed for Web3 gaming. Reminder: RONIN is a relatively new token that poses a higher than normal risk, and as such will likely be subject to high price vo
+[2024.33] Introducing Catizen (CATI) on Binance Launchpool! Farm CATI by Locking | cat=gioco | apre=2024-09-20 11:00
+   V: open trading with CATI/USDT, CATI/BNB, CATI/FDUSD, and CATI/TRY trading pairs. The seed tag will be applied to CATI. CATI Launchpool Details: Token Name: Catizen (CATI) T
+   C: IMPORTANT: Binance will be the first platform to list the token mentioned herein, with trading starting at 2024-09-20 10:00 (UTC). Any claims to offer this token for sale before the stated timeline are likely to be false advertisi
+[2024.34] Introducing Scroll (SCR) on Binance Launchpool and Pre-Market! | cat=defi | apre=nessuna
+   V: 
+   C: What Is Binance Pre-Market How to Spot Trade on Binance Website How to Spot Trade on Binance App SCR Launchpool Details: Token Name: Scroll (SCR) Total and Max Token Supply: 1,000,000,000 SCR Launchpool Token Rewards: 55,000,000 S
+[2024.35] Binance Will List Act I : The AI Prophecy (ACT) and Peanut the Squirre | cat=meme | apre=2024-11-11 10:00
+   V: will list Act I : The AI Prophecy (ACT), Peanut the Squirrel (PNUT) and open trading for the following spot trading pairs at 2024-11-11 10:00 (UTC). New Spot Trading Pair
+   C: What Is Act I : The AI Prophecy (ACT) Act I : The AI Prophecy is a meme coin on Solana. What Is Peanut the Squirrel (PNUT) Peanut the Squirrel is a meme coin on Solana. Important Notes ACT, PNUT are relatively new tokens that pose
+[2024.36] Introducing Usual (USUAL) on Binance Launchpool and Pre-Market! | cat=defi | apre=nessuna
+   V: 
+   C: What Is Binance Pre-Market How to Spot Trade on Binance Website How to Spot Trade on Binance App USUAL Launchpool Details: Token Name: Usual (USUAL) Total and Max Token Supply: 4,000,000,000 USUAL Launchpool Token Rewards: 300,000
+[2024.37] Binance Will List Velodrome Finance (VELODROME) with Seed Tag Applied | cat=defi | apre=2024-12-13 14:00
+   V: will list Velodrome Finance (VELODROME) and open trading for the following spot trading pairs at 2024-12-13 14:00 (UTC). New Spot Trading Pairs: VELODROME/USDT Users can
+   C: What Is Velodrome Finance (VELODROME) Velodrome Finance is a next-generation DEX that designed to serve as the liquidity hub for the Superchain Important Notes VELODROME are relatively new tokens that pose a higher than normal ris
+[2024.38] Introducing BIO Protocol (BIO) on Binance Launchpool! Farm BIO by Lock | cat=defi | apre=nessuna
+   V: open trading with BIO/USDT, BIO/BNB, BIO/FDUSD, and BIO/TRY trading pairs. The Seed Tag will be applied to BIO. BIO Launchpool Details: Token Name: BIO Protocol (BIO) Max
+   C: IMPORTANT: Binance will be the first platform to list the token mentioned herein, with trading starting at 2025-01-03 10:00 (UTC). Any claims to offer this token for sale before the stated timeline are likely to be false advertisi
+[2024.39] Introducing Solv Protocol (SOLV) on Binance Megadrop! Lock Your BNB an | cat=defi | apre=nessuna
+   V: 
+   C: What is Binance Megadrop: Binance Megadrop is a new token launch platform that seamlessly integrates Binance Simple Earn and the Binance Wallet, reinventing users' airdrop experience. Megadrop grants users early access to select W
