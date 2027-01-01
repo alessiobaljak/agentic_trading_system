@@ -1,2 +1,30 @@
 quando_utc,versione,durata_ore,gruppo,esito,nota
 2027-01-01 13:21,controllo a mano,1-4,poche coppie,interrotto da errore,errore di tipo nel programma prima di ogni risultato; corretto
+2027-01-01 13:26,A,1,32,no,sharpe -5.906; t -16.71; probabilita 0.000; annuo -0.1901
+2027-01-01 13:26,A,1,altre16,no,sharpe -5.517; t -14.11; probabilita 0.000; annuo -0.1166
+2027-01-01 13:26,A,1,emergenti,no,sharpe -5.168; t -13.29; probabilita 0.000; annuo -0.1034
+2027-01-01 13:26,A,1,tutte48,no,sharpe -7.408; t -19.45; probabilita 0.000; annuo -0.2838
+2027-01-01 13:26,A,1,48 coppie da sole,0,in guadagno 0 su 48
+2027-01-01 13:26,B,2,32,no,sharpe -2.742; t -8.10; probabilita 0.000; annuo -0.0756
+2027-01-01 13:26,B,2,altre16,no,sharpe -3.662; t -10.32; probabilita 0.000; annuo -0.0641
+2027-01-01 13:26,B,2,emergenti,no,sharpe -3.379; t -9.56; probabilita 0.000; annuo -0.0543
+2027-01-01 13:26,B,2,tutte48,no,sharpe -3.887; t -10.99; probabilita 0.000; annuo -0.1339
+2027-01-01 13:26,B,2,48 coppie da sole,,in guadagno 1 su 48
+2027-01-01 13:26,C,4,32,no,sharpe -1.394; t -4.16; probabilita 0.000; annuo -0.0318
+2027-01-01 13:26,C,4,altre16,no,sharpe -2.991; t -8.89; probabilita 0.000; annuo -0.0403
+2027-01-01 13:26,C,4,emergenti,no,sharpe -2.900; t -8.54; probabilita 0.000; annuo -0.0347
+2027-01-01 13:26,C,4,tutte48,no,sharpe -2.455; t -7.25; probabilita 0.000; annuo -0.0702
+2027-01-01 13:26,C,4,48 coppie da sole,,in guadagno 3 su 48
+2027-01-01 13:28,controllo a mano,1-4,poche coppie,eseguito,operazioni rifatte dai minuti: uguali al motore
+2027-01-01 13:28,A differenza doppia,,32,controllo di spesa,annuo -0.2110
+2027-01-01 13:28,A differenza doppia,,altre16,controllo di spesa,annuo -0.0942
+2027-01-01 13:28,A differenza doppia,,emergenti,controllo di spesa,annuo -0.0841
+2027-01-01 13:28,A differenza doppia,,tutte48,controllo di spesa,annuo -0.2852
+2027-01-01 13:28,B differenza doppia,,32,controllo di spesa,annuo -0.1168
+2027-01-01 13:28,B differenza doppia,,altre16,controllo di spesa,annuo -0.0644
+2027-01-01 13:28,B differenza doppia,,emergenti,controllo di spesa,annuo -0.0552
+2027-01-01 13:28,B differenza doppia,,tutte48,controllo di spesa,annuo -0.1728
+2027-01-01 13:28,C differenza doppia,,32,controllo di spesa,annuo -0.0631
+2027-01-01 13:28,C differenza doppia,,altre16,controllo di spesa,annuo -0.0500
+2027-01-01 13:28,C differenza doppia,,emergenti,controllo di spesa,annuo -0.0429
+2027-01-01 13:28,C differenza doppia,,tutte48,controllo di spesa,annuo -0.1092

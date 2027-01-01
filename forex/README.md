@@ -75,6 +75,8 @@ risultati delle altre, nemmeno di crypto e azioni; vede prima il **2016-2024** (
 * **EURHUF**: dal 2019 non ha prezzi fra mezzanotte e le 2 di New York. Le coppie meno scambiate (EURHUF, EURDKK, EURCZK, USDHKD, USDTRY) hanno molti minuti vuoti nelle ore calme: contare i giorni saltati.
 * **Giorni quasi vuoti su tutte le coppie**: 26 dicembre 2016, 30 novembre 2020, 31 maggio 2021, 7 aprile 2023 (e il 25 dicembre).
 * Mancano un'ora la domenica di fine marzo e, nel 2024, una di fine ottobre. Le feste hanno pochi minuti: `giorni()` scarta i giorni con meno di 60 minuti e ha la colonna `minuti`.
+* Nel 2023, fra le 3 e le 12 di New York, alla fine di una candela di 1, 2 o 4 ore il prezzo manca per oltre 5 minuti da 6 a 16 volte su 100; negli altri anni quasi mai (1° gennaio 2027).
+* Un buco può andare dal venerdì al lunedì (EURHUF, 19-22 maggio 2023): anche chi chiude in giornata può ritrovarsi con una notte da pagare (1° gennaio 2027).
 * `dati.pulisci` toglie i prezzi isolati che si staccano oltre il 2% e tornano indietro; un salto vero resta.
 
 ## Le scelte fisse: se le regole di una prova non dicono altro, vale questo (1° gennaio 2027)
