@@ -338,6 +338,7 @@ proprietario del 21 dicembre: rendere più della borsa senza scendere di più, i
 | 318 | Vendere le società che annunciano di cercare un compratore | in corso | in calcolo | non aperto |
 | 319 | Vendere le società che scrivono di essere sotto indagine della SEC | in corso | in calcolo | non aperto |
 | 320 | Vendere le azioni delle società appena entrate in fallimento | no | F, E (solo 7 casi in nove anni: la borsa le sospende subito) | non aperto |
+| 321 | Comprare i titoli che la legge ha appena protetto dalle vendite allo scoperto e vendere quelli rimasti senza protezione | in corso | in calcolo | non aperto |
 
 
 ## I numeri della versione migliore di ogni prova (2016-2024)
