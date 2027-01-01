@@ -1,0 +1,4 @@
+ora,versione,uscita,eventi,operazioni,sharpe,t_robusto,probabilita,rendimento_annuo,discesa_max,mesi_in_guadagno,esito
+2027-01-01 13:32,A,16:00 di New York del giorno di scambio dopo,351,2036,-0.2986,-0.895,0.1242,-0.04193,-0.35691,40.7,"esame intero: no (netto non positivo; anni in perdita 2016, 2017, 2018, 2019, 2021, 2023, 2024; t robusto -0.90 sotto 3; probabilità 0.12 sotto 0,80)"
+2027-01-01 13:32,B,primo 16:00 di New York,351,2036,-0.0969,-0.289,0.2743,-0.01365,-0.22081,43.5,"esame intero: no (netto non positivo; anni in perdita 2017, 2018, 2019, 2021, 2022, 2023, 2024; t robusto -0.29 sotto 3; probabilità 0.27 sotto 0,80)"
+2027-01-01 13:32,C,16:00 di New York del terzo giorno,351,2036,-0.0458,-0.137,0.3168,-0.01861,-0.34798,47.2,"esame intero: no (netto non positivo; anni in perdita 2019, 2021, 2023, 2024; t robusto -0.14 sotto 3; probabilità 0.32 sotto 0,80)"
