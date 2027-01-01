@@ -41,7 +41,7 @@ DATI_PROVA = p.DATI
 BASE = "https://data.binance.vision/data/futures/um/"
 INDICE = "https://s3-ap-northeast-1.amazonaws.com/data.binance.vision"
 INIZIO, FINE = sc.giorno(2025, 1, 1), sc.giorno(2026, 12, 31)          # ultimo giorno voluto (incluso)
-TETTO = 4 * 10**9
+TETTO = 6 * 10**9
 BYTE = [0]
 
 
@@ -58,7 +58,7 @@ def prendi(url):
     """Il contenuto di un file, o None se non c'è. Nelle prove su dati inventati si sostituisce."""
     for k in range(5):
         if BYTE[0] > TETTO:
-            raise Tetto("scarico oltre 4 GB")
+            raise Tetto("scarico oltre 6 GB")
         try:
             b = urllib.request.urlopen(url, timeout=60).read()
             BYTE[0] += len(b)
@@ -299,7 +299,7 @@ def primo_sotto(base, giorno, tratti):
                     b = h.read(1 << 18)
                     BYTE[0] += len(b)
                     if BYTE[0] > TETTO:
-                        raise Tetto("scarico oltre 4 GB")
+                        raise Tetto("scarico oltre 6 GB")
                     t = resto + (z.decompress(b) if b else z.flush())
                     if b:
                         c = t.rfind(b"\n")
