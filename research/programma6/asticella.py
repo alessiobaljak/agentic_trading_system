@@ -710,7 +710,7 @@ def serie_programma7() -> dict:
         if f.exists():
             x = pd.read_csv(f, index_col=0)
             for v in ("A", "B", "C"):
-                colonna = next((c for c in (v, f"{m[1]}-{v}") if c in x), None)
+                colonna = next((c for c in (v, f"{m[1]}-{v}", f"{m[1]} {v}", f"{m[1]}_{v}") if c in x), None)
                 if colonna:
                     out[f"{m[1]} {v}"] = x[colonna]
     for v in ("A", "B", "C"):                                                  # 323: le strategie del paper in un conto solo (il regista, 30 dicembre)
