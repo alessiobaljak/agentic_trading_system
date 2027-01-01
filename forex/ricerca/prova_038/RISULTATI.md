@@ -2,7 +2,12 @@
 
 1° gennaio 2027, 17:56 UTC.
 
-## Riepilogo
+## Aggiornamento delle 18:00 UTC: ripresa fermata dal blocco delle prove indipendenti
+Il blocco sul petrolio è chiuso (le regole ora dicono Brent per tutto il 2016-2024). Alla ripresa il blocco `.claude/hooks/prove_indipendenti.py` ha fermato un comando unico che doveva aggiungere la chiusura in `AMBIGUITA.md`, scrivere `motore.py` e contare i giorni senza candele. Non è stato eseguito niente di quel comando e non l'ho rifatto in altro modo. Ancora nessun rendimento calcolato.
+* Causa probabile (letto il codice del blocco): nel testo da aggiungere compariva il nome del file delle regole senza il percorso; il blocco lo scambia per un documento omonimo che esiste in `research/programma5/`. Falso allarme: nessun file di altre prove veniva aperto.
+* Per ripartire: chi può decidere dica come procedere (per esempio far riscrivere il comando nominando i file solo con il percorso intero, oppure correggere il blocco).
+
+## Riepilogo (del primo passaggio, 17:56 UTC)
 **Prova non eseguita: controllo dei dati fallito.** La fonte delle regole non dà il petrolio (WTIUSD) dopo il 1° dicembre 2023. Nessun rendimento calcolato; l'esame non si può dire né passato né non passato.
 
 ## La prova come è scritta
