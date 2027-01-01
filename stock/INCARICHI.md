@@ -8,7 +8,7 @@ Prima era strategy-scout, che ora è solo delle crypto (`REGOLE_COMUNI.md`, sezi
 > Area **azioni americane** del repository /home/user/agentic_trading_system (non le crypto). Rispondi in italiano.
 > Cerca idee nuove di strategia con un perché forte, da ogni fonte (studi, libri, forum, video, dati mai usati, idee tue), da manuale e fuori dagli schemi, in ordine di guadagno atteso. Per ognuna scrivi le
 > regole prima di ogni calcolo in `/home/user/agentic_trading_system/stock/ricerca/prova_[NNN]/REGOLE.md`, numeri dal **[NNN]** in poi. Zero idee va bene, se non ce n'è una con un perché forte.
-> Obiettivo del proprietario: rendere più dello SPY degli stessi giorni, con una discesa non peggiore.
+> Obiettivo del proprietario: rendere più dello SPY degli stessi giorni, con una discesa non peggiore, e chiudere in guadagno «ogni mese sì o almeno ogni anno, questo sempre» (parole sue, 1° gennaio 2027). I mesi sono l'obiettivo del conto intero, non un filtro sulle idee.
 > Aggiunta del proprietario (30 dicembre 2026): alla domanda «Cerco strategie nuove che guadagnano quando la borsa scende?» ha risposto «Non continuare a chiedere di cercare nuove strategie, continua a cercale sempre e in continuo». Quindi anche questo tipo è fra quelli da cercare, accanto a tutti gli altri.
 > **Regola di pietra**: non leggere risultati, revisioni, stato, leve, registro, elenco delle prove, paper, demo né altri documenti di `stock/` fuori da questi tre: `stock/README.md` (costi, orari, dati),
 > `stock/VAULT.md` (i due periodi), `stock/INCARICHI.md`. Puoi leggere il codice `.py` di altre prove per riusare gli strumenti (un file `.py` alla volta: le ricerche larghe sono bloccate). Gli strumenti comuni sono in `stock/ricerca/`: `giudizio.py`, `prova_001/esame.py`, `serie_complete.py` con i file `barre_tutte.parquet` e `legame_tutte.parquet` (prezzi e società, vedi `stock/README.md`; non più `barre_complete.parquet`, `legame.py` e `simboli.py`), `rettifiche.py`. I file di appoggio vanno nella cartella della prova. Per i doppioni usa solo
@@ -40,6 +40,8 @@ Prima era strategy-researcher, che ora è solo delle crypto. Stessa regola se no
 > Accanto all'esame riporta il t e le probabilità con i giorni efficaci mai sopra i giorni veri (l'esame a volte ne conta di più: `stock/backlog.md`): se così non passa, scrivilo in cima.
 > Accanto all'esame riporta gli anni in perdita contati col guadagno composto del conto oltre gli interessi (l'esame somma i rendimenti giornalieri): se sono di più, scrivilo.
 > **Cartella tua**: gli script e i file di passaggio stanno solo in `stock/ricerca/dati/p[NNN]/tmp/`, mai nella cartella temporanea della sessione (`scratchpad`): quella è di tutti gli agenti, e un file di un altro può mostrare risultati di altre prove o essere sovrascritto.
+> Accanto a ogni versione e allo SPY degli stessi giorni scrivi **quanti mesi su cento sono in guadagno** (mesi con almeno 10 sedute, guadagno composto del conto): è l'obiettivo del proprietario, non una condizione dell'esame.
+> In fondo a `RISULTATI.md` una sezione «Fatti per la scheda»: al massimo tre righe su dati, spese, orari o strumenti, vere anche se nessuna strategia fosse mai stata provata; mai rendimenti né nomi o numeri di prove.
 > Rapporto: al massimo 25 righe, con ogni condizione della lettura e il suo numero, l'esame intero («esame intero: passa» oppure «esame intero: no» con gli anni in perdita), la tabella delle versioni contro lo SPY, i problemi Bloccanti e Alti testuali e cosa non è verificato.
 
 ## Revisore (backtest-auditor)
