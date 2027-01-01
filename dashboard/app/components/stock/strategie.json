@@ -16027,9 +16027,22 @@
   {
    "numero": 329,
    "nome": "Comprare chi chiude appena sopra un dollaro intero, vendere chi chiude appena sotto",
-   "esito": "in corso",
-   "perche": "in calcolo",
-   "motivi": [],
+   "esito": "no",
+   "perche": "A, B, E (−12,1% contro 15,2% l'anno: anche senza spese l'effetto non c'è)",
+   "motivi": [
+    {
+     "lettera": "A",
+     "frase": "Il guadagno c'è ma i costi se lo mangiano"
+    },
+    {
+     "lettera": "B",
+     "frase": "Non c'è proprio un vantaggio"
+    },
+    {
+     "lettera": "E",
+     "frase": "Perde soldi in qualche anno"
+    }
+   ],
    "con_numeri": false,
    "riga_tabella": null,
    "versione": null,
@@ -16067,7 +16080,7 @@
    "numero": 330,
    "nome": "Scommettere sul ritorno indietro dei movimenti fatti da tanti piccoli scambi",
    "esito": "in corso",
-   "perche": "in coda",
+   "perche": "in calcolo",
    "motivi": [],
    "con_numeri": false,
    "riga_tabella": null,
