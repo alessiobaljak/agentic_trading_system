@@ -66,3 +66,10 @@ Passa se rende più dello SPY degli stessi giorni con una discesa non superiore.
 
 ## Cosa la fa fallire
 Effetto sparito dopo la pubblicazione; legami troppo rari negli anni vecchi; il segnale che è solo tendenza di settore (si vede da V2); spese e prestito più grandi del vantaggio; uno degli anni in perdita.
+
+## Nota della sessione (1° gennaio 2027, 03:50, prima di ogni rendimento; cambia solo quali notizie contano)
+* **Perché**: il controllo 2 si è fermato a 28 coppie su 50. Dove l'archivio ha il testo dell'articolo le coppie sono confermate quasi sempre (27 su 28); dove il testo è vuoto non si può controllare. Leggere quelle pagine altrove non è permesso e non si fa.
+* **I legami usano solo gli articoli che si possono verificare**, cioè quelli di nasdaq.com (gli unici con il testo). Tutto il resto delle regole resta: da 2 a 5 simboli, ultimi 12 mesi, almeno 2 articoli in comune.
+* **I controlli si rifanno su questi soli legami**: il controllo 1 com'è scritto; il controllo 2 su 50 coppie nuove prese a caso (seme 3222), sempre almeno 40. Se uno dei due non passa la prova si chiude come non misurabile, senza altri cambi.
+* **Letture chiuse**: valgono quelle proposte in `AMBIGUITA.md` (legami del mese del giorno di segnale; collegati fra tutte le azioni con prezzi; interessi; regola SEC 201 con chiusura e apertura; rimescolato ai prezzi d'apertura delle barre con accanto la V1 agli stessi prezzi). Anche i comprati sono a quote intere,
+  perché in asta Alpaca non accetta frazioni: chi costa più della quota si salta e si prende il successivo.
