@@ -15940,9 +15940,18 @@
   {
    "numero": 327,
    "nome": "Comprare le società andate male prima della loro assemblea dei soci",
-   "esito": "in corso",
-   "perche": "in calcolo",
-   "motivi": [],
+   "esito": "no",
+   "perche": "B, E (−0,8% contro 14,4% l'anno: si muovono quasi come le altre piccole)",
+   "motivi": [
+    {
+     "lettera": "B",
+     "frase": "Non c'è proprio un vantaggio"
+    },
+    {
+     "lettera": "E",
+     "frase": "Perde soldi in qualche anno"
+    }
+   ],
    "con_numeri": false,
    "riga_tabella": null,
    "versione": null,
@@ -16119,7 +16128,7 @@
    "numero": 331,
    "nome": "Vendere dopo i grandi regali di azioni fatti dai dirigenti",
    "esito": "in corso",
-   "perche": "in coda",
+   "perche": "in calcolo",
    "motivi": [],
    "con_numeri": false,
    "riga_tabella": null,
