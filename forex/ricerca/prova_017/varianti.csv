@@ -1,0 +1,13 @@
+ora,versione,gruppo,coppie,stato,operazioni,rendimento_annuo,sharpe,t_robusto,probabilita,nota
+2027-01-01 12:36,A,tutte,48,calcolo avviato,,,,,,
+2027-01-01 12:36,B,tutte,48,calcolo avviato,,,,,,
+2027-01-01 12:36,C,tutte,48,calcolo avviato,,,,,,
+2027-01-01 12:39,A,28,28,calcolata,2257,-0.11179,-2.757,-8.263,0.000,esame intero: no (netto non positivo; anni in perdita 2016; 2017; 2018; 2019; 2020; 2021; 2022; 2023; 2024; t robusto -8.26 sotto 3; probabilità 0.00 sotto 0;80)
+2027-01-01 12:39,B,28,28,calcolata,1612,-0.07296,-1.850,-5.544,0.000,esame intero: no (netto non positivo; anni in perdita 2016; 2017; 2018; 2019; 2020; 2021; 2022; 2023; 2024; t robusto -5.54 sotto 3; probabilità 0.00 sotto 0;80)
+2027-01-01 12:39,C,28,28,calcolata,1145,-0.03944,-1.086,-3.255,0.000,esame intero: no (netto non positivo; anni in perdita 2016; 2017; 2018; 2019; 2020; 2021; 2022; 2023; 2024; t robusto -3.26 sotto 3; probabilità 0.00 sotto 0;80)
+2027-01-01 12:39,A,altre20,20,calcolata,1997,-0.23717,-5.774,-16.619,0.000,esame intero: no (netto non positivo; anni in perdita 2016; 2017; 2018; 2019; 2020; 2021; 2022; 2023; 2024; t robusto -16.62 sotto 3; probabilità 0.00 sotto 0;80)
+2027-01-01 12:39,B,altre20,20,calcolata,1472,-0.17572,-4.562,-13.674,0.000,esame intero: no (netto non positivo; anni in perdita 2016; 2017; 2018; 2019; 2020; 2021; 2022; 2023; 2024; t robusto -13.67 sotto 3; probabilità 0.00 sotto 0;80)
+2027-01-01 12:39,C,altre20,20,calcolata,1134,-0.10584,-3.152,-9.446,0.000,esame intero: no (netto non positivo; anni in perdita 2016; 2017; 2018; 2019; 2020; 2021; 2022; 2023; 2024; t robusto -9.45 sotto 3; probabilità 0.00 sotto 0;80)
+2027-01-01 12:39,A,coppie da sole,48,calcolate,4311,,,,,in guadagno 2 di 48 (dettaglio per_coppia.csv)
+2027-01-01 12:39,B,coppie da sole,48,calcolate,3137,,,,,in guadagno 6 di 48 (dettaglio per_coppia.csv)
+2027-01-01 12:39,C,coppie da sole,48,calcolate,2325,,,,,in guadagno 7 di 48 (dettaglio per_coppia.csv)
