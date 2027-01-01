@@ -1,0 +1,59 @@
+{
+ "V1": {
+  "operazioni": 551,
+  "diverse_oltre_un_millesimo": 0,
+  "diff_max": 3.0531133177191805e-16,
+  "entrata_giusta": 551,
+  "uscite_a_50": 544,
+  "titolo_medio": 0.0222700356096303,
+  "iwm_medio": 0.02073358899414158,
+  "iwm_meno_titolo": -0.0015364466154887272,
+  "t_per_mese": -0.2940126882423631,
+  "senza_lotti": {
+   "annuo": -0.022730729118028536,
+   "discesa": -0.3790686395221289,
+   "sharpe": -0.22436357905850102,
+   "spy_annuo": 0.14600022327065676,
+   "spy_discesa": -0.33717255595576934,
+   "spy_sharpe": 0.8536493563130233
+  }
+ },
+ "V2": {
+  "operazioni": 850,
+  "diverse_oltre_un_millesimo": 0,
+  "diff_max": 4.440892098500626e-16,
+  "entrata_giusta": 850,
+  "uscite_a_50": 842,
+  "titolo_medio": 0.02901032695473639,
+  "iwm_medio": 0.023826247628846123,
+  "iwm_meno_titolo": -0.005184079325890274,
+  "t_per_mese": -0.36472793761848854,
+  "senza_lotti": {
+   "annuo": -0.05119339877169282,
+   "discesa": -0.5497662316042031,
+   "sharpe": -0.5425582079175097,
+   "spy_annuo": 0.14600022327065676,
+   "spy_discesa": -0.33717255595576934,
+   "spy_sharpe": 0.8536493563130233
+  }
+ },
+ "V3": {
+  "operazioni": 382,
+  "diverse_oltre_un_millesimo": 0,
+  "diff_max": 4.440892098500626e-16,
+  "entrata_giusta": 382,
+  "uscite_a_50": 376,
+  "titolo_medio": 0.025504710693316373,
+  "iwm_medio": 0.01843352847291132,
+  "iwm_meno_titolo": -0.00707118222040505,
+  "t_per_mese": -1.0529456697836987,
+  "senza_lotti": {
+   "annuo": -0.019366661265522223,
+   "discesa": -0.3400226475627628,
+   "sharpe": -0.2492164578426757,
+   "spy_annuo": 0.14600022327065676,
+   "spy_discesa": -0.33717255595576934,
+   "spy_sharpe": 0.8536493563130233
+  }
+ }
+}

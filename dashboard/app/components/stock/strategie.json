@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-31",
+ "aggiornato": "2027-01-01",
  "aggiornato_elenco": "23 dicembre 2026",
  "fonte": "stock/ELENCO_PROVE.md e stock/ricerca/prova_NNN/risultati/chiuso_2025_2026.csv",
  "capitale_ipotesi": 10000.0,
@@ -14674,9 +14674,18 @@
   {
    "numero": 300,
    "nome": "Vendere le società a cui la SEC fa domande sui ricavi, quando le lettere diventano pubbliche",
-   "esito": "in corso",
-   "perche": "in calcolo",
-   "motivi": [],
+   "esito": "no",
+   "perche": "B, E (−4,0% contro 14,6% l'anno: dopo le lettere i titoli non scendono più degli altri)",
+   "motivi": [
+    {
+     "lettera": "B",
+     "frase": "Non c'è proprio un vantaggio"
+    },
+    {
+     "lettera": "E",
+     "frase": "Perde soldi in qualche anno"
+    }
+   ],
    "con_numeri": false,
    "riga_tabella": null,
    "versione": null,
@@ -15604,7 +15613,7 @@
    "numero": 320,
    "nome": "Vendere le azioni delle società appena entrate in fallimento",
    "esito": "in corso",
-   "perche": "in coda",
+   "perche": "in calcolo",
    "motivi": [],
    "con_numeri": false,
    "riga_tabella": null,

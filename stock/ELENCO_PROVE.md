@@ -317,7 +317,7 @@ proprietario del 21 dicembre: rendere più della borsa senza scendere di più, i
 | 297 | Vendere un'azione prima del giorno in cui i dipendenti ricevono le loro, e ricomprarla dopo | no | B, E (−0,7% contro 14,4% l'anno: in quei giorni il prezzo non scende abbastanza) | non aperto |
 | 298 | Comprare le azioni salite molto quando ripartono dopo una pausa (metodo di un trader, dai video) | no | A, E (7,5% contro 14,6% l'anno e scende del 55,7%: molte rotture tornano indietro e gli stop mangiano il guadagno) | non aperto |
 | 299 | Comprare le azioni appena scese sotto i 5 dollari, quando chi è obbligato ha già venduto | no | B, E (3,7% contro 15,2% l'anno: chi scende sotto i 5 dollari recupera poco) | non aperto |
-| 300 | Vendere le società a cui la SEC fa domande sui ricavi, quando le lettere diventano pubbliche | in corso | in calcolo | non aperto |
+| 300 | Vendere le società a cui la SEC fa domande sui ricavi, quando le lettere diventano pubbliche | no | B, E (−4,0% contro 14,6% l'anno: dopo le lettere i titoli non scendono più degli altri) | non aperto |
 | 301 | Comprare le società che stanno per pubblicare il loro trimestre migliore | no | F (stessa idea della 195, già provata: non rifatta) | non aperto |
 | 302 | Comprare le società che ricomprano le proprie azioni, solo nelle settimane in cui possono farlo | no | B, E (−0,1% contro 14,8% l'anno: quel compratore non alza abbastanza il prezzo) | non aperto |
 | 303 | Seguire i settori forti in certi giorni del mese e andare contro in altri | no | C, E (3,2% contro 14,6% l'anno: scende poco, ma il guadagno è piccolo e le spese ne mangiano gran parte) | non aperto |
@@ -337,7 +337,7 @@ proprietario del 21 dicembre: rendere più della borsa senza scendere di più, i
 | 317 | Vendere la borsa nei giorni in cui lo Stato incassa molti soldi dal mercato | no | B, E (0,4% contro 14,6% l'anno: in quei giorni la borsa va come negli altri) | non aperto |
 | 318 | Vendere le società che annunciano di cercare un compratore | in corso | in calcolo | non aperto |
 | 319 | Vendere le società che scrivono di essere sotto indagine della SEC | in corso | in calcolo | non aperto |
-| 320 | Vendere le azioni delle società appena entrate in fallimento | in corso | in coda | non aperto |
+| 320 | Vendere le azioni delle società appena entrate in fallimento | in corso | in calcolo | non aperto |
 
 
 ## I numeri della versione migliore di ogni prova (2016-2024)
