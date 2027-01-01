@@ -16708,9 +16708,18 @@
   {
    "numero": 344,
    "nome": "La regola sul VIX con più borsa nei giorni calmi e meno in quelli agitati",
-   "esito": "in corso",
-   "perche": "in calcolo",
-   "motivi": [],
+   "esito": "no",
+   "perche": "C, E (13,0% contro 14,4% l'anno: la dose toglie più guadagno che rischio; l'originale fa 17,3%)",
+   "motivi": [
+    {
+     "lettera": "C",
+     "frase": "Protegge nei crolli ma alla fine rende meno della borsa"
+    },
+    {
+     "lettera": "E",
+     "frase": "Perde soldi in qualche anno"
+    }
+   ],
    "con_numeri": false,
    "riga_tabella": null,
    "versione": null,

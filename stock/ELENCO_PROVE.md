@@ -361,7 +361,7 @@ proprietario del 21 dicembre: rendere più della borsa senza scendere di più, i
 | 341 | Seguire le notizie ufficiali uscite a borsa aperta, fino alla chiusura | in corso | in calcolo | non aperto |
 | 342 | Vendere le società da cui un consigliere se ne va di colpo | in corso | in calcolo | non aperto |
 | 343 | Seguire il petrolio nell'ultima mezz'ora dei giorni in cui escono le scorte | in corso | in coda | non aperto |
-| 344 | La regola sul VIX con più borsa nei giorni calmi e meno in quelli agitati | in corso | in calcolo | non aperto |
+| 344 | La regola sul VIX con più borsa nei giorni calmi e meno in quelli agitati | no | C, E (13,0% contro 14,4% l'anno: la dose toglie più guadagno che rischio; l'originale fa 17,3%) | non aperto |
 
 
 ## I numeri della versione migliore di ogni prova (2016-2024)

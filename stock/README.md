@@ -119,3 +119,4 @@ regole nuove con una gamba venduta usano al massimo 20-25 titoli, o un fondo com
 * **Fondi che oggi Alpaca non fa vendere allo scoperto** (visto il 1° gennaio 2027): SOXX e XBI.
 * **Fonti che vietano gli scarichi automatici o non rispondono (1° gennaio 2027)**: il sito della borsa di Taiwan (mopsov.twse.com.tw) e l'archivio dell'agenzia dell'energia (`eia.gov`, cartella `archive/`) li vietano nel `robots.txt`; le pagine SSRN rispondono 403. Prima di usare un sito si guarda il suo `robots.txt`.
   Wikimedia accetta 10 richieste al minuto da chi non si identifica; la pagina di Wikipedia con l'elenco dell'S&P 600 esiste solo dal 2018; i ricavi mensili di Taiwan si prendono da FinMind (300 richieste l'ora, quota divisa con altri).
+* **Quote intere decise il giorno prima (1° gennaio 2027)**: se il prezzo sale fra la decisione e l'asta, la posizione supera di poco i soldi disponibili. Il debito su quel pezzo si conta, oppure si lascia un piccolo margine.
