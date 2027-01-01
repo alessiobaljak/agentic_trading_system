@@ -9,7 +9,7 @@ Guadagno atteso = guadagno se riesce × probabilità di passare l'esame. **Sono 
 | 3 | Differenza dei tassi con freno sulla paura | a settimana | chi si assicura contro i crolli; Koijen e altri 2018 | 5-10%, 0,04 | prova 4 |
 | 4 | Deriva dopo le giornate forti, combinata fra valute | a settimana | chi si copre in ritardo; Menkhoff e altri 2012 | 0-8%, 0,04 | da scrivere |
 | 5 | Fine mese: coperture dei fondi prima delle 16:00 di Londra | a eventi | i fondi azionari che si riequilibrano; Melvin, Prins 2015 | 1-3%, 0,05 | da scrivere |
-| 6 | Dollaro venduto nei giorni della banca centrale americana | a eventi | chi teme la decisione; Mueller, Tahbaz-Salehi, Vedolin 2017 | 1-4%, 0,03 | da scrivere |
+| 6 | Dollaro venduto nei giorni della banca centrale americana | a eventi | chi teme la decisione; Mueller, Tahbaz-Salehi, Vedolin 2017 | 3%, 0,03 | prova 28 |
 | 7 | Dollaro intorno ai cambi di riferimento | ogni giorno | chi scambia al riferimento; Krohn, Mueller, Whelan 2024; Breedon, Ranaldo 2013 | 15% a 3 volte il conto, 0,06 | prova 3 |
 | 8 | Salto della domenica che si richiude | a settimana | chi reagisce a mercato sottile; Dao, McGroarty, Urquhart 2016 | 2%, 0,05 | prova 20 |
 | 9 | Rientro nella notte con ordini in attesa | ordini in attesa | chi ha fretta a mercato vuoto; forum e video | 4-5%, 0,08 | prova 6 |
@@ -34,7 +34,7 @@ Guadagno atteso = guadagno se riesce × probabilità di passare l'esame. **Sono 
 | 28 | Giornata stretta e poi rottura | in giornata | ordini accumulati; Crabel 1990 | 9%, 0,06 | prova 14 |
 | 29 | Medie mobili in giornata | in giornata | Neely, Weller 2003 non trovano guadagno dopo le spese | 0-2%, 0,02 | da scrivere |
 | 30 | Posizioni dei grandi operatori sui contratti a termine | a settimana | chi è affollato dalla stessa parte; Tornell, Yuan 2012, dato mai usato | 3-8%, 0,07 | prove 23 e 25: chiusa |
-| 31 | Tendenza fra valute, ogni mese | al mese | chi reagisce lentamente; Menkhoff, Sarno, Schmeling, Schrimpf 2012 | 4%, 0,04 | da scrivere |
+| 31 | Tendenza fra valute, ogni mese | al mese | chi reagisce lentamente; Menkhoff, Sarno, Schmeling, Schrimpf 2012 | 4%, 0,04 | dentro la prova 27 |
 | 32 | Rottura del canale di 55 candele, 1-4 ore | a settimana | chi frena il movimento e chi ha la protezione oltre; Faith 2007, Osler 2003 | 2-3%, 0,07 | prova 15 |
 | 33 | Primo ritorno in una tendenza forte, 1-4 ore | a settimana | chi vende il ritorno; Raschke, Connors 1995 | 2%, 0,07 | prova 16 |
 | 34 | Candela di rifiuto sull'estremo della settimana prima, 1-4 ore | in giornata | chi ha comprato la rottura; Nison 1991, Osler 2000 | 4%, 0,08 | prova 17 |
@@ -52,7 +52,8 @@ Guadagno atteso = guadagno se riesce × probabilità di passare l'esame. **Sono 
 | 46 | Inversione oraria nelle ore di New York | in giornata | chi ha fretta; LeBaron | circa 0, 0,02 | da scrivere |
 | 47 | Un programma che impara dalle candele di 4 ore e di 1 ora | in giornata | chi scambia per necessità a ore fisse; idea nostra | 0-20%, 0,07 | prova 22 |
 | 48 | Ogni valuta scende nelle ore d'ufficio di casa | ogni giorno | chi cambia in orario d'ufficio; Ranaldo 2009, Breedon, Ranaldo 2013 | 0-12%, 0,07 | prova 24 |
-| 49 | Candela di 1 ora estrema, senza notizie, che rientra | in giornata | chi ha fretta; Nagel 2012, idea nostra | 0-6%, 0,04 | da scrivere |
+| 49 | Candela di 1 ora estrema, senza notizie, che rientra | in giornata | chi ha fretta; Nagel 2012, Osler 2005 | 4%, 0,06 | prova 26 |
 | 50 | Stessa ora, stesso verso, giorno dopo giorno | in giornata | flussi che si ripetono; Heston, Korajczyk, Sadka 2010 (azioni) | 0-3%, 0,03 | da scrivere |
 | 51 | Dollaro contro tutte secondo la differenza media dei tassi | al mese | chi teme il ciclo del dollaro; Lustig, Roussanov, Verdelhan 2014 | 2-3%, 0,03 | da scrivere |
-| 52 | Valore: le valute troppo basse risalgono | al mese | chi ha paura; Asness, Moskowitz, Pedersen 2013 | 1-3%, 0,02 | da scrivere |
+| 52 | Valore: le valute troppo basse risalgono | al mese | chi ha paura; Asness, Moskowitz, Pedersen 2013 | dentro i tre stili: 3-4%, 0,04 | prova 27 |
+| 53 | Un programma che impara dalle candele, con ora e giorno moltiplicati per i movimenti | in giornata | chi scambia per necessità a ore fisse; idea nostra, dalla prova 22 | poca, 0,03 | da scrivere |

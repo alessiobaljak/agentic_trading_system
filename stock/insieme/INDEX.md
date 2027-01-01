@@ -1,8 +1,9 @@
 # Il regista, area azioni: memoria
 
-## Strategie di oggi (30 dicembre 2026)
-* **Paper (12)**: 13, 20, 35, 50, 56, 60, 61, 88, 96, 116, 153, 176 (scheda `stock/ricerca/prova_217/STRATEGIE.md`).
-* **Demo 1**: la regola sul VIX (prova 34, `B premio|R=10|positivo|lungo_o_fuori`). **Demo 2**, leva 2: 20, 50, 88, 96.
+## Strategie di oggi (1° gennaio 2027)
+* **Paper**: la notte con il modello (176) e il conto tutte insieme (224, che dentro continua a calcolare le sue undici regole).
+* **Demo**: la regola sul VIX (34, primo demo) e le feste a leva 2 (20, secondo demo).
+* Le altre sono spente dal 31 dicembre 2026 e non si riaccendono. Obiettivo dal 1° gennaio 2027: ogni anno in guadagno, ogni mese quando si può, e più dello SPY con discesa non peggiore.
 * Tutte hanno già visto il 2025-2026 da sole: per un conto insieme non è un periodo pulito.
 
 ## Prove già fatte sulle strategie insieme (stessi anni)
@@ -19,6 +20,10 @@ Versioni provate prima della 224: **26**. Con la 224: **29**. (La 76, direttore 
 ## Prove del regista
 * **224** (regole `REGOLE_224.md`, risultati `RISULTATI_224.md`, 30 dicembre 2026): calcolate A, B, C. A 20,8% l'anno, discesa -18,2% (SPY 14,8%, -33,7%; parti uguali 18,2%, -21,6%; VIX da sola 17,3%, -16,8%): **non passa** per la sola condizione contro la migliore da sola.
   B non passa (3, 4, 7, caso); C non passa (2, due anni in perdita); parti uguali non proponibili (esame). 2025-2026 non aperto. Nessun revisore. Versioni di conti insieme provate: 29.
+
+* **346** (regole `REGOLE_346.md`, risultati `RISULTATI_346.md`, 1° gennaio 2027): le quattro accese, 2018-2024. A (notte intera, borsa in terzi fino a 0,9) 39,3% l'anno, -13,0% (SPY 13,7%, -33,7%; notte da sola 23,6%, -9,0%): **non passa** (2, 6 per il 2018, 7). B e C non passano; parti uguali non proponibili. 2025-2026 non aperto, nessun revisore.
+  La notte titolo per titolo a quote intere sta in `calcolo_346.py`. Con soldi veri chiede 30.000 $.
+  Misura preliminare (`misura/346_*`): conto224, vix e feste somigliano (0,44-0,83), la notte no (0,02). **Versioni di conti insieme provate: 32.**
 
 ## File
 `posizioni.py` (posizioni giornaliere delle 11 strategie su fondi), `misura.py` (misura preliminare), uscite in `misura/`; `calcolo_224.py` e `lettura_224.py` (prova 224), uscite in `risultati_224/`. Tutto solo fino al 31/12/2024.

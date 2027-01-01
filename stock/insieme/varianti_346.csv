@@ -1,0 +1,7 @@
+versione,notte_in_piu,annuo,discesa,sharpe_oltre_contanti,mesi_su_cento,annuo_spy,discesa_spy,c1,c2,c3,c4,c5,c6,c7,p_a,p_b,t_robusto,anni_in_perdita,esame
+A,"no",0.3928,-0.1301,2.069,71.4,0.1374,-0.3372,si,no,si,si,si,no,no,1.000,0.978,4.80,2018,"esame intero: no (1 anni in perdita (2018), al massimo 0)"
+B,"no",0.3622,-0.1699,1.769,67.9,0.1374,-0.3372,si,no,no,no,si,no,no,0.998,0.977,4.36,2018 2022,"esame intero: no (2 anni in perdita (2018, 2022), al massimo 0)"
+C,"no",0.2042,-0.1952,1.175,69.0,0.1374,-0.3372,si,no,no,no,no,no,no,0.943,0.403,3.47,2022,"esame intero: no (1 anni in perdita (2022), al massimo 0)"
+A,"0,01% per lato",0.3323,-0.1469,1.781,69.0,0.1374,-0.3372,si,si,no,si,si,no,,0.997,0.937,4.14,2018,"esame intero: no (1 anni in perdita (2018), al massimo 0)"
+B,"0,01% per lato",0.3029,-0.1876,1.506,66.7,0.1374,-0.3372,si,no,no,si,si,no,,0.985,0.924,3.71,2018 2022,"esame intero: no (2 anni in perdita (2018, 2022), al massimo 0)"
+C,"0,01% per lato",0.2042,-0.1952,1.175,69.0,0.1374,-0.3372,si,no,no,no,no,no,,0.943,0.521,3.47,2022,"esame intero: no (1 anni in perdita (2022), al massimo 0)"

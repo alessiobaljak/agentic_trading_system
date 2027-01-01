@@ -1,0 +1,24 @@
+{
+ "parita_1": {
+  "stessi_giorni": true,
+  "differenza_massima": 1.0061396160665481e-16,
+  "passa": true
+ },
+ "spy": {
+  "notti": 1760,
+  "nspy_mancanti": 0,
+  "mediana_differenza_assoluta": 1.6114245692699924e-05,
+  "massima_differenza": 0.02965293996010976,
+  "notti_oltre_0,10%": 20,
+  "di_cui_di_stacco": 1,
+  "somma_con_segno_oltre_soglia": 0.03769289343711868,
+  "somma_con_segno_tutte": 0.036706386707234584,
+  "stacchi_trovati": 28,
+  "differenza_media_notti_di_stacco": 0.0001498547681911663,
+  "notti_SEC201": [
+   "2020-03-16",
+   "2020-03-17"
+  ],
+  "passa": false
+ }
+}

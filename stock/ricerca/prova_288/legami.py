@@ -66,6 +66,41 @@ def nomi_universo(U):
     return E, N, doppi
 
 
+CODE = sorted((x.split() for x in ("USA", "US", "AMERICA", "NORTH AMERICA", "AMERICAN", "WASHINGTON", "CLIENT SERVICES", "BUSINESS SERVICES", "CORPORATE SERVICES", "MANAGEMENT SERVICES",
+                                   "SERVICES", "SERVICE", "OPERATIONS", "MANAGEMENT", "GLOBAL", "INTERNATIONAL", "WORLDWIDE", "GROUP", "HOLDINGS")), key=len, reverse=True)
+
+
+def simboli_anno():
+    """{anno della spesa: {cik: simbolo}}: il più frequente nei moduli 3/4/5 depositati fra il 1° gennaio di Y e il 31 marzo di Y+1."""
+    from stock.ricerca.prova_184.scarica import moduli as insider
+    m = insider()
+    R = {}
+    for y in range(2015, 2024):
+        x = m[(m.data >= pd.Timestamp(y, 1, 1)) & (m.data <= pd.Timestamp(y + 1, 3, 31))]
+        n = x.groupby(["cik", "sim"]).size().reset_index(name="n").sort_values(["cik", "n", "sim"], ascending=[True, False, True]).drop_duplicates("cik")
+        R[y] = {int(c): re.sub(r"[^A-Z0-9]", "", str(s).upper()) for c, s in zip(n.cik, n.sim)}
+    return R
+
+
+def parola_tolta(n, per_nome):
+    """Regola 1 (seconda nota): si taglia dalla fine un'espressione alla volta e si riprova. per_nome: {nome senza spazi: società dell'universo}."""
+    w = n.split()
+    while True:
+        coda = next((c for c in CODE if len(w) > len(c) and w[-len(c):] == c), None)
+        if coda is None: return None
+        w = w[:-len(coda)]
+        s = per_nome.get("".join(w), set()) if len("".join(w)) >= 2 else set()
+        if s: return next(iter(s)) if len(s) == 1 else None
+
+
+def nuove_regole(n, per_nome, per_simbolo):
+    """Le due regole in più, solo se il resto non trova niente e solo se la società è una sola."""
+    c = parola_tolta(n, per_nome)
+    if c is not None: return c, "parola tolta"
+    s = per_simbolo.get(n, set()) if len(n.split()) == 1 and len(n) >= 3 else set()
+    return (next(iter(s)), "simbolo") if len(s) == 1 else (None, "")
+
+
 def lega(d, U):
     """Aggiunge a ogni modulo `nucleo`, `cik` (della società nell'universo dell'anno della scelta) e `come`."""
     E, N, _ = nomi_universo(U)
@@ -75,6 +110,13 @@ def lega(d, U):
     for a, c in zip(U.anno, U.cik): dentro[a].add(int(c))
     d = d.copy(); d["nucleo"] = d.cnome.map({s: nucleo(s) for s in d.cnome.unique()})
     d["sub"] = d.cnome.str.upper().str.contains(SUB, regex=True)
+    sim = simboli_anno()
+    per_nome, per_simbolo = {}, {}          # per anno della scelta: {chiave: tutte le società dell'universo}
+    for a, c in zip(U.anno, U.cik):
+        pn = per_nome.setdefault(a, {}); ps = per_simbolo.setdefault(a, {})
+        for z in N.get(int(c), ()):
+            if len(z) >= 2: pn.setdefault(z.replace(" ", ""), set()).add(int(c))
+        if int(c) in sim.get(a - 1, {}): ps.setdefault(sim[a - 1][int(c)], set()).add(int(c))
     chiavi = d[["cnome", "nucleo", "anno"]].drop_duplicates()
     esito = {}
     for cnome, n, anno in chiavi.itertuples(index=False):
@@ -90,6 +132,8 @@ def lega(d, U):
             for i in range(len(w) - 1, 0, -1):
                 if set(w[i:]) <= FIGLIE and len("".join(w[:i])) >= 4 and "".join(w[:i]) in m:
                     c, come = m["".join(w[:i])], "controllata"; break
+        if c is None and n not in mano:
+            c, come = nuove_regole(n, per_nome.get(anno + 1, {}), per_simbolo.get(anno + 1, {}))
         esito[(cnome, anno)] = (c, come)
     k = list(zip(d.cnome, d.anno))
     d["cik"] = pd.array([esito[x][0] for x in k], dtype="Int64"); d["come"] = [esito[x][1] for x in k]

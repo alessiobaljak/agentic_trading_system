@@ -305,7 +305,7 @@ proprietario del 21 dicembre: rendere più della borsa senza scendere di più, i
 | 285 | Vendere le società entrate in borsa dalla porta di servizio (fuse con una società veicolo) | no | D (21,5% contro 14,6% l'anno e un solo anno in perdita; discesa peggiore di un soffio e una probabilità a 0,7995 su 0,80; il prestito vero di questi titoli non si conosce) | non aperto |
 | 286 | Comprare le società che non cambiano il testo del bilancio | no | F (stessa idea della 25, già provata: non rifatta) | non aperto |
 | 287 | Vendere le azioni che si fermano nella settimana prima dei conti | no | B (9,7% contro 14,7% l'anno: le azioni ferme prima dei conti salgono invece di scendere) | non aperto |
-| 288 | Comprare le società che spendono di più per farsi ascoltare a Washington | in corso | in calcolo | non aperto |
+| 288 | Comprare le società che spendono di più per farsi ascoltare a Washington | no | F (i nomi dei moduli non si legano con sicurezza alle società: nessun guadagno calcolato) | non aperto |
 | 289 | Vendere le azioni dove chi scommette al ribasso impiegherebbe molti giorni a uscire | no | F (stessa misura della 22, già provata: non rifatta) | non aperto |
 | 290 | Comprare le grandi su cui quasi nessuno scommette al ribasso | no | F (stessa misura della 22, già provata: non rifatta) | non aperto |
 | 291 | Comprare chi spende molto in ricerca rispetto a quanto vale in borsa | no | B, E (−0,7% contro +14,8% l'anno: chi spende molto in ricerca scende più della borsa) | non aperto |
@@ -357,11 +357,15 @@ proprietario del 21 dicembre: rendere più della borsa senza scendere di più, i
 | 337 | Scommettere di notte contro la spinta che i fondi a leva danno ai settori in chiusura | no | B, E (−11,5% contro 14,4% l'anno: di notte il movimento continua invece di tornare indietro) | non aperto |
 | 338 | Scegliere le società americane di elettronica dai ricavi mensili dei fornitori di Taiwan | in corso | in coda (scarico dei dati) | non aperto |
 | 339 | Comprare le società che qualcuno ha proposto di comprare, prima del contratto | no | F (solo 41 casi in nove anni: troppo pochi per giudicare) | non aperto |
-| 340 | Comprare dopo l'annuncio di una cedola straordinaria | in corso | in calcolo | non aperto |
+| 340 | Comprare dopo l'annuncio di una cedola straordinaria | no | F (328 casi in nove anni, ne servivano 500) | non aperto |
 | 341 | Seguire le notizie ufficiali uscite a borsa aperta, fino alla chiusura | no | F (solo 25 casi in nove anni: le notizie ufficiali a borsa aperta quasi non muovono i titoli) | non aperto |
-| 342 | Vendere le società da cui un consigliere se ne va di colpo | in corso | in calcolo | non aperto |
-| 343 | Seguire il petrolio nell'ultima mezz'ora dei giorni in cui escono le scorte | in corso | in coda | non aperto |
+| 342 | Vendere le società da cui un consigliere se ne va di colpo | no | A, E (0,05% contro 14,4% l'anno: l'effetto c'è ma il prestito costa tre volte tanto) | non aperto |
+| 343 | Seguire il petrolio nell'ultima mezz'ora dei giorni in cui escono le scorte | no | A, B, E (−3,3% contro 14,4% l'anno: l'ultima mezz'ora non segue la notizia) | non aperto |
 | 344 | La regola sul VIX con più borsa nei giorni calmi e meno in quelli agitati | no | C, E (13,0% contro 14,4% l'anno: la dose toglie più guadagno che rischio; l'originale fa 17,3%) | non aperto |
+| 345 | Comprare le società i cui dirigenti parlano più sereno di prima, vendere quelle più cupe | in corso | in calcolo | non aperto |
+| 346 | Le quattro strategie accese in un conto solo | no | E (39,3% contro 13,7% l'anno e discesa −13%, ma perde nel 2018: −1,1%) | non aperto |
+| 347 | Comprare la società madre o la figlia quotata che resta indietro e vendere l'altra | in corso | in calcolo | non aperto |
+| 348 | La notte con il modello coperta con la borsa al posto dei titoli venduti | in corso | in calcolo | non aperto |
 
 
 ## I numeri della versione migliore di ogni prova (2016-2024)

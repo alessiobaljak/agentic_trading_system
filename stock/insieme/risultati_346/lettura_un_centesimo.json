@@ -1,0 +1,265 @@
+{
+ "migliore": "conto224",
+ "righe": {
+  "A": {
+   "annuo": 0.332265016271591,
+   "discesa": -0.14687765308829182,
+   "sharpe": 1.780968125505655,
+   "mesi_su_cento": 69.0,
+   "mese_peggiore": -0.07518861880970851,
+   "mese_peggiore_quando": "2022-04",
+   "mesi": 84,
+   "anni_persi_oltre_interessi": [
+    2018
+   ],
+   "anni_persi_totali": [
+    2018
+   ]
+  },
+  "B": {
+   "annuo": 0.30292048081563827,
+   "discesa": -0.18757650607637388,
+   "sharpe": 1.5063002455642178,
+   "mesi_su_cento": 66.7,
+   "mese_peggiore": -0.07068745052745173,
+   "mese_peggiore_quando": "2022-09",
+   "mesi": 84,
+   "anni_persi_oltre_interessi": [
+    2018,
+    2022
+   ],
+   "anni_persi_totali": [
+    2018,
+    2022
+   ]
+  },
+  "C": {
+   "annuo": 0.20417371903488446,
+   "discesa": -0.19517843589117745,
+   "sharpe": 1.1748252275656936,
+   "mesi_su_cento": 69.0,
+   "mese_peggiore": -0.08395768236524492,
+   "mese_peggiore_quando": "2022-04",
+   "mesi": 84,
+   "anni_persi_oltre_interessi": [
+    2022
+   ],
+   "anni_persi_totali": [
+    2022
+   ]
+  },
+  "U vera": {
+   "annuo": 0.18032844950461513,
+   "discesa": -0.1427015534269671,
+   "sharpe": 1.3033951021856005,
+   "mesi_su_cento": 72.6,
+   "mese_peggiore": -0.06435608299741391,
+   "mese_peggiore_quando": "2022-04",
+   "mesi": 84,
+   "anni_persi_oltre_interessi": [
+    2022
+   ],
+   "anni_persi_totali": [
+    2022
+   ]
+  },
+  "U teorica": {
+   "annuo": 0.20859396253120477,
+   "discesa": -0.14749245020112167,
+   "sharpe": 1.4909834669697315,
+   "mesi_su_cento": 73.8,
+   "mese_peggiore": -0.06639971113864485,
+   "mese_peggiore_quando": "2022-04",
+   "mesi": 84,
+   "anni_persi_oltre_interessi": [
+    2022
+   ],
+   "anni_persi_totali": [
+    2022
+   ]
+  },
+  "conto224": {
+   "annuo": 0.22294862231683021,
+   "discesa": -0.1820028075057636,
+   "sharpe": 1.08207051028812,
+   "mesi_su_cento": 69.0,
+   "mese_peggiore": -0.08813905252949616,
+   "mese_peggiore_quando": "2022-06",
+   "mesi": 84,
+   "anni_persi_oltre_interessi": [
+    2022
+   ],
+   "anni_persi_totali": [
+    2022
+   ]
+  },
+  "vix": {
+   "annuo": 0.18036187386399094,
+   "discesa": -0.16784479940295294,
+   "sharpe": 1.056731776173607,
+   "mesi_su_cento": 67.9,
+   "mese_peggiore": -0.09109578269676832,
+   "mese_peggiore_quando": "2020-02",
+   "mesi": 84,
+   "anni_persi_oltre_interessi": [
+    2018
+   ],
+   "anni_persi_totali": [
+    2018
+   ]
+  },
+  "feste": {
+   "annuo": 0.18693981181199093,
+   "discesa": -0.2758664160408777,
+   "sharpe": 0.8904092761189037,
+   "mesi_su_cento": 69.0,
+   "mese_peggiore": -0.11490509909148539,
+   "mese_peggiore_quando": "2022-01",
+   "mesi": 84,
+   "anni_persi_oltre_interessi": [
+    2022
+   ],
+   "anni_persi_totali": [
+    2022
+   ]
+  },
+  "notte": {
+   "annuo": 0.18189698295724854,
+   "discesa": -0.114666482287059,
+   "sharpe": 1.5874466683304451,
+   "mesi_su_cento": 59.5,
+   "mese_peggiore": -0.04315456489625513,
+   "mese_peggiore_quando": "2022-03",
+   "mesi": 84,
+   "anni_persi_oltre_interessi": [
+    2018,
+    2019
+   ],
+   "anni_persi_totali": [
+    2018,
+    2019
+   ]
+  },
+  "SPY": {
+   "annuo": 0.13744771612668472,
+   "discesa": -0.3371725559557691,
+   "sharpe": 0.6391274859945524,
+   "mesi_su_cento": 66.7,
+   "mese_peggiore": -0.12487136019010814,
+   "mese_peggiore_quando": "2020-03",
+   "mesi": 84,
+   "anni_persi_oltre_interessi": [
+    2018,
+    2022
+   ],
+   "anni_persi_totali": [
+    2018,
+    2022
+   ]
+  }
+ },
+ "A": {
+  "esame": {
+   "p_a": 0.9966147499229672,
+   "p_b": 0.9366575868121083,
+   "esame": "esame intero: no (1 anni in perdita (2018), al massimo 0)",
+   "esame_passa": false,
+   "anni_in_perdita": [
+    2018
+   ],
+   "t": 4.1373792367794495,
+   "p_sconto": 0.9998467824612697,
+   "sharpe": 1.780968125505655
+  },
+  "stessa_discesa": {
+   "ell": 0.7984231890201645,
+   "annuo": 0.18853685465689174,
+   "discesa": -0.14687756694284893,
+   "sharpe": 1.1149040862553394
+  },
+  "cond": {
+   "1": true,
+   "2": true,
+   "3": false,
+   "4": true,
+   "5": true,
+   "6": false
+  }
+ },
+ "B": {
+  "esame": {
+   "p_a": 0.9850010179288555,
+   "p_b": 0.9242887094325638,
+   "esame": "esame intero: no (2 anni in perdita (2018, 2022), al massimo 0)",
+   "esame_passa": false,
+   "anni_in_perdita": [
+    2018,
+    2022
+   ],
+   "t": 3.709137674520679,
+   "p_sconto": 0.9991012470545243,
+   "sharpe": 1.5063002455642178
+  },
+  "stessa_discesa": {
+   "ell": 1.0329299241353775,
+   "annuo": 0.2283496206407707,
+   "discesa": -0.18757521795990206,
+   "sharpe": 1.0773592603559046
+  },
+  "cond": {
+   "1": true,
+   "2": false,
+   "3": false,
+   "4": true,
+   "5": true,
+   "6": false
+  }
+ },
+ "C": {
+  "esame": {
+   "p_a": 0.943012016229168,
+   "p_b": 0.5209554937046961,
+   "esame": "esame intero: no (1 anni in perdita (2022), al massimo 0)",
+   "esame_passa": false,
+   "anni_in_perdita": [
+    2022
+   ],
+   "t": 3.467290707418917,
+   "p_sconto": 0.9922523600078406,
+   "sharpe": 1.1748252275656936
+  },
+  "stessa_discesa": {
+   "ell": 1.0361802741600752,
+   "annuo": 0.22891575364697192,
+   "discesa": -0.1881251808061356,
+   "sharpe": 1.0770471352863766
+  },
+  "cond": {
+   "1": true,
+   "2": false,
+   "3": false,
+   "4": false,
+   "5": false,
+   "6": false
+  }
+ },
+ "U vera": {
+  "esame": {
+   "p_a": 0.9706148915773682,
+   "p_b": 0.21426856316424386,
+   "esame": "esame intero: no (1 anni in perdita (2022), al massimo 0)",
+   "esame_passa": false,
+   "anni_in_perdita": [
+    2022
+   ],
+   "t": 3.703889494979479,
+   "p_sconto": 0.9966705530464869,
+   "sharpe": 1.3033951021856005
+  },
+  "cond": {
+   "1": true,
+   "5": false,
+   "6": false
+  }
+ }
+}

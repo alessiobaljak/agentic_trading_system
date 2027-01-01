@@ -1,0 +1,35 @@
+ora_utc,versione,gruppo,operazioni,rendimento_annuo,sharpe,t_robusto,probabilita,discesa,esito
+2027-01-01 13:54:05,controllo bersaglio rimescolato A,gruppo,8991,,,,,,lordo medio -0.00094% t -0.21
+2027-01-01 13:54:07,controllo bersaglio rimescolato A,altre,11183,,,,,,lordo medio 0.00461% t 1.01
+2027-01-01 13:54:08,controllo bersaglio rimescolato C,gruppo,8179,,,,,,lordo medio -0.00622% t -1.37
+2027-01-01 13:54:10,controllo bersaglio rimescolato C,altre,9035,,,,,,lordo medio 0.00187% t 0.40
+2027-01-01 13:54:12,controllo bersaglio rimescolato B,gruppo,24825,,,,,,lordo medio 0.00095% t 0.52
+2027-01-01 13:54:17,controllo bersaglio rimescolato B,altre,36291,,,,,,lordo medio -0.00011% t -0.05
+2027-01-01 13:57:12,A,gruppo,8304,-0.2744557075365083,-2.690024176015168,-8.063172079987563,2.919972086124749e-22,-0.9461021363721545,"esame intero: no (netto non positivo; anni in perdita 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024; t robusto -8.06 sotto 3; probabilità 0.00 sotto 0,80)"
+2027-01-01 13:57:13,A,altre,9847,-0.5251601582378378,-4.922330079343638,-12.233671921330945,7.165606465671664e-21,-0.9987792782378526,"esame intero: no (netto non positivo; anni in perdita 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024; t robusto -12.23 sotto 3; probabilità 0.00 sotto 0,80)"
+2027-01-01 13:57:16,B,gruppo,26730,-0.6308827900914613,-4.685817642258275,-10.669489866747021,0.0023474226354832,-0.999881339916471,"esame intero: no (netto non positivo; anni in perdita 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024; t robusto -10.67 sotto 3; probabilità 0.00 sotto 0,80)"
+2027-01-01 13:57:18,C,gruppo,8083,-0.26175699815963205,-2.4888981659675014,-7.460309978139115,7.721553766730733e-16,-0.9381223219010726,"esame intero: no (netto non positivo; anni in perdita 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024; t robusto -7.46 sotto 3; probabilità 0.00 sotto 0,80)"
+2027-01-01 13:59:49,controllo bersaglio rimescolato A,gruppo,8991,,,,,,lordo medio -0.00094% t -0.21
+2027-01-01 13:59:50,controllo bersaglio rimescolato A,altre,11190,,,,,,lordo medio 0.00446% t 0.98
+2027-01-01 13:59:50,controllo bersaglio rimescolato C,gruppo,8179,,,,,,lordo medio -0.00622% t -1.37
+2027-01-01 13:59:51,controllo bersaglio rimescolato C,altre,9033,,,,,,lordo medio 0.00201% t 0.43
+2027-01-01 13:59:52,controllo bersaglio rimescolato B,gruppo,24831,,,,,,lordo medio 0.00092% t 0.50
+2027-01-01 13:59:54,controllo bersaglio rimescolato B,altre,36617,,,,,,lordo medio 0.00000% t 0.00
+2027-01-01 14:01:39,A,gruppo,8304,-0.2744557075365083,-2.690024176015168,-8.063172079987563,2.919972086124749e-22,-0.9461021363721545,"esame intero: no (netto non positivo; anni in perdita 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024; t robusto -8.06 sotto 3; probabilità 0.00 sotto 0,80)"
+2027-01-01 14:01:40,A,altre,9845,-0.5257883904077548,-4.9291721935169965,-12.239229462436615,6.853399703771645e-21,-0.9987937125559194,"esame intero: no (netto non positivo; anni in perdita 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024; t robusto -12.24 sotto 3; probabilità 0.00 sotto 0,80)"
+2027-01-01 14:01:42,B,gruppo,26737,-0.6314632794529605,-4.689605159432582,-10.678113948859599,0.0023175906582667705,-0.9998830060462708,"esame intero: no (netto non positivo; anni in perdita 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024; t robusto -10.68 sotto 3; probabilità 0.00 sotto 0,80)"
+2027-01-01 14:01:44,C,gruppo,8083,-0.26175699815963205,-2.4888981659675014,-7.460309978139115,7.721553766730733e-16,-0.9381223219010726,"esame intero: no (netto non positivo; anni in perdita 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024; t robusto -7.46 sotto 3; probabilità 0.00 sotto 0,80)"
+2027-01-01 14:04:18,controllo bersaglio rimescolato A,gruppo,8991,,,,,,lordo medio -0.00094% t -0.21
+2027-01-01 14:04:19,controllo bersaglio rimescolato A,altre,11175,,,,,,lordo medio 0.00442% t 0.97
+2027-01-01 14:04:19,controllo bersaglio rimescolato C,gruppo,8179,,,,,,lordo medio -0.00622% t -1.37
+2027-01-01 14:04:20,controllo bersaglio rimescolato C,altre,9026,,,,,,lordo medio 0.00192% t 0.41
+2027-01-01 14:04:21,controllo bersaglio rimescolato B,gruppo,24824,,,,,,lordo medio 0.00095% t 0.52
+2027-01-01 14:04:23,controllo bersaglio rimescolato B,altre,36244,,,,,,lordo medio -0.00008% t -0.04
+2027-01-01 14:06:03,A,gruppo,8304,-0.2744557075365083,-2.690024176015168,-8.063172079987563,2.919972086124749e-22,-0.9461021363721545,"esame intero: no (netto non positivo; anni in perdita 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024; t robusto -8.06 sotto 3; probabilità 0.00 sotto 0,80)"
+2027-01-01 14:06:04,A,altre,9840,-0.5246406801825282,-4.937560463263383,-12.248580031580858,1.3479546837279877e-20,-0.9987672269419623,"esame intero: no (netto non positivo; anni in perdita 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024; t robusto -12.25 sotto 3; probabilità 0.00 sotto 0,80)"
+2027-01-01 14:06:06,B,gruppo,26726,-0.6305074981450055,-4.684111988691137,-10.669561488067071,0.0023644591321622314,-0.9998802515565854,"esame intero: no (netto non positivo; anni in perdita 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024; t robusto -10.67 sotto 3; probabilità 0.00 sotto 0,80)"
+2027-01-01 14:06:07,C,gruppo,8083,-0.26175699815963205,-2.4888981659675014,-7.460309978139115,7.721553766730733e-16,-0.9381223219010726,"esame intero: no (netto non positivo; anni in perdita 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024; t robusto -7.46 sotto 3; probabilità 0.00 sotto 0,80)"
+2027-01-01 14:08:18,A,gruppo,8304,-0.2744557075365083,-2.690024176015168,-8.063172079987563,2.919972086124749e-22,-0.9461021363721545,"esame intero: no (netto non positivo; anni in perdita 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024; t robusto -8.06 sotto 3; probabilità 0.00 sotto 0,80)"
+2027-01-01 14:08:19,A,altre,9840,-0.5246406801825282,-4.937560463263383,-12.248580031580858,1.3479546837279877e-20,-0.9987672269419623,"esame intero: no (netto non positivo; anni in perdita 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024; t robusto -12.25 sotto 3; probabilità 0.00 sotto 0,80)"
+2027-01-01 14:08:21,B,gruppo,26726,-0.6305074981450055,-4.684111988691137,-10.669561488067071,0.0023644591321622314,-0.9998802515565854,"esame intero: no (netto non positivo; anni in perdita 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024; t robusto -10.67 sotto 3; probabilità 0.00 sotto 0,80)"
+2027-01-01 14:08:22,C,gruppo,8083,-0.26175699815963205,-2.4888981659675014,-7.460309978139115,7.721553766730733e-16,-0.9381223219010726,"esame intero: no (netto non positivo; anni in perdita 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024; t robusto -7.46 sotto 3; probabilità 0.00 sotto 0,80)"
