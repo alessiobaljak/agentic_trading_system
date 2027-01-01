@@ -6,6 +6,8 @@ fatte), rese uguali fra loro:
 * spese dentro, commissione di 0,0043 $ per azione per lato anche nella 13 e nella 176;
 * i soldi fermi rendono i buoni del Tesoro a 3 mesi (nella 13 e nella 176 metà del conto: di notte l'altra metà è nelle azioni comprate);
 * un anno è in perdita se il conto finisce più basso di come è partito; «sopra lo SPY» sugli stessi giorni; un anno con meno di 200 giorni si salta;
+* «mesi in guadagno su cento» (l'obiettivo del proprietario dal 1° gennaio 2027): mesi con almeno 10 sedute, guadagno composto; fra parentesi lo SPY negli stessi mesi. Per le righe a leva 2 i giorni sono ricostruiti
+  (due volte il giorno a leva 1 meno il debito, quando è investita): il conto dei mesi è una buona stima, non il numero esatto;
 * i numeri a leva 2 del secondo demo vengono da `prova_118/risultati/singole_leva2.csv` (debito al 6,75% l'anno).
 Il 2025-2026 della 13 è una stima: la commissione è quella media del 2024. Serve `stock/ricerca/dati/p217/` (`python3 -m stock.ricerca.prova_217.commissione`).
 
@@ -64,6 +66,17 @@ def anni(x: pd.Series) -> pd.Series:
     return (g.prod() - 1)[g.size() >= MINIMO_GIORNI]
 
 
+def mesi_su_cento(x: pd.Series) -> int:
+    g = (1 + x).groupby(x.index.strftime("%Y-%m"))
+    return round(100 * float(((g.prod() - 1)[g.size() >= 10] > 0).mean()))
+
+
+def leva_due(x: pd.Series, c: pd.Series) -> pd.Series:
+    """I giorni a leva 2 da quelli a leva 1: fuori dal mercato (giorno uguale agli interessi) resta com'è."""
+    dentro = (x - c.reindex(x.index).fillna(0.0)).abs() > 1e-9
+    return x.where(~dentro, 2 * x - 0.0675 / 360 * 365 / 252)
+
+
 def annuo(x: pd.Series) -> float:
     return float((1 + x).prod() ** (252 / len(x)) - 1)
 
@@ -73,7 +86,7 @@ def discesa(x: pd.Series) -> float:
     return float((v / v.cummax().clip(lower=1) - 1).min())
 
 
-def serie() -> tuple[dict, pd.Series]:
+def serie() -> tuple[dict, pd.Series, pd.Series]:
     from stock.ricerca import chiuso_g1 as g1
     from stock.ricerca.prova_217 import dati as D
     p = D.carica()
@@ -96,24 +109,24 @@ def serie() -> tuple[dict, pd.Series]:
     z = z[(z["periodo"] == "chiuso") & (z["versione"] == "176")]
     y = pd.Series(z["rendimento"].to_numpy(float), index=pd.to_datetime(z["data"])).loc[INI:FIN]
     fuori["176"] = pd.concat([sul_conto("176", prima["176"], c1, False), y])
-    return fuori, pd.concat([spy, s2])
+    return fuori, pd.concat([spy, s2]), pd.concat([c1, c2])
 
 
-def riga(posto: str, nome: str, leva: str, a: pd.Series, s: pd.Series, medio: float, spy_medio: float, giu: float, spy_giu: float) -> dict:
+def riga(posto: str, nome: str, leva: str, a: pd.Series, s: pd.Series, medio: float, spy_medio: float, giu: float, spy_giu: float, mesi: int, spy_mesi: int) -> dict:
     s = s.reindex(a.index)
     return {"posto": posto, "strategia": nome, "leva": leva, "anni": len(a), "in_guadagno": int((a >= 0).sum()), "in_perdita": " ".join(a.index[a < 0]) or "nessuno",
-            "sopra_lo_spy": int((a > s).sum()), "annuo": medio, "spy_annuo": spy_medio, "discesa": giu, "spy_discesa": spy_giu, "da_10000": BASE,
+            "sopra_lo_spy": int((a > s).sum()), "annuo": medio, "spy_annuo": spy_medio, "discesa": giu, "spy_discesa": spy_giu, "mesi_su_cento": mesi, "spy_mesi_su_cento": spy_mesi, "da_10000": BASE,
             **{f"anno_{k}": round(float(v), 4) for k, v in a.items()}}
 
 
 def tabella() -> pd.DataFrame:
-    S, spy = serie()
+    S, spy, interessi = serie()
     anni_spy, righe = anni(spy), []
 
     def una(posto, nome, leva, x):
         s = spy.reindex(x.index)
         assert s.notna().all(), nome
-        righe.append(riga(posto, nome, leva, anni(x), anni(s).combine_first(anni_spy), annuo(x), annuo(s), discesa(x), discesa(s)))
+        righe.append(riga(posto, nome, leva, anni(x), anni(s).combine_first(anni_spy), annuo(x), annuo(s), discesa(x), discesa(s), mesi_su_cento(x), mesi_su_cento(s)))
 
     una("confronto", "SPY tenuto", "no", spy)
     una("demo 1", "La regola sul VIX", "no", S["34"])
@@ -124,7 +137,8 @@ def tabella() -> pd.DataFrame:
         a = pd.Series({f"{y}": float(r1[f"anno_{y}"] if y < 2025 else r2[f"anno_{y}"]) for y in range(2016, 2027)})
         n1, n2 = r1["giorni"], r2["giorni"]
         medio, sm = (((1 + r1[q]) ** (n1 / 252) * (1 + r2[q]) ** (n2 / 252)) ** (252 / (n1 + n2)) - 1 for q in ("annuo", "spy_annuo"))
-        righe.append(riga("tolta dal demo 2" if k in TOLTA_DAL_DEMO else "demo 2", nome, "2", a, anni_spy, medio, sm, min(r1["discesa"], r2["discesa"]), min(r1["spy_discesa"], r2["spy_discesa"])))
+        righe.append(riga("tolta dal demo 2" if k in TOLTA_DAL_DEMO else "demo 2", nome, "2", a, anni_spy, medio, sm, min(r1["discesa"], r2["discesa"]), min(r1["spy_discesa"], r2["spy_discesa"]),
+                          mesi_su_cento(leva_due(S[k], interessi)), mesi_su_cento(spy.reindex(S[k].index))))
     for k, (nome, leva, _, _) in PAPER.items():
         una("paper" if k in NEL_PAPER else "tolta dal paper", nome, leva, S[k])
     return pd.DataFrame(righe)
@@ -135,10 +149,10 @@ def main() -> None:
     t.to_csv(QUI / "confronto_spy.csv", index=False, float_format="%.4f")
     p = lambda v: f"{v * 100:+.1f}%".replace(".", ",")          # noqa: E731
     L = ["# Paper e demo contro lo SPY, anno per anno (2016 - 11 dicembre 2026)", "", "Scritto da `stock/paper/confronto_spy.py` (come si conta: in testa al file). Ogni strategia parte da 10.000 $.", "",
-         "| Dove | Strategia | Leva | Anni in guadagno | Anni in perdita | Anni sopra lo SPY | Guadagno l'anno (SPY) | Discesa peggiore (SPY) |", "|---|---|---|---|---|---|---|---|"]
+         "| Dove | Strategia | Leva | Anni in guadagno | Anni in perdita | Anni sopra lo SPY | Mesi in guadagno su cento (SPY) | Guadagno l'anno (SPY) | Discesa peggiore (SPY) |", "|---|---|---|---|---|---|---|---|---|"]
     for r in t.itertuples():
         L.append(f"| {r.posto} | {r.strategia} | {r.leva} | {r.in_guadagno} su {r.anni} | {r.in_perdita.replace(' ', ', ')} | {'' if r.posto == 'confronto' else f'{r.sopra_lo_spy} su {r.anni}'} | "
-                 f"{p(r.annuo)} ({p(r.spy_annuo)}) | {p(r.discesa)} ({p(r.spy_discesa)}) |")
+                 f"{r.mesi_su_cento} ({r.spy_mesi_su_cento}) | {p(r.annuo)} ({p(r.spy_annuo)}) | {p(r.discesa)} ({p(r.spy_discesa)}) |")
     (QUI / "CONFRONTO_SPY.md").write_text("\n".join(L) + "\n", encoding="utf-8")
     print("\n".join(L))
 

@@ -1,5 +1,8 @@
 # Azioni americane: la scheda del mercato
 
+**È la scheda dei fatti** (il proprietario, 1° gennaio 2027): qui sta solo quello che sarebbe vero anche se non avessimo mai provato nessuna strategia. Mai esiti, strategie nominate o «questo tipo di idea perde»: quelli stanno in `STATO.md`, nel registro e nelle revisioni.
+Ogni riga ha la data; una più vecchia di sei mesi si ricontrolla. Chi calcola propone al massimo tre righe a fine prova, la sessione le scrive.
+
 Area «stock», sessione «trading stock», ripartita da zero l'11 dicembre 2026. Regole: `REGOLE_COMUNI.md` (valgono tutte), `AREE.md`
 (qui si scrive solo in `stock/`, `dashboard/app/components/stock/`, `ops/aree/stock/`). Niente del lavoro di prima dell'11 dicembre.
 
@@ -26,9 +29,7 @@ salta. Gli incarichi agli agenti sono fissi: `INCARICHI.md`.
 ## Il conto: Alpaca, solo demo (paper)
 * Indirizzo del conto demo: `https://paper-api.alpaca.markets`. Il servizio rifiuta ogni altro indirizzo (il conto vero è
   `api.alpaca.markets`: vietato finché il proprietario non chiede i soldi veri).
-* **Due conti demo.** Il primo (regola sul VIX) gira sulla macchina: chiavi in un file di root (`/etc/trading-stock/alpaca.env`). Il secondo (quattro
-  strategie a leva 2, `demo2/`; la 56 l'ha tolta il proprietario il 23/12) gira anche lui sulla macchina dal 23 dicembre 2026, non più da una routine della sessione: chiavi in un file di root. La sessione lo legge e basta.
-  Mai chiavi nel repository.
+* **Due conti demo**, tutti e due sulla macchina, con le chiavi in file di root: mai chiavi nel repository. Cosa ci gira è scritto in `STATO.md`, non qui.
 
 ## Gli orari (ora di New York; in Italia di solito +6 ore)
 | Fascia | Ora di New York | Fonte |
@@ -56,10 +57,10 @@ salta. Gli incarichi agli agenti sono fissi: `INCARICHI.md`.
 | Dividendi | chi è comprato li incassa, chi è venduto li paga | regola di borsa |
 | Adesione a un'operazione volontaria (offerte di riacquisto, scambi di azioni, offerte di diritti; dal 30 dicembre 2026) | **100 $ per ogni adesione**, cioè l'1% di un conto da 10.000 $ | listino di Alpaca rivisto l'11 dicembre 2026 («Voluntary Corporate Actions Processing: $100 per unique election») |
 | Debito per comprare oltre il 100% (dal 20 dicembre 2026, per le prove nuove) | 6,75% l'anno, contato su 360 giorni | **verificato il 30 dicembre 2026** sul listino di Alpaca («Brokerage Fee Schedule», rivisto l'11 dicembre 2026: «Default Margin Lending Interest Rate 6.75%»; segue il tasso della Fed); prima le prove usavano il 3% fisso, meno dei buoni del Tesoro nel 2023-2026 |
-| Margine dei corti (dal 19 dicembre 2026, per le prove nuove) | il conto non va mai sotto zero; ogni giorno si controlla il margine minimo (corti sotto 5 $: il più alto fra 2,50 $ a quota e il 100% del valore; da 5 $ in su: il più alto fra 5 $ a quota e il 30%; lunghi: 25%, **30% sui fondi quotati**, pagina di Alpaca letta dal revisore della 224); sotto il minimo, chiusura forzata alla chiusura del giorno | regole di Alpaca riportate dal revisore della prova 109 [da ricontrollare su Alpaca] |
-| Tetto dell'esposizione di notte (dal 31 dicembre 2026, per le regole nuove) | comprati più venduti allo scoperto al massimo il 200% del conto quando si apre (è il limite di Alpaca per chi tiene la notte). Una versione che a pieno carico lo supera **non si scrive**: non si può fare (visto nella 302) | regola del conto (Reg T, `regt_buying_power`) |
-| Debito con una gamba corta (dal 22 dicembre 2026, per le prove nuove) | il ricavato dei corti NON riduce il debito: il 6,75% si paga sui lunghi oltre il 100% del conto; accanto, solo come informazione (fuori dall'esame e dal criterio), la stessa variante con il debito compensato dal ricavato | sessione principale, prove 128 e 133 (vale circa 2-3 punti l'anno); **verificato il 30 dicembre 2026** sul «Margin Disclosure Statement» di Alpaca: il saldo su cui si pagano gli interessi è il debito «increased by the value of securities held short», cioè il ricavato dei corti non lo riduce |
-| Corti sulle società (prove a eventi) | si escludono i fondi quotati (a leva, inversi, chiusi), scritto nelle regole prima del calcolo; si tiene il segno di prestabilità del giorno, quando c'è | revisore della prova 109: un quarto degli eventi erano fondi; su Alpaca solo circa 1 candidato su 10 è prestabile |
+| Margine dei corti (dal 19 dicembre 2026, per le prove nuove) | il conto non va mai sotto zero; ogni giorno si controlla il margine minimo (corti sotto 5 $: il più alto fra 2,50 $ a quota e il 100% del valore; da 5 $ in su: il più alto fra 5 $ a quota e il 30%; lunghi: 25%, **30% sui fondi quotati**, pagina di Alpaca); sotto il minimo, chiusura forzata alla chiusura del giorno | regole di Alpaca [da ricontrollare su Alpaca] |
+| Tetto dell'esposizione di notte (dal 31 dicembre 2026, per le regole nuove) | comprati più venduti allo scoperto al massimo il 200% del conto quando si apre (è il limite di Alpaca per chi tiene la notte). Una versione che a pieno carico lo supera **non si scrive**: non si può fare | regola del conto (Reg T, `regt_buying_power`) |
+| Debito con una gamba corta (dal 22 dicembre 2026, per le prove nuove) | il ricavato dei corti NON riduce il debito: il 6,75% si paga sui lunghi oltre il 100% del conto; accanto, solo come informazione (fuori dall'esame e dal criterio), la stessa variante con il debito compensato dal ricavato | **verificato il 30 dicembre 2026** sul «Margin Disclosure Statement» di Alpaca: il saldo su cui si pagano gli interessi è il debito «increased by the value of securities held short», cioè il ricavato dei corti non lo riduce |
+| Corti sulle società (prove a eventi) | si escludono i fondi quotati (a leva, inversi, chiusi), scritto nelle regole prima del calcolo; si tiene il segno di prestabilità del giorno, quando c'è | fra gli eventi di prezzo forti un quarto sono fondi, e su Alpaca solo circa 1 di quei titoli su 10 è prestabile (contato nel dicembre 2026) |
 
 ## La probabilità di battere il confronto (dal 25 dicembre 2026, per le prove nuove)
 «Probabilità di battere lo SPY (o la versione base), con lo sconto, almeno 0,80» vuol dire **due numeri, tutti e due almeno 0,80**: lo Sharpe della strategia sopra quello del
@@ -83,11 +84,11 @@ regole nuove con una gamba venduta usano al massimo 20-25 titoli, o un fondo com
   solo i giorni fino al 31 dicembre 2024 (`VAULT.md`).
 * Ogni serie si controlla prima di entrare in una prova (buchi, fusi, feste, frazionamenti, dividendi, società sparite).
 * **Dal 25 dicembre 2026, per le prove nuove con azioni singole**: le barre corrette di Alpaca passano da `correggi()` di `ricerca/rettifiche.py`
-  (80 giorni fra il 2016 e il 2026 in cui Alpaca corregge uno scorporo nel verso sbagliato e inventa un crollo o un balzo).
+  (121 giorni fra il 2016 e il 2026, elenco completato il 1° gennaio 2027: Alpaca corregge uno scorporo nel verso sbagliato, o sbaglia di un giorno la data di un frazionamento, e inventa un crollo o un balzo).
 * **Dal 26 dicembre 2026, per le prove nuove con bilanci, moduli o eventi di società**: la società di una serie di prezzi si prende da `ricerca/legame.py` (`attacca()`), mai
-  dal simbolo; i numeri dei bilanci al loro giorno sono in `ricerca/dati/conti/` (`ricerca/scarica_conti.py`); altre 43 voci (anticipi dei clienti, spesa di ricerca, cassa, debito, magazzino, investimenti, riacquisti), 2012-2024, in `ricerca/dati/conti_voci/` (`ricerca/scarica_conti_voci.py`). Chi usa le aste conta anche 0,0043 $ per azione per lato (misura 193).
+  dal simbolo; i numeri dei bilanci al loro giorno sono in `ricerca/dati/conti/` (`ricerca/scarica_conti.py`); altre 43 voci (anticipi dei clienti, spesa di ricerca, cassa, debito, magazzino, investimenti, riacquisti), 2012-2024, in `ricerca/dati/conti_voci/` (`ricerca/scarica_conti_voci.py`). Chi usa le aste conta anche 0,0043 $ per azione per lato.
 * **Dal 28 dicembre 2026**: le barre giornaliere di Alpaca **a volume zero** si buttano prima di ogni conto: ripetono l'ultimo prezzo di titoli sospesi o usciti dalla borsa, a volte per mesi,
-  e poi riprendono con un'altra società (83.383 barre su 9 milioni nei file della 176). Per un titolo che non c'è più si indica sempre la data (`asof`).
+  e poi riprendono con un'altra società (83.383 barre su 9 milioni nei file di casa). Per un titolo che non c'è più si indica sempre la data (`asof`).
 * **Dal 29 dicembre 2026**: l'elenco dei titoli (`ricerca/dati/titoli_alpaca.csv`) **non ha molte società uscite dalla borsa** (per esempio TWTR, SIVB, ATVI): da solo non fa mai da universo, nemmeno per i
   titoli presi a caso. Si parte da `simboli_noti()` di `ricerca/simboli.py` e si tengono i simboli che hanno barre in quei giorni.
 * **Dal 30 dicembre 2026, per le prove nuove col valore di borsa**: il numero di azioni si prende da `ricerca/dati/azioni_frontespizio.parquet` (frontespizio dei bilanci, scritto da `ricerca/scarica_azioni_frontespizio.py`),
@@ -109,5 +110,12 @@ regole nuove con una gamba venduta usano al massimo 20-25 titoli, o un fondo com
   `ricerca/prova_272/completa.py` (barre già in casa: `dati/p272/giorni_mancanti.parquet`). Per i frazionamenti serve l'elenco vero: il salto fra prezzo grezzo e corretto prende anche gli scorpori (GE 2023, EXC 2022).
 * **Dal 30 dicembre 2026**: ad Alpaca mancano tre dividendi di SPY (18/3/2016, 15/6/2018 e, solo nell'elenco delle operazioni societarie, 20/12/2024: circa mezzo punto l'uno). Il rendimento totale dello SPY si
   prende da Yahoo (`ricerca/dati/SPY.csv`). La chiusura delle barre giornaliere di Alpaca non è sempre quella d'asta (SPY 12/3/2020: 255,24 contro 248,11): chi usa le aste legge le aste.
-* **Dal 29 dicembre 2026**: le serie giornaliere salvate dalle prove 13 e 176 sono **senza** la commissione di 0,0043 $ per azione per lato. Chi le riusa prende quelle con la commissione in `ricerca/dati/p217/` (si rifanno con
-  `ricerca/prova_217/commissione.py`).
+* **Quote frazionarie (1° gennaio 2027)**: Alpaca le accetta solo con ordini validi per il giorno («day») in orario di borsa. Nelle aste («opg» e «cls») **anche chi compra ha solo quote intere**: con 10.000 $ una regola che compra in asta usa posizioni abbastanza grandi, e il ricercatore riporta quanto è investito davvero.
+* **Date dei conti (1° gennaio 2027)**: i comunicati 8-K con la voce 2.02, con l'ora della SEC, sono pronti in `ricerca/dati/p334/annunci.parquet` (`ricerca/annunci.py`, 2015-2024, 176.160 annunci di 6.995 società). La data prevista dall'anno prima (+364 giorni) cade fra un giorno prima e due dopo
+  quella vera nel 69-72% dei casi; quella di registrazione per l'assemblea, prevista allo stesso modo, sta entro 5 giorni nel 68,5%.
+* **Cedole di Alpaca (1° gennaio 2027)**: cominciano il 4 gennaio 2016; fino al 2018 non hanno data di registrazione né di pagamento, nel 2019 quasi mai, piene dal 2021. La data di stacco c'è sempre.
+* **Depositi 8-K già in casa (1° gennaio 2027)**: `ricerca/dati/p184/depositi.parquet` ha tipo, voci e ora di accettazione (2004-2024) di quasi tutte le società; mancano 902 società di `legame_tutte.parquet`.
+* **Numero di scambi (1° gennaio 2027)**: ogni barra di Alpaca ha anche `n` (scambi) e `vw` (prezzo medio pesato); quelli giornalieri 2016-2024 sono in `ricerca/dati/p330/`.
+* **Fondi che oggi Alpaca non fa vendere allo scoperto** (visto il 1° gennaio 2027): SOXX e XBI.
+* **Fonti che vietano gli scarichi automatici o non rispondono (1° gennaio 2027)**: il sito della borsa di Taiwan (mopsov.twse.com.tw) e l'archivio dell'agenzia dell'energia (`eia.gov`, cartella `archive/`) li vietano nel `robots.txt`; le pagine SSRN rispondono 403. Prima di usare un sito si guarda il suo `robots.txt`.
+  Wikimedia accetta 10 richieste al minuto da chi non si identifica; la pagina di Wikipedia con l'elenco dell'S&P 600 esiste solo dal 2018; i ricavi mensili di Taiwan si prendono da FinMind (300 richieste l'ora, quota divisa con altri).
