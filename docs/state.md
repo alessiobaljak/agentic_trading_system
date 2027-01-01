@@ -1,10 +1,10 @@
 # Stato sistema (snapshot)
-_Generato: 2027-01-01 16:25 UTC_
+_Generato: 2027-01-01 16:42 UTC_
 - macchina: non letta qui (lo stato lo fa GitHub): disco, memoria e orologio sono nella risposta «stato» della macchina
 
 ## Il bot (un solo processo: paper, demo e conto vero)
 - stato: **running** (🟢 online)
-- ultimo heartbeat: 2027-01-01 16:24 UTC
+- ultimo heartbeat: 2027-01-01 16:42 UTC
 - DRY_RUN: True
 
 ## Paper F5 (strategie nuove, eseguito dal bot)
@@ -87,12 +87,12 @@ _Generato: 2027-01-01 16:25 UTC_
 - Ordini sotto il prezzo, 24 ore: tolta dal paper; valore finale 994.37 USDT, 4 monete rimaste in mano, fermo dal 2026-12-29 20:50 UTC
 - Gemello sui dati del demo, F5 con la tendenza e il tetto al 50%: acceso, equity 1,020.79 (+2.08%), 8 long e 5 short, ordini limite eseguiti 11 su 13, aggiornato 2027-01-01 15:47 UTC
 - Gemello sui dati del demo, G1: acceso, equity 1,049.97 (+5.00%), 31 long e 22 short, ordini limite eseguiti 110 su 119, aggiornato 2027-01-01 15:47 UTC
-- Monete di tendenza: acceso, equity 994.93 (-0.51%), 4 casi aperti, 0 in attesa, 0 chiusi, 0 stop; non fatti: {'senza perpetuo': 4}; lista letta fino alle 2027-01-01 12:20 UTC, aggiornato 2027-01-01 15:57 UTC
+- Monete di tendenza: acceso, equity 987.28 (-1.27%), 4 casi aperti, 1 in attesa, 0 chiusi, 0 stop; non fatti: {'senza perpetuo': 4}; lista letta fino alle 2027-01-01 16:20 UTC, aggiornato 2027-01-01 16:39 UTC
   - 20270101-0421-08 aperto | 1000LUNC:0.03322 EDEN:0.04625 ARKM:0.05928 ATOM:0.946 BLUR:0.002828 SOMI:0.1843 POWER:0.09141 SAND:0.02756 AKE:0.0003598 FIL:0.4529 YB:0.0656
   - 20270101-0614-15 aperto | VIRTUAL:0.2889 PROVE:0.1045 OP:0.06431 POWER:0.09687 CETUS:0.01548 AGT:0.03769 AIOT:0.05574 AVAX:5.541 MIRA:0.02619 WLD:0.237 TRX:0.28613
   - 20270101-0820-11 aperto | ADA:0.1262 BIGTIME:0.004207 KGEN:0.07231 SEI:0.03005 AVAX:5.571 TIA:0.2566 COLLECT:0.0416 AT:0.04476 ZK:0.006661 FIGHT:0.015049 SOMI:0.1844
   - 20270101-0820-13 aperto | TURBO:0.000533 JELLYJELLY:0.03294 ATOM:0.952 AT:0.04476 SEI:0.03005 XAI:0.004482 WIF:0.1173 AKE:0.0003566 TST:0.00977 ZKP:0.02539 AVNT:0.04228
-- Comprare i crolli: acceso, equity 1,000.00 (+0.00%), minimo 1,000.00, 0 aperti, 0 chiusi; non fatti: nessuno; candele fino alle 2027-01-01 16:10 UTC, aggiornato 2027-01-01 16:14 UTC
+- Comprare i crolli: acceso, equity 1,000.00 (+0.00%), minimo 1,000.00, 0 aperti, 0 chiusi; non fatti: nessuno; candele fino alle 2027-01-01 16:25 UTC, aggiornato 2027-01-01 16:30 UTC
 - mercato demo, letture pubbliche: regole: NON LETTO (HTTP 451)
 
 F5, gli ordini:
@@ -170,7 +170,7 @@ Funding e spese veri, in % dell'equity del giorno (funding: + incassato; spese: 
 - non letto: manca la chiave del conto demo (BINANCE_DEMO_API_KEY nel .env; c'è solo sulla macchina)
 
 ## G1 oggi, moneta per moneta: paper e demo (sola lettura)
-Letto il 2027-01-01 16:25 UTC. In % del conto, paper/demo; + comprato, − venduto. Paper G1: `/paper_g1/posizioni` (l'ultimo ribilancio, ai prezzi di allora); demo: `positionRisk`, valore della posizione ai prezzi di adesso sull'equity del conto ridotto (1,100.48 USDT). La differenza mescola esecuzione e movimento dei prezzi dal ribilancio (problema 87): lo scarto di esecuzione allo stesso prezzo è il confronto del bot, nella sezione del demo.
+Letto il 2027-01-01 16:42 UTC. In % del conto, paper/demo; + comprato, − venduto. Paper G1: `/paper_g1/posizioni` (l'ultimo ribilancio, ai prezzi di allora); demo: `positionRisk`, valore della posizione ai prezzi di adesso sull'equity del conto ridotto (1,100.48 USDT). La differenza mescola esecuzione e movimento dei prezzi dal ribilancio (problema 87): lo scarto di esecuzione allo stesso prezzo è il confronto del bot, nella sezione del demo.
 - demo: non letto: manca la chiave del conto demo (c'è solo sulla macchina)
 - ETHFIUSDT -10.28/— · ASTERUSDT -9.93/— · SKYUSDT -9.17/— · AVAXUSDT +8.21/— · VVVUSDT -8.04/— · 1000SHIBUSDT +7.50/—
 - ELSAUSDT -7.49/— · PROMUSDT -7.49/— · ADAUSDT +7.45/— · LITUSDT -7.38/— · FARTCOINUSDT -7.17/— · SUIUSDT +7.13/—
@@ -211,11 +211,11 @@ _Nessuna coppia ha passato in questo run._
 |---|---|---|
 | holdout | 1 | 0.1% |
 | consistency | 17 | 1.3% |
-| total_return | 1207 | 91.4% |
+| pf_ex_top | 3 | 0.2% |
 | regime | 22 | 1.7% |
 | recovery | 64 | 4.8% |
+| total_return | 1207 | 91.4% |
 | trades | 6 | 0.5% |
-| pf_ex_top | 3 | 0.2% |
 
 - quasi-passaggi (un solo criterio, di poco): **1** — sono i semi delle mutazioni del run successivo
 
@@ -225,11 +225,11 @@ _Nessuna coppia ha passato in questo run._
 |---|---|---|
 | holdout | 153 | 0.5% |
 | consistency | 589 | 1.7% |
-| total_return | 26463 | 78.0% |
+| pf_ex_top | 242 | 0.7% |
 | regime | 2815 | 8.3% |
 | recovery | 2737 | 8.1% |
+| total_return | 26463 | 78.0% |
 | trades | 936 | 2.8% |
-| pf_ex_top | 242 | 0.7% |
 
 - quasi-passaggi (un solo criterio, di poco): **40** — sono i semi delle mutazioni del run successivo
 
