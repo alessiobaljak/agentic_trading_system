@@ -131,3 +131,10 @@ Nessuna che blocchi. L'esito senza i cinque eventi migliori resta positivo ma pi
 * HistData 2000-2002 apre la domenica alle 19:00 di New York e nel 2004-2005 ha prezzi sparsi di sabato: `scarica.controlla_ora` si ferma anche se l'ora è giusta.
 * HistData: dollaro neozelandese dal 2005, corone svedese e norvegese dal 2008; australiano del 2000 quasi vuoto.
 * HistData EURUSD non ha prezzi dal pomeriggio del 12 al 17 agosto 2003.
+
+## Note dopo la revisione (sessione principale, 1° gennaio 2027)
+Revisione: `forex/revisioni/2027-01-01-prove-028-029.md`, verdetto PASS. La versione A e le tre condizioni non cambiano.
+* **Versione B**: qui divide la quota fra le sole valute che hanno il prezzo; nella prova 28 la divide fra tutte quelle ammesse. Con la regola della 28 la somma è +39,1%, non +44,1%, con gli stessi anni in perdita. La B non decide.
+* Con le differenze vere di ogni operazione, misurate sugli archivi degli scambi, la A resta +33,2% con gli stessi quattro anni in perdita.
+* `REGOLE.md` dice che nessuna prova del forex aveva guardato quegli anni: non è del tutto vero, due prove ne avevano usato i cambi giornalieri della Banca centrale europea, per altre domande. La regola non ne dipende.
+* Chi un giorno la usasse deve rileggere il calendario della banca il giorno prima di ogni entrata: la riunione del 18 marzo 2020 fu annullata la domenica prima.

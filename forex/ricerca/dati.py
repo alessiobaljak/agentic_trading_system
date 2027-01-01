@@ -28,6 +28,7 @@ def pulisci(d: pd.DataFrame) -> pd.DataFrame:
 
 
 def minuti(coppia: str, anni=None, prova: int | None = None) -> pd.DataFrame:
+    """I minuti ripuliti. Il prezzo è quello di vendita da giugno 2009; prima è quello di acquisto (revisore, 1° gennaio 2027): attenti a protezioni e ordini a limite."""
     anni = list(anni or range(2016, 2025)); libera = prova is not None and aperta(prova)
     if max(anni) > FINE_SVILUPPO.year and not libera: raise PeriodoChiuso("il 2025-2026 è chiuso (forex/VAULT.md)")
     pezzi = [pd.read_parquet(f) for a in anni for f in sorted((DATI / ("chiuso" if a > 2024 else "minuti")).glob(f"{coppia}_{a}*.parquet"))]

@@ -12,3 +12,8 @@
 11. **Controllo con una soglia che lascia passare proprio l'errore atteso**: `controlla_ora` chiede il 90% delle domeniche giuste, il cambio di regola dell'ora ne sbaglia 3-4 su 52. Provare ogni controllo con l'errore che deve trovare.
 12. **Scarico che finisce senza dire cosa manca**: `chiuso` scrive in `mancanti.txt` e dice «finito». Contare i file attesi.
 13. **Programmi di controllo che leggono una tabella con la forma vecchia**: le prove 1-17 leggono `differenze.csv` per anno; dal 1° gennaio 2027 c'è anche il mese (2020 con due campioni, lira con dodici).
+14. **Prezzo a un minuto di HistData prima di maggio 2009: è quello di acquisto**, non di vendita (le due colonne degli scambi sono rovesciate; marzo 2004 misto). Cercare protezioni, obiettivi e ordini a limite su quegli anni; controllo con `p028_lato_prezzo`.
+15. **«Spese doppie per prudenza» senza misura**: negli anni 2000-2003 il doppio del 2016-2024 è sotto il vero. Gli archivi con i due prezzi ci sono dal 2000: misurare con `p028_differenze_vere`.
+16. **Riunione annullata o spostata**: 18 marzo 2020 (annullata il 15) e 18 marzo 2009 (era il 17, spostata il 13 febbraio) valgono −8,5% e +8,7% del conto a 3 volte. Controllare quando si è saputo, non solo se la data è giusta.
+17. **Controllo dell'ora solo in inverno ed estate** (`orologio_bce.py`): non vede le settimane fra i due cambi d'ora, dove un orologio sbagliato si nota. Usare `p028_orologio`.
+18. **Verifica che copia la regola ma cambia la divisione delle quote**: prova 029, versione B (divide fra le valute con il prezzo, la 028 fra tutte). Confrontare le funzioni dei pesi, non solo quelle delle operazioni.
