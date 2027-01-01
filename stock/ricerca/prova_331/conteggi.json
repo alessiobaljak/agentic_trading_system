@@ -1,0 +1,54 @@
+{
+ "righe_G": 74954,
+ "cessioni": 56008,
+ "di_chi_comanda": 53999,
+ "senza_ripetizioni": 53382,
+ "V1": {
+  "societa_giorni": 6894,
+  "scartati": {
+   "senza_serie": 1699,
+   "fondo": 0,
+   "prezzo": 3635,
+   "scambi": 5159,
+   "sotto_1milione": 17396,
+   "senza_barra_entrata": 0
+  },
+  "per_anno": {
+   "2016": 586,
+   "2017": 658,
+   "2018": 660,
+   "2019": 663,
+   "2020": 838,
+   "2021": 1041,
+   "2022": 768,
+   "2023": 826,
+   "2024": 854
+  }
+ },
+ "V3": {
+  "societa_giorni": 2901
+ },
+ "fondi_esclusi": [],
+ "V2": {
+  "societa_giorni": 2026,
+  "scartati": {
+   "senza_serie": 533,
+   "fondo": 0,
+   "prezzo": 851,
+   "scambi": 1566,
+   "sotto_1milione": 3979,
+   "senza_barra_entrata": 0
+  },
+  "per_anno": {
+   "2016": 170,
+   "2017": 243,
+   "2018": 222,
+   "2019": 229,
+   "2020": 236,
+   "2021": 407,
+   "2022": 309,
+   "2023": 172,
+   "2024": 38
+  }
+ }
+}

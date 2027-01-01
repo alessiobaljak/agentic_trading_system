@@ -1,0 +1,4 @@
+ora_utc,versione,descrizione,stato,esito
+2027-01-01 08:43,V1,"X-5 / X-1, primo 10%",non eseguita,"fermata al primo controllo dei dati; nessun rendimento"
+2027-01-01 08:43,V2,"X-10 / X-1, primo 10%",non eseguita,"fermata al primo controllo dei dati; nessun rendimento"
+2027-01-01 08:43,V3,"X-5 / X-1, primo 20%",non eseguita,"fermata al primo controllo dei dati; nessun rendimento"
