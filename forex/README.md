@@ -46,6 +46,17 @@ risultati delle altre, nemmeno di crypto e azioni; vede prima il **2016-2024** (
 * Gli interessi sui contanti fermi del conto non si contano, né a favore né contro.
 * **Ordini in attesa**: un ordine a limite è eseguito solo se il prezzo passa oltre il livello di almeno una differenza; un ordine a stop si riempie al livello più lo scarto, o all'apertura del minuto se il prezzo ha saltato. Se nello stesso minuto si toccano stop e obiettivo, vale lo stop.
 
+### Quanto è grande una candela rispetto alla spesa
+`ricerca/candele_spese.csv` (rifatto con `ricerca/candele_spese.py`): ampiezza mediana, dal minimo al massimo, di una candela fra le 8 e le 17 di Londra, divisa per la spesa di un giro intero. Serve per il conto a mente di chi scambia in giornata; non dice niente su chi guadagna.
+| Coppia | Spesa di un giro | 5 minuti | 15 minuti | 1 ora | 4 ore |
+|---|---|---|---|---|---|
+| GBPUSD | 0,022% | 2,4 volte | 4,3 | 8,8 | 14,9 |
+| EURUSD | 0,017% | 2,3 | 4,1 | 8,7 | 14,6 |
+| GBPJPY | 0,026% | 2,2 | 3,8 | 7,9 | 13,4 |
+| USDJPY | 0,019% | 2,0 | 3,6 | 7,4 | 12,4 |
+| USDZAR | 0,077% | 1,2 | 2,2 | 4,6 | 7,7 |
+| EURTRY | 0,119% | 0,6 | 1,0 | 2,2 | 3,6 |
+
 ## I dati
 | Dato | Da dove | Note |
 |---|---|---|
