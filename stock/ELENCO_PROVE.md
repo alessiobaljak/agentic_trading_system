@@ -347,9 +347,9 @@ proprietario del 21 dicembre: rendere più della borsa senza scendere di più, i
 | 327 | Comprare le società andate male prima della loro assemblea dei soci | no | B, E (−0,8% contro 14,4% l'anno: si muovono quasi come le altre piccole) | non aperto |
 | 328 | A novembre comprare i titoli in perdita che i fondi comuni hanno venduto per le tasse | no | C, E (4,1% contro 14,6% l'anno, discesa più piccola; perde in tre anni) | non aperto |
 | 329 | Comprare chi chiude appena sopra un dollaro intero, vendere chi chiude appena sotto | no | A, B, E (−12,1% contro 15,2% l'anno: anche senza spese l'effetto non c'è) | non aperto |
-| 330 | Scommettere sul ritorno indietro dei movimenti fatti da tanti piccoli scambi | in corso | in calcolo | non aperto |
+| 330 | Scommettere sul ritorno indietro dei movimenti fatti da tanti piccoli scambi | no | E (11,2% contro 14,6% l'anno, discesa −58%: il segnale c'è, ma scende troppo e vive solo senza scarto di prezzo) | non aperto |
 | 331 | Vendere dopo i grandi regali di azioni fatti dai dirigenti | in corso | in calcolo | non aperto |
-| 332 | Comprare i titoli difficili da prestare poco prima della cedola, quando chi li ha prestati li richiama | in corso | in coda | non aperto |
+| 332 | Comprare i titoli difficili da prestare poco prima della cedola, quando chi li ha prestati li richiama | in corso | in calcolo | non aperto |
 | 333 | Comprare i titoli difficili da prestare prima della data che dà il voto in assemblea | in corso | in coda | non aperto |
 
 

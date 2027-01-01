@@ -16088,9 +16088,14 @@
   {
    "numero": 330,
    "nome": "Scommettere sul ritorno indietro dei movimenti fatti da tanti piccoli scambi",
-   "esito": "in corso",
-   "perche": "in calcolo",
-   "motivi": [],
+   "esito": "no",
+   "perche": "E (11,2% contro 14,6% l'anno, discesa −58%: il segnale c'è, ma scende troppo e vive solo senza scarto di prezzo)",
+   "motivi": [
+    {
+     "lettera": "E",
+     "frase": "Perde soldi in qualche anno"
+    }
+   ],
    "con_numeri": false,
    "riga_tabella": null,
    "versione": null,
@@ -16167,7 +16172,7 @@
    "numero": 332,
    "nome": "Comprare i titoli difficili da prestare poco prima della cedola, quando chi li ha prestati li richiama",
    "esito": "in corso",
-   "perche": "in coda",
+   "perche": "in calcolo",
    "motivi": [],
    "con_numeri": false,
    "riga_tabella": null,
