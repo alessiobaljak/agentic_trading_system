@@ -56,5 +56,14 @@ I crolli di tutto il mercato, quando si riempiono dieci ordini insieme e la disc
 ## Adottata dalla sessione principale (1° gennaio 2027, prima di ogni calcolo)
 Regole com'erano, nessun cambio.
 
-## Chiuso prima del calcolo
-Lo riempie la sessione principale dopo la verifica.
+## Chiuso prima del calcolo (sessione principale, 1° gennaio 2027, dopo la verifica di strategy-researcher; nessun rendimento calcolato)
+1. **Ordine che torna quando si libera un posto**: solo se l'apertura di quella candela è sopra il limite; altrimenti è perso per quel giorno e si conta.
+2. **Moneta in posizione alle 00:00**: nessun ordine per tutto il giorno; chi esce alle 00:00 conta come occupata. Al massimo un riempimento al giorno per moneta.
+3. **Più riempimenti che posti nella stessa ora**: il minuto non si legge; entra prima chi ha il rapporto più basso fra chiusura dell'ora e prezzo limite, poi il nome.
+4. **Posto che si riusa**: l'uscita a tempo, all'apertura, lo libera nella stessa candela; lo stop dalla candela dopo.
+5. **Prezzo già sotto il limite alle 00:00**: eseguito al limite con le spese a mercato.
+6. **Controllo del numero tondo**: le distanze si rimescolano fra tutte le monete del giorno con distanza fra 1% e 8%, prima del filtro sulle posizioni; poi ogni estrazione applica posizioni e 10 posti come il vero. Livello finto = chiusura(d−1) / (1 + distanza), ordine a quel livello × (1 − x).
+7. Tutte e tre le versioni, con le stesse 200 estrazioni (seme 363): dove cade il vero per conto composto, Sharpe settimanale e netto medio per operazione.
+8. **Quota**: 10% del conto delle 00:00, senza tagli se il conto scende in giornata; si riporta l'esposizione massima.
+9. Dieci giorni peggiori al minuto: solo per le versioni che passano; si possono scaricare i minuti che mancano.
+10. **Bordi**: 1% e 8% compresi, tolleranza di un miliardesimo; riempito solo se il minimo è strettamente sotto; il prezzo limite non si arrotonda al passo di prezzo.
