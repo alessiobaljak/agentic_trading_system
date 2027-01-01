@@ -1,8 +1,9 @@
 # Il regista, area azioni: memoria
 
-## Strategie di oggi (30 dicembre 2026)
-* **Paper (12)**: 13, 20, 35, 50, 56, 60, 61, 88, 96, 116, 153, 176 (scheda `stock/ricerca/prova_217/STRATEGIE.md`).
-* **Demo 1**: la regola sul VIX (prova 34, `B premio|R=10|positivo|lungo_o_fuori`). **Demo 2**, leva 2: 20, 50, 88, 96.
+## Strategie di oggi (1° gennaio 2027)
+* **Paper**: la notte con il modello (176) e il conto tutte insieme (224, che dentro continua a calcolare le sue undici regole).
+* **Demo**: la regola sul VIX (34, primo demo) e le feste a leva 2 (20, secondo demo).
+* Le altre sono spente dal 31 dicembre 2026 e non si riaccendono. Obiettivo dal 1° gennaio 2027: ogni anno in guadagno, ogni mese quando si può, e più dello SPY con discesa non peggiore.
 * Tutte hanno già visto il 2025-2026 da sole: per un conto insieme non è un periodo pulito.
 
 ## Prove già fatte sulle strategie insieme (stessi anni)
@@ -19,6 +20,9 @@ Versioni provate prima della 224: **26**. Con la 224: **29**. (La 76, direttore 
 ## Prove del regista
 * **224** (regole `REGOLE_224.md`, risultati `RISULTATI_224.md`, 30 dicembre 2026): calcolate A, B, C. A 20,8% l'anno, discesa -18,2% (SPY 14,8%, -33,7%; parti uguali 18,2%, -21,6%; VIX da sola 17,3%, -16,8%): **non passa** per la sola condizione contro la migliore da sola.
   B non passa (3, 4, 7, caso); C non passa (2, due anni in perdita); parti uguali non proponibili (esame). 2025-2026 non aperto. Nessun revisore. Versioni di conti insieme provate: 29.
+
+* **346** (regole `REGOLE_346.md`, 1° gennaio 2027): le quattro accese in un conto solo (notte intera, borsa nel resto). **Regole salvate, calcolo fermo alla parità** (`RISULTATI_346.md`): la notte rifatta contro `serie_176.csv` fa 0,984 (serve 0,998); è il criterio scritto male, non il codice (a frazioni senza filtro 0,99994). Nessuna versione calcolata: restano 29 provate.
+  Misura (`misura/346_*`, `misura_346.py`, `prezzi_346.py`): conto224, vix e feste somigliano (0,44-0,83), la notte no (0,02). Sotto la quota intera la notte a 10.000 $ non si compra (42% dei corti saltano a un quarto); con soldi veri le aste chiedono 30.000 $.
 
 ## File
 `posizioni.py` (posizioni giornaliere delle 11 strategie su fondi), `misura.py` (misura preliminare), uscite in `misura/`; `calcolo_224.py` e `lettura_224.py` (prova 224), uscite in `risultati_224/`. Tutto solo fino al 31/12/2024.
