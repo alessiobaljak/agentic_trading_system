@@ -62,7 +62,7 @@ _PAROLE = (                                                   # l'ordine in cui 
                              r"|\*\*ferm[ao]\*\*|\*\*non ancora\*\*|\bper ora no\b|\bsi riguarda quando\b"
                              r"|\baspetta (?:i dati|il proprietario|la risposta)\b|\bdecide il proprietario\b"
                              r"|\bappena il proprietario\b", re.IGNORECASE)),
-    ("provata", re.compile(r"→\s*prov[ae]\s+\d+")),
+    ("provata", re.compile(r"→\s*\**\s*prov[ae]\s+(\d+)")),      # anche in grassetto: «→ **prova 305»
 )
 
 
@@ -123,6 +123,10 @@ def leggi(percorso: Path = REGISTRO) -> dict:
         if c:
             conto = int(c.group(1))
     idee, sezione = leggi_idee(righe)
+    for v in idee:                                            # la prova c'è ma è ancora «da fare» (esito nel registro): l'idea aspetta, non è provata
+        if v["stato"] == "provata" and all(prove.get(int(n), [])[3:4] == ["da fare"] for n in dict(_PAROLE)["provata"].findall(v["testo"])) \
+                and not _MARCA.search(v["testo"]):
+            v["stato"] = "in attesa"
     return {"prove": prove, "conto": conto, "idee": idee, "sezione_idee": sezione,
             "stati": Counter(v["stato"] for v in idee),
             "idee_aperte": [(v["n"], v["titolo"]) for v in idee if v["stato"] == "aperta"],
@@ -147,7 +151,7 @@ def riepilogo(dati: dict, ultime: int = 5, massimo: int = 20) -> list:
                         ("in attesa", "in attesa")):
             numeri = [str(v["n"]) for v in idee if v["stato"] == s]
             if numeri:
-                righe.append(f"  {nome}: {', '.join(numeri)}")
+                righe.append(f"  {nome}: {'… ' if len(numeri) > 30 else ''}{', '.join(numeri[-30:])}")
     righe.append("ultime prove (numero, descrizione, verdetto):")
     for n in sorted(prove)[-ultime:]:
         c = prove[n]
@@ -163,12 +167,77 @@ def riepilogo(dati: dict, ultime: int = 5, massimo: int = 20) -> list:
     return righe[:massimo]
 
 
+# L'esito si taglia solo dopo una freccia o i due punti: prima spariva anche «Il Bitcoin che passa un numero tondo»
+_CODA = re.compile(r"\s*(?:→|->|:)\s*\*{0,2}\s*(?:prova \d+: )?(?:non passa|passa|bocciat\w|promettente|no)\b(?! solo).*$")
+
+
 def senza_numeri(testo: str) -> str:
     """Il nome di un'idea senza risultati: via percentuali, rapporti e statistiche (regola di pietra, `research/VAULT.md`)."""
     t = re.sub(r"\([^()]*%[^()]*\)", "", testo)
     t = re.sub(r"[+−-]?\d[\d.,]*\s*(%|punti)", "…", t)
     t = re.sub(r"\b(Sharpe|t robusto|t|p|probabilità|percentile)\s+(di\s+)?[+−-]?\d[\d.,]*", r"\1 …", t)
-    return re.sub(r"\s*(→|->|:)?\s*\*{0,2}\s*(prova \d+: )?\b(non passa|passa|bocciata|promettente|no)\b.*$", "", t).strip()
+    return _CODA.sub("", t).strip()
+
+
+# ---- i titoli senza esiti (1° gennaio 2027: 87 titoli dicevano com'era andata una prova o dove sta una strategia) ----
+# 1. Un inciso è il pezzo fra «(», «;» e «)». Se dentro c'è una di queste parole dice com'è andata una prova o dove sta una strategia: si toglie intero.
+_ESITO = re.compile(
+    r"(?:(?<=\()|;)[^;()]*?(?:"
+    r"\bpaper\b|\bdemo\b|\bcont[oi] ver[oi]\b|\bsoldi veri\b|\bFAIL\b|\bPASS\b|«voglio partire con|\bsecondo conto\b|\bparti \d+, \d+"      # dove sta
+    r"|\brevisione\b|\bbacktest-auditor\b|\bstrategy-(?:improver|combiner)\b|\bmigliorare le strategie\b|\bvoce (?:P\d+|\d+ (?:di|del))\b"  # chi la rivede
+    r"|\bbocciat\w+|\bvalidat\w+|\bpromettent\w+|\briapert[aeio]\b|, quasi\b|\bultimo tentativo\b|\bcandidata del\b|\bperiodo chiuso aperto\b"  # l'esito
+    r"|\bgià vist[aeio]\b(?! dagli autori)|\bha già visto\b|\bè già stat\w vist\w|\bdopo aver(?:ne)? vist\w|\bvariante di \w+ vista\b|\bF5 vista\b"  # già visti
+    r"|\bnat[ao] (?:da|dal|dalla|dai|dopo)\b|\bderivata dalla \d|\bdal (?:fatto|confronto)\b|\bprova \d+: |\bdomenica \d+ dicembre\b"      # nata da un'altra
+    r"|\bdopo la (?:prova )?\d{2,3}\b|\bdopo il (?:cancello|confronto)\b|\bdopo la misura\b"
+    r"|\bconferma (?:sul 2025-2026|di [FG]\d+)\b|\bcommittate con i risultati\b"
+    r")[^;()]*(?=[;()]|$)")
+
+# 2. Una parola di esito dentro la frase principale: si toglie la parola, la frase resta. I primi cinque vanno prima degli incisi, così la parente non sparisce.
+_CAMBI = [(re.compile(a), b) for a, b in (
+    (r"\*\*", ""),                                                                                  # il grassetto: fino alla prova 56 lo avevano solo quelle riuscite o quasi
+    (r",? (?:già )?nel paper(?: a tavolino)?(?: e sul demo)?(?=[),])", ""),                         # «(la 35, già nel paper)» → «(la 35)»
+    (r",? (?:mai eseguita|non misurabile)\b", ""),
+    (r"\b(?:seguito|ripresa|ricontrollo|miglioramento) della (?:V\d della )?(\d+)(?:, già vist\w [^;)]*)?", r"vicina alla \1"),
+    (r",? segnal[ei] già vist[oi]\b[^;():]*(?=[;():]|$)", ""),
+    (r", nat[ao] (?:dal|dalla|dopo) [^;():]*", ""), (r"[:;] decide [^;()]*\bbot\b[^;()]*", ""), (r"\bcome il bot oggi\b", "com'è"),
+    (r",? conferma sul 2025-2026[^;:)]*| e sul 2025-2026\b", ""),
+    (r"\b(\d{2,3})[ -]V\d\b", r"\1"), (r"\b[VT]\d della (\d{2,3})\b", r"la \1"), (r"\((\d{3}) [A-D]\)", r"(\1)"),      # la versione scelta
+    (r"\bdelle \d+ strategie del paper\b", "di più strategie"), (r"\ble strategie del paper(?: e del demo)?", "più strategie"),
+    (r"(più strategie in un conto solo), le \d+ .*$", r"\1"), (r"\bfamiglia F5 e famiglia G1 metà e metà\b", "due famiglie metà e metà"),
+    (r"\bsulle strategie lunghe [\d, ]+ e la regola sul VIX\b", "su sei strategie lunghe"), (r": la 13 e altre sette in parti uguali\b", ": in parti uguali"),
+    (r"\bil gruppo del secondo demo\b", "un gruppo di strategie"), (r" del secondo demo\b", ""), (r"\b(cont[oi]) ver[oi]\b", r"\1"),
+    (r"(?<=strategia|strategie) in corso\b|(?<=quattro) in corso\b", ""), (r"\bserie promosse\b", "serie già fatte"), (r"\bsegnali promossi\b", "segnali già fatti"),
+    (r",? accanto (?:all'originale|alle originali)(?: sul Nasdaq)?\b", ""), (r" senza sguardo nel futuro\b", ""), (r"\baiutano anche sulle\b", "sulle"),
+    (r"\bLe due strategie di Binance\b", "Due strategie"), (r"\bF5 e G1 si sarebbero scelte così anche guardando\b", "Le regole vicine a F5 e G1 guardando"),
+    (r"\b(?:la )?conferma della prova\b", "come la prova"), (r"\bcome conferma di (?=[A-Z]\d)", "come "), (r"\b(?:la )?conferma (?=su(?:l|lle|lla)?\b)", ""),
+)]
+
+# 4. La parola cercata: «--doppioni bocciata» oggi risponde con l'elenco delle bocciate.
+_PAROLA = re.compile(r"(?:non |nel |sul |in |il |la |del |della )?(?:passa\w*|regge\w*|valid[ao]\w*|bocciat\w*|promoss\w*|promettent\w*|scartat\w*|fail|pass|paper|demo|cont[oi] ver[oi]|soldi veri|revision\w*|"
+                     r"revisore|auditor|improver|combiner|conferm\w*|perd(?:e|ono|ita|ite)|guadagna\w*|in corso|quasi|migliore|vault|2025|2026|si|no)")
+
+
+def senza_esiti(testo: str) -> str:
+    """Il nome di una prova senza dire com'è andata né dove sta la strategia (regola di pietra, `research/VAULT.md`)."""
+    t = testo
+    for cerca, metti in _CAMBI[:5]:
+        t = cerca.sub(metti, t)
+    while (n := _ESITO.sub(" ", t)) != t:
+        t = n
+    for cerca, metti in _CAMBI[5:]:
+        t = cerca.sub(metti, t)
+    t = re.sub(r"\s+([,;:)])", r"\1", re.sub(r"\s{2,}", " ", t))
+    t = re.sub(r"\(\s*[;,]\s*", "(", re.sub(r";\s*([,;])", r"\1", t))
+    return re.sub(r"\s*\(\s*\)", "", re.sub(r"\s*[;,]\s*\)", ")", t)).strip(" ;,")
+
+
+def parla_di_esiti(parola: str) -> bool:
+    """La parola cercata chiede com'è andata, non di che cosa parla."""
+    return bool(_PAROLA.fullmatch(parola.strip().lower()) or re.fullmatch(r"[\s\d.,%+−-]+", parola))
+
+
+def _nome(testo: str, n: int) -> str:
+    return _corto(senza_esiti(senza_numeri(testo)), n)
 
 
 def _piatto(testo: str) -> str:
@@ -199,7 +268,7 @@ def doppioni_azioni(parola: str, registro: Path | None = None, area: str = "azio
         c = [x.strip() for x in r.strip().strip("|").split("|")]
         if len(c) < 5 or not c[0].isdigit():
             continue
-        riga = f"{area} {c[0]}: {_corto(senza_numeri(c[2]), 150)} ({_corto(senza_numeri(c[3]), 40)}; {_corto(senza_numeri(c[4]), 50)})"
+        riga = f"{area} {c[0]}: {_nome(c[2], 150)} ({_nome(c[3], 40)}; {_nome(c[4], 50)})"
         if w in _piatto(" ".join(c[2:5])):
             nome.append(riga)
         elif _nelle_regole(registro.parent / "ricerca" / f"prova_{int(c[0]):03d}" / "REGOLE.md", w):
@@ -212,14 +281,14 @@ def doppioni(dati: dict, parola: str) -> list:
     w, nome, regole = _piatto(parola), [], []
     for n, c in sorted(dati["prove"].items()):
         if w in _piatto(c[0]):
-            nome.append(f"prova {n}: {_corto(senza_numeri(c[0]), 170)}")
+            nome.append(f"prova {n}: {_nome(c[0], 170)}")
         elif any(_nelle_regole(f, w) for f in _regole_di(c[0])):
-            regole.append(f"prova {n}: {_corto(senza_numeri(c[0]), 170)}")
-    nome += [f"idea {v['n']}: {_corto(senza_numeri(v['titolo']), 130)}" for v in dati["idee"] if w in _piatto(v['testo'])]
+            regole.append(f"prova {n}: {_nome(c[0], 170)}")
+    nome += [f"idea {v['n']}: {_nome(v['titolo'], 130)}" for v in dati["idee"] if w in _piatto(v['testo'])]
     for f in sorted((RADICE_P5 / "idee").glob("*/scheda.md")):
         testo = f.read_text(encoding="utf-8")
         if w in _piatto(testo):
-            nome.append(f"scheda {f.parent.name}: {_corto(senza_numeri(testo.splitlines()[0].lstrip('# ')), 130)}")
+            nome.append(f"scheda {f.parent.name}: {_nome(testo.splitlines()[0].lstrip('# '), 130)}")
     return nome + regole + doppioni_azioni(w) + doppioni_azioni(w, REGISTRO_FOREX, "forex") or ["nessun doppione con questa parola: prova anche autore, titolo dello studio e meccanismo"]
 
 
@@ -241,6 +310,9 @@ def main(argv=None):
     p.add_argument("--doppioni", help="solo nomi, senza risultati: l'unica ricerca permessa a chi scrive un'idea nuova")
     a = p.parse_args(argv)
     dati = leggi(REGISTRO)     # il percorso letto qui (non il default della funzione): i test lo cambiano
+    if a.doppioni and parla_di_esiti(a.doppioni):
+        print("questa parola chiede com'è andata una prova, non di che cosa parla: cerca il meccanismo, l'autore o il titolo dello studio")
+        return
     if a.doppioni:
         print("\n".join(a_schermo(doppioni(dati, a.doppioni))))
         return

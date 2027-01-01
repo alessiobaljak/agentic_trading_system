@@ -555,3 +555,134 @@ Poi: «deve fare una revisione degli agenti e capire se manca qualcosa per perme
 
 **1° gennaio 2027, 12:33 UTC (tutte le aree).** «Fai tutte e 5, per i guadagni non ho mai detto ogni gg ma ogni mese si o almeno ogni anno questo sempre». Le cinque aggiunte: (1) una scheda dei fatti per ogni area, per chi cerca e chi calcola, mai i risultati; (2) il blocco dei risultati delle altre prove anche per chi calcola; (3) i dati mai usati scaricati quando la macchina è ferma; (4) il revisore sugli strumenti del forex; (5) una pagina con le soglie per i soldi veri, da approvare insieme. Non si aggiungono: i risultati a scout e ricercatore, un bibliotecario, un agente del rischio, più giri degli scout.
 L'obiettivo nelle regole passa da «ogni giorno» a «ogni mese quando si può, ogni anno sempre».
+
+## L'elenco breve com'era in CLAUDE.md fino al 1° gennaio 2027
+Copiato parola per parola quando `CLAUDE.md` è stato ridotto alle sole regole (quel file arriva da solo anche a chi cerca e a chi calcola, e diceva quali strategie erano andate bene). Le decisioni intere sono sopra, con la loro data.
+
+
+* **18-19 ottobre**: autonomia — si cerca da soli, senza chiedere permessi, finché ci sono strategie valide; il paper si può usare
+  per misurare (`research/programma5/REGOLE.md`, `research/programma6/METODO.md`).
+* **20 ottobre**: un solo registro di tutte le prove e di tutte le idee, `research/REGISTRO.md` (coda unica nella sezione 5:
+  nessuna idea si perde, ognuna o si prova o si scrive perché no).
+* **21 ottobre**: si giudica sul passato di Binance; il paper è una conferma, non una condizione.
+* **23 ottobre**: l'obiettivo è il profitto, con qualunque tipo di strategia (in giornata, scalping, a settimana, eventi, nuove
+  quotazioni); il trading di ogni giorno non va mai lasciato indietro (`research/programma7/METODO.md`).
+* **24 ottobre**: «non bocciare 0,91 se ogni anno si alza la soglia»: una strategia ogni anno positiva, con il t sopra 3 e lo
+  Sharpe corretto intorno a 0,90 non si boccia → paper e demo; i soldi veri solo quando il proprietario lo chiede esplicitamente
+  (`docs/backlog.md`, P26). **L'8 novembre il proprietario ha chiarito**: lo 0,90 l'ha fissato la sessione, non lui; non è un muro
+  («se era di qualche punto sotto potevamo procedere, non essere così severo»): conta il profitto, sul passato e in avanti.
+* **1° novembre**: niente attese fisse (né 26, né 52, né 104 settimane); i numeri vanno al proprietario ogni lunedì.
+* **5 novembre**: «si cambia, e sono d'accordo miglioriamo quello che già funziona»: ogni giro delle 4 ore raccoglie i dati e
+  migliora G1 (`research/programma7/MIGLIORARE_G1.md`); un'idea nuova solo con un perché forte.
+* **6-7 novembre**: il capitale per i soldi veri è piccolo (250 euro, poi la prova a 1.000 USDT sul demo); eventi spenti sul demo;
+  il conto vero partirà vuoto e comprerà alla mezzanotte, senza copiare a metà giornata il paper (backlog P26).
+* **7 novembre**: «chi scrive una strategia non la valuta, chi la valuta non la modifica, e il passaggio di gate lo decido io»; poi
+  «decidi tu il passaggio al paper, confermo niente vault e branch, valori per le prove confermati»: il **paper lo decide la sessione
+  principale**; demo, soldi veri e ogni riavvio che tocca gli ordini li approva il proprietario. Nelle prove: commissioni 0,05% a
+  mercato e 0,02% con ordine limite, scarto di prezzo 0,01% su BTC, ETH e SOL e 0,02% sulle altre; nessun vault per data (superato
+  l'11 dicembre: torna il periodo chiuso).
+* **8 novembre**: «non voglio che nessuna delle strategie ora in paper o in demo vada persa [...] devono rimanere tutte in corso»:
+  G1 sul demo, G1, G1 neutra, G11, F5 ed eventi restano accese (spegnerne una solo con il suo ok; test
+  `tests/test_strategie_restano_accese.py`). Il vault non si pulisce. Due agenti nuovi: chi migliora le strategie in corso e chi
+  sceglie quale usare in produzione. La ricerca nuova la fanno gli agenti: la 1:1:1 (una moneta, un intervallo, una strategia) su 4
+  ore e un giorno, il riesame delle prove bocciate di poco, le monete nate dopo ottobre, le idee in coda.
+* **9 novembre**: «va bene sharpe»: la soglia dello Sharpe corretto per l'esame è **0,80** (proposta dell'allocatore,
+  `allocazione/REGOLE.md`), con ogni anno positivo e t da 3; sotto i 500 USDT una strategia sola. La revisione di G1 del 12 novembre
+  (`audits/reports/2026-11-12-G1_CONTO_VERO.md`) ricorda che le regole di G1 scritte prima dicevano 0,95: la soglia è scesa dopo il
+  risultato, per decisione del proprietario.
+* **11 novembre**: «non fermarti a cercarne di nuove [...] dovremmo continuare a provare cose nuove»: la ricerca nuova va avanti a
+  ogni giro accanto al miglioramento di G1 (strategy-scout propone, strategy-researcher esegue, backtest-auditor giudica); le aree del
+  repository separate (`AREE.md`).
+  Lo stesso giorno: lo Sharpe corretto si calcola contando le **famiglie di prove simili** (`research/programma6/asticella.py`), non le
+  prove una per una; la miscela F5 + M7 + K2 (prova 28, PASS tecnico al riesame) si misura a tavolino ogni settimana, senza ritocchi.
+* **21 novembre**: «voglio che abbandoni le ricerche classiche, standard da manuale [...] inizia a pensare totalmente fuori dagli schemi come
+  un AI farebbe»:
+  la ricerca nuova pensa **anche** fuori dagli schemi (corretto l'11 dicembre: il divieto delle idee da manuale era una lettura sbagliata); un'intelligenza artificiale chiamata a consumo che decide entrate e
+  uscite è un'area a sé (`trader_ai/`, sessione «trading AI», prima a soldi finti simulati). Le strategie in corso restano; le regole
+  dell'esame non cambiano (`docs/decisioni_del_proprietario.md`).
+* **22 novembre**: «perché aspetti il mio via libera, le idee le devi provare in automatico»: le idee nuove si provano da sole con il
+  flusso di sempre; si aspetta il proprietario solo per spese, registrazioni a servizi esterni, demo, soldi veri, riavvi e spegnimenti, e
+  quando fa una domanda (prima si risponde).
+* **23 novembre**: «Sì scrivilo»: il «Sharpe corretto» è una **probabilità che non sia fortuna** (soglia 0,80); ogni strategia si
+  giudica con lo sconto per le prove **una volta sola, quando viene scelta** (G1: prova 57, 0,945), poi solo in avanti; le prove nuove con
+  il conto di oggi (`research/programma6/ANALISI_SHARPE_CORRETTO.md`).
+* **23 novembre**: il trading AI (`trader_ai/`) gira su **un conto demo di Binance suo** (1.000 USDT, separato da G1) con
+  **Opus 5.5** e un **tetto di 5 euro al giorno** controllato nel codice; conto e chiavi li crea il proprietario; sessione «trading AI» riaperta.
+* **25 novembre**: «metti F5 come candidata per il conto piccolo»: il conto vero (spento) eseguirà **F5** al posto di G1; il demo resta
+  su G1 e nessuna strategia si spegne.
+* **27 novembre**: «l'esame delle prove due modi di contare un pò più giusti usali»: dispersione V simmetrica e settimane efficaci (t
+  robusto) insieme, la regola di prima accanto; le prove già viste che ora passano vanno dal revisore prima del paper. Riavvio del bot con
+  le correzioni dell'audit approvato (il vecchio sistema smette di girare nel bot).
+* **28 novembre**: «se mi dici che con 250USD è meglio G1 procedi»: il conto vero (spento) torna a **G1** al posto di F5, capitale
+  il saldo vero dei future di Binance (circa 250 USDT, letto dal bot, sotto un tetto di sicurezza); prima dell'accensione le revisioni
+  e la sua richiesta esplicita.
+* **3 dicembre**: «F5 performò sempre meglio di G1 per cui nel caso in live andremo con quella e partiremo con 1k live»: il conto vero
+  (spento) torna a **F5** con il saldo letto da Binance; il demo resta su G1. «sono sorpreso che non hai mai riprovato
+  con indicatori, supporti residenze come un vero trader»: i supporti e le resistenze diventano la prova 171.
+  Poi: «non esiste un massimo il conto vero userà sempre il valore presente su Binance future per USDT»: niente tetto (solo un limite
+  tecnico di 10 milioni), e i versamenti entrano alla decisione dopo, senza chiudere niente.
+* **7 dicembre**: «Si cambia a 300% per F5 e G1 [...] Non è meglio cambiare tutte le strategie attuali a 300%? Come se fino a ieri era
+  200 e da oggi 300»: G1, G1 neutra, G11 e F5 (paper, demo e conto vero spento) passano dal 200% al **300%** (ogni lato 150% del valore;
+  prove 158, 174 e il capitale finale del 6 dicembre); i limiti salgono di 1,5 volte (somma dei pesi 3,0 sul conto vero e 3,5 sul demo,
+  90% per moneta). Gli eventi restano com'erano. Dalla prima decisione dopo il riavvio (G1 a mezzanotte, F5 il lunedì).
+* **11 dicembre**: «io ti ho solo chiesto di pensare anche fuori dagli schemi, non SOLO [...] le tue idee devono venire anche da fonti come
+  papers, books, forum oppure inventarle tu»: le idee nuove vengono da ogni fonte (studi, libri, forum di trader, dati, idee inventate dalla
+  sessione; dal 12 dicembre anche i video), da manuale e fuori dagli schemi, in ordine di guadagno atteso (`docs/leve_di_profitto.md`,
+  `.claude/agents/strategy-scout.md`).
+  Lo stesso giorno, **il periodo chiuso**: le prove dalla 184 si calcolano e si giudicano solo fino al 31 dicembre 2024; dal 1° gennaio 2025
+  il periodo resta chiuso per ogni idea e si apre una volta sola per la prova che ha passato esame e revisione, con lo stesso codice, prima
+  del paper o del demo (`research/VAULT.md`, `research/src/vault.py`, `tests/test_vault.py`).
+* **7 dicembre (azioni)**: «non è lo scettico [...] ma i dati che devono dirci se una strategia è valida oppure no»: nessuna idea si
+  scarta prima del calcolo con una stima; ogni idea si prova sui dati, e resta senza prova solo se il dato non esiste (scritto quale e
+  quanto costa). Le 72 idee delle azioni scartate senza dati si riaprono. Vale come principio per ogni area.
+* **8 dicembre (azioni)**: «Se l'abbiamo sistemato sulle crypto perché qui no?»: lo Sharpe corretto delle azioni si conta come quello delle
+  crypto dal 27 novembre (dispersione simmetrica, giorni efficaci), soglia 0,80; la regola di prima accanto; le prove già fatte si ricontano
+  e quelle che passassero vanno dal revisore (oggi: `stock/ricerca/giudizio.py`).
+* **11 dicembre (azioni)**: «l'asticella deve sempre rimanere stabile [...] ogni nuova idea deve vedere solo i propri dati chiusi»,
+  «Sì procedi»: niente sconto per il numero delle prove; un'idea passa se batte lo SPY con probabilità almeno 0,80 sui suoi dati del
+  2016-2024 e poi batte lo SPY anche sui suoi dati chiusi (2025-settembre 2026); il revisore controlla il programma, non l'idea
+  (oggi: `stock/VAULT.md` e `stock/README.md`; dal 29 dicembre contano solo le versioni della prova stessa).
+* **12 dicembre**: «La proposta su BFUSD per ora scartala [...] io sto cercando strategie come F5 dove ho punti percentuale ogni giorno»:
+  l'interesse sulla garanzia è scartato; le proposte del mattino mettono prima le strategie che rendono punti percentuali, poi i ritocchi
+  dei costi; anche i video sono una fonte di idee (`docs/leve_di_profitto.md`, `.claude/agents/strategy-scout.md`). Lo stesso giorno: «si
+  parte al 300%»: il conto vero (spento) partirà con F5 al 300%, non al 200% proposto dalla revisione dell'8 dicembre; dopo uno stop
+  riparte da solo il lunedì dopo; lo scout cerca idee «almeno due volte al giorno» (giri delle 08:17 e delle 20:17).
+  La sera: «devi per forza trovare qualcosa per fare bene quando il mercato sale, in pratica altre strategie»: priorità alle strategie che
+  guadagnano nei rialzi per un motivo proprio, da affiancare a F5; il periodo chiuso aperto per la prova 205 (F5 + 20% Bitcoin) anche
+  sotto l'esame, per sua scelta.
+* **15 dicembre**: «il conto vero si apre a gennaio; da qui a fine anno devi trovare altre strategie o migliorare quelle attuali: questo è
+  il tuo obiettivo finché non ce la fai»: il progetto in corso fino al 31 dicembre è questo (`docs/SESSION_STATE.md`).
+  Lo stesso giorno, **la regola delle compagne**: una strategia che perde in qualche anno va bene se, accanto a F5 o G1 con quote fisse, batte
+  la base da sola e la base + 20% Bitcoin, anche su un periodo diverso; «prima di qualsiasi decisione fammi vedere i risultati» (prova 224).
+* **16 dicembre**: «va bene che il revisore deve fare challenge, ma non è che ha l'obbligo di smontare tutto», poi «sì fai i tre cambi al
+  revisore»: il revisore dice se un risultato è vero o falso (non «dimostra che è falso»), scrive «cosa regge» con lo stesso spazio dei
+  problemi, e spiegare da dove viene un guadagno non è un difetto; la checklist resta intera (`.claude/agents/backtest-auditor.md`).
+* **25 dicembre**: «per gennaio aspettiamo possiamo partire anche dopo preferisco avere più dati da confrontare»: cade la data del 4 gennaio
+  2027; il conto vero resta spento finché lo dice lui, nessuna strategia è scelta; paper e demo avanti, il confronto ogni lunedì.
+
+* **27 dicembre**: «basta terzi conti demo [...] fai in modo che i conti paper siano esattamente replicanti quelli del demo, così ogni volta
+  non devo aprire un conto demo»: **non si chiedono più conti demo nuovi**. Ogni strategia ha un conto paper da 1.000 USDT con lo stesso
+  codice dei due demo contro una borsa finta, dal 28 dicembre («Riavvia il bot ed accendi») con prezzi, monete e funding del mercato vero, più due
+  gemelli sui dati del demo per controllo (`bot/portafoglio/paper_come_demo.py`, `borsa_finta.py`); una strategia
+  nuova entra lì. I due demo che ci sono restano, e misurano quanto la copia è fedele.
+* **29 dicembre**: «dovrei vedere mesi [...] lasciando anche gli importi di partenza originali»: in dashboard **un conto solo per strategia**, con lo storico
+  e gli importi di sempre; dal 28 dicembre prosegue con le regole del demo e i prezzi veri. Un cambio non nasconde e non azzera mai lo storico.
+  Lo stesso giorno, **l'ordine non si salta mai**: 2021-2024 → esame e revisione → 2025-2026 → paper («errore gravissimo di processo»: il 28 dicembre le prove
+  302 e 305 erano entrate nel paper senza il 2025-2026; controllo in `tests/test_paper_dopo_il_periodo_chiuso.py`, regola in `research/VAULT.md`).
+  Poi: «voto minimo resta lo stesso»: l'esame **non conta più le altre prove** (né il numero né le famiglie; supera l'11, il 23 e il 27 novembre): ogni anno positivo, t robusto
+  da 3, probabilità da 0,80 sulla sola serie della strategia (`research/programma6/ASTICELLA.md`, sezione 8). La regola di pietra vale anche per le azioni.
+  La sera: «se ordini sotto non hanno passato toglile ma questa idea [...] mi piaceva, cercane altre così»: i due conti con gli ordini sotto il prezzo (prova 305) sono tolti dal
+  paper e restano in dashboard con lo storico; lo scout cerca altre idee con ordini in attesa.
+
+* **30 dicembre**: «fai in modo che la sessione stock smetta di continuare a chiedere conferma di cercare nuove idee, deve farlo sempre»: cercare e provare idee **non si chiede mai**, in ogni area (`REGOLE_COMUNI.md` sezione 1, controllo in
+  `.claude/hooks/controllo_domande.py`). Lo stesso giorno: «creare un altro agente separato sia per crypto che per stock che lavori cercando di usare le strategie in paper tutte insieme per provare a massimizzare i risultati, come se fosse un altro step del
+  nostro flusso»: nasce **strategy-combiner** (il regista), un passo fra il paper e la scelta del capitale (`REGOLE_COMUNI.md` sezione 4b, `research/insieme/`). Gli ordini sotto il prezzo restano fuori dal paper (tolti il 29).
+  La sera, dopo la dashboard nuova: «ogni sezione abbia la propria dignità senza ripetizione di informazioni» (Strategie: come vanno tutte; Dettagli: il confronto e una alla volta; Agenti; Domande per te; Archivio); «vedo che c'è allocatore e miglioratore fermi»: **strategy-improver lavora ogni giorno** nel giro
+  delle 08:17, un passo vero alla volta; l'allocatore resta il lunedì. «Se una strategia passa 2021-2024 **apri in auto, non chiudere**»: dopo l'esame e il PASS del revisore il 2025-2026 si apre senza chiedere, i controlli in più informano e non bloccano (`research/VAULT.md` regola 4). «Se hai delle domande per me
+  **mettile nella Dashboard**»: ogni domanda in attesa va anche in `domande/crypto.json` (`domande/README.md`).
+
+* **31 dicembre**: «le due sessioni crypto e stock devono seguire stessi processi, protocollo, agenti e modi di lavorare, quello che cambia possono essere solo gli agenti scout e ricercatore [...] per essere specifici del settore»: sei agenti uguali per tutti, due per settore (`strategy-scout`, `strategy-researcher` per le crypto; `-azioni` per le azioni),
+  la scheda di ogni area in `REGOLE_COMUNI.md` sezione 5b, incarichi fissi in `research/INCARICHI.md`, il controllo ogni lunedì con `python3 -m scripts.parita_aree`. Le decisioni sulle azioni dal 15 al 30 dicembre sono in `docs/decisioni_del_proprietario.md`.
+  Poi: «per quanto riguarda gli anni metti per ora **nessuno in perdita**»: nell'esame delle prove nuove ogni anno in guadagno, per le crypto e per le azioni.
+
+Da `REGOLE_COMUNI.md`, tolti lo stesso giorno: G1 ha perso 996 giorni su 2.156 sul passato. Eccezioni sugli anni in perdita decise dal proprietario il 31 dicembre 2026: per le azioni la 176, la regola sul VIX, la 20 e il conto insieme («Ok solo queste 4», 13:02 UTC); per le crypto «Eventi» («No, Eventi resta accesa»).

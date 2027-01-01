@@ -30,6 +30,9 @@ _VIETATI = [
     # buchi segnalati dalla sessione delle azioni il 29 dicembre 2026 (stock/backlog.md), chiusi il 31
     r"PROGRAMMA_OGNI_GIORNO", r"METODO_REVISIONE", r"da_fare_proprietario", r"domande_intermediari", r"stock/(insieme|miglioramenti)\b", r"forex/(insieme|miglioramenti|revisioni|paper|servizio|STATO|backlog)", r"components/(stock|forex)", r"domande/\w+\.json", r"research/insieme",
     r"prova_\d+/(?!REGOLE\.md|[\w/]*\.py\b)",
+    # revisione degli agenti del 1° gennaio 2027: il registro senza opzioni stampava i verdetti, e questi documenti dicono che cosa gira e com'è andata
+    r"research\.src\.registro(?!\s+--doppioni)\b(?=\s*($|[|;&>-]))", r"docs/(backlog|capito|conto_vero|parita_aree)", r"PROPOSTA_CLAUDE_MD", r"test_(strategie_restano_accese|anni_in_perdita)", r"scripts/parita_aree",
+    r"agents/(strategy-(improver|combiner)|portfolio-allocator|gate2-reconciler)", r"lib/(strategie|dettagli)", r"research/miglioramenti", r"bot/portafoglio",
 ]
 _LARGHE = re.compile(r"\b(rg|find|git\s+(log|show|grep))\b|\bgrep\b")       # una ricerca larga nel repository mostra i risultati di tutti
 _UN_FILE_DI_CODICE = re.compile(r"\bgrep\b(?![^|;&]*\s-\w*[rR])[^|;&]*\.py\s*($|[|;&])")   # lecita: grep in un file .py, senza -r

@@ -11,7 +11,7 @@ dell'11 dicembre 2026. Le regole proprie di un mercato (dati, spese, orari, cont
   aspetta che un altro sia finito e nessuno si dimentica (il proprietario, 23 ottobre e 11 dicembre 2026: «non è sequenziale, dovete provare
   anche quelle»). I mesi in guadagno sono l'obiettivo del conto intero (più strategie diverse insieme), non un filtro sulle idee. Accanto, si migliorano le strategie che già
   guadagnano e si portano presto sul conto vero (con l'ok del proprietario). Le idee si ordinano per guadagno atteso, non per novità.
-* Detto onestamente: nessuna strategia vince tutti i giorni (G1 ha perso 996 giorni su 2.156 sul passato); si cercano giorni piccoli che,
+* Detto onestamente: nessuna strategia vince tutti i giorni; si cercano giorni piccoli che,
   sommati, fanno un guadagno che regge.
 * **Ogni giorno** la sessione deve poter dire con un numero e la sua fonte: cosa ci ha avvicinato al profitto e cosa abbiamo capito. E
   **porta lei una proposta di profitto** (una volta al giorno, all'ora del suo giro), senza aspettare le domande del proprietario.
@@ -87,7 +87,7 @@ cancellare `/tmp/pip-*` a mano dopo aver preso questa versione. Controllo: `test
 
 6. **Chi resta nel paper e in dashboard** (il proprietario, 31 dicembre 2026: «c'erano strategie con anni in perdita, oppure aveva creato un cluster chiamato secondo demo con dentro più strategie, ma non va bene, cioè deve seguire le regole che gli abbiamo dato»):
    * **nessuna strategia accesa con un anno in perdita**, nemmeno fra quelle entrate prima della regola: si ferma, lo storico resta e si vede in Archivio con il motivo;
-   * **le eccezioni le decide solo lui**, con le sue parole scritte: per le azioni la 176, la regola sul VIX, la 20 e il conto insieme («Ok solo queste 4», 31 dicembre 2026, 13:02 UTC); per le crypto «Eventi» («No, Eventi resta accesa», stesso giorno). Per le prove nuove non ci sono eccezioni;
+   * **le eccezioni le decide solo lui**, con le sue parole scritte: in `docs/decisioni_del_proprietario.md` (31 dicembre 2026). Per le prove nuove non ci sono eccezioni;
    * **una scheda per strategia** (lui, alla sessione stock, stesso giorno: «dobbiamo avere una scheda per strategia»): mai un gruppo mostrato come una strategia sola. Se due strategie usano lo stesso conto demo (non se ne aprono altri), i soldi di ognuna sono separati. Il conto «insieme» del regista (sezione 4b) è una strategia come le altre e deve passare lo stesso esame, anni compresi;
    * **i demo sono la prova degli ordini**: fuori dalla classifica e dal grafico a confronto, in tutte le aree; una strategia va sul demo solo dopo il percorso intero e con il suo sì. Un demo senza una strategia così resta vuoto.
    Controllo: `python3 -m scripts.parita_aree` (riga «Strategie accese con un anno in perdita») e `tests/test_anni_in_perdita.py`.
@@ -127,7 +127,7 @@ Il proprietario, 31 dicembre 2026: «le due sessioni crypto e stock devono segui
 | Anno | 365 giorni | 252 sedute | 260 giorni di scambi |
 | Capitale | 1.000 USDT sul demo e sui conti nuovi, 10.000 sui paper di sempre | 10.000 $ | 10.000 $ per strategia, leva scritta prima, al massimo 5 volte |
 | Costo di tenere le posizioni | funding | interessi sul debito, prestito dei corti, dividendi | interessi della notte nei due versi, con il margine dell'intermediario |
-| Piano del miglioratore | `research/programma7/MIGLIORARE_G1.md`, `MIGLIORARE_F5.md`; diario `research/miglioramenti/LOG.md` | `stock/miglioramenti/PIANO.md` e `LOG.md` | cartella miglioramenti nella cartella forex |
+| Piano del miglioratore | i file `MIGLIORARE_*.md` in `research/programma7/`; diario `research/miglioramenti/LOG.md` | `stock/miglioramenti/PIANO.md` e `LOG.md` | cartella miglioramenti nella cartella forex |
 | Memoria del revisore | `audits/` | `stock/revisioni/` | cartella revisioni nella cartella forex |
 | Memoria del revisore degli ordini | `reviews/` | `stock/revisioni/` | cartella revisioni nella cartella forex |
 | Memoria del confronto settimanale | `gate2/` | `stock/revisioni/` | cartella revisioni nella cartella forex |
