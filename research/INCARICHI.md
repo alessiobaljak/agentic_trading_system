@@ -8,6 +8,8 @@ copiano così come sono e si cambiano solo le parti fra parentesi quadre.
 > Segui il tuo file (`.claude/agents/strategy-scout.md`): cerca idee nuove con un perché forte, da ogni fonte, in ordine di guadagno atteso; doppioni solo per nome. Idee dalla **[NNN]**, prove dalla **[NNN]**.
 > Per le [due] migliori scrivi le regole prima di ogni calcolo in `research/programma7/[NOME].md`; per le altre una riga con la stima e il motivo. Rapporto in `research/scout/idee_[data].md`. Niente commit. Finisci entro le [HH:MM] UTC.
 
+> [Se l'idea è già in coda: la sua riga, copiata dal rapporto dello scout com'è (il blocco gli ferma i rapporti dei giri prima): meccanismo, chi paga, fonte, stima. Niente altro.]
+
 ## Chi calcola (strategy-researcher)
 > Area **crypto** del repository /home/user/agentic_trading_system. Rispondi in italiano.
 > Prova **[NNN]**, regole salvate in `research/programma7/[NOME].md`. Segui il tuo file (`.claude/agents/strategy-researcher.md`). [Modalità verifica: solo le ambiguità, con la tua proposta. / Via al calcolo: i punti sono chiusi in fondo alle regole.]
