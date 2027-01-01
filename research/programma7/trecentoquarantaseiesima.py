@@ -466,24 +466,47 @@ def calcola():
                 ops = versione(nome, si, so)
                 g = serie_di(ops, spese_s, pagato_s)
                 vault.controlla_serie(g, "giorni")
-                ops.to_csv(USCITA / f"operazioni_{nome}_{tipo}.csv.gz", index=False)
+                ops[["giorno"] + [k for k in ops.columns if k != "giorno"]].to_csv(USCITA / f"operazioni_{nome}_{tipo}.csv.gz", index=False)
                 g.to_csv(USCITA / f"serie_{nome}_{tipo}.csv", header=["netto"])
                 misure[f"{nome}_{tipo}"] = riassunto(ops, g, spese_s, pagato_s, incassato_s)
                 if tipo == "ufficiale":
-                    serie[f"p346{nome}"] = settimane(g)
+                    serie[f"p346{nome}"] = w = settimane(g)
+                    vault.controlla_serie(w, "settimane")
+                    w.rename("netto").rename_axis("lunedi").to_csv(USCITA / f"settimane_{nome}.csv.gz")
         except Exception as e:
             prove.registra("346", nome, parametri, "1 minuto", 0, {}, "interrotta", repr(e)[:200], seme=0)
             raise
-    es = asticella.esame(serie, list(serie))["candidate"]          # si tiene solo l'esame in vigore (METODO_PROVE, punto 3)
+    try:
+        es = asticella.esame(serie, list(serie))["candidate"]      # si tiene solo l'esame in vigore (METODO_PROVE, punto 3)
+    except Exception as e:
+        for nome in VERSIONI:
+            prove.registra("346", nome, {"d": VERSIONI[nome][0], "attesa": VERSIONI[nome][1]}, "1 minuto", misure[f"{nome}_ufficiale"]["operazioni"],
+                           {}, "interrotta all'esame", repr(e)[:200], seme=0)
+        raise
     for nome in VERSIONI:
         v = es[f"p346{nome}"]["in_vigore"]
         misure[f"{nome}_ufficiale"]["esame"] = v
         prove.registra("346", nome, {"d": VERSIONI[nome][0], "attesa": VERSIONI[nome][1]}, "1 minuto", misure[f"{nome}_ufficiale"]["operazioni"],
                        {k: misure[f"{nome}_{k}"]["netto_percento"] for k in ("ufficiale", "severo_entrata", "severo_uscita")},
                        v["esito"], "", seme=0)
+    misure["rialzo_massimo_anno"] = rialzi()
     (USCITA / "misure.json").write_text(json.dumps(misure, indent=1, default=float) + "\n")
     for k, v in misure.items():
-        print(k, v["operazioni"], round(v["netto_percento"], 2), {a: round(x["netto"], 2) for a, x in v["anni"].items()})
+        if k != "rialzo_massimo_anno":
+            print(k, v["operazioni"], round(v["netto_percento"], 2), {a: round(x["netto"], 2) for a, x in v["anni"].items()})
+
+
+def rialzi():
+    """Rialzo massimo di ogni anno sull'apertura del 1° gennaio, in percento (la copertura venduta perde di altrettanto)."""
+    out = {}
+    for q in ("BTC", "ETH"):
+        for a in ANNI:
+            d = carica("1m", f"{q}USDT", mesi_di(a))
+            su = d["h"].to_numpy() / d["o"].iloc[0] - 1
+            oltre = np.flatnonzero(su >= 1 / 3)
+            out[f"{q} {a}"] = {"massimo": float(su.max() * 100),
+                               "primo_giorno_oltre_33": str(pd.Timestamp(int(d["t"].iloc[oltre[0]]) * 60, unit="s").date()) if len(oltre) else None}
+    return out
 
 
 def riassunto(ops, g, spese_s, pagato_s, incassato_s):
@@ -500,7 +523,10 @@ def riassunto(ops, g, spese_s, pagato_s, incassato_s):
                 "netto_ether": o[o["q"] == "ETH"]["netto"].sum() / CONTO * 100, "netto_operazioni": o["netto"].sum() / CONTO * 100,
                 "uscite": o["uscita_come"].value_counts().to_dict(), "scoperte": int(o["scoperta"].sum()), "q_non_ridotta": int(o["q_non_ridotta"].sum())}
     migliori = g.sort_values(ascending=False).head(10)
-    return {**di(ops), "netto_percento": g.sum() * 100, "composto_percento": ((1 + g).prod() - 1) * 100,
+    scorta_g = -(pd.Series(spese_s, dtype=float).reindex(g.index, fill_value=0.0) + pd.Series(pagato_s, dtype=float).reindex(g.index, fill_value=0.0)) / CONTO
+    return {**di(ops), "netto_percento": g.sum() * 100, "netto_annuo_percento": g.sum() * 100 / len(ANNI), "scorta_percento": scorta_g.sum() * 100,
+            "scorta_anni": {int(a): scorta_g[anno_g == a].sum() * 100 for a in ANNI}, "dieci_somma_percento": migliori.sum() * 100,
+            "netto_senza_dieci": (g.sum() - migliori.sum()) * 100, "composto_percento": ((1 + g).prod() - 1) * 100,
             "discesa_massima": float((cum - cum.cummax().clip(lower=0)).min() * 100), "sharpe_365": float(g.mean() / g.std() * 365 ** 0.5),
             "dieci_migliori": {str(pd.Timestamp(k, unit="D").date()): v * 100 for k, v in migliori.items()},
             "anni": {int(a): {**di(ops[ops["anno"] == a], a), "netto": g[anno_g == a].sum() * 100} for a in ANNI}}
