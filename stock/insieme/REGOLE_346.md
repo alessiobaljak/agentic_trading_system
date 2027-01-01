@@ -110,3 +110,10 @@ Una sera in cui conto224 ha SPY per 12.000 $, la regola sul VIX è dentro (10.00
 La notte mette 25 titoli da 200 $ comprati e 25 venduti; con le quote intere circa 4.300 $ e 4.100 $.
 Comprato 13.300 $, venduto 4.100 $: insieme 17.400 $ = 174% (sotto 200). Debito: 3.300 $ x 6,75% / 360 = **0,62 $ per quella notte**. All'apertura la notte si chiude e restano i 9.000 $ di fondi.
 Una sera senza vix e senza feste: 4.000 $ di fondi, 8.300 $ comprati in tutto, niente debito, 1.700 $ rendono gli interessi.
+
+## Nota della sessione (1° gennaio 2027, 14:20 UTC, nessuna versione né confronto insieme calcolati)
+* **La parità della notte era scritta male, non il codice.** La seconda metà (sezione 4) confrontava due notti diverse: quella di questa prova (prezzi corretti, sole quote intere) e `serie_176.csv` (tavola com'era, frazioni, 0,01% di scarto per lato). Si corregge così: la parità si fa **a parità di tutto**, cioè a frazioni,
+  senza filtro, sulla tavola com'è, con commissione e 0,01% per lato, contro `serie_176.csv`: somiglianza almeno 0,998 e scarto annuo entro 0,5 punti. Misurato prima di questa nota: 0,99994 e 0,18 punti (`risultati_346/diagnosi_parita.csv`), quindi torna.
+* **Le versioni non cambiano**: prezzi corretti, quote intere, commissione, come nella sezione 4. I titoli troppo cari per la fetta sono sostituiti dai successivi in classifica (il metodo della sezione 4 vale sulla frase «non apribili» della sezione 1): si riporta quante volte succede.
+* **Già visto adesso**, oltre alla sezione 0: la notte da sola in questo conto fa 22,0% l'anno nel 2018-2024, e 16,7% con 0,01% di scarto per lato in più. È molto sensibile alle spese: accanto a ogni numero di A e B si riporta anche quello con 0,01% per lato in più sulla notte. Non è una condizione nuova (il controllo 7b è già più severo), ma se
+  A passa solo senza quel centesimo lo si scrive in cima.

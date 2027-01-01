@@ -21,7 +21,7 @@ Versioni provate prima della 224: **26**. Con la 224: **29**. (La 76, direttore 
 * **224** (regole `REGOLE_224.md`, risultati `RISULTATI_224.md`, 30 dicembre 2026): calcolate A, B, C. A 20,8% l'anno, discesa -18,2% (SPY 14,8%, -33,7%; parti uguali 18,2%, -21,6%; VIX da sola 17,3%, -16,8%): **non passa** per la sola condizione contro la migliore da sola.
   B non passa (3, 4, 7, caso); C non passa (2, due anni in perdita); parti uguali non proponibili (esame). 2025-2026 non aperto. Nessun revisore. Versioni di conti insieme provate: 29.
 
-* **346** (regole `REGOLE_346.md`, 1° gennaio 2027): le quattro accese in un conto solo (notte intera, borsa nel resto). **Regole scritte, non calcolata**: aspetta che la sessione le salvi. Dopo: 32 versioni di conti insieme.
+* **346** (regole `REGOLE_346.md`, 1° gennaio 2027): le quattro accese in un conto solo (notte intera, borsa nel resto). **Regole salvate, calcolo fermo alla parità** (`RISULTATI_346.md`): la notte rifatta contro `serie_176.csv` fa 0,984 (serve 0,998); è il criterio scritto male, non il codice (a frazioni senza filtro 0,99994). Nessuna versione calcolata: restano 29 provate.
   Misura (`misura/346_*`, `misura_346.py`, `prezzi_346.py`): conto224, vix e feste somigliano (0,44-0,83), la notte no (0,02). Sotto la quota intera la notte a 10.000 $ non si compra (42% dei corti saltano a un quarto); con soldi veri le aste chiedono 30.000 $.
 
 ## File
