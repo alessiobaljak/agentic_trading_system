@@ -150,10 +150,35 @@ Riempimento solo se il minimo passa sotto L x 0,995; scarto 0,10% sulla gamba di
 `tests/test_vault.py` e `tests/test_prove_indipendenti.py`: 78 passati, 1 fallito. Il fallimento viene solo dai file delle operazioni della prova 347 (data nella prima colonna); i file di questa prova passano.
 
 ## Non verificato
-Coda degli ordini e riempimento parziale (le candele a 5 minuti non dicono quanto volume è passato sotto il livello); tempo vero fra riempimento e copertura (si usa la chiusura della candela); spostare l'ordine ogni 5 minuti su fino a 50 monete; margine e liquidazione con esposizione fino al 200%; 18 mesi-moneta su 2.400 senza funding (contati zero); il 2018-2020 a pronti (non ancora calcolato: per il punto 10 va fatto prima della revisione, perché almeno una versione passa); periodo 2025-2026 (chiuso).
+Coda degli ordini e riempimento parziale (le candele a 5 minuti non dicono quanto volume è passato sotto il livello); tempo vero fra riempimento e copertura (si usa la chiusura della candela); spostare l'ordine ogni 5 minuti su fino a 50 monete; margine e liquidazione con esposizione fino al 200%; 18 mesi-moneta su 2.400 senza funding (contati zero); il 2018-2020 a pronti è nella sezione in fondo; periodo 2025-2026 (chiuso).
 
 ## Versioni non previste che proporrei (non eseguite)
 Nessuna.
 
 ## Letture delle regole scelte
 I punti 1-11 di «Chiuso prima del calcolo»; in più: per i primi 10 giorni la definizione qui sopra; il conto giornaliero salvato porta il giorno che finisce alla mezzanotte segnata.
+
+## Controllo 2018-2020 a pronti (punto 10; informa e non decide)
+Coppie in Bitcoin, ordine sotto la chiusura dell'ora prima, senza copertura né funding, conto in Bitcoin composto, senza minimi di Binance.
+Programma `trecentoquarantottesima_2018.py`; file `controllo_2018_*`. Scarico 2.638 file (9 assenti), 0,73 GB; candele mancanti 101919 su 15782400.
+
+| ver. | colonna | 2018 | 2019 | 2020 | discesa 2018 / 2019 / 2020 | discesa peggiore | entrate 2018 / 2019 / 2020 |
+|---|---|---|---|---|---|---|---|
+| A | spese della prova | +1372% | +2269% | +339% | -7,7% / -10,3% / -6,2% | -10,3% | 690 / 722 / 485 |
+| A | spese del pronti (0,10%) | +1232% | +2048% | +310% | -7,9% / -10,3% / -6,3% | -10,3% | 690 / 722 / 485 |
+| A | severa (spese della prova) | +940% | +1175% | +209% | -5,2% / -10,3% / -8,5% | -10,3% | 607 / 602 / 421 |
+| B | spese della prova | +4850% | +7251% | +751% | -12,8% / -10,8% / -15,1% | -15,1% | 2074 / 1921 / 1573 |
+| B | spese del pronti (0,10%) | +3567% | +5546% | +579% | -13,1% / -10,9% / -15,2% | -15,2% | 2074 / 1921 / 1573 |
+| B | severa (spese della prova) | +3035% | +2980% | +378% | -11,9% / -12,2% / -13,5% | -13,5% | 1695 / 1627 / 1255 |
+| C | spese della prova | +726% | +729% | +140% | -2,4% / -7,0% / -2,7% | -7,0% | 257 / 255 / 140 |
+| C | spese del pronti (0,10%) | +695% | +700% | +135% | -2,5% / -7,1% / -2,8% | -7,1% | 257 / 255 / 140 |
+| C | severa (spese della prova) | +526% | +690% | +122% | -2,6% / -7,0% / -2,7% | -7,0% | 227 / 247 / 124 |
+
+Ogni anno è in guadagno in tutte le versioni e colonne. **Le cifre non sono raggiungibili nella realtà** e non vanno lette come rendimento atteso:
+il conto composto moltiplica il capitale migliaia di volte, ma gli scatti all'ingiù di coppie piccole assorbono solo ordini minuscoli; il passo di prezzo (un satoshi) non è applicato; coda e riempimenti parziali non si vedono.
+
+* A: media per operazione sulla posizione +3,9%, vinte +74,6%; coppie sotto 100 satoshi: +29,6% delle operazioni, media +6,3%; le altre +2,9%; uscite {'tempo': 738, 'limite': 682, 'apertura': 476, 'fine dati': 1}.
+* B: media per operazione sulla posizione +1,9%, vinte +72,7%; coppie sotto 100 satoshi: +24,0% delle operazioni, media +3,8%; le altre +1,3%; uscite {'limite': 2341, 'tempo': 1947, 'apertura': 1279, 'fine dati': 1}.
+* C: media per operazione sulla posizione +8,0%, vinte +81,0%; coppie sotto 100 satoshi: +29,9% delle operazioni, media +10,6%; le altre +7,0%; uscite {'limite': 254, 'tempo': 237, 'apertura': 161}.
+
+Letture scelte qui: volume in Bitcoin con tutti i 30 giorni; «spese del pronti» = 0,10% per lato più lo stesso scarto sugli ordini a mercato; scaricati il mese dell'universo, quello prima e quello dopo.
