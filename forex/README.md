@@ -84,6 +84,7 @@ risultati delle altre, nemmeno di crypto e azioni; vede prima il **2016-2024** (
 * Nel 2023 mancano spesso, anche dal lunedì al giovedì, i prezzi fra le 16 e le 17 di New York: un'uscita fissata alle 16:40 paga la notte circa 19 volte su 100. Lo stesso alle 11:50 di Londra: il primo prezzo arriva alle 12:00, dove la spesa va per 3 (1° gennaio 2027).
 * Le 15:00 di Tokyo, con l'ora legale britannica, sono le 7:00 di Londra: dal 2020 la spesa va per 3 (1° gennaio 2027).
 * **Anni 2013-2015**: prezzi di tutte le 48 coppie già scaricati, orologio controllato (144 file su 144; dati americani alle 8:30 anche nelle settimane fra i due cambi d'ora). Le spese non sono misurate prima del 2016: servono a insegnare o a dare storia a un segnale, non a giudicare.
+* Manca la candela prima (meno di 15 minuti presenti per ora) nel 2,0% delle candele di 4 ore che cominciano fra le 21 e le 13 di New York e nel 4,2% di quelle di 1 ora, su 48 coppie nel 2016-2024. EURDKK ha tante ore quasi vuote che 1.000 ore di fila ne contengono spesso meno di 720 valide (1° gennaio 2027).
 * `dati.pulisci` toglie i prezzi isolati che si staccano oltre il 2% e tornano indietro; un salto vero resta.
 
 ## Le scelte fisse: se le regole di una prova non dicono altro, vale questo (1° gennaio 2027)
@@ -101,6 +102,8 @@ risultati delle altre, nemmeno di crypto e azioni; vede prima il **2016-2024** (
 * **Nei file salvati niente prezzi** (il repository è pubblico); operazioni sempre compresse (`.csv.gz`).
 
 ## Errori di programma da non rifare (1° gennaio 2027)
+* Un programma che impara con ogni esempio messo anche a rovescio (coppia girata) non può dare peso da soli all'ora, al giorno o all'ampiezza: vanno moltiplicati per qualcosa che ha un verso.
+* Una tabella tagliata per il controllo «niente futuro» deve essere lunga quanto la finestra più lunga, altrimenti sembra che il passato cambi.
 * `differenze.csv` ha la colonna del mese dal 1° gennaio 2027: non leggerla a mano e non copiare i programmi di controllo più vecchi, usare `spese.differenza`.
 * Una coppia senza operazioni fa fermare i programmi che non la prevedono: la sua serie è tutta zeri.
 * L'ultimo prezzo «prima delle 17:00» o «delle 16:00» può essere vecchio di ore nei giorni con buchi: controllare quanti minuti ha.
