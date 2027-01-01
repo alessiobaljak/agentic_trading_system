@@ -7,6 +7,7 @@ import pandas as pd, requests
 
 D = Path(__file__).resolve().parents[1] / "dati" / "p338"; RICAVI = D / "ricavi"; URL = "https://api.finmindtrade.com/api/v4/data"
 PAUSA = 15.0; _ultima = [0.0]; UA = {"User-Agent": "ricerca-azioni/1.0 (script)"}
+ELETTRONICA = {"電子工業", "半導體業", "電子零組件業", "光電業", "電腦及週邊設備業", "通信網路業", "其他電子業", "其他電子類", "資訊服務業", "電子通路業", "電子通路類"}          # solo i settori dell'elettronica (nota in REGOLE.md)
 
 
 def diario(*a):
@@ -28,7 +29,7 @@ def main():
     if not S.exists():
         s = chiedi(dataset="TaiwanStockInfo"); s = s[s.type.isin(["twse", "tpex"]) & s.stock_id.str.fullmatch(r"[1-9]\d{3}")]
         s.sort_values(["stock_id", "date"]).to_csv(S, index=False)
-    codici = sorted(pd.read_csv(S, dtype=str).stock_id.unique()); diario("società", len(codici))
+    s = pd.read_csv(S, dtype=str); codici = sorted(s[s.industry_category.isin(ELETTRONICA)].stock_id.unique()); diario("società", len(codici))
     for n, c in enumerate(codici, 1):
         f = RICAVI / f"{c}.csv"
         if f.exists(): continue
