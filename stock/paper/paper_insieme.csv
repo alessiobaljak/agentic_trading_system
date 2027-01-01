@@ -1,0 +1,4 @@
+data,linea,tipo,quota,lordo,costi,rendimento_netto,valore
+2026-12-31,224-insieme,partenza,SPY=0.8871|TLT=-0.0448|GLD=-0.0171|DBC=0.0221|UUP=0.0529,,,,100.000000
+2026-12-31,224-parti-uguali,partenza,SPY=0.9021|TLT=-0.0569|GLD=-0.0218|DBC=0.0281|UUP=0.0671,,,,100.000000
+2026-12-31,SPY-insieme,partenza,SPY=1.0000,,,,100.000000
