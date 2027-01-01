@@ -256,7 +256,19 @@ def test_non_si_cerca_com_e_andata(capsys):
 
 def test_i_file_che_arrivano_da_soli_non_dicono_quale_strategia_ha_vinto():
     """CLAUDE.md arriva anche a chi cerca e a chi calcola: 25 frasi dicevano un esito. Le decisioni intere stanno in docs/decisioni_del_proprietario.md."""
-    for f in ("CLAUDE.md", "REGOLE_COMUNI.md", "research/INCARICHI.md", ".claude/agents/strategy-scout.md", ".claude/agents/strategy-researcher.md", "research/programma7/METODO_PROVE.md", "research/VAULT.md"):
+    for f in ("CLAUDE.md", "REGOLE_COMUNI.md", "research/INCARICHI.md", ".claude/agents/strategy-scout.md", ".claude/agents/strategy-researcher.md", "research/programma7/METODO_PROVE.md", "research/programma7/CHI_CALCOLA.md", "research/VAULT.md"):
         trovate = [r[:160] for r in (RADICE / f).read_text(encoding="utf-8").splitlines() if re.search(r"\b(F5T?|G1[NT]?|G11)\b", r)]
         assert not trovate, (f, trovate)
 
+
+def test_la_scheda_dei_fatti_non_porta_esiti():
+    """Le due pagine che chi cerca e chi calcola leggono sempre: niente numeri di prove, rendimenti con il segno, paper, demo o conto vero."""
+    for f in ("METODO_PROVE.md", "CHI_CALCOLA.md"):
+        testo = (RADICE / "research" / "programma7" / f).read_text(encoding="utf-8")
+        assert not _colpe(testo) and not re.search(r"\b[Pp]rov[ae] \d+|[+−]\d+(,\d+)?%|\bdemo\b|\bconto vero\b|\bnon passa\b", testo), f
+        assert len(testo.splitlines()) <= 220
+
+
+def test_i_minimi_della_scheda_sono_quelli_del_conto():
+    leggi = lambda p: json.loads((RADICE / p).read_text(encoding="utf-8"))["filtri"]  # noqa: E731
+    assert leggi("research/src/minimi_binance.json") == leggi("bot/portafoglio/filtri_conto_vero.json")

@@ -1,18 +1,177 @@
-# Metodo di una prova nuova (per chi la scrive e per chi la calcola)
+# Metodo e scheda dei fatti delle crypto (per chi cerca le idee e per chi calcola una prova)
 
-Pagina senza risultati di nessuna strategia: la può leggere anche chi scrive le idee nuove. Sostituisce per loro la sezione 3 di `METODO.md`, che resta storia.
+Solo fatti: il mercato, i dati, le spese, il metodo. Nessun esito di nessuna strategia. **Una riga entra solo se sarebbe vera anche se non avessimo mai provato niente.**
+Le regole di una prova nuova scrivono solo quello che cambia rispetto alla parte 2. Tutta la pagina è stata controllata il 1° gennaio 2027; una riga cambiata dopo porta la sua data, e dopo sei mesi si ricontrolla o si toglie.
+Chi calcola legge anche `research/programma7/CHI_CALCOLA.md` (errori di programma da non rifare, la macchina).
 
-1. **La regola di pietra** (`research/VAULT.md`): ogni strategia è indipendente; vede prima il 2021-2024, poi, solo se passa esame e revisione, il 2025-2026 una volta sola, e solo dopo il paper.
-2. **Regole scritte e committate prima del calcolo**, un file per prova, al massimo tre varianti fisse, tutte riportate. I numeri si scelgono con un perché, mai guardando i rendimenti; si possono contare i casi.
-3. **Esame in vigore** dal 29 dicembre 2026 (`research/programma6/asticella.py`, `asticella.esame(nuove, candidate)["candidate"][nome]["in_vigore"]`): netto positivo, ogni anno solare positivo, t robusto da 3 (Newey e West,
-   4 settimane di ritardo), probabilità che non sia fortuna da 0,80, tutto sulla sola serie della strategia. Le altre prove non contano. I numeri «non ufficiali» che leggono serie di altre prove non si guardano e non si riportano.
-4. **Nel risultato**, per variante e per anno: netto, lordo, spese, funding, entrate, durata media, quota vinte, vincita e perdita medie, uscite per tipo, perdite peggiori, conto ai prezzi peggiori, i controlli scritti prima.
-5. **Costi**: 0,02% con ordine limite, 0,05% a mercato, scarto 0,01% su BTC, ETH e SOL e 0,02% sulle altre, funding vero. Entrate e obiettivi a ordine limite dove si può; un ordine limite è riempito solo se il prezzo passa oltre il livello.
-   **Copertura sotto il minimo di Binance** (30 dicembre 2026): se la vendita di Bitcoin che copre una posizione vale meno del minimo, **non si arrotonda in su**: la posizione si salta, o si apre senza copertura se le regole lo dicono, e si conta. Arrotondare fa crescere il lato venduto oltre il tetto.
-   **Il 2018-2020 a pronti** (30 dicembre 2026): per le idee che usano solo prezzo e volume ci sono le candele giornaliere delle coppie in Bitcoin (274 monete, `trecentotrentaduesima_scarico.py`, pannello in `trecentotrentaduesima.py`). Le regole nuove di quel tipo prevedono **dall'inizio** lo stesso conto anche su quegli anni, come secondo
-   controllo scritto prima. **Informa, non blocca** (il proprietario, 30 dicembre 2026 sera: «se una strategia passa 2021-2024 apri in auto, non chiudere»): il risultato si scrive accanto, ma chi passa l'esame e la revisione va nel 2025-2026 anche se negli anni vecchi perde.
-   **Somma e composto** (30 dicembre 2026): l'esame in vigore resta com'è (somma delle settimane), ma nei controlli scritti a parte (2018-2020, periodo chiuso, confronto con le basi) «positivo» vuol dire **il conto composto**: con discese grandi la somma può essere positiva e il conto in perdita. Si riportano tutti e due.
-   **Minimi di Binance** (30 dicembre 2026): quelli veri del file `risultati_ottantaseiesima/filtri_binance_2026-11-06.json` (parte «vero»: Bitcoin 50 USDT, Ether 20, le altre 5 o 20), con la quantità arrotondata in giù al passo; 100 USDT sul Bitcoin era il valore di prima. Nel 2018-2020 gli stessi.
-   **I cinque giorni mancanti del 2022**: le prove nuove possono usare da subito il pannello con le candele vere riempite (`pannello_pieno.sviluppo()`), scrivendolo nelle regole.
-6. **Verifica prima del calcolo**: strategy-researcher controlla che le regole si eseguano senza interpretare; le ambiguità si chiudono in fondo al file («Chiuso prima del calcolo») e si ricommittano.
-7. Ogni prova promettente passa da un **revisore separato** prima di aprire il periodo chiuso.
+## 1. Le regole del metodo
+1. **Ogni strategia è indipendente** (`research/VAULT.md`). Vede prima il 2021-2024; solo se passa esame e revisione il 2025-2026, una volta sola, con lo stesso codice.
+2. **Regole scritte e salvate prima del calcolo**, un file per prova, al massimo tre versioni fisse, tutte riportate.
+3. I numeri delle regole si scelgono con un perché, mai guardando i rendimenti. Contare i casi si può.
+4. **Esame**: `asticella.esame(nuove, candidate)["candidate"][nome]["in_vigore"]` di `research/programma6/asticella.py`, sulla sola serie della strategia.
+5. Passa se: netto positivo, ogni anno solare positivo, t robusto da 3 (Newey e West, 4 settimane di ritardo), probabilità che non sia fortuna da 0,80.
+6. Le altre prove non contano. I numeri «non ufficiali» che leggono serie di altre prove non si guardano e non si riportano.
+7. **Nel risultato**, per versione e per anno: netto, lordo, spese, funding, entrate, durata media, quota vinte, vincita e perdita medie, uscite per tipo, perdite peggiori,
+   conto ai prezzi peggiori, i controlli scritti prima.
+8. **Somma e composto**: l'esame usa la somma delle settimane. Nei controlli scritti a parte «positivo» vuol dire **conto composto**, perché la somma può salire mentre il conto scende.
+   Si riportano tutti e due.
+9. **Gli anni 2018-2020**: se l'idea usa solo prezzo e volume, le regole prevedono dall'inizio lo stesso conto sulle coppie a pronti in Bitcoin. Informa, non blocca.
+10. **Verifica prima del calcolo**: chi calcola controlla che le regole si eseguano senza interpretare. I dubbi si chiudono in fondo al file («Chiuso prima del calcolo») e si risalva.
+11. Una prova promettente passa da un **revisore separato** prima di aprire il periodo chiuso.
+12. Se le regole non dicono che cosa deve succedere nel periodo chiuso: netto positivo, Sharpe almeno la metà di quello del 2021-2024, discesa non oltre 1,5 volte.
+
+## 2. Scelte fisse: se le regole della prova non dicono altro, vale questo
+### Universo e monete
+1. **Universo**: a ogni decisione le 100 monete con la mediana del volume in USDT più alta nei 30 giorni chiusi prima.
+2. **Giorni richiesti**: tutti e 30, ognuno con la candela e con volume sopra zero. Chi non li ha resta fuori.
+3. Prima si tolgono gli esclusi, poi si prendono le 100. Se sono meno di 100 si usano quelle che ci sono (76 il 1° gennaio 2021, 131 un anno dopo).
+4. Bitcoin ed Ether occupano il loro posto fra le 100. Se le regole non li vogliono operare, si saltano senza sostituti.
+5. **Non è una moneta**: azioni, fondi, indici (BTCDOM, DEFI), metalli, materie prime, valute, oro in gettoni.
+   Li toglie già il pannello, dal giorno in cui il contratto lo diventa.
+6. Non si toglie la colonna intera per il nome: ANTUSDT, MDTUSDT e NUUSDT oggi sono azioni, ma fino al 2024 erano monete vere.
+7. Fuori anche le **stabili** (USDC, BUSD, TUSD, FDUSD, USDP, DAI, USDE, UST, EUR, GBP e simili) e le copie di un'altra moneta (WBTC, WBETH).
+   USTCUSDT resta: non è più stabile.
+8. **Parità** in classifica: valori arrotondati a 12 decimali, poi ordine alfabetico del nome.
+9. **Moneta saltata**: nessuna sostituta; la sua quota resta in contanti.
+
+### La vita di un contratto
+10. **Volume zero** = giorno (o candela) senza scambi: nessun segnale, nessuna entrata, nessun riempimento, funding zero. Le candele a 1 ora non hanno il volume: lì è ferma un'ora con i quattro prezzi uguali in un giorno a volume zero.
+11. **Contratto fermo** per un po': la posizione si tiene, valutata all'ultima chiusura con scambi, senza funding; si esce alla prima apertura con scambi.
+12. **Moneta sparita**: chiusa all'ultima chiusura con volume sopra zero, con le spese a mercato. Mai rendimento zero al suo posto.
+13. **Moneta rilanciata**: due colonne, due monete; la nuova riparte da zero con i 30 giorni. Prima del 2025 solo BNX (22 febbraio 2023) e TLM (29 marzo 2023).
+14. Le colonne con una data dal 2025 nel nome (`_prima_del_2025-...`) fino al 2024 sono monete normali: il rilancio non era ancora avvenuto.
+15. **Moneta rinominata** (MATIC e POL, RNDR e RENDER, LUNA e LUNA2): contratti separati, prezzi non cuciti.
+    Se conta l'età del progetto, le regole dicono da quale data.
+
+### I tempi
+16. Tutto in UTC. Il giorno va da mezzanotte a mezzanotte, la **settimana** dal lunedì 00:00 al lunedì 00:00. Gli orari americani seguono l'ora legale di New York.
+17. Il segnale usa solo candele già chiuse; si esegue all'apertura della candela dopo.
+18. Un rendimento si calcola solo fra due candele di fila: un buco non deve sembrare un salto.
+19. **Volatilità**: 30 rendimenti giornalieri chiusi, scarto tipo campionario. Se ne manca uno, la moneta si salta e si conta.
+20. **Primo giorno**: posizioni dal 1° gennaio 2021; il 2020 serve solo a preparare i segnali.
+21. **Ultimo giorno**: quello che è aperto si chiude all'ultima chiusura del 31 dicembre 2024, con le spese a mercato.
+    Con decisioni solo il lunedì, l'ultima uscita è all'apertura del 30 dicembre 2024.
+
+### Il conto e le quantità
+22. **Conto** da 1.000 USDT, **composto**. La quota si calcola sul valore del conto, posizioni aperte comprese e prima delle spese, al momento della decisione; per gli ordini dentro il giorno, sul valore delle 00:00 di quel giorno.
+23. Prima uscite e riduzioni, poi aperture. Un posto liberato dentro una candela si riusa dalla candela dopo.
+24. **Arrotondamenti**: quantità sempre in giù al passo del contratto. I passi sono quelli di oggi anche sui prezzi di allora: si conta quanti ordini saltano per questo.
+25. **Minimi veri**: Bitcoin 50 USDT; Ether, BCH, LTC, ETC e LINK 20; le altre 5. Gli stessi nel 2018-2020. File con minimi e passi: `research/src/minimi_binance.json`, voce `filtri`.
+26. Il nome `_prima_del_…` di una colonna si toglie prima di cercare i minimi. Moneta che non è nel file (124 su 392, tolte dal listino): minimo 5 USDT e nessun passo.
+27. **Sotto il minimo** aperture e ritocchi si saltano e si contano; le chiusure intere si eseguono sempre.
+    Cambiare lato = chiusura intera più un'apertura soggetta al minimo.
+28. **Copertura sotto il minimo**: non si arrotonda in su. La posizione si salta, o si apre senza copertura se le regole lo dicono, e si conta.
+29. **Tetto per moneta**: si taglia senza ridistribuire.
+30. **Conto a zero o meno**: ci si ferma e si scrive il giorno. Se la liquidazione non è simulata, si dice.
+
+### Gli ordini
+31. Le regole dicono sempre il tipo di ogni ordine; l'ordine limite è ammesso per entrate e obiettivi. Se tacciono: **a mercato**, all'apertura, con commissione e scarto.
+32. **Ordine limite**: riempito solo se il prezzo passa oltre il livello, non se lo tocca; al prezzo del livello, anche se la candela apre più favorevole.
+    Se il prezzo è già oltre il livello quando l'ordine parte: eseguito al livello, con le spese a mercato.
+33. **Stop**: basta che il prezzo lo tocchi, anche nella candela d'entrata; si esce al peggiore fra livello e apertura, con spese a mercato.
+34. Stop e obiettivo nella stessa candela: vale lo stop. Nella candela d'entrata l'obiettivo non vale.
+35. **Uscita a tempo**: all'apertura della candela prevista; se manca, la prima dopo con scambi; se non ce n'è più, l'ultima chiusura.
+36. Moneta già in posizione: nessun ordine nuovo; si può rientrare dalla candela dopo l'uscita.
+
+### Il funding
+37. Uno per uno: dai regolamenti dopo la candela d'entrata fino a quello dell'uscita compreso. Tasso positivo: paga chi è comprato, incassa chi è venduto.
+38. **A che prezzo**: quantità per apertura della candela del regolamento; se manca, ultima chiusura. Gli orari si arrotondano al minuto (scarto massimo visto 47 millesimi di secondo).
+39. Il regolamento di mezzanotte tocca alla posizione vecchia, non a quella aperta in quell'istante.
+40. **Funding che manca** (parte 3, punto 5): si chiede il dato vero. Finché non c'è, 0,05% a sfavore per ogni regolamento, contato, e accanto il netto senza quelle operazioni.
+
+### Serie, controlli e file
+41. **Serie per l'esame**: 208 settimane dal 4 gennaio 2021 al 29 dicembre 2024, ognuna prodotto dei suoi giorni, zero se non ci sono posizioni.
+42. L'1-3 gennaio 2021 e il 30-31 dicembre 2024 restano nel conto e nella serie giornaliera, fuori dall'esame; si riportano a parte.
+43. **Discesa**: non solo alle mezzanotti. Per le versioni che passano l'esame si rileggono al minuto, con tutte le posizioni aperte, i dieci giorni peggiori, scelti con i minimi dentro il giorno. I minuti in casa si leggono con `lettori.minuti`; quelli che mancano si scaricano (circa 60 MB con 100 monete).
+44. **Prezzi peggiori**: comprate al minimo e vendute al massimo della stessa candela. È solo una valutazione, non muove ordini.
+45. **Operazione**: una moneta su un lato, dall'apertura alla chiusura o al cambio di lato, netta di spese e funding.
+46. **Ritardo**: stesse scelte, tutti gli ordini un'ora dopo (una candela dopo se la prova usa candele più corte).
+47. **Controllo a caso**: almeno 200 estrazioni, seme uguale al numero della prova, stessi giorni, stesso numero di posizioni, stesse spese. Se le monete sono sempre le stesse, o l'ora è fissa, si sposta a caso il segnale nel tempo.
+48. **Pochi casi**: un anno sotto 30 operazioni = versione non giudicabile: si calcola e si riporta senza verdetto.
+49. **File dei risultati**: prima colonna = giorno d'uscita (il lunedì per le settimane), in giorni interi dal 1° gennaio 1970: 18631 = 4 gennaio 2021, 20088 = 31 dicembre 2024.
+50. Una data scritta come testo fa fallire `tests/test_vault.py`, che guarda i file che cominciano con settimane, eventi, operazioni, giorni, picchi, mesi.
+
+### Posti, pesi e confronti
+51. **Conteggi scritti nelle regole**: rifatti con gli stessi dati del calcolo; tornano se la differenza è al massimo un caso o l'1%. Se non tornano si scrive il numero giusto e si va avanti: non ferma il calcolo.
+52. **Più ordini che posti**: entra prima il segnale più forte, poi il volume più alto, poi il nome. Finiti i posti gli ordini in attesa si tolgono; tornano dalla candela dopo che un posto si è liberato.
+53. **Esposizione**: se le regole tacciono, la somma delle posizioni (comprate più vendute) è al massimo il 100% del conto.
+54. **Lati**: un quinto, un decimo e simili si arrotondano per difetto; servono almeno 5 monete per lato, altrimenti quel periodo si resta fermi su tutti e due i lati.
+55. **Pesi**: fra due decisioni le quantità non cambiano; alla decisione si torna al peso voluto e le spese si pagano sulla sola differenza.
+56. **Copertura in Bitcoin**: all'apertura della candela dopo, a mercato, un ordine solo per tutte le posizioni. Il passo è 0,001 Bitcoin, circa 100 USDT quando vale 100.000: con un conto da 1.000 USDT una copertura piccola non viene precisa, e si dice di quanto.
+57. **Un'ora che manca**: nessun segnale e nessuna entrata; le posizioni restano, valutate all'ultima chiusura.
+58. **«Fa meglio» del riferimento**: conto composto più alto **e** Sharpe settimanale più alto, sugli stessi giorni; il pari non basta.
+59. **«Senza i giorni migliori»**: nella serie giornaliera quei giorni valgono zero e il conto si rifà.
+60. **Conto severo**: scarto 0,10% per lato su ogni ordine a mercato, in entrata e in uscita; gli ordini limite non cambiano.
+61. **Il regolamento del 1° gennaio 2025 alle 00:00** è già periodo chiuso: non si conta.
+62. **I valori vicini** (10% e 20% sopra e sotto il numero scelto) li prova il revisore; chi calcola solo se le regole lo chiedono, segnati come controlli e non come versioni.
+
+## 3. I dati
+### Già in casa: si leggono con `research/src/lettori.py`, che si ferma da solo al 31 dicembre 2024 (mai aprire `research/data` a mano)
+1. **Giornaliere con funding** (`giornaliere()`): dal 1° gennaio 2020, meno di un secondo. Apertura, massimo, minimo, chiusura, volume e acquisti a mercato in USDT, funding del giorno, `funding_stimato`. Il volume in monete non c'è.
+2. 392 monete, comprese quelle tolte dal listino. Con scambi: 79 a inizio 2021, 134 a inizio 2022, 142 a inizio 2023, 237 a inizio 2024, 336 a fine 2024.
+3. **Cinque giorni del 2022** (26-28 febbraio, 1-2 aprile) mancano a 48-49 monete in `vault.pannello_sviluppo()`; `giornaliere()` li ha (tranne `LITUSDT_prima_del_2025-12-23`). Nelle candele a 1 ora quelle righe ci sono ma sono vuote.
+   Il buco è solo nei file **mensili** di Binance: i file **giornalieri** li hanno.
+4. **Contratti morti**: 56 finiscono prima della fine del 2024; 47 colonne hanno candele piatte a volume zero, in mediana per 189 giorni. ICPUSDT fu ferma dall'11 giugno al 26 settembre 2022.
+5. **Funding uno per uno** (`funding(colonna, pan.get("rilanci"))`). Mancano i primi mesi di ICP (fino ad agosto 2022) e dei vecchi TLM e BNX, circa 1.000 giorni-moneta: nel pannello sono una media, segnata in `funding_stimato`. Il dato vero c'è su `www.binance.com/fapi/v1/fundingRate`.
+6. BNBUSDT ha quasi metà dei regolamenti a zero: è il dato vero, non un buco.
+7. **Candele a 1 ora** (`ore(simbolo)`): solo prezzi, 391 monete su 392 (manca LEND). Oltre ai giorni del 2022 mancano 375 giorni-moneta su 272.703. Per BNXUSDT e TLMUSDT contiene anche le ore di prima del rilancio: vanno tagliate.
+8. **Candele a 1 minuto** (`minuti(simbolo, "2021-06")`): circa 5.700 mesi-moneta del 2021-2024. **A 5 minuti** (`cinque_minuti(simbolo)`): i mesi in cui la moneta era fra le più scambiate. Prima di scaricare si guarda che cosa c'è.
+9. **Premio del perpetuo sul pronti**, orario, 254 monete (`premio_orario(pan)`). **Volume a pronti** del giorno, 248 monete (`volume_a_pronti(pan)`).
+10. **Interesse aperto e rapporti comprati/venduti** (`posizioni(pan)`), riassunto del giorno dal 4 dicembre 2021: 264 monete in tutto, ma ogni giorno solo 102-118 (circa 80 delle 100 più scambiate).
+    Il rapporto dei conti grandi manca quasi del tutto dal 31 dicembre 2021 al 13 dicembre 2022, anche nell'archivio di Binance; quello di tutti i conti dal 31 dicembre 2021 al 18 gennaio 2022.
+11. **Annunci di Binance**: titolo e ora (`annunci("quotazione")`, `"rimozione"`, `"monitoraggio"`) e **testo intero** di 2.811 annunci fino al 2024 (`testi_annunci()`). È il testo di oggi: le correzioni fatte dopo non si vedono. Prima del 2022 le rimozioni stanno fra le notizie.
+12. **Pronti 2018-2020** (`pronti_2018_2020()`): candele giornaliere di 274 coppie in Bitcoin, in dollari; apertura, chiusura e volume, non massimo e minimo.
+13. **Saldi dei portafogli di Binance su Ethereum** (`saldi_ethereum()`), ogni giorno dal 1° luglio 2019, 337 gettoni (85 con il 2021-2024 intero). L'elenco dei portafogli è quello di oggi: nel 2021 nessuno lo aveva. Per Tether alcuni salti di miliardi sono cambi di rete, non depositi.
+    I gettoni che rappresentano monete di altre reti (BTC, BCH, BNB, DOT, FIL, TRX) non misurano la moneta vera; ARB, SLP, REEF, AXS e LOOM saltano di continuo.
+14. **Tassi dei prestiti in dollari digitali** su Compound e Aave (`tassi_ethereum()`), ogni giorno dal 1° luglio 2019 e dal dicembre 2020. Prima di settembre 2022 il tasso vero di Compound era circa il 10% più basso (stima).
+15. **Valore di mercato diviso valore al costo** (`coinmetrics("valore_al_costo", "btc")`), dal 2018, 125 serie, 47 monete con un perpetuo e il 2021-2024 intero. Nei primi mesi di vita di una moneta i valori sono impossibili. **Bitcoin ed Ether nelle borse** (`coinmetrics("borse", "btc")`): ricalcolati dopo i fatti.
+16. **Contratti a tre mesi** (`contratti_trimestrali()`, `trimestrali(nome)`): Bitcoin ed Ether in USDT da febbraio 2021; in moneta anche ADA, BCH, BNB, DOT, LINK, LTC e XRP dal 2020-2021. Mancano il 28-31 agosto 2023 in quelli in moneta. Il volume è in monete per quelli in USDT, in contratti per gli altri.
+17. T (Threshold) è una moneta vera ma non ha il perpetuo nel pannello.
+
+### Nell'archivio pubblico `data.binance.vision` (gratis, senza chiave)
+18. Contratti in USDT, da gennaio 2020: candele da 1 minuto a 1 giorno, prezzo di riferimento, indice, premio, funding, scambi. I pronti da agosto 2017.
+19. Interesse aperto ogni 5 minuti dal 1° dicembre 2021 (Bitcoin dal settembre 2020). Dal 2024 molti file non sono in ordine di orario; l'ultima riga è delle 23:55.
+20. Profondità del libro ogni 30 secondi circa, da 1% a 5% dal prezzo, dal 1° gennaio 2023. Migliori prezzi del libro solo dal 16 maggio 2023 al 30 marzo 2024.
+21. Indice di volatilità delle opzioni dal 20 giugno 2023; riassunto delle opzioni solo dal 18 maggio al 23 ottobre 2023.
+22. Liquidazioni: niente per i contratti in USDT; per quello in Bitcoin solo dal 25 giugno 2023 al 14 ottobre 2024.
+23. Contratti in moneta: candele da agosto 2020, interesse aperto da luglio 2021, funding solo da luglio 2022. Contratto di Bitcoin in USDC da gennaio 2024.
+24. **Quanto pesa** un mese di una moneta: 1 minuto 1,7 MB; 5 minuti 0,4 MB; 1 ora 0,03 MB; scambi singoli da 45 MB (moneta piccola, raggruppati) a oltre 1 GB (Bitcoin, uno per uno). Un giorno di interesse aperto 12 KB, di libro 0,5 MB.
+25. Con 8-16 richieste insieme: circa 2.000 file piccoli in 4 minuti. Un mese esce nei primi giorni del mese dopo, un giorno il giorno dopo, una moneta alla volta.
+26. Il prezzo di riferimento a 1 minuto manca in alcuni file giornalieri del 2021 (febbraio; per Bitcoin anche a giugno); i mensili li hanno.
+27. **Abbinare pronti e contratto**: prima la stessa sigla, poi senza `1000`, `1000000` o `1M` davanti (prezzo diviso il multiplo).
+    Si accetta se nei primi 7 giorni comuni il rapporto dei prezzi sta fra 0,9 e 1,1.
+
+## 4. Le fonti gratuite, provate da questa macchina
+**Rispondono**
+1. Binance: `data.binance.vision`, `data-api.binance.vision` (pronti), `www.binance.com/fapi/v1/...` (contratti) e l'elenco degli annunci.
+2. OKX: candele dal 2021 e tassi dei prestiti dal 2022; il funding del 2021 torna vuoto. KuCoin e HTX: funding dal 2021.
+   Gate: l'interfaccia dà solo gli ultimi 180 giorni, l'archivio a file parte dal 2023.
+3. Bitfinex: posizioni a margine ogni ora dal 22 febbraio 2021, prestito in dollari dal 2019. Kraken futures: un anno di funding. Bitget: solo i mesi recenti.
+4. Coinbase e le coreane Upbit e Bithumb: candele dal 2021. Bybit: solo l'archivio degli scambi `public.bybit.com`.
+5. Hyperliquid: funding da maggio 2023. dYdX: funding dal 2023. Polymarket: elenco dei mercati.
+6. Deribit: indice di volatilità dal 24 marzo 2021 e funding dei perpetui dal 2021. Gli scambi di opzioni ci sono solo dal 21 novembre 2024.
+7. Coin Metrics gratuito: valore di mercato su valore al costo per 125 monete (106 dal 2021 o prima); i flussi verso le borse solo per Bitcoin ed Ether.
+8. DefiLlama: stabili dal 2017, commissioni, scambi decentralizzati, prezzi storici, rendimenti (da febbraio 2023).
+   Anche la fotografia di oggi degli sblocchi: `defillama-datasets.llama.fi/emissionsIndex`.
+9. FRED (con `curl --http1.1`, senza fingersi un browser), CFTC, Yahoo, mempool.space, indice di paura (`api.alternative.me`).
+   CoinGecko dà solo gli ultimi 365 giorni. Per gli studi: arXiv, NBER, OpenAlex.
+
+**Non rispondono, o chiedono altro**
+10. Binance: `fapi.binance.com` e `api.binance.com` rispondono 451. Si usano gli indirizzi del punto 1.
+11. Chiusi (403): interfaccia di Bybit, BitMEX, avvisi di Upbit, Farside, SSRN, Reddit. I testi dei documenti della SEC chiedono un indirizzo di contatto: non si danno dati personali.
+12. A pagamento (402): sblocchi e raccolte di fondi di DefiLlama. Spento (503): i ponti di DefiLlama.
+13. Serve una chiave: Coinalyze, Etherscan, CryptoCompare, Glassnode, storia di CoinGecko oltre un anno.
+14. Troppe richieste o nessuna risposta, da riprovare: Google Trends, Wikipedia, Semantic Scholar, GDELT, Stooq. Rispondono invece `api.blockchain.info/charts/…` e la descrizione dei dati di Tardis.
+
+## 5. Spese, minimi e limiti di Binance
+1. **Contratti, per lato**: 0,05% a mercato, 0,02% con ordine limite. Scarto sugli ordini a mercato 0,01% su Bitcoin, Ether e SOL, 0,02% sulle altre. Funding vero sempre.
+2. **Pronti, per lato**: 0,10% sia a mercato sia a limite, più lo stesso scarto a mercato. Per il 2018-2020: 0,15% in tutto per lato, senza funding.
+3. **Funding**: ogni 8 ore (00, 08, 16 UTC). Ogni 4 ore: quasi mai nel 2022, il 9% dei regolamenti nel 2023, il 53% nel 2024. Qualche moneta ogni 2. Mai dare per scontato «tre al giorno».
+4. Il tasso è spesso identico fra monete: il valore di base è 0,01% ogni 8 ore, 0,005% ogni 4. Vale per il 49% dei regolamenti nel 2021, il 50% nel 2022, il 62% nel 2023, il 63% nel 2024. Le parità sono la norma.
+   Regolamenti negativi: 10% nel 2021, 32% nel 2022, 12% nel 2023, 9% nel 2024.
+5. **Listino di oggi**: 515 contratti su monete in scambio, minimi e passi uguali a quelli del file (parte 2, punto 25).
+6. **Filtro di prezzo** degli ordini, rispetto al prezzo di riferimento: 3% per Bitcoin, Ether e SOL, 5% per 16 monete fra le più scambiate, 10% per 82, 15% per 392, di più per le altre.
+   Secondo la documentazione vale per gli acquisti sopra e le vendite sotto; non provato con un ordine.
+7. Al massimo 200 ordini aperti per contratto; 300 ordini in 10 secondi e 1.200 al minuto per conto.
+8. Richieste: 2.400 punti al minuto sui contratti, 6.000 sui pronti, per indirizzo di rete. Oltre, si viene bloccati.
+9. Liquidazione: la decide il prezzo di riferimento, non l'ultimo scambio; costa di solito l'1,5% del valore (da 1,25% a 2,5%).

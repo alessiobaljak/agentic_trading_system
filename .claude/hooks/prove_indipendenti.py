@@ -20,7 +20,7 @@ CALCOLA = {"strategy-researcher", "strategy-researcher-azioni", "strategy-resear
 MEMORIA = Path(tempfile.gettempdir()) / "prova_di_chi_calcola"      # un file per agente: la sua prova
 PRIMA_PULITA = 309      # le regole scritte dalla 309 in poi non citano risultati (tests/test_prove_indipendenti.py); quelle di prima sì
 _DOCUMENTI = ("research/programma5", "research/programma6", "research/programma7")
-_PULITI = {"METODO_PROVE.md", "TRECENTONOVESIMA.md", "TRECENTODECIMA.md"}      # il metodo senza risultati e i due esempi di regole
+_PULITI = {"METODO_PROVE.md", "CHI_CALCOLA.md", "TRECENTONOVESIMA.md", "TRECENTODECIMA.md"}      # il metodo senza risultati e i due esempi di regole
 _VIETATI = [
     r"RISULTATI_", r"risultati_", r"vault_", r"VAULT_", r"aperture\.json", r"decisioni_del_proprietario", r"\baudits\b", r"\bgate2\b", r"\ballocazione\b", r"research/trials", r"REGISTRO\.md", r"research/INDEX",
     r"--(prova|riepilogo|cerca)\b", r"storico_mesi", r"MISURA", r"andremo_live", r"leve_di_profitto", r"state\.md", r"SESSION_STATE", r"CONFRONTO", r"ops/results",
@@ -32,7 +32,7 @@ _VIETATI = [
     r"prova_\d+/(?!REGOLE\.md|[\w/]*\.py\b)",
     # revisione degli agenti del 1° gennaio 2027: il registro senza opzioni stampava i verdetti, e questi documenti dicono che cosa gira e com'è andata
     r"research\.src\.registro(?!\s+--doppioni)\b(?=\s*($|[|;&>-]))", r"docs/(backlog|capito|conto_vero|parita_aree)", r"PROPOSTA_CLAUDE_MD", r"test_(strategie_restano_accese|anni_in_perdita)", r"scripts/parita_aree",
-    r"agents/(strategy-(improver|combiner)|portfolio-allocator|gate2-reconciler)", r"lib/(strategie|dettagli)", r"research/miglioramenti", r"bot/portafoglio",
+    r"agents/(strategy-(improver|combiner)|portfolio-allocator|gate2-reconciler)", r"lib/(strategie|dettagli)", r"research/miglioramenti", r"bot/portafoglio", r"ASTICELLA", r"programma6/asticella\.py",
 ]
 _LARGHE = re.compile(r"\b(rg|find|git\s+(log|show|grep))\b|\bgrep\b")       # una ricerca larga nel repository mostra i risultati di tutti
 _UN_FILE_DI_CODICE = re.compile(r"\bgrep\b(?![^|;&]*\s-\w*[rR])[^|;&]*\.py\s*($|[|;&])")   # lecita: grep in un file .py, senza -r
