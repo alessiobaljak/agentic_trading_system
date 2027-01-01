@@ -14119,9 +14119,14 @@
   {
    "numero": 288,
    "nome": "Comprare le società che spendono di più per farsi ascoltare a Washington",
-   "esito": "in corso",
-   "perche": "in calcolo",
-   "motivi": [],
+   "esito": "no",
+   "perche": "F (i nomi dei moduli non si legano con sicurezza alle società: nessun guadagno calcolato)",
+   "motivi": [
+    {
+     "lettera": "F",
+     "frase": "Non misurabile"
+    }
+   ],
    "con_numeri": false,
    "riga_tabella": null,
    "versione": null,

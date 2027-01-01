@@ -54,3 +54,24 @@
 | Dividendi | prezzi corretti «all» di Alpaca (lunghi) e «Adj Close» di Yahoo (SPY, anche corto) |
 | Quote intere allo scoperto | SPY corto arrotondato per difetto |
 | Adesioni volontarie 100 $ | non si aderisce a nessuna |
+
+## 1° gennaio 2027, ripresa dalle 13:45 (nessun rendimento calcolato)
+18. **Quotate del 2016-2023** aggiunte a `tabelle/quotate.csv` alle 13:52, guardando solo anno, nome e spesa (senza la colonna del legame), fra le prime 100 spese di ogni anno: 51-57 nomi per anno. Società americane quotate quell'anno e loro controllate (punto 3); fuori le controllate di gruppi esteri (come nel 2015),
+    Calpine dal 2018 (privata) e iHeartMedia 2017 (non quotata in una borsa); dentro Medtronic, Horizon, Invesco e Teva. Prima di scrivere l'elenco avevo visto solo, per anno, quante delle prime 50 clienti (tutte, con la tabella a mano) erano legate.
+19. **Primo conto automatico** (`conta_auto.py`, senza tabella a mano), su 50: 2015 46, 2016 43, 2017 44, 2018 43, 2019 46, 2020 43, 2021 44, 2022 46, 2023 47. Sotto la soglia di 45: la prova si era fermata. Poi la «Seconda nota della sessione» in `REGOLE.md`.
+
+## 1° gennaio 2027, 13:57: letture della seconda nota, scritte prima di rifare il conto
+20. **Regola 1.** Vale sul nome reso uguale del cliente, dopo che tutti i modi di prima (nome, nome di prima, controllata) non hanno trovato niente. Se alla fine del nome stanno più espressioni dell'elenco, si toglie la più lunga («north america» prima di «america», «client services» prima di «services»). Resta sempre almeno una parola.
+    Dopo ogni taglio si cerca il nome intero rimasto fra i nomi SEC; se corrisponde a più di una società dell'universo di quell'anno non si lega e ci si ferma.
+21. **Regola 2.** «Nome di una parola sola» è il nome del cliente reso uguale, non quello rimasto dopo i tagli. «Simbolo usato quell'anno»: il simbolo più frequente scritto dalla società nei moduli 3, 4 e 5 della SEC (`prova_184/scarica.py`, `moduli()`) depositati dal 1° gennaio dell'anno della spesa al 31 marzo dopo; non il simbolo di oggi.
+    Serve che una sola società dell'universo di quell'anno lo usi.
+22. **I 30 legami nuovi**: le coppie diverse (nome del cliente reso uguale, società) create dalle due regole su tutti i moduli 2015-2023, 30 a caso con seme 288 (tutte, se sono meno di 30). Più di 2 sbagliate fermano la prova.
+    I subappaltatori restano scartati come al punto 8.
+23. **Il conto** è quello di prima, con `conta_auto.py` senza cambiare il modo di contare (una società è nell'elenco se è nell'elenco il nome del primo modulo del suo gruppo). Lo stesso giro stampa i 30 legami e, solo come informazione, i nomi dell'elenco che finiscono in un gruppo con un altro primo nome.
+
+## 1° gennaio 2027, 13:59: esito (nessun rendimento calcolato)
+24. **Conto rifatto, una volta**: 2015 46 su 49, 2016 45 su 50, **2017 43 su 48**, 2018 45, 2019 47, 2020 45, **2021 44 su 50**, 2022 46, 2023 47. Due anni sotto 45.
+25. **I 30 legami nuovi: almeno 9 sbagliati** (soglia 2), tutti dalla regola del simbolo: INSP (rete televisiva), WTW (ruote per auto), CSL (armatore canadese), CMG (consorzio per la difesa), PATH (ente per la salute), ESS (accumulo di energia), WING (società di Alphabet), CHS (cooperativa agricola), FHN (sistema sanitario).
+    Dubbio ADM; giusti o non controllati sul modulo gli altri. Letti con il nome scritto, chi deposita e la descrizione del cliente su `lda.gov` (13 richieste, un modulo per nome).
+26. **Difetto del conto (mio, non corretto)**: quando più nomi finiscono nella stessa società, il nome dell'elenco che non è il primo del gruppo esce dall'elenco anche se è legato (per questo 49 e 48 invece di 50). Sposta il conteggio, non l'esito: il punto 25 basta da solo a fermare.
+27. **La prova si chiude come non misurabile** (seconda nota di `REGOLE.md`). La tabella a mano non è stata completata e i punti 3 e 4 della «Ripresa» non si fanno.
