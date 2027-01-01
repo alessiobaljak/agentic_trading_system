@@ -1,0 +1,448 @@
+{
+ "A": {
+  "composto": 1.7222056895487459,
+  "somma_settimane": 1.0823773780707824,
+  "composto_settimane": 1.7239396730778886,
+  "conto_finale": 2722.2056895487503,
+  "discesa": -0.31945792439858456,
+  "discesa_prezzi_peggiori": -0.8826116925734396,
+  "sharpe_52": 1.3579093960886375,
+  "sharpe_365": 0.9956624022192564,
+  "spese_usdt": 273.28491767434275,
+  "funding_usdt": 67.30048045223842,
+  "costo_medio_lato": 0.0006970501384679905,
+  "volume_scambiato": 392059.1971690604,
+  "senza_5_giorni_migliori": 0.7119750063464005,
+  "senza_settimana_migliore": 1.4450558280546342,
+  "prima_e_dopo_esame": -0.0006365719278893511,
+  "lunghe_medie": 10.373408769448373,
+  "corte_medie": 10.356435643564357,
+  "peso_max_moneta": 0.5578281621569497,
+  "sbilancio_medio": 0.025032286627740333,
+  "sbilancio_max": 0.45671605498538215,
+  "esposizione_max": 1.94747764544383,
+  "operazioni": 2209,
+  "durata_media": 13.26935264825713,
+  "vinte": 0.5156179266636487,
+  "salti": {
+   "aperture_sotto_minimo": 17,
+   "ritocchi_sotto_minimo": 670,
+   "coin_ferme": 0,
+   "ora_mancante": 0,
+   "funding_stimato": 0
+  },
+  "peggiori": [
+   [
+    "ETCUSDT",
+    "2021-05-03",
+    -1,
+    -1.622,
+    -194.39
+   ],
+   [
+    "ENSUSDT",
+    "2024-11-25",
+    -1,
+    -0.891,
+    -124.77
+   ],
+   [
+    "MKRUSDT",
+    "2024-10-28",
+    -1,
+    -0.71,
+    -100.62
+   ],
+   [
+    "COMPUSDT",
+    "2021-04-19",
+    -1,
+    -0.583,
+    -71.77
+   ],
+   [
+    "UNFIUSDT",
+    "2022-05-30",
+    -1,
+    -0.884,
+    -67.64
+   ]
+  ],
+  "esame": {
+   "probabilita": 0.9978518592378054,
+   "t": 2.7481884431472805,
+   "settimane_efficaci": 207,
+   "settimane_usate": "efficaci (Newey e West, 4 settimane di ritardo)",
+   "rapporto": 1.023042984047922,
+   "ritardi": 4,
+   "t_semplice": 2.7170621231589314,
+   "altre_prove": "non contano (29 dicembre 2026)",
+   "per_anno": {
+    "2021": 0.3045380535697942,
+    "2022": 0.29468835249647474,
+    "2023": 0.3620338183070213,
+    "2024": 0.1562561598786224
+   },
+   "ogni_anno_positivo": true,
+   "esito": "NON PROMETTENTE: t robusto 2.75 sotto 3"
+  },
+  "ritardo_un_ora": {
+   "composto": 1.6904336971856124,
+   "somma_settimane": 1.0713908013789775,
+   "sharpe_52": 1.3289017318196463,
+   "discesa": -0.3117685641825183
+  },
+  "conto_severo": {
+   "composto": 1.2759095058672583,
+   "somma_settimane": 0.9030684470747055,
+   "sharpe_52": 1.1349951770122493,
+   "discesa": -0.3201034451701279
+  },
+  "senza_iotx": {
+   "composto": 1.6042557936268471,
+   "somma_settimane": 1.034948914203277,
+   "sharpe_52": 1.3246127650569341,
+   "discesa": -0.319261070224514,
+   "per_anno_composto": {
+    "2021": 0.20181767820939567,
+    "2022": 0.32801878435205345,
+    "2023": 0.42361189437663316,
+    "2024": 0.14617049637083968
+   },
+   "esame": {
+    "probabilita": 0.9973269053050499,
+    "t": 2.7015681482446356,
+    "settimane_efficaci": 210,
+    "settimane_usate": "efficaci (Newey e West, 4 settimane di ritardo)",
+    "rapporto": 1.0390075914954646,
+    "ritardi": 4,
+    "t_semplice": 2.6503703653567903,
+    "altre_prove": "non contano (29 dicembre 2026)",
+    "per_anno": {
+     "2021": 0.22601565181682381,
+     "2022": 0.3038834522329129,
+     "2023": 0.3764110720629906,
+     "2024": 0.15471746714633705
+    },
+    "ogni_anno_positivo": true,
+    "esito": "NON PROMETTENTE: t robusto 2.70 sotto 3"
+   }
+  },
+  "caso": {
+   "composto": {
+    "mediana": -0.2640693269664821,
+    "q95": 0.34759369338947277,
+    "sotto_la_strategia": 1.0
+   },
+   "sharpe_52": {
+    "mediana": -0.2872112291440921,
+    "q95": 0.5081608664420579,
+    "sotto_la_strategia": 1.0
+   },
+   "somma": {
+    "mediana": -0.22576965716026082,
+    "q95": 0.38403722771063403,
+    "sotto_la_strategia": 1.0
+   }
+  }
+ },
+ "B": {
+  "composto": 0.3768448865821774,
+  "somma_settimane": 0.5004091418506289,
+  "composto_settimane": 0.37764339603317176,
+  "conto_finale": 1376.844886582175,
+  "discesa": -0.3678233131994443,
+  "discesa_prezzi_peggiori": -0.4245003889792297,
+  "sharpe_52": 0.4140702978030444,
+  "sharpe_365": 0.42292030708005585,
+  "spese_usdt": 115.65081998323294,
+  "funding_usdt": -21.218703636452183,
+  "costo_medio_lato": 0.0006926754889812207,
+  "volume_scambiato": 166962.4836203326,
+  "senza_5_giorni_migliori": -0.024436959142411285,
+  "senza_settimana_migliore": 0.18745040230013044,
+  "prima_e_dopo_esame": -0.0005796198445107148,
+  "lunghe_medie": 10.417963224893917,
+  "corte_medie": 1.0,
+  "peso_max_moneta": 0.6626191349399804,
+  "sbilancio_medio": 0.030379255899498914,
+  "sbilancio_max": 0.1748937084373488,
+  "esposizione_max": 1.2329464855918997,
+  "operazioni": 1095,
+  "durata_media": 13.45296803652968,
+  "vinte": 0.4292237442922374,
+  "salti": {
+   "aperture_sotto_minimo": 0,
+   "ritocchi_sotto_minimo": 445,
+   "coin_ferme": 0,
+   "ora_mancante": 0,
+   "funding_stimato": 0
+  },
+  "peggiori": [
+   [
+    "SKLUSDT",
+    "2021-05-17",
+    1,
+    -0.33,
+    -40.59
+   ],
+   [
+    "ADAUSDT",
+    "2021-10-04",
+    1,
+    -0.346,
+    -32.79
+   ],
+   [
+    "COMPUSDT",
+    "2021-05-10",
+    1,
+    -0.226,
+    -32.06
+   ],
+   [
+    "GALAUSDT",
+    "2022-03-21",
+    1,
+    -0.419,
+    -31.89
+   ],
+   [
+    "RENUSDT",
+    "2021-10-04",
+    1,
+    -0.326,
+    -31.14
+   ]
+  ],
+  "esame": {
+   "probabilita": 0.7786086064637352,
+   "t": 0.7625865762106127,
+   "settimane_efficaci": 171,
+   "settimane_usate": "efficaci (Newey e West, 4 settimane di ritardo)",
+   "rapporto": 0.8479880754780158,
+   "ritardi": 4,
+   "t_semplice": 0.8281219260433916,
+   "altre_prove": "non contano (29 dicembre 2026)",
+   "per_anno": {
+    "2021": 0.6980073219689948,
+    "2022": -0.16265052602239316,
+    "2023": 0.2863058888977329,
+    "2024": -0.2407142366126679
+   },
+   "ogni_anno_positivo": false,
+   "esito": "NON PROMETTENTE: anni non positivi 2022,2024; t robusto 0.76 sotto 3; probabilita' che non sia fortuna 0.78 sotto 0,80"
+  },
+  "ritardo_un_ora": {
+   "composto": 0.34287118182825305,
+   "somma_settimane": 0.46784172842550176,
+   "sharpe_52": 0.38820223400580806,
+   "discesa": -0.36714330646461313
+  },
+  "conto_severo": {
+   "composto": 0.1880594118334209,
+   "somma_settimane": 0.3528025524817703,
+   "sharpe_52": 0.2926351912970928,
+   "discesa": -0.3816536265782593
+  },
+  "senza_iotx": {
+   "composto": 0.2500753336078203,
+   "somma_settimane": 0.39918045818768855,
+   "sharpe_52": 0.3347265717091966,
+   "discesa": -0.3720251546162039,
+   "per_anno_composto": {
+    "2021": 0.5618934651328593,
+    "2022": -0.15060748455794226,
+    "2023": 0.2671194976854394,
+    "2024": -0.25636679384338423
+   },
+   "esame": {
+    "probabilita": 0.7332319281785059,
+    "t": 0.6198576500328984,
+    "settimane_efficaci": 173,
+    "settimane_usate": "efficaci (Newey e West, 4 settimane di ritardo)",
+    "rapporto": 0.857389090796103,
+    "ritardi": 4,
+    "t_semplice": 0.6694266362389224,
+    "altre_prove": "non contano (29 dicembre 2026)",
+    "per_anno": {
+     "2021": 0.6030648962253363,
+     "2022": -0.15484725018977297,
+     "2023": 0.265419896893462,
+     "2024": -0.24487267363841336
+    },
+    "ogni_anno_positivo": false,
+    "esito": "NON PROMETTENTE: anni non positivi 2022,2024; t robusto 0.62 sotto 3; probabilita' che non sia fortuna 0.73 sotto 0,80"
+   }
+  },
+  "caso": {
+   "composto": {
+    "mediana": -0.335499279038822,
+    "q95": -0.010794604993563781,
+    "sotto_la_strategia": 1.0
+   },
+   "sharpe_52": {
+    "mediana": -0.22091014807787218,
+    "q95": 0.14335975566171447,
+    "sotto_la_strategia": 1.0
+   },
+   "somma": {
+    "mediana": -0.25162741399395855,
+    "q95": 0.16636153832837527,
+    "sotto_la_strategia": 1.0
+   }
+  }
+ },
+ "C": {
+  "composto": 0.8825664218626545,
+  "somma_settimane": 0.7355296982177273,
+  "composto_settimane": 0.8837722515739292,
+  "conto_finale": 1882.5664218626612,
+  "discesa": -0.3628708808691202,
+  "discesa_prezzi_peggiori": -0.9769686836494794,
+  "sharpe_52": 0.7886988230599183,
+  "sharpe_365": 0.6417463528219184,
+  "spese_usdt": 122.5850172997537,
+  "funding_usdt": 170.15358979477796,
+  "costo_medio_lato": 0.0006964301468839169,
+  "volume_scambiato": 176019.1138310768,
+  "senza_5_giorni_migliori": -0.019093117724780506,
+  "senza_settimana_migliore": 0.4467486321544092,
+  "prima_e_dopo_esame": -0.0006401143823315802,
+  "lunghe_medie": 9.943298969072165,
+  "corte_medie": 9.95360824742268,
+  "peso_max_moneta": 0.6559327378430332,
+  "sbilancio_medio": 0.02271679390833506,
+  "sbilancio_max": 0.5793868182127058,
+  "esposizione_max": 2.112202762639094,
+  "operazioni": 1025,
+  "durata_media": 26.360975609756096,
+  "vinte": 0.5160975609756098,
+  "salti": {
+   "aperture_sotto_minimo": 15,
+   "ritocchi_sotto_minimo": 1016,
+   "coin_ferme": 0,
+   "ora_mancante": 0,
+   "funding_stimato": 0
+  },
+  "peggiori": [
+   [
+    "TRBUSDT",
+    "2023-09-04",
+    -1,
+    -2.622,
+    -174.06
+   ],
+   [
+    "1000SHIBUSDT",
+    "2024-02-26",
+    -1,
+    -1.312,
+    -94.6
+   ],
+   [
+    "BALUSDT",
+    "2021-05-10",
+    1,
+    -0.716,
+    -94.13
+   ],
+   [
+    "OMGUSDT",
+    "2021-07-26",
+    -1,
+    -0.774,
+    -86.74
+   ],
+   [
+    "GALAUSDT",
+    "2022-03-28",
+    1,
+    -1.113,
+    -75.61
+   ]
+  ],
+  "esame": {
+   "probabilita": 0.9603065016245368,
+   "t": 1.494963371970773,
+   "settimane_efficaci": 174,
+   "settimane_usate": "efficaci (Newey e West, 4 settimane di ritardo)",
+   "rapporto": 0.8977455725691991,
+   "ritardi": 4,
+   "t_semplice": 1.5778071368822153,
+   "altre_prove": "non contano (29 dicembre 2026)",
+   "per_anno": {
+    "2021": 0.4084556402104642,
+    "2022": 0.1995276505886685,
+    "2023": 0.11658411303243155,
+    "2024": 0.12093112059667264
+   },
+   "ogni_anno_positivo": true,
+   "esito": "NON PROMETTENTE: t robusto 1.49 sotto 3"
+  },
+  "ritardo_un_ora": {
+   "composto": 0.8501626090409646,
+   "somma_settimane": 0.7236061122734967,
+   "sharpe_52": 0.7429471795715411,
+   "discesa": -0.3656932152694935
+  },
+  "conto_severo": {
+   "composto": 0.7097363227441484,
+   "somma_settimane": 0.6400831771532141,
+   "sharpe_52": 0.6854311119971052,
+   "discesa": -0.38122811603278595
+  },
+  "senza_iotx": {
+   "composto": 0.9181208921655599,
+   "somma_settimane": 0.7542658594008053,
+   "sharpe_52": 0.8088758579640768,
+   "discesa": -0.35721774799179984,
+   "per_anno_composto": {
+    "2021": 0.31307558711660954,
+    "2022": 0.18710536485807094,
+    "2023": 0.09694533563909968,
+    "2024": 0.12179111330554449
+   },
+   "esame": {
+    "probabilita": 0.9648478872422229,
+    "t": 1.5356383755885046,
+    "settimane_efficaci": 175,
+    "settimane_usate": "efficaci (Newey e West, 4 settimane di ritardo)",
+    "rapporto": 0.900552798706454,
+    "ritardi": 4,
+    "t_semplice": 1.618208084175764,
+    "altre_prove": "non contano (29 dicembre 2026)",
+    "per_anno": {
+     "2021": 0.4190062983911314,
+     "2022": 0.20206362890776575,
+     "2023": 0.10742206824381262,
+     "2024": 0.13858325188647702
+    },
+    "ogni_anno_positivo": true,
+    "esito": "NON PROMETTENTE: t robusto 1.54 sotto 3"
+   }
+  },
+  "caso": {
+   "composto": {
+    "mediana": -0.23714914697730632,
+    "q95": 0.35839928453328,
+    "sotto_la_strategia": 0.995
+   },
+   "sharpe_52": {
+    "mediana": -0.2784852966650473,
+    "q95": 0.5168567889523137,
+    "sotto_la_strategia": 0.985
+   },
+   "somma": {
+    "mediana": -0.2047056512412121,
+    "q95": 0.41193079581091635,
+    "sotto_la_strategia": 0.995
+   }
+  }
+ },
+ "controlli_comuni": {
+  "lunedi_diversi_con_pannello_tagliato": 0,
+  "senza_funding": [],
+  "regolamenti_senza_ora": 785
+ }
+}

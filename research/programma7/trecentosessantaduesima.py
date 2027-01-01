@@ -1,8 +1,8 @@
 """Prova 362: quota del volume su Coinbase (regole: TRECENTOSESSANTADUESIMA.md).
 
-Per ora solo lo scarico scritto nelle regole e i conteggi: nessun rendimento.
     python3 -m research.programma7.trecentosessantaduesima scarica
     python3 -m research.programma7.trecentosessantaduesima conta
+    python3 -m research.programma7.trecentosessantaduesima calcola
 """
 from __future__ import annotations
 
@@ -118,13 +118,16 @@ def coinbase(pan: dict, controllo: str) -> tuple:
     return vol, chiu, esito
 
 
-def segnali(pan, vcb, breve, lunga, fino_a_sabato=False):
+LUNEDI = ((date(2021, 1, 4) - EPOCA).days, (date(2024, 12, 23) - EPOCA).days)   # prima e ultima decisione
+
+
+def segnali(pan, vcb, breve, lunga, fino_a_sabato=False, lunedi=LUNEDI):
     """Per ogni lunedì: (giorno, indici delle monete dell'universo con il segnale, segnale)."""
     t0, T = int(pan["t0"]), pan["close"].shape[0]
     qv = np.nan_to_num(pan["quote_volume"])
     ha = np.isfinite(pan["close"]) & (qv > 0)
     nomi = pan["simboli"]
-    for g in range((date(2021, 1, 4) - EPOCA).days, (date(2024, 12, 23) - EPOCA).days + 1, 7):
+    for g in range(lunedi[0], lunedi[1] + 1, 7):
         i = g - t0                                   # il lunedì: si usano i giorni prima di i
         fine = i - 1 if fino_a_sabato else i
         amm = np.flatnonzero(ha[fine - 30:fine].all(0))
@@ -178,5 +181,10 @@ def conta() -> None:
                   "btc su/giu", list(y["btc_su"]), list(y["btc_giu"]))
 
 
+def calcola() -> None:
+    from research.programma7 import trecentosessantaduesima_conto as c
+    c.calcola()
+
+
 if __name__ == "__main__":
-    {"scarica": scarica, "conta": conta}[sys.argv[1]]()
+    {"scarica": scarica, "conta": conta, "calcola": calcola}[sys.argv[1]]()
