@@ -1,0 +1,14 @@
+ora_utc,nome,tipo,operazioni,annuo,discesa,sharpe,spese_dollari,criterio,p_battere,p_differenza,t,p_esame,esito
+2027-01-01 14:11,versione 1 (fissata),versione,352,-0.03321,-0.29152,-1.05045,2162.07017,False,0.0,3e-05,-5.07353,0.0,"esame intero: no (netto non positivo; t robusto -5.07 sotto 3; probabilita' con lo sconto per 3 versioni 0.00 sotto 0,80; 8 anni in perdita (2016, 2017, 2018, 2019, 2020, 2021, 2023, 2024), al massimo 0)"
+2027-01-01 14:11,versione 2,versione,382,-0.02046,-0.21934,-1.0899,2675.49896,False,0.0,7e-05,-7.21916,0.0,"esame intero: no (netto non positivo; t robusto -7.22 sotto 3; probabilita' con lo sconto per 3 versioni 0.00 sotto 0,80; 9 anni in perdita (2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024), al massimo 0)"
+2027-01-01 14:11,versione 3,versione,352,0.08433,-0.36059,0.53504,3662.89495,False,0.1561,0.0,1.42307,0.01413,"esame intero: no (t robusto 1.42 sotto 3; probabilita' con lo sconto per 3 versioni 0.01 sotto 0,80; 2 anni in perdita (2018, 2022), al massimo 0)"
+2027-01-01 14:11,"versione 1 rimescolata, 100 giri",controllo,,,,,,,,,,,passano 0 su 100
+2027-01-01 14:11,v2 prestito zero,informazione,382,-0.01883,-0.21105,-1.00504,2561.37861,False,0.0,8e-05,-6.93731,0.0,informazione
+2027-01-01 14:11,v2 prestito cinque volte,informazione,382,-0.02701,-0.25168,-1.41919,3115.78734,False,0.0,6e-05,-8.32116,0.0,informazione
+2027-01-01 14:11,v2 solo acquisti (USO oggi non vendibile),informazione,201,-7e-05,-0.09137,0.00186,1452.62009,False,0.0,0.00018,-5.0893,0.0,informazione
+2027-01-01 14:11,v1 contanti senza interesse,informazione,352,-0.05195,-0.38131,-1.67231,2056.78607,False,0.0,1e-05,-6.9743,0.0,informazione
+2027-01-01 14:11,v2 contanti senza interesse,informazione,382,-0.03953,-0.30496,-2.14282,2558.545,False,0.0,3e-05,-10.63963,0.0,informazione
+2027-01-01 14:11,v3 con UCO o SCO al 50 per cento,informazione,352,0.114,-0.34889,0.69064,2107.35265,False,0.30643,0.0,1.95089,0.02545,informazione
+2027-01-01 14:11,giovedi e venerdi senza scorte,informazione,655,-0.04299,-0.36887,-0.88873,3999.12178,False,0.0,2e-05,-4.20634,0.0,informazione
+2027-01-01 14:11,solo giovedi,informazione,326,-0.01113,-0.17713,-0.34813,2246.93718,False,0.0,0.003,-3.31674,0.0,informazione
+2027-01-01 14:11,solo venerdi,informazione,329,-0.01298,-0.20931,-0.33298,2357.78065,False,0.0,0.00274,-2.49454,0.0,informazione

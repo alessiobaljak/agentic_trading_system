@@ -16693,9 +16693,22 @@
   {
    "numero": 343,
    "nome": "Seguire il petrolio nell'ultima mezz'ora dei giorni in cui escono le scorte",
-   "esito": "in corso",
-   "perche": "in calcolo",
-   "motivi": [],
+   "esito": "no",
+   "perche": "A, B, E (−3,3% contro 14,4% l'anno: l'ultima mezz'ora non segue la notizia)",
+   "motivi": [
+    {
+     "lettera": "A",
+     "frase": "Il guadagno c'è ma i costi se lo mangiano"
+    },
+    {
+     "lettera": "B",
+     "frase": "Non c'è proprio un vantaggio"
+    },
+    {
+     "lettera": "E",
+     "frase": "Perde soldi in qualche anno"
+    }
+   ],
    "con_numeri": false,
    "riga_tabella": null,
    "versione": null,

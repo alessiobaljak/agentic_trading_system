@@ -657,6 +657,7 @@ Video: due ricerche su youtube.com, nessuna regola completa.
 * 282 (comprare dopo la pausa di borsa per crollo) **non misurabile** prima del 2020: nessun rendimento calcolato. Motivo in `REGISTRO.md`.
 * 287 (vendere le azioni ferme prima dei conti) **non passa il 2016-2024**: il segnale va al contrario. Numeri in `REGISTRO.md`.
 * 318 (chi cerca un compratore) **non misurabile**: il segnale cercato nei testi è sbagliato più di una volta su due.
+* 343 (petrolio nei giorni delle scorte) **non passa il 2016-2024**: il segno è al contrario. Numeri in `REGISTRO.md`.
 * 340 (cedole straordinarie) **non misurabile**: 328 casi in nove anni. Dettagli in `REGISTRO.md`.
 * 288 (spese per influenzare la politica) **non misurabile**: i nomi non si legano alle società con sicurezza. Dettagli in `REGISTRO.md`.
 * 342 (consigliere che se ne va di colpo) **non passa il 2016-2024**: il prestito costa più dell'effetto. Numeri in `REGISTRO.md`.
