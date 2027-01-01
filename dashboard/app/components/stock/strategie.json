@@ -16289,9 +16289,14 @@
   {
    "numero": 334,
    "nome": "Scommettere sul rimbalzo dei movimenti dei tre giorni prima dei conti",
-   "esito": "in corso",
-   "perche": "in calcolo",
-   "motivi": [],
+   "esito": "no",
+   "perche": "E (5,0% contro 14,4% l'anno: il rimbalzo c'è ma è troppo piccolo)",
+   "motivi": [
+    {
+     "lettera": "E",
+     "frase": "Perde soldi in qualche anno"
+    }
+   ],
    "con_numeri": false,
    "riga_tabella": null,
    "versione": null,
@@ -16407,7 +16412,7 @@
    "numero": 337,
    "nome": "Scommettere di notte contro la spinta che i fondi a leva danno ai settori in chiusura",
    "esito": "in corso",
-   "perche": "in coda",
+   "perche": "in calcolo",
    "motivi": [],
    "con_numeri": false,
    "riga_tabella": null,
