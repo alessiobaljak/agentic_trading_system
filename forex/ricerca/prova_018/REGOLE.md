@@ -61,3 +61,6 @@ Un anno in perdita; guadagno lordo sotto le spese; guadagno quasi tutto da una v
 * `per_coppia.csv`, per tutte e 48 e per ognuna delle tre durate (1, 2 e 4 ore): operazioni, guadagno medio prima e dopo le spese, rendimento l'anno, discesa, anni in perdita, t; per la versione fissata anche probabilità e passa o no. Una coppia senza operazioni si scrive lo stesso.
 * Le altre 20 insieme: esame suo sulla versione fissata, le altre due durate accanto.
 * La differenza intera si paga una volta sola per giro. Se due modi di contarla danno numeri diversi, vale il più caro e si scrive.
+
+## Dopo il calcolo (sessione principale, 1° gennaio 2027)
+Confermata la lettura usata da chi ha calcolato, scelta prima di ogni rendimento: la forza di una valuta fuori dalle otto è la forza dell'altra valuta **più** la mossa della coppia vista dalla valuta nuova. Il «meno» nella sezione «Le altre coppie» era un errore di segno di chi ha scritto. Non tocca le 28 coppie che decidono.

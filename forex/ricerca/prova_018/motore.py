@@ -81,7 +81,7 @@ def simula(c: str) -> pd.DataFrame:
                 uscita_ny = pd.Timestamp(t[k]).tz_localize("UTC").tz_convert(NY).tz_localize(None)
                 g_uscita = (uscita_ny + pd.Timedelta(hours=7)).normalize()
                 notti = pd.bdate_range(giorno, g_uscita - pd.Timedelta(days=1)) if g_uscita > giorno else pd.DatetimeIndex([])
-                cin = fx.iat[max(fi[n], 0)]; cout = fx.iat[max(np.searchsorted(fx.index.values, np.datetime64(g_uscita), "right") - 1, 0)]
+                cin = cout = fx.iat[max(fi[n], 0)]      # cambio del giorno prima (scelte fisse della scheda)
                 lordo = float(dati.guadagno(c, pin, pout, lato, cin, cout)); val = pout / pin * cout / cin
                 a = (din + dout * val) / 2; b = din if lato == 1 else dout * val
                 s_in, s_out = sc * tre[i], sc * tre[k] * val

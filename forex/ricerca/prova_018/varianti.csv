@@ -1,0 +1,10 @@
+ora_utc,versione,candela_ore,lettura,fissata,operazioni,rendimento_annuo,sharpe,t_robusto,probabilita,discesa_max,esito
+2027-01-01 12:52,A,1,ventotto,False,882,-0.0286563,-0.619019,-1.85547,0.0273263,-0.241808,"esame intero: no (netto non positivo; anni in perdita 2016, 2017, 2018, 2020, 2021, 2022, 2023, 2024; t robusto -1.86 sotto 3; probabilità 0.03 sotto 0,80)"
+2027-01-01 12:52,B,2,ventotto,True,861,-0.0271766,-0.561094,-1.68184,0.0394608,-0.249872,"esame intero: no (netto non positivo; anni in perdita 2016, 2017, 2020, 2021, 2022, 2024; t robusto -1.68 sotto 3; probabilità 0.04 sotto 0,80)"
+2027-01-01 12:52,C,4,ventotto,False,888,-0.0278063,-0.595683,-1.78552,0.0305181,-0.226276,"esame intero: no (netto non positivo; anni in perdita 2016, 2017, 2018, 2020, 2022, 2023, 2024; t robusto -1.79 sotto 3; probabilità 0.03 sotto 0,80)"
+2027-01-01 12:52,A,1,altre20,False,2418,-0.0912358,-1.58903,-4.76302,8.07848e-08,-0.607683,"esame intero: no (netto non positivo; anni in perdita 2017, 2018, 2020, 2021, 2022, 2023, 2024; t robusto -4.76 sotto 3; probabilità 0.00 sotto 0,80)"
+2027-01-01 12:52,B,2,altre20,True,2362,-0.0779626,-1.30615,-3.91509,4.38274e-06,-0.540666,"esame intero: no (netto non positivo; anni in perdita 2017, 2018, 2019, 2020, 2022, 2023, 2024; t robusto -3.92 sotto 3; probabilità 0.00 sotto 0,80)"
+2027-01-01 12:52,C,4,altre20,False,2231,-0.0732009,-1.10907,-3.32435,5.44185e-05,-0.509518,"esame intero: no (netto non positivo; anni in perdita 2016, 2017, 2018, 2020, 2021, 2022, 2023; t robusto -3.32 sotto 3; probabilità 0.00 sotto 0,80)"
+2027-01-01 12:52,A,1,48 coppie da sole (per_coppia.csv),False,6017,,,,,,in guadagno 8 su 48; esame passa 0
+2027-01-01 12:52,B,2,48 coppie da sole (per_coppia.csv),True,5996,,,,,,in guadagno 7 su 48; esame passa 0
+2027-01-01 12:52,C,4,48 coppie da sole (per_coppia.csv),False,5818,,,,,,in guadagno 5 su 48; esame passa 0

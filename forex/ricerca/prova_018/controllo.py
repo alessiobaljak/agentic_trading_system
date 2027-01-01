@@ -1,4 +1,4 @@
-"""Prova 018: tre operazioni scelte a caso (seme 18), coppie diverse, rifatte a mano minuto per minuto e confrontate con motore.simula. I prezzi solo a schermo."""
+"""Prova 018: tre operazioni scelte a caso (seme 18), coppie diverse, più una protezione e una notte quando ci sono, rifatte a mano minuto per minuto e confrontate con motore.simula. I prezzi solo a schermo."""
 from __future__ import annotations
 import numpy as np
 import pandas as pd
@@ -30,7 +30,7 @@ def a_mano(c: str, giorno: pd.Timestamp, lato: int) -> dict:
     if uscita is None:
         r = d[alle("16:00"):].iloc[0]; uscita = (r.name, r["o"], "ora")
     tu, pout, perche = uscita
-    q = c[3:]; fx = dati.in_dollari(q); cin = fx[fx.index < giorno].iloc[-1]; cout = fx[fx.index <= giorno].iloc[-1]
+    q = c[3:]; fx = dati.in_dollari(q); cin = cout = fx[fx.index < giorno].iloc[-1]
     val = pout / pin * cout / cin
     lordo = lato * (pout / pin - 1) * cout / cin
     modo_a = (dif(te) + dif(tu) * val) / 2; modo_b = dif(te) if lato == 1 else dif(tu) * val
@@ -48,9 +48,20 @@ if __name__ == "__main__":
     for i in rng.permutation(len(gruppo)):
         r = gruppo.iloc[i]
         if r.coppia in viste: continue
-        # una venduta e una comprata almeno, e una fra le tre chiusa dalla protezione se capita
+        # una per coppia
         viste.add(r.coppia); scelte.append(r)
         if len(scelte) == 3: break
+    # più: una protezione scattata su una vendita e, se esiste, un'operazione che paga la notte (fra tutte le operazioni possibili dei segnali)
+    for filtro in ("protezione", "notte"):
+        for i in rng.permutation(len(gruppo)):
+            r = gruppo.iloc[i]
+            if r.coppia in viste: continue
+            m = pd.read_parquet(motore.LAVORO / f"simula_{r.coppia}.parquet")
+            m = m[(m.giorno == r.giorno) & (m.lato == r.lato) & (m.doppia == 1)]
+            if len(m) and (bool(m.stop.iat[0]) and r.lato == -1 if filtro == "protezione" else m.interessi.iat[0] != 0):
+                viste.add(r.coppia); scelte.append(r); break
+        else:
+            print("nessuna operazione del gruppo B con", filtro)
     righe = []
     for r in scelte:
         mano = a_mano(r.coppia, r.giorno, int(r.lato))
