@@ -12,8 +12,10 @@ Guadagno atteso = guadagno se riesce × probabilità di passare l'esame. **Sono 
 | 6 | Dollaro venduto nei giorni della banca centrale americana | a eventi | chi teme la decisione; Mueller, Tahbaz-Salehi, Vedolin 2017 | 1-4%, 0,03 | da scrivere |
 | 7 | Dollaro intorno ai cambi di riferimento | ogni giorno | chi scambia al riferimento; Krohn, Mueller, Whelan 2024; Breedon, Ranaldo 2013 | 15% a 3 volte il conto, 0,06 | prova 3 |
 | 8 | Salto della domenica che si richiude | a settimana | chi reagisce a mercato sottile; forum | 0-3%, 0,02 | da scrivere |
-| 9 | Rientro nella notte con ordini in attesa | ordini in attesa | chi ha fretta a mercato vuoto; forum e video | spese della notte alte, 0,02 | da scrivere |
-| 10 | Ordini in attesa nelle ore sottili dopo New York | ordini in attesa | chi scambia con pochi in giro; forum e video | 5%, 0,03 | da scrivere |
+| 9 | Rientro nella notte con ordini in attesa | ordini in attesa | chi ha fretta a mercato vuoto; forum e video | 4-5%, 0,08 | prova 6 |
+| 10 | Ordini in attesa nelle ore sottili dopo New York | ordini in attesa | chi scambia con pochi in giro; forum e video | 5%, 0,03 | dentro la prova 6 |
 | 11 | Bordi della banda del dollaro di Hong Kong | a eventi | la banca centrale è obbligata a scambiare; autorità monetaria di Hong Kong 2018 | 1-2%, 0,03 | da scrivere |
 | 12 | Numeri tondi, dove si ammassano gli ordini | in giornata | chi ha stop e incassi sui numeri tondi; Osler 2003 | 0-2%, 0,02 | da scrivere |
 | 13 | Rientro di giorno del movimento della notte | ogni giorno | chi ha fretta di notte; Della Corte, Kosowski, Wang 2016 | spese stimate 20% l'anno, 0,02 | da scrivere |
+| 14 | Giorni di movimento anomalo seguiti fino a sera | in giornata | chi ha ordini di protezione e chi si copre tardi; Caporale, Plastun 2021 | 13%, 0,06 | prova 5 |
+| 15 | Ritorno dopo il cambio di Londra di fine mese | a eventi | chi deve eseguire a quel prezzo; Evans 2018 | sotto 2%, 0,01 | da scrivere |
