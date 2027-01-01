@@ -528,3 +528,4 @@ Il demo delle azioni deve girare sulla macchina con un servizio suo, non con ses
 * 1/1/2027, prova 319 (indagini della SEC dichiarate): **non passa**, 3,7% l'anno contro 14,4%, due anni in perdita, 63 casi. In calcolo 233 (scarico), 288 (scarico), 318, 321; scout dalla 322.
 * 1/1/2027, scout: una regola, 322 (titoli nominati nelle stesse notizie), partita; 323 ritirata (doppione della 247). In calcolo 233 (scarico), 288 (scarico), 318, 321, 322. Prossimo numero: 324.
 * 1/1/2027, prova 318 (chi cerca un compratore): **non misurabile**, segnale sporco (20 veri su 50), nessun rendimento calcolato. In calcolo 233 (scarico), 288 (scarico), 321, 322; scout dalla 324.
+* 1/1/2027, scout: due regole, 324 (azioni che diventano rivendibili), partita, e 325 (stagione dei ricavi), in coda. In calcolo 233 (scarico), 288 (scarico), 321, 322, 324. Prossimo numero: 326.
