@@ -8,15 +8,15 @@ Guadagno atteso = guadagno se riesce × probabilità di passare l'esame. **Sono 
 | 2 | Valute di economie gemelle che tornano | a settimana | chi deve scambiare subito; Robot Wealth, idea nostra | 7%, 0,08 | prova 2 |
 | 3 | Differenza dei tassi con freno sulla paura | a settimana | chi si assicura contro i crolli; Koijen e altri 2018 | 5-10%, 0,04 | prova 4 |
 | 4 | Deriva dopo le giornate forti, combinata fra valute | a settimana | chi si copre in ritardo; Menkhoff e altri 2012 | 0-8%, 0,04 | da scrivere |
-| 5 | Fine mese: coperture dei fondi prima delle 16:00 di Londra | a eventi | i fondi azionari che si riequilibrano; Melvin, Prins 2015 | 1-3%, 0,05 | da scrivere |
+| 5 | Fine mese: coperture dei fondi prima delle 16:00 di Londra | a eventi | i fondi azionari che si riequilibrano; Melvin, Prins 2015 | 1-3%, 0,05 | prova 30 |
 | 6 | Dollaro venduto nei giorni della banca centrale americana | a eventi | chi teme la decisione; Mueller, Tahbaz-Salehi, Vedolin 2017 | 3%, 0,03 | prova 28 |
 | 7 | Dollaro intorno ai cambi di riferimento | ogni giorno | chi scambia al riferimento; Krohn, Mueller, Whelan 2024; Breedon, Ranaldo 2013 | 15% a 3 volte il conto, 0,06 | prova 3 |
 | 8 | Salto della domenica che si richiude | a settimana | chi reagisce a mercato sottile; Dao, McGroarty, Urquhart 2016 | 2%, 0,05 | prova 20 |
 | 9 | Rientro nella notte con ordini in attesa | ordini in attesa | chi ha fretta a mercato vuoto; forum e video | 4-5%, 0,08 | prova 6 |
 | 10 | Ordini in attesa nelle ore sottili dopo New York | ordini in attesa | chi scambia con pochi in giro; forum e video | 5%, 0,03 | dentro la prova 6 |
-| 11 | Bordi della banda del dollaro di Hong Kong | a eventi | la banca centrale è obbligata a scambiare; autorità monetaria di Hong Kong 2018 | 1-2%, 0,03 | da scrivere |
+| 11 | Bordi della banda del dollaro di Hong Kong | a eventi | la banca centrale è obbligata a scambiare; autorità monetaria di Hong Kong 2018 | 1-2%, 0,03 | prova 35 |
 | 12 | Rimbalzo sulle cifre tonde | in giornata | chi entra contro un muro di incassi; Osler 2000 e 2003 | 5%, 0,06 | prova 11 |
-| 13 | Rientro di giorno del movimento della notte | ogni giorno | chi ha fretta di notte; Della Corte, Kosowski, Wang 2016 | spese stimate 20% l'anno, 0,02 | da scrivere |
+| 13 | Rientro di giorno del movimento della notte | ogni giorno | chi ha fretta di notte; Della Corte, Kosowski, Wang 2016 | spese stimate 20% l'anno, 0,02 | prova 32 |
 | 14 | Giorni di movimento anomalo seguiti fino a sera | in giornata | chi ha ordini di protezione e chi si copre tardi; Caporale, Plastun 2021 | 13%, 0,06 | prova 5 |
 | 15 | Ritorno dopo il cambio di Londra di fine mese | a eventi | chi deve eseguire a quel prezzo; Evans 2018 | 6%, 0,08 (tutti i giorni, non solo a fine mese) | prova 13 |
 | 16 | Rendimento a due anni che sale | a settimana | chi ribilancia con il calendario; Ang, Chen 2010 | 6%, 0,05 | prova 7 |
@@ -26,7 +26,7 @@ Guadagno atteso = guadagno se riesce × probabilità di passare l'esame. **Sono 
 | 20 | Prima mezz'ora che decide l'ultima | in giornata | chi chiude a sera; Elaut, Frömmel, Lampaert 2018 | circa zero, 0,01 | da scrivere |
 | 21 | Finta rottura all'apertura di Londra, sterlina contro dollaro | in giornata | chi compra la prima rottura; Lien | 4%, 0,05 | prova 9 |
 | 22 | Uscita dal movimento normale per quell'ora, candele di 30 minuti | in giornata | chi deve scambiare tardi; Zarattini, Aziz, Barbon 2024 | 10%, 0,07 | prova 10 |
-| 23 | Finta rottura del massimo o del minimo di ieri | in giornata | chi ha la protezione lì; Raschke, Connors 1995 | 5%, 0,06 | da scrivere |
+| 23 | Finta rottura del massimo o del minimo di ieri | in giornata | chi ha la protezione lì; Raschke, Connors 1995 | 5%, 0,06 | prova 40 |
 | 24 | Candela forte dopo un dato britannico o americano, seguita fino a sera | in giornata | chi reagisce tardi; Evans, Lyons 2005; contro: Andersen, Bollerslev 2003 | 15%, 0,10 | prova 12 |
 | 25 | Cifra tonda passata, si segue | in giornata | le protezioni a catena; Osler 2003 | 4%, 0,05 | da scrivere |
 | 26 | Rottura della fascia asiatica a Londra | in giornata | chi vende il primo movimento; forum e video | 5%, 0,04 | da scrivere |
@@ -39,7 +39,7 @@ Guadagno atteso = guadagno se riesce × probabilità di passare l'esame. **Sono 
 | 33 | Primo ritorno in una tendenza forte, 1-4 ore | a settimana | chi vende il ritorno; Raschke, Connors 1995 | 2%, 0,07 | prova 16 |
 | 34 | Candela di rifiuto sull'estremo della settimana prima, 1-4 ore | in giornata | chi ha comprato la rottura; Nison 1991, Osler 2000 | 4%, 0,08 | prova 17 |
 | 35 | Valuta più forte contro più debole a Londra | in giornata | chi resiste troppo presto; Evans, Lyons 2002 | 2%, 0,05 | prova 18 |
-| 36 | Tre schermi: tendenza del giorno, ritorno a ore | a settimana | chi vende il ritorno; Elder 1993 | 2%, 0,07 | da scrivere |
+| 36 | Tre schermi: tendenza del giorno, ritorno a ore | a settimana | chi vende il ritorno; Elder 1993 | 2%, 0,07 | prova 41 |
 | 37 | Ritorno dentro le bande quando la tendenza è debole, 1-4 ore | in giornata | chi ha fretta; Bollinger 2001, LeBaron | 15% se l'ipotesi è vera, 0,03 | prova 19 |
 | 38 | Indicatore di forza a 2 candele nel verso della tendenza | a settimana | chi vende il ritorno; Connors, Alvarez 2009 | 2%, 0,06 | da scrivere |
 | 39 | Incrocio di medie sulle 4 ore | a settimana | chi frena la tendenza; Schulmeister 2008 | 0-2%, 0,04 | da scrivere |
@@ -48,7 +48,7 @@ Guadagno atteso = guadagno se riesce × probabilità di passare l'esame. **Sono 
 | 42 | Candela interna rotta nel verso della tendenza | a settimana | ordini di protezione; forum e video | 1%, 0,04 | da scrivere |
 | 43 | Dopo la decisione di una banca centrale la valuta continua | a eventi | chi deve aspettare comitati e limiti; International Journal of Central Banking, vol. 14 | 6%, 0,07 | prova 21 |
 | 44 | Interessi fra valute solo di giorno, senza la notte | in giornata | chi si copre di giorno; Krohn, Mueller, Whelan 2018 | 3%, 0,05 | da scrivere, controllare se è un doppione della prova 3 |
-| 45 | Petrolio e oro che guidano corona norvegese, dollaro canadese e australiano | ogni giorno | chi reagisce tardi; Ferraro, Rogoff, Rossi 2015 | 1%, 0,02 | da scrivere |
+| 45 | Petrolio e oro che guidano corona norvegese, dollaro canadese e australiano | ogni giorno | chi reagisce tardi; Ferraro, Rogoff, Rossi 2015 | 1%, 0,02 | prova 38 |
 | 46 | Inversione oraria nelle ore di New York | in giornata | chi ha fretta; LeBaron | circa 0, 0,02 | da scrivere |
 | 47 | Un programma che impara dalle candele di 4 ore e di 1 ora | in giornata | chi scambia per necessità a ore fisse; idea nostra | 0-20%, 0,07 | prova 22 |
 | 48 | Ogni valuta scende nelle ore d'ufficio di casa | ogni giorno | chi cambia in orario d'ufficio; Ranaldo 2009, Breedon, Ranaldo 2013 | 0-12%, 0,07 | prova 24 |
@@ -83,3 +83,9 @@ Guadagno atteso = guadagno se riesce × probabilità di passare l'esame. **Sono 
 | 77 | Cifra tonda superata, si segue, 48 coppie | in giornata | protezioni raccolte lì; Osler 2005 | da -2% a +2%, 0,02 | da scrivere |
 | 78 | Yen in giornata: la prima parte del giorno continua | in giornata | chi si copre tardi; Seeck | 1-3%, 0,03 | da scrivere |
 | 79 | Acquisti settimanali di titoli esteri dei giapponesi, poi lo yen | a settimana | fondi lenti; Ministero delle finanze giapponese | 0-2%, 0,02 | da scrivere |
+| 80 | Dopo una scossa di petrolio o oro si segue la coppia legata rimasta ferma | in giornata | chi converte senza guardare la materia prima; Chen e Rogoff 2003, Ferraro, Rogoff, Rossi 2015 | 4,5%, 0,08 | prova 38 |
+| 81 | Il vuoto fra tre candele di 1 o 4 ore, al ritorno | in giornata | ordini grossi non finiti; video e comunità | 4%, 0,05 | prova 39 |
+| 82 | Scossa della borsa americana, yen e franco in ritardo | in giornata | chi si copre tardi; idea nostra, dato SPXUSD mai usato | 3%, 0,06 | da scrivere |
+| 83 | Cambio fissato ogni mattina dalla Cina che guida australiano e neozelandese | in giornata | chi reagisce tardi; idea nostra, dato non verificato | 3%, 0,05 | da scrivere |
+| 84 | Festa in Giappone, il movimento dello yen torna indietro | a eventi | chi converte con pochi scambi; idea nostra | 1-2%, 0,05 | da scrivere |
+| 85 | Mesi e giorni che si ripetono | a eventi | flussi di calendario; Keloharju, Linnainmaa, Nyberg 2016 | 1-3%, 0,03 | da scrivere |
