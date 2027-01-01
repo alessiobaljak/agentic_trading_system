@@ -85,6 +85,9 @@ risultati delle altre, nemmeno di crypto e azioni; vede prima il **2016-2024** (
 * Fine mese (1° gennaio 2027): 16 ultimi giorni del mese su 108 hanno una riunione di banca centrale (11 del Giappone); nel 2023, a fine mese, il prezzo delle 16:00 di Londra manca per oltre 5 minuti in circa 20 casi su 100.
 * Nel 2023, sulle 28 coppie principali e incroci, sono incomplete o mancanti circa 10 candele di 1 ora su 100 e 23 di 4 ore su 100 fra quelle che finiscono dalle 19 alle 13 di New York; negli altri anni meno di 1 su 100 (1° gennaio 2027).
 * Chi entra a mercato alla fine di una candela di ore cade spesso in un'ora con la spesa per 3: 7:00 e 12:00 di Londra, 10:00 e 14:00 di New York (1° gennaio 2027).
+* Incroci (1° gennaio 2027): fra le otto valute più scambiate il prezzo dell'incrocio e quello ricavato dalle coppie col dollaro differiscono in mediana di 0,005% e in 99 casi su 100 di meno di 0,055% (2014-2024).
+* Nel 2023 solo 142 giorni hanno per tutte le sette principali sia il prezzo prima delle 15:00 del giorno prima sia quello delle 8:14 di New York (1° gennaio 2027).
+* Da luglio 2022 la banca centrale europea annuncia alle 14:15 di Francoforte, di norma le 8:15 di New York: chi entra alle 8:20 sta sul bordo della finestra con la spesa per 3 (1° gennaio 2027).
 * Un buco può andare dal venerdì al lunedì (EURHUF, 19-22 maggio 2023): anche chi chiude in giornata può ritrovarsi con una notte da pagare (1° gennaio 2027).
 * Nel 2023 mancano spesso anche il venerdì fra le 15 e le 16 e la domenica fra le 18 e le 19 di New York (642 e 411 coppie-settimana su 2.544); in quelle ore EURHUF, EURTRY e USDTRY non hanno prezzi in molte settimane di tutti gli anni (1° gennaio 2027).
 * Nelle settimane in cui l'ora legale di New York e di Londra non coincide, le 3:00 di New York sono le 7:00 di Londra: lì la spesa va per 3 (1° gennaio 2027).
