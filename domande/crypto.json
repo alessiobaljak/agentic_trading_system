@@ -1,6 +1,6 @@
 {
  "nota": "Le domande della sessione crypto per il proprietario, mostrate in dashboard («Domande per te»). Regole in domande/README.md.",
- "aggiornato": "2027-01-01T21:35:00Z",
+ "aggiornato": "2027-01-01T22:20:00Z",
  "domande": [
   {
    "id": "leva-conto-vero",
@@ -81,6 +81,26 @@
     "Sì, lasciale da parte",
     "Apri il 2025-2026 per la prima",
     "Apri il 2025-2026 per la seconda"
+   ],
+   "quandoVuoi": true
+  },
+  {
+   "id": "coinbase-quasi",
+   "titolo": "Riprovo l'idea di Coinbase con una protezione sulle monete vendute?",
+   "del": "2027-01-01",
+   "testo": "Ogni lunedì compra le monete dove cresce la parte di scambi fatta su Coinbase e vende quelle dove cala. È la migliore idea nuova di oggi: le manca un solo criterio su quattro, di poco. Il revisore dice che i numeri sono veri.",
+   "punti": [
+    "2021-2024: +172% in tutto senza leva, in guadagno tutti e quattro gli anni (+28, +32, +40, +15%).",
+    "Voto 2,75: ne serve 3.",
+    "Il difetto: il 7 giugno 2022 una moneta venduta sale di dodici volte in tre ore e il conto scende del 79% per un po'. Con la leva sarebbe stato chiuso.",
+    "La protezione: ricomprare la moneta venduta se sale del 50%. Te lo chiedo perché la scrivo dopo aver visto questo risultato, e la tua regola vuole strategie scritte senza vedere i risultati."
+   ],
+   "consiglio": "Sì, riprovala con la protezione: il segnale è vero, ma così com'è non si può usare. Se passa fa tutto il percorso di sempre.",
+   "seNo": "Resta da parte e il 2025-2026 resta chiuso.",
+   "opzioni": [
+    "Sì, riprovala con la protezione",
+    "Apri il 2025-2026 così com'è",
+    "Lasciala da parte"
    ],
    "quandoVuoi": true
   }

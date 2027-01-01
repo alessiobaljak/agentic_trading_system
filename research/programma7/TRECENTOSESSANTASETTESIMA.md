@@ -1,10 +1,12 @@
 # Prova 367 — la quota del volume su Coinbase, con una protezione sulle monete vendute (idea 405)
 
-Scritta dalla sessione principale il 1° gennaio 2027, ore 22:00 UTC, **dopo** l'esito e la revisione della 362 (`audits/reports/2027-01-01-PROVA_362.md`) e prima di calcolare qualunque versione di questa. Dove tace vale la 362 (versione A) e `METODO_PROVE.md`.
+Scritta dalla sessione principale il 1° gennaio 2027, dopo la revisione della 362 e prima di calcolare qualunque versione di questa. Dove tace vale la parte ricopiata qui sotto e `METODO_PROVE.md`.
 
-## Perché una prova nuova, e che cosa si sapeva
-La 362 A guadagna in tutti e quattro gli anni ma il 7 giugno 2022 una sola moneta venduta, salita di dodici volte in tre ore, porta il conto a −79%: non si può usare. Qui si chiede se la stessa idea regge con una protezione, non se si può trovare un numero migliore.
-**La prova non è vergine**: chi l'ha scritta conosce i risultati della 362, dei suoi 18 vicini e dei due lati presi da soli. I numeri nuovi (50%, tutte le altre monete) vengono da un conto sul rischio, non da una ricerca: con circa 11 monete vendute al 4,5% l'una, fermarsi a +50% costa al conto circa il 2,3%. Versioni provate su questa idea, con le tre di oggi: 6, più i 18 vicini del revisore.
+**In attesa del sì del proprietario (domanda `coinbase-quasi`): fino ad allora non si calcola.** Motivo: è la stessa idea della 362 riscritta dopo averne visto l'esito, e la regola di pietra vuole che una strategia nuova si scriva senza vedere risultati. Lo ha fatto notare il ricercatore, che si è fermato.
+
+## Perché una prova nuova
+La 362 tiene monete vendute senza nessun limite: una moneta sola che sale di molte volte in poche ore può rovinare il conto. Qui si chiede se la stessa idea regge con una protezione.
+La prova non è vergine: chi l'ha scritta conosce l'esito della 362 e dei suoi vicini. I numeri nuovi (una volta e mezza, tutte le altre monete) vengono da un conto sul rischio: con circa 11 monete vendute al 4,5% l'una, fermarsi a +50% costa al conto circa il 2,3%.
 
 ## Fonte e perché, dati, universo, segnale, ordini del lunedì, spese, funding, abbinamento
 Come la 362, versione A: finestre 7 e 60 giorni, dati di Coinbase già in casa, stesso programma del segnale.
@@ -48,4 +50,18 @@ Come da metodo (punto 12), una versione sola: la principale se passa, altrimenti
 La protezione scatta spesso e vende sul massimo; il guadagno del lato venduto stava proprio nelle monete più agitate; in B e C troppe monete sotto il minimo d'ordine; il voto resta sotto 3 com'era.
 
 ## Chiuso prima del calcolo
-Lo riempie la sessione principale dopo la verifica.
+(Punti trovati dal ricercatore prima di ogni calcolo; conteggi ancora da fare.)
+1. La protezione scatta con il massimo **strettamente** sopra il livello.
+2. Il livello riparte dall'apertura di ogni lunedì anche se il ritocco è saltato perché piccolo; moneta ferma il lunedì: resta il livello di prima.
+3. Funding fino all'apertura del minuto in cui scatta, compreso.
+4. Ai prezzi peggiori del giorno la moneta ricomprata vale il prezzo di ricompra.
+5. Minuti: prima quelli in casa, poi il file del giorno; se manca o non arriva al livello che il giorno supera, si usa l'ora e si conta.
+6. Scarico autorizzato solo dopo il sì, in `research/data/p367/`.
+7. Stop del conto (controllo 1): valore alla chiusura di ogni ora; a −35% dal massimo si chiude tutto all'apertura dell'ora dopo; si riparte il lunedì dopo con il massimo azzerato a quel valore.
+8. Entrata alle 00:05: tutti gli ordini all'apertura di quel minuto, livello a una volta e mezza quel prezzo.
+9. Si riporta anche il ritardo di un'ora (metodo, punto 46).
+10. Lati separati: due conti a sé al 50%, più la divisione nel conto unito.
+11. A caso in B e C: si estrae il quinto comprato e si vendono tutte le altre con il segnale.
+12. Correlazione con il Bitcoin settimanale, da apertura a apertura.
+13. 2018-2020: senza (dati di Coinbase da luglio 2020).
+14. La discesa ai prezzi peggiori è un numero da riportare, non una condizione in più.
