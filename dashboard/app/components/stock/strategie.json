@@ -15534,9 +15534,14 @@
   {
    "numero": 318,
    "nome": "Vendere le società che annunciano di cercare un compratore",
-   "esito": "in corso",
-   "perche": "in calcolo",
-   "motivi": [],
+   "esito": "no",
+   "perche": "F (le frasi cercate trovano soprattutto altro: 20 annunci veri su 50)",
+   "motivi": [
+    {
+     "lettera": "F",
+     "frase": "Non misurabile"
+    }
+   ],
    "con_numeri": false,
    "riga_tabella": null,
    "versione": null,

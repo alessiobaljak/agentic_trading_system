@@ -335,7 +335,7 @@ proprietario del 21 dicembre: rendere più della borsa senza scendere di più, i
 | 315 | Comprare le società che assumono più specialisti stranieri | no | C, E (2,8% contro 14,6% l'anno; senza copertura rende di più ma scende molto peggio della borsa) | non aperto |
 | 316 | Comprare le società che finanziano più candidati alle elezioni | no | B, E (−5,75% contro 14,6% l'anno: salgono meno della borsa) | non aperto |
 | 317 | Vendere la borsa nei giorni in cui lo Stato incassa molti soldi dal mercato | no | B, E (0,4% contro 14,6% l'anno: in quei giorni la borsa va come negli altri) | non aperto |
-| 318 | Vendere le società che annunciano di cercare un compratore | in corso | in calcolo | non aperto |
+| 318 | Vendere le società che annunciano di cercare un compratore | no | F (le frasi cercate trovano soprattutto altro: 20 annunci veri su 50) | non aperto |
 | 319 | Vendere le società che scrivono di essere sotto indagine della SEC | no | C, E (3,7% contro 14,4% l'anno: il segnale non sembra a caso, ma i casi sono troppo pochi) | non aperto |
 | 320 | Vendere le azioni delle società appena entrate in fallimento | no | F, E (solo 7 casi in nove anni: la borsa le sospende subito) | non aperto |
 | 321 | Comprare i titoli che la legge ha appena protetto dalle vendite allo scoperto e vendere quelli rimasti senza protezione | in corso | in calcolo | non aperto |

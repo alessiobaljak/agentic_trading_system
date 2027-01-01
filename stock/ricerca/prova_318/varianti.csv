@@ -1,0 +1,4 @@
+ora_utc,versione,stato,seme,dettagli
+2027-01-01 02:16:09,V1,non eseguita: fermata al controllo del segnale,318,"{'annunci_veri': 20, 'campione': 50, 'minimo': 40, 'rendimenti_calcolati': 0}"
+2027-01-01 02:16:09,V2,non eseguita: fermata al controllo del segnale,318,"{'annunci_veri': 20, 'campione': 50, 'minimo': 40, 'rendimenti_calcolati': 0}"
+2027-01-01 02:16:09,V3,non eseguita: fermata al controllo del segnale,318,"{'annunci_veri': 20, 'campione': 50, 'minimo': 40, 'rendimenti_calcolati': 0}"
