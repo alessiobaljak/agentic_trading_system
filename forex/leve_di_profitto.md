@@ -15,7 +15,7 @@ Guadagno atteso = guadagno se riesce × probabilità di passare l'esame. **Sono 
 | 9 | Rientro nella notte con ordini in attesa | ordini in attesa | chi ha fretta a mercato vuoto; forum e video | 4-5%, 0,08 | prova 6 |
 | 10 | Ordini in attesa nelle ore sottili dopo New York | ordini in attesa | chi scambia con pochi in giro; forum e video | 5%, 0,03 | dentro la prova 6 |
 | 11 | Bordi della banda del dollaro di Hong Kong | a eventi | la banca centrale è obbligata a scambiare; autorità monetaria di Hong Kong 2018 | 1-2%, 0,03 | da scrivere |
-| 12 | Numeri tondi, dove si ammassano gli ordini | in giornata | chi ha stop e incassi sui numeri tondi; Osler 2003 | 0-2%, 0,02 | da scrivere |
+| 12 | Rimbalzo sulle cifre tonde | in giornata | chi entra contro un muro di incassi; Osler 2000 e 2003 | 5%, 0,06 | prova 11 |
 | 13 | Rientro di giorno del movimento della notte | ogni giorno | chi ha fretta di notte; Della Corte, Kosowski, Wang 2016 | spese stimate 20% l'anno, 0,02 | da scrivere |
 | 14 | Giorni di movimento anomalo seguiti fino a sera | in giornata | chi ha ordini di protezione e chi si copre tardi; Caporale, Plastun 2021 | 13%, 0,06 | prova 5 |
 | 15 | Ritorno dopo il cambio di Londra di fine mese | a eventi | chi deve eseguire a quel prezzo; Evans 2018 | sotto 2%, 0,01 | da scrivere |
@@ -24,3 +24,12 @@ Guadagno atteso = guadagno se riesce × probabilità di passare l'esame. **Sono 
 | 18 | Dollaro due giorni prima della banca centrale americana, secondo i contratti sui tassi | a eventi | chi aggiorna tardi; Karnaukh 2018 (Borisenko, Pozdeev non lo ritrovano) | 2-3%, 0,02 | da scrivere, dato da controllare |
 | 19 | Corona norvegese all'annuncio mensile degli acquisti della banca centrale | a eventi | flusso obbligato; Norges Bank | 0-5%, 0,02 | da scrivere |
 | 20 | Prima mezz'ora che decide l'ultima | in giornata | chi chiude a sera; Elaut, Frömmel, Lampaert 2018 | circa zero, 0,01 | da scrivere |
+| 21 | Finta rottura all'apertura di Londra, sterlina contro dollaro | in giornata | chi compra la prima rottura; Lien | 4%, 0,05 | prova 9 |
+| 22 | Uscita dal movimento normale per quell'ora, candele di 30 minuti | in giornata | chi deve scambiare tardi; Zarattini, Aziz, Barbon 2024 | 10%, 0,07 | prova 10 |
+| 23 | Finta rottura del massimo o del minimo di ieri | in giornata | chi ha la protezione lì; Raschke, Connors 1995 | 5%, 0,06 | da scrivere |
+| 24 | Candela forte dopo un dato britannico o americano, seguita fino a sera | in giornata | chi reagisce tardi; Andersen, Bollerslev 2003 | 4%, 0,06 | da scrivere |
+| 25 | Cifra tonda passata, si segue | in giornata | le protezioni a catena; Osler 2003 | 4%, 0,05 | da scrivere |
+| 26 | Rottura della fascia asiatica a Londra | in giornata | chi vende il primo movimento; forum e video | 5%, 0,04 | da scrivere |
+| 27 | Rottura della prima mezz'ora di Londra o New York | in giornata | chi fornisce liquidità; Crabel 1990, Fisher 2002 | 5%, 0,04 | da scrivere |
+| 28 | Giornata stretta e poi rottura | in giornata | ordini accumulati; Crabel 1990 | 3%, 0,04 | da scrivere |
+| 29 | Medie mobili in giornata | in giornata | Neely, Weller 2003 non trovano guadagno dopo le spese | 0-2%, 0,02 | da scrivere |
