@@ -1,0 +1,17 @@
+{
+ "1 documenti": 1437,
+ "2 documenti con prezzo per azione": 598,
+ "2b depositi con prezzo": 499,
+ "scarto: senza soggetto o ora": 0,
+ "scarto: fuori calendario": 12,
+ "scarto: senza serie di prezzi": 112,
+ "scarto: fondo": 0,
+ "scarto: senza barre a d-6": 0,
+ "scarto: rapporto fuori 1-2,5": 113,
+ "scarto: sotto 5 $": 101,
+ "scarto: scambi sotto 1 milione": 38,
+ "scarto: salto sotto 5%": 56,
+ "3 depositi che passano 2, 3, 5, 6": 82,
+ "scarto: contratto già firmato (depositi)": 28,
+ "4 casi finali (una volta ogni 365 giorni)": 41
+}

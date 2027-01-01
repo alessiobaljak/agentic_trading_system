@@ -16508,9 +16508,14 @@
   {
    "numero": 339,
    "nome": "Comprare le società che qualcuno ha proposto di comprare, prima del contratto",
-   "esito": "in corso",
-   "perche": "in calcolo",
-   "motivi": [],
+   "esito": "no",
+   "perche": "F (solo 41 casi in nove anni: troppo pochi per giudicare)",
+   "motivi": [
+    {
+     "lettera": "F",
+     "frase": "Non misurabile"
+    }
+   ],
    "con_numeri": false,
    "riga_tabella": null,
    "versione": null,
@@ -16626,7 +16631,7 @@
    "numero": 342,
    "nome": "Vendere le società da cui un consigliere se ne va di colpo",
    "esito": "in corso",
-   "perche": "in coda",
+   "perche": "in calcolo",
    "motivi": [],
    "con_numeri": false,
    "riga_tabella": null,
