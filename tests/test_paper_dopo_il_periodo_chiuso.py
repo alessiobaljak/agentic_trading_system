@@ -8,7 +8,7 @@ from pathlib import Path
 RADICE = Path(__file__).resolve().parents[1]
 # la prova di ogni strategia del paper; None = nate prima del periodo chiuso (11 dicembre 2026) e già misurate anche sul 2025-2026
 PROVA = {"f5": None, "g1": None, "g11": None, "g1n": None, "eventi": None, "g1t": 275, "g1tm": 275, "f5t": 278, "f5tc": 282, "f5tb": 282,
-         "f5tl": 302, "tendenza": 339}
+         "f5tl": 302, "tendenza": 339, "crolli": 348}
 # il dato non esiste prima di ottobre 2026, quindi il 2021-2024 e il 2025-2026 non si possono fare: vale il gruppo mai guardato, aperto una volta sola con le regole scritte prima, la revisione PASS e il sì del
 # proprietario sia all'apertura sia al paper (31 dicembre 2026). Nessun'altra strategia entra così senza una sua richiesta esplicita
 SENZA_PASSATO = {339: ("trecentotrentanovesima", "2026-12-31-PROVA_339.md")}

@@ -1,0 +1,10 @@
+utc,versione,coppie,commit,seme,periodo,stato,sharpe,t_robusto,probabilita,rendimento_annuo,discesa_max,scritta
+2027-01-01 12:10,A,48,1a67284f,nessun caso,2016-2024,avviata,,,,,,
+2027-01-01 12:10,B,28,1a67284f,nessun caso,2016-2024,avviata,,,,,,
+2027-01-01 12:10,C,1,1a67284f,nessun caso,2016-2024,avviata,,,,,,
+2027-01-01 12:12,A,gruppo 28,1a67284f,nessun caso,2016-2024,finita,-5.55234395155264,-16.040561049470412,2.7751532638070433e-75,-0.053163539581366104,-0.3889935066497019,"esame intero: no (netto non positivo; anni in perdita 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024; t robusto -16.04 sotto 3; probabilità 0.00 sotto 0,80)"
+2027-01-01 12:12,B,gruppo 28,1a67284f,nessun caso,2016-2024,finita,-5.959266049245986,-16.667926438124,7.464001067727937e-99,-0.0544894378485562,-0.39646025787312744,"esame intero: no (netto non positivo; anni in perdita 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024; t robusto -16.67 sotto 3; probabilità 0.00 sotto 0,80)"
+2027-01-01 12:12,C,GBPUSD,1a67284f,nessun caso,2016-2024,finita,-1.6610237803595282,-4.518473192573676,4.81784443132755e-21,-0.08577584222912538,-0.5898631445834515,"esame intero: no (netto non positivo; anni in perdita 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024; t robusto -4.52 sotto 3; probabilità 0.00 sotto 0,80)"
+2027-01-01 12:12,A,gruppo altre 20 (sola),1a67284f,nessun caso,2016-2024,finita,-8.850970765669176,-23.749646758679567,1.0051847557419973e-111,-0.08275090024654774,-0.540144013269868,"esame intero: no (netto non positivo; anni in perdita 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024; t robusto -23.75 sotto 3; probabilità 0.00 sotto 0,80)"
+2027-01-01 12:12,A,gruppo altre 20 (con le tre versioni),1a67284f,nessun caso,2016-2024,finita,-8.850970765669176,-23.749646758679567,4.728398533325294e-202,-0.08275090024654774,-0.540144013269868,"esame intero: no (netto non positivo; anni in perdita 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024; t robusto -23.75 sotto 3; probabilità 0.00 sotto 0,80)"
+2027-01-01 12:12,A,48 coppie una per una,1a67284f,nessun caso,2016-2024,finita (per_coppia.csv),,,,,,

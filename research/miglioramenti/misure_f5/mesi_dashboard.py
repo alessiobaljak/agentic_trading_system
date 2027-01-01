@@ -156,9 +156,22 @@ def aggiungi_nuove(out: dict) -> None:
         print(f"{k:20s} al {out['strategie'][k]['al']} " + " ".join(f"{a}:{100 * v:+.0f}%" for a, v in ((1 + r).groupby(d.year).prod() - 1).items()))
 
 
+def aggiungi_crolli(out: dict) -> None:
+    """La prova 348 (1° gennaio 2027), nel paper dal giorno dopo l'apertura: dal 4 gennaio 2021 al 31 dicembre 2026, com'è stata calcolata."""
+    r = pd.concat([pd.read_csv(P7 / f, index_col=0)["netto"].astype(float) for f in ("risultati_trecentoquarantottesima/giorni_C.csv.gz", "vault_trecentoquarantottesima/vault_giorni_C.csv.gz")])
+    r = r[r.index >= 18631]
+    assert r.index.is_unique and (np.diff(r.index) == 1).all() and r.notna().all() and r.index[0] == 18631 and r.index[-1] == 20818
+    d = pd.to_datetime(r.index.to_numpy() * 86400, unit="s")
+    gg = pd.Series(r.to_numpy(), index=d.strftime("%Y-%m-%d"))
+    out["strategie"]["paper_mercato/crolli"] = {"dal": "2021-01-04", "al": "2026-12-31", "mesi": {m: round(float(v), 6) for m, v in ((1 + r).groupby(d.strftime("%Y-%m")).prod() - 1).items() if m < GIORNI_DAL[:7]},
+                                                "giorni": {g: round(float(v), 6) for g, v in gg[gg.index >= GIORNI_DAL].items()}}
+    print("paper_mercato/crolli " + " ".join(f"{a}:{100 * v:+.0f}%" for a, v in ((1 + r).groupby(d.year).prod() - 1).items()))
+
+
 def solo_nuove() -> int:
     out = json.loads(USCITA.read_text(encoding="utf-8"))
     aggiungi_nuove(out)
+    aggiungi_crolli(out)
     USCITA.write_text(json.dumps(out, ensure_ascii=False, separators=(",", ":")) + "\n")
     return 0
 
@@ -179,6 +192,7 @@ def main() -> int:
         anni = (1 + r).groupby(d.year).prod() - 1
         print(f"{k:13s} al {out['strategie'][k]['al']} " + " ".join(f"{a}:{100 * v:+.0f}%" for a, v in anni.items()) + (f"  14-20 dic {100 * ((1 + extra[k]).prod() - 1):+.1f}%" if k in extra else ""))
     aggiungi_nuove(out)
+    aggiungi_crolli(out)
     USCITA.parent.mkdir(parents=True, exist_ok=True)
     USCITA.write_text(json.dumps(out, ensure_ascii=False, separators=(",", ":")) + "\n")
     print(USCITA.name, round(USCITA.stat().st_size / 1024), "KB")
