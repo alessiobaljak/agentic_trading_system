@@ -9,7 +9,8 @@ import math
 import numpy as np
 import pandas as pd
 from scipy import stats
-from forex.ricerca.vault import FINE_SVILUPPO, INIZIO, controlla_serie
+from forex.ricerca.dati import calendario
+from forex.ricerca.vault import controlla_serie
 
 GIORNI, RITARDI, SOGLIA_P, SOGLIA_T = 260, 20, 0.80, 3.0
 
@@ -46,11 +47,12 @@ def mesi_in_guadagno(x: pd.Series) -> float:
 def esame(x: pd.Series, sharpe_versioni: list, periodo_di_sviluppo: bool = True) -> dict:
     """sharpe_versioni = gli Sharpe di tutte le versioni provate, questa compresa."""
     if x.isna().any() or not x.index.is_unique: raise ValueError("serie con buchi o date doppie: mettere 0 nei giorni fermi")
+    if not len(sharpe_versioni): raise ValueError("sharpe_versioni è vuoto: servono gli Sharpe di tutte le versioni provate, questa compresa")
     x = x.sort_index(); motivi = []
     if periodo_di_sviluppo:
         controlla_serie(x)
-        if x.index[0] > INIZIO + pd.Timedelta(days=10) or x.index[-1] < FINE_SVILUPPO - pd.Timedelta(days=10):
-            motivi.append(f"la serie copre {x.index[0].date()}-{x.index[-1].date()}, non tutto il 2016-2024")
+        cal = calendario()
+        if not x.index.equals(cal): raise ValueError(f"la serie deve avere un numero per ogni giorno di calendario(): ne mancano {len(cal.difference(x.index))}, in più {len(x.index.difference(cal))}")
     v = x.to_numpy(float); sh, conto = sharpe(v), np.cumprod(1 + v)
     n = giorni_efficaci(v); t = sh * math.sqrt(n / GIORNI)
     r, r0 = sh / math.sqrt(GIORNI), soglia_versioni(sharpe_versioni, len(v)) / math.sqrt(GIORNI)
@@ -59,6 +61,7 @@ def esame(x: pd.Series, sharpe_versioni: list, periodo_di_sviluppo: bool = True)
     somma = x.groupby(x.index.year).sum(); comp = (1 + x).groupby(x.index.year).prod() - 1
     neg = [int(a) for a in somma.index if not (somma[a] > 0 and comp[a] > 0)]
     if not (v.sum() > 0 and conto[-1] > 1): motivi.append("netto non positivo")
+    if conto.min() <= 0: motivi.append("conto azzerato")
     if neg: motivi.append("anni in perdita " + ", ".join(map(str, neg)))
     if t < SOGLIA_T: motivi.append(f"t robusto {t:.2f} sotto 3")
     if p < SOGLIA_P: motivi.append(f"probabilità {p:.2f} sotto 0,80")

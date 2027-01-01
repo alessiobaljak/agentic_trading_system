@@ -39,9 +39,9 @@ def controlla_serie(o, prova: int | None = None) -> None:
 
 
 def revisione_passata(testo: str) -> bool:
-    """Vero solo se c'è una riga di verdetto con PASS e nessuna con FAIL o INCONCLUSIVE."""
-    r = [x for x in testo.splitlines() if re.search(r"\bverdetto\b", x, re.I) and re.search(r"\b(PASS|FAIL|INCONCLUSIVE)\b", x)]
-    return bool(r) and all("PASS" in x and not re.search(r"\b(FAIL|INCONCLUSIVE)\b", x) for x in r)
+    """Vero solo se c'è una riga che dice esattamente «Verdetto: PASS» (con o senza asterischi) e nessun'altra riga di verdetto dice altro."""
+    r = [re.sub(r"[*_#>`\s.]", "", x) for x in testo.splitlines() if re.match(r"[*_#>`\s]*verdetto\b", x, re.I)]
+    return bool(r) and all(x.lower() == "verdetto:pass" for x in r)
 
 
 def riga_registro(prova: int) -> str:

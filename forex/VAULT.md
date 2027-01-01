@@ -4,7 +4,7 @@
 risultati delle altre, nemmeno di crypto e azioni; vede prima il **2016-2024** (calcolo, esame, revisore); solo se passa vede il **2025-2026**, una volta sola, con lo stesso codice e il criterio scritto prima; solo se passa anche quello va nel **paper**. L'ordine non si salta.
 
 * **Sviluppo**: dal 1° gennaio 2016 al **31 dicembre 2024**. Qui si calcola e si giudica.
-* **Chiuso**: dal **1° gennaio 2025** in poi. I prezzi del 2025-2026 **non si scaricano nemmeno**: `ricerca/scarica.py chiuso NNN` funziona solo per una prova aperta.
+* **Chiuso**: dal **1° gennaio 2025** in poi. I prezzi del 2025-2026 **non si scaricano nemmeno**: `ricerca/scarica.py chiuso NNN` funziona solo per una prova aperta, e lo stesso controllo sta dentro ogni funzione che scarica. Il comando prende anche tassi e differenze del 2025-2026 (mesi a campione scritti il 1° gennaio 2027 in `scarica.CAMPIONI_CHIUSI`: febbraio, aprile e agosto 2025, maggio e ottobre 2026; la lira tutti i mesi) e ricontrolla l'orologio della fonte.
 1. Le regole di ogni prova scrivono prima del calcolo cosa deve succedere nel 2025-2026. Se non lo scrivono vale la regola di base di crypto: guadagno netto positivo, Sharpe almeno la metà di quello del 2016-2024, discesa non oltre 1,5 volte.
 2. **Si apre da sola** (il proprietario, 30 dicembre 2026): con «esame intero: passa» nel registro e PASS del revisore, la sessione chiama `vault.segna_apertura(prova, motivo, revisione)` nello stesso giro. Il codice rifiuta se manca una delle due cose o se è già stata aperta.
 3. L'apertura vale per quella prova sola. Chi scrive o calcola altre prove non legge `ricerca/aperture.json` né i file che cominciano con `chiuso_`.

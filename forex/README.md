@@ -36,7 +36,7 @@ risultati delle altre, nemmeno di crypto e azioni; vede prima il **2016-2024** (
 ## Le spese vere (per le prove): `ricerca/spese.py`, sempre accese
 | Voce | Valore | Fonte |
 |---|---|---|
-| Differenza fra acquisto e vendita | tabella per coppia, anno, giorno della settimana e ora di New York (`ricerca/differenze.csv`): `differenza(coppia, istanti)`. Ogni giro di andata e ritorno ne paga una intera (metà al valore dell'entrata e metà a quello dell'uscita se le ore sono diverse) | **misurata** sugli archivi tick di HistData, che hanno tutti e due i prezzi: un mese a campione per ogni anno; mai sotto la mediana degli anni. Sono prezzi **all'ingrosso**: la funzione aggiunge già il ricarico qui sotto |
+| Differenza fra acquisto e vendita | tabella per coppia, mese, giorno della settimana e ora di New York (`ricerca/differenze.csv`): `differenza(coppia, istanti)`. Ogni giro di andata e ritorno ne paga una intera, **all'ora in cui si compra** | **misurata** sugli archivi tick di HistData, che hanno tutti e due i prezzi: un mese a campione per anno (due nel 2020: marzo vale per marzo e aprile, agosto per il resto), mai sotto la mediana degli anni; **USDTRY ed EURTRY mese per mese**. Fra le 16:55 e le 17:00 di New York la funzione aggiunge 0,01% (28 coppie principali e incroci) o 0,054% (le altre). Sono prezzi **all'ingrosso**: la funzione aggiunge già il ricarico qui sotto |
 | Scarto di ogni ordine a mercato o a stop | 0,002% fra valute principali, 0,01% se c'è un'emergente: `scarto(coppia)` | stima prudente, da confermare nel paper |
 | Notizie forti e salti | entro 5 minuti da un dato forte o da una riunione di banca centrale: differenza e scarto **per 3** | stima prudente |
 | Interessi della notte | `notte(coppia, giorni, lato)`: differenza fra i due tassi ufficiali, meno il margine dell'intermediario in **tutti e due** i versi: 0,75% l'anno; 2% corona ceca, fiorino, rand, peso e zloty; 4% lira turca | tassi: Banca dei regolamenti internazionali e Banca centrale europea (`ricerca/tassi.csv`); margini: OANDA, «Financing fees», letta il 1° gennaio 2027 con una ricerca (peso e zloty a 2% per prudenza nostra) |
@@ -70,7 +70,7 @@ risultati delle altre, nemmeno di crypto e azioni; vede prima il **2016-2024** (
 
 **Difetti noti dei prezzi** (`ricerca/controllo_dati.py`, tabella `ricerca/controllo_dati.csv`):
 * **L'ora**: la fonte dichiara «New York senza ora legale», ma non è vero. Misurato con l'apertura della domenica, la chiusura del venerdì e i dati delle 8:30: fino al 2018 segue l'ora legale di New York, dal 2019 quella di Londra meno 5 ore. `scarica.ora_vera` la corregge; i file salvati e `dati.py` sono in **ora di Greenwich**. Chi scarica altro da HistData usa la stessa funzione.
-* **Buchi del 2023**: da febbraio a luglio mancano ore intere, soprattutto fra le 6 e le 20 di New York (circa il 13% dei minuti dell'anno), su tutte le coppie. Un'ora che manca non si riempie: se manca il prezzo del segnale o dell'entrata, quel giorno non si entra; se manca quello dell'uscita, si esce al primo prezzo dopo. Il numero dei giorni saltati si scrive nei risultati.
+* **Buchi del 2023**: dal 20 febbraio al 28 luglio manca circa **metà** dei minuti fra le 6 e le 20 di New York (il 13% dei minuti dell'anno), in ore diverse da coppia a coppia, anche negli archivi degli scambi. Una protezione toccata in un buco non si vede. Un'ora che manca non si riempie: se manca il prezzo del segnale o dell'entrata, quel giorno non si entra; se manca quello dell'uscita, si esce al primo prezzo dopo. Il numero dei giorni saltati si scrive nei risultati.
 * **Settimana mancante**: dal 20 al 24 febbraio 2017 non ci sono prezzi per lira turca, rand, peso, EURPLN, USDPLN, USDHUF e USDCZK. GBPCAD manca il 3 e 4 gennaio 2019.
 * **EURHUF**: dal 2019 non ha prezzi fra mezzanotte e le 2 di New York. Le coppie meno scambiate (EURHUF, EURDKK, EURCZK, USDHKD, USDTRY) hanno molti minuti vuoti nelle ore calme: contare i giorni saltati.
 * **Giorni quasi vuoti su tutte le coppie**: 26 dicembre 2016, 30 novembre 2020, 31 maggio 2021, 7 aprile 2023 (e il 25 dicembre).
@@ -78,8 +78,11 @@ risultati delle altre, nemmeno di crypto e azioni; vede prima il **2016-2024** (
 * `dati.pulisci` toglie i prezzi isolati che si staccano oltre il 2% e tornano indietro; un salto vero resta.
 
 ## Le scelte fisse: se le regole di una prova non dicono altro, vale questo (1° gennaio 2027)
-* **Differenza**: una volta sola per giro, dentro i prezzi. Chi compra a mercato paga `prezzo × (1 + differenza)`, chi vende riceve `prezzo`. Un livello di chi compra è un prezzo d'acquisto; in prezzo di vendita vale `livello / (1 + differenza)`.
+* **Differenza**: una volta sola per giro, dentro i prezzi, all'ora in cui si compra (non metà e metà: i prezzi sono di vendita). Chi compra a mercato paga `prezzo × (1 + differenza)`, chi vende riceve `prezzo`. Un livello di chi compra è un prezzo d'acquisto; in prezzo di vendita vale `livello / (1 + differenza)`.
 * **Protezione e obiettivo**: di chi ha comprato si guardano sul prezzo di vendita, di chi ha venduto sul prezzo d'acquisto. Nel minuto dell'entrata vale la protezione, non l'obiettivo. Se il minuto apre già oltre la protezione si esce all'apertura.
+* **Niente acquisti in attesa fra le 16:55 e le 18:00 di New York**: in quella fascia un ordine a limite di chi compra, o la chiusura a limite di chi ha venduto, non si considera eseguito. Il prezzo d'acquisto lì è ricostruito male: da 21 a 40 esecuzioni su 100 sarebbero finte (misurato sugli scambi veri).
+* **Un segnale non usa mai la tabella delle differenze**: contiene anche anni futuri, serve solo alle spese. Un segnale misurato vicino alle 17:00 di New York si fa sul prezzo di mezzo.
+* **Leva e perdita nel giorno**: accanto alla discesa si scrive la perdita peggiore **dentro** il giorno, minuto per minuto, non solo alle 17:00. Movimenti da ricordare contro il giorno prima: sterlina-yen −15,6% (24 giugno 2016), dollaro-lira +20,2% (10 agosto 2018) e −16,7% (21 dicembre 2021), dollaro-peso +13,4% (9 novembre 2016). Una coppia sola a 5 volte il conto lo azzererebbe.
 * **Ore in cui la spesa va per 3**, ogni giorno, per 5 minuti (non abbiamo un calendario dei dati): 8:30, 10:00 e 14:00 di New York; 7:00 (dal 2020), 9:30 (prima) e 12:00 di Londra; 13:45 (fino a giugno 2022) o 14:15 di Francoforte.
 * **Prezzo mancante**: si entra solo se c'è entro 5 minuti (30 per le candele di ore); si esce al primo prezzo dopo, e se nel frattempo passano le 17:00 di New York si conta la notte.
 * **Candele di ore**: cominciano dalle 17:00 di New York; valgono con almeno 15 minuti presenti per ogni ora.
@@ -97,7 +100,9 @@ risultati delle altre, nemmeno di crypto e azioni; vede prima il **2016-2024** (
 ## Gli strumenti comuni (`ricerca/`)
 * `dati.minuti / candele / giorni / in_dollari / calendario / guadagno`: una candela si conosce solo **alla sua fine**; si entra al prezzo dopo.
 * `spese.differenza / scarto / notte`; `vault.taglia / controlla_serie`; `esame.esame(serie, sharpe_versioni)`.
-* La serie dell'esame è il guadagno netto del conto in frazione, un numero per ogni giorno di `calendario()`, 0 nei giorni fermi, posizioni aperte valutate ogni giorno.
+* La serie dell'esame è il guadagno netto del conto in frazione, un numero per ogni giorno di `calendario()` (se ne manca anche uno `esame` si ferma), 0 nei giorni fermi, posizioni aperte valutate ogni giorno.
+* **Gli strumenti sono stati rivisti** il 1° gennaio 2027 (`revisioni/`): ora, prezzi, interessi, dollari ed esame giusti sul 2016-2024; un segnale a caso fa zero prima delle spese e le perde dopo. Oltre la fine delle tabelle `spese.notte` e `spese.differenza` si fermano con un errore.
+* Gli interessi si contano su 360 giorni per tutte le valute; le notti del 25 dicembre e del 1° gennaio non si contano (insieme, 0,9% in più del vero).
 * Dati nuovi di una prova: `ricerca/dati/pNNN/`, mai nel repository.
 
 ## L'esame

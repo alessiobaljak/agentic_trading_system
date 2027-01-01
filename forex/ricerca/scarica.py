@@ -1,7 +1,7 @@
 """Scarica da HistData (gratuito, pubblico) e tiene solo quello che serve. I dati stanno in forex/ricerca/dati/ (mai nel repository).
 
   python3 -m forex.ricerca.scarica minuti            prezzi a un minuto 2016-2024 (solo prezzo di vendita), un file per coppia e anno
-  python3 -m forex.ricerca.scarica differenze        un mese a campione per anno dagli archivi tick (hanno anche il prezzo d'acquisto)
+  python3 -m forex.ricerca.scarica differenze        i mesi a campione dagli archivi tick (hanno anche il prezzo d'acquisto); per la lira tutti i mesi
   python3 -m forex.ricerca.scarica chiuso NNN        2025-2026, solo se la prova NNN è aperta (forex/VAULT.md)
 
 L'ora di HistData NON è quella che la fonte dichiara («New York senza ora legale»): vedi `ora_vera`. Qui si salva l'ora di Greenwich.
@@ -17,8 +17,12 @@ from forex.ricerca.coppie import TUTTE
 DATI = Path(__file__).with_name("dati")
 BASE = "https://www.histdata.com/download-free-forex-historical-data/?/ascii"
 ANNI = range(2016, 2025)
-# il mese a campione di ogni anno, scelto prima di scaricare: uno per stagione a rotazione, più marzo 2020 (mercato agitato)
-MESI_CAMPIONE = {2016: 2, 2017: 5, 2018: 8, 2019: 11, 2020: 3, 2021: 6, 2022: 9, 2023: 4, 2024: 10}
+# I mesi a campione delle differenze, scelti prima di scaricarli: (anno, mese del campione) -> i mesi dell'anno per cui vale. Nel 2020 marzo (il panico) vale
+# solo per marzo e aprile (revisione del 1° gennaio 2027). Quelli del 2025-2026 sono scritti adesso, prima di ogni apertura.
+CAMPIONI = {(2016, 2): range(1, 13), (2017, 5): range(1, 13), (2018, 8): range(1, 13), (2019, 11): range(1, 13), (2020, 3): (3, 4), (2020, 8): (1, 2, *range(5, 13)),
+            (2021, 6): range(1, 13), (2022, 9): range(1, 13), (2023, 4): range(1, 13), (2024, 10): range(1, 13)}
+CAMPIONI_CHIUSI = {(2025, 2): (1, 2, 3), (2025, 4): (4, 5), (2025, 8): range(6, 13), (2026, 5): range(1, 8), (2026, 10): range(8, 13)}
+MESE_PER_MESE = ("USDTRY", "EURTRY")      # la lira: la differenza cambia fino a sette volte da un mese all'altro, si misurano tutti i mesi
 PAUSA = 1.0
 
 
@@ -62,7 +66,15 @@ def _manca_gia(cosa: str) -> bool:
     f = DATI / "mancanti.txt"; return f.exists() and cosa in f.read_text(encoding="utf-8").splitlines()
 
 
-def minuti(coppia: str, anno: int, mese: int | None = None, dove: str = "minuti") -> None:
+def _permesso(anno: int, prova: int | None) -> None:
+    """Il 2025-2026 si scarica solo per una prova aperta: il controllo sta qui, così vale anche per chi chiama le funzioni da un programma."""
+    from forex.ricerca.vault import FINE_SVILUPPO, PeriodoChiuso, aperta
+    if anno > FINE_SVILUPPO.year and not (prova is not None and aperta(prova)):
+        raise PeriodoChiuso(f"il {anno} è chiuso: si scarica solo per una prova aperta (forex/VAULT.md)")
+
+
+def minuti(coppia: str, anno: int, mese: int | None = None, prova: int | None = None) -> None:
+    _permesso(anno, prova); dove = "chiuso" if anno > 2024 else "minuti"
     nome = f"{coppia}_{anno}" + (f"{mese:02d}" if mese else ""); f = DATI / dove / f"{nome}.parquet"
     if f.exists() or _manca_gia(f"minuti {nome}"): return
     f.parent.mkdir(parents=True, exist_ok=True)
@@ -76,9 +88,9 @@ def minuti(coppia: str, anno: int, mese: int | None = None, dove: str = "minuti"
     f.with_suffix(".tmp").rename(f)                                    # mai un file a metà
 
 
-def differenze(coppia: str, anno: int) -> None:
+def differenze(coppia: str, anno: int, mese: int, prova: int | None = None) -> None:
     """Differenza fra acquisto e vendita, in frazione del prezzo, per giorno della settimana e ora di New York (con l'ora legale): media pesata sul tempo, mediana, 90° percentile."""
-    mese = MESI_CAMPIONE[anno]; nome = f"{coppia}_{anno}{mese:02d}"; f = DATI / "differenze" / f"{nome}.csv"
+    _permesso(anno, prova); nome = f"{coppia}_{anno}{mese:02d}"; f = DATI / ("chiuso/differenze" if anno > 2024 else "differenze") / f"{nome}.csv"
     if f.exists() or _manca_gia(f"tick {nome}"): return
     f.parent.mkdir(parents=True, exist_ok=True)
     b = _prendi(f"{BASE}/tick-data-quotes/{coppia.lower()}/{anno}/{mese}",
@@ -96,17 +108,43 @@ def differenze(coppia: str, anno: int) -> None:
     out.to_csv(f, float_format="%.8f")
 
 
+def mesi_da_misurare(chiusi: bool) -> list:
+    """(coppia, anno, mese) di tutti gli archivi tick che servono alle differenze."""
+    campioni, fine = (CAMPIONI_CHIUSI, (2026, 10)) if chiusi else (CAMPIONI, (2024, 12)); anni = range(2025, 2027) if chiusi else ANNI
+    out = [(c, a, m) for a, m in campioni for c in TUTTE if c not in MESE_PER_MESE]
+    return out + [(c, a, m) for c in MESE_PER_MESE for a in anni for m in range(1, 13) if (a, m) <= fine]
+
+
+def controlla_ora(d: pd.DataFrame) -> None:
+    """Si ferma se le domeniche non aprono alle 17 di New York o i venerdì non chiudono prima delle 17: la fonte ha già cambiato orologio una volta."""
+    ny = pd.Series(d.index.tz_localize("UTC").tz_convert("America/New_York")); giorno, ora = ny.dt.dayofweek, ny.dt.hour
+    dom = ora[giorno == 6].groupby(ny[giorno == 6].dt.date).min(); ven = ora[giorno == 4].groupby(ny[giorno == 4].dt.date).max()
+    if (dom == 17).mean() < 0.9 or (ven == 16).mean() < 0.9: raise ValueError(f"orologio della fonte cambiato: domeniche alle 17 {(dom == 17).mean():.0%}, venerdì fino alle 16 {(ven == 16).mean():.0%}")
+
+
+def chiuso(prova: int) -> None:
+    """Prezzi, tassi e differenze del 2025-2026 per una prova aperta, e il controllo dell'ora."""
+    from forex.ricerca import prepara_tabelle
+    _permesso(2025, prova)
+    lavori = [(minuti, c, 2025, None, prova) for c in TUTTE]
+    def anno_2026(c):
+        minuti(c, 2026, None, prova)
+        if not (DATI / "chiuso" / f"{c}_2026.parquet").exists():                 # finché l'anno non è intero la fonte dà un file al mese
+            for m in range(1, 13): minuti(c, 2026, m, prova)
+    with ThreadPoolExecutor(2) as ex:
+        list(ex.map(lambda l: l[0](*l[1:]), lavori)); list(ex.map(anno_2026, TUTTE)); list(ex.map(lambda l: differenze(*l, prova), mesi_da_misurare(True)))
+    for a in (2025, 2026): controlla_ora(pd.concat([pd.read_parquet(f) for f in sorted((DATI / "chiuso").glob(f"EURUSD_{a}*.parquet"))]))
+    prepara_tabelle.tassi(prova); prepara_tabelle.differenze(prova)
+
+
 def main(a: list) -> None:
     DATI.mkdir(exist_ok=True)
     def sicuro(fn, *x):
         try: fn(*x)
         except Exception as e: print("ERRORE", fn.__name__, *x, repr(e)[:200], flush=True)      # noqa: BLE001  si riprova rilanciando
     if a[0] == "minuti": lavori = [(minuti, c, y) for y in reversed(ANNI) for c in TUTTE]
-    elif a[0] == "differenze": lavori = [(differenze, c, y) for y in reversed(ANNI) for c in TUTTE]
-    elif a[0] == "chiuso":
-        from forex.ricerca.vault import PeriodoChiuso, aperta
-        if not aperta(int(a[1])): raise PeriodoChiuso(f"la prova {a[1]} non è aperta (forex/VAULT.md)")
-        lavori = [(minuti, c, 2025, None, "chiuso") for c in TUTTE] + [(minuti, c, 2026, None, "chiuso") for c in TUTTE]
+    elif a[0] == "differenze": lavori = [(differenze, *l) for l in mesi_da_misurare(False)]
+    elif a[0] == "chiuso": chiuso(int(a[1])); print("finito", a); return
     else: raise SystemExit(__doc__)
     with ThreadPoolExecutor(2) as ex: list(ex.map(lambda l: sicuro(*l), lavori))
     print("finito", a, flush=True)

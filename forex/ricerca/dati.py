@@ -52,12 +52,14 @@ def giorni(coppia: str, prova: int | None = None) -> pd.DataFrame:
 
 
 def in_dollari(valuta: str, prova: int | None = None) -> pd.Series:
-    if valuta == "USD": return pd.Series(1.0, index=calendario())
+    if valuta == "USD": return pd.Series(1.0, index=calendario(prova=prova))
     if valuta + "USD" in TUTTE: return giorni(valuta + "USD", prova)["c"]
     return 1 / giorni("USD" + valuta, prova)["c"]
 
 
-def calendario(fine: str = "2024-12-31") -> pd.DatetimeIndex:
+def calendario(fine: str = "2024-12-31", prova: int | None = None) -> pd.DatetimeIndex:
+    """Con una prova aperta arriva all'ultimo giorno dei prezzi del 2025-2026."""
+    if prova is not None and aperta(prova): fine = giorni("EURUSD", prova).index[-1]
     g = pd.bdate_range("2016-01-01", fine)
     return g[~(((g.month == 12) & (g.day == 25)) | ((g.month == 1) & (g.day == 1)))]
 

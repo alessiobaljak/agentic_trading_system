@@ -4,7 +4,7 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 import pytest
-from forex.ricerca import coppie, dati, esame as E, spese as S, vault as V
+from forex.ricerca import coppie, dati, esame as E, prepara_tabelle as PT, scarica as SC, spese as S, vault as V
 
 F = Path(__file__).resolve().parent
 GIORNI = dati.calendario()
@@ -27,6 +27,8 @@ def test_periodo_chiuso(tmp_path, monkeypatch):
     s = pd.Series(0.0, index=pd.to_datetime(["2024-12-31", "2025-01-02"])); assert len(V.taglia(s)) == 1
     with pytest.raises(V.PeriodoChiuso): V.controlla_serie(s, 1)
     with pytest.raises(V.PeriodoChiuso): dati.minuti("EURUSD", [2025], prova=1)
+    for no in ("Verdetto: non PASS", "Verdetto: non può essere PASS", "Verdetto: PASS con riserva", "Verdetto: PASS\nVerdetto: FAIL", "il verdetto sarebbe PASS", ""): assert not V.revisione_passata(no), no
+    for si in ("Verdetto: PASS", "**Verdetto: PASS**", "## Riepilogo\n**Verdetto:** PASS.\ntesto"): assert V.revisione_passata(si), si
     rev.write_text("Verdetto: PASS"); reg.write_text("| 1 | x | esame intero: no (anni) |\n| 11 | x | esame intero: passa |\n")
     with pytest.raises(V.PeriodoChiuso): V.segna_apertura(1, "m", str(rev))                  # esame non passato, e la 11 non vale per la 1
     reg.write_text("| 1 | x | esame intero: passa |\n"); rev.write_text("Verdetto: INCONCLUSIVE, non PASS")
@@ -36,6 +38,36 @@ def test_periodo_chiuso(tmp_path, monkeypatch):
     st.write_text("Verdetto: PASS"); V.segna_apertura(1, "m", str(rev)); V.controlla_serie(s, 1)
     with pytest.raises(V.PeriodoChiuso): V.segna_apertura(1, "m", str(rev))                  # una volta sola
     assert not V.puo_entrare_nel_paper(1); reg.write_text("| 1 | x | esame intero: passa; 2025-2026: passa |\n"); assert V.puo_entrare_nel_paper(1)
+
+
+def test_il_periodo_chiuso_non_si_scarica_da_un_programma(monkeypatch):
+    def rete(*a, **k): raise AssertionError("ha provato a scaricare")
+    monkeypatch.setattr(SC, "_prendi", rete)
+    for f in (lambda: SC.minuti("EURUSD", 2025), lambda: SC.minuti("EURUSD", 2026, 3, prova=1), lambda: SC.differenze("EURUSD", 2025, 2), lambda: SC.chiuso(1), lambda: PT.tassi(1), lambda: PT.differenze(1)):
+        with pytest.raises(V.PeriodoChiuso): f()
+
+
+def test_oltre_la_fine_delle_tabelle_ci_si_ferma():
+    """Revisione del 1° gennaio 2027: nel 2025-2026 si portava avanti l'ultimo tasso senza avvisare."""
+    S.notte("USDJPY", ["2024-12-31"], 1); S.differenza("EURUSD", ["2024-12-31 15:00"])
+    with pytest.raises(ValueError): S.notte("USDJPY", ["2025-06-10"], 1)
+    with pytest.raises(ValueError): S.differenza("EURUSD", ["2025-06-10 15:00"])
+
+
+def test_dopo_una_apertura_valgono_le_tabelle_nuove(tmp_path, monkeypatch):
+    t = pd.read_csv(F / "ricerca/tassi.csv").iloc[[-1]]; t["giorno"] = "2025-12-31"; t["USD"] = 1.0; t.to_csv(tmp_path / "tassi.csv", index=False)
+    d = pd.read_csv(F / "ricerca/differenze.csv"); d = d[(d.coppia == "EURUSD") & (d.anno == 2024)].assign(anno=2025, mese=8); d["media"] = 0.01; d.to_csv(tmp_path / "differenze.csv", index=False)
+    monkeypatch.setattr(S, "CHIUSO", tmp_path); S.tassi.cache_clear(); S._tabella.cache_clear()
+    try:
+        S.notte("USDJPY", ["2025-12-31"], 1)
+        assert S.differenza("EURUSD", ["2025-08-12 15:00"])[0] == pytest.approx(0.01 + S.RICARICO)
+        with pytest.raises(ValueError): S.differenza("EURUSD", ["2025-02-12 15:00"])                          # mese senza campione
+    finally: monkeypatch.undo(); S.tassi.cache_clear(); S._tabella.cache_clear()
+
+
+def test_orologio_della_fonte():
+    i = pd.date_range("2023-06-01", "2023-08-01", freq="min"); d = dati.pulisci(pd.DataFrame({k: 1.1 for k in "ohlc"}, index=i)); SC.controlla_ora(d)
+    with pytest.raises(ValueError): SC.controlla_ora(d.set_axis(d.index + pd.Timedelta(hours=1)))
 
 
 def test_le_aperture_vere_hanno_le_carte():
@@ -64,7 +96,10 @@ def test_esame_passa_e_boccia():
     zero = _serie(0.0); r = E.esame(zero, [0.0]); assert not r["passa"] and r["anni_in_perdita"] and abs(r["t_robusto"]) < 0.01 and abs(r["probabilita"] - .5) < .02
     brutto = buona.copy(); brutto[brutto.index.year == 2019] = -0.0001
     r = E.esame(brutto, [E.sharpe(brutto)]); assert r["anni_in_perdita"] == [2019] and not r["passa"]
-    corta = buona[buona.index.year >= 2018]; assert not E.esame(corta, [1.0])["passa"]
+    for monca in (buona[buona.index.year >= 2018], buona.drop(buona.index[500:700])):                 # un esame senza tutti i giorni non si fa
+        with pytest.raises(ValueError): E.esame(monca, [1.0])
+    with pytest.raises(ValueError): E.esame(buona, [])
+    fallita = buona.copy(); fallita.iloc[100] = -1.2; assert "conto azzerato" in E.esame(fallita, [1.0])["motivi"]
     with pytest.raises(V.PeriodoChiuso): E.esame(pd.concat([buona, pd.Series({pd.Timestamp("2025-01-02"): 0.1})]), [1.0])
     with pytest.raises(ValueError): E.esame(buona.where(buona.index.month != 5), [1.0])
 
@@ -88,6 +123,15 @@ def test_differenza_di_notte_costa_di_piu():
     giorno, notte = pd.Timestamp("2023-06-14 14:00"), pd.Timestamp("2023-06-14 21:10")                # 10:00 e 17:10 di New York
     for c in ("EURUSD", "GBPJPY"): a, b = S.differenza(c, [giorno, notte]); assert S.RICARICO < a < 0.0005 and b - S.RICARICO > 2 * (a - S.RICARICO)      # il ricarico è uguale a ogni ora
     assert S.differenza("USDTRY", [giorno])[0] > S.differenza("EURUSD", [giorno])[0]
+
+
+def test_differenze_per_mese():
+    """Il panico di marzo 2020 vale solo per marzo e aprile; la lira ha un valore per ogni mese; gli ultimi cinque minuti prima delle 17 costano di più."""
+    m = lambda g: S.differenza("EURNOK", [pd.Timestamp(g + " 14:00")])[0]
+    assert m("2020-03-18") == m("2020-04-15") > 1.5 * m("2020-06-17") and m("2020-06-17") == m("2020-08-19")
+    l = {g: S.differenza("USDTRY", [pd.Timestamp(g + " 14:00")])[0] for g in ("2018-04-18", "2021-10-20", "2021-12-22")}
+    assert l["2021-12-22"] > 2 * l["2021-10-20"] and len(set(l.values())) == 3
+    for c in ("EURUSD", "USDZAR"): a, b = S.differenza(c, pd.to_datetime(["2023-06-14 20:50", "2023-06-14 20:57"])); assert b > a + 0.00009
 
 
 def test_interessi_della_notte():

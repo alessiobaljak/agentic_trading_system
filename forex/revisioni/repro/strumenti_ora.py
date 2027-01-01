@@ -9,7 +9,7 @@ def cambio(anno):
     n = pd.date_range(f"{anno}-11-01", f"{anno}-11-30"); us_out = n[n.dayofweek == 6][0]
     eu_in = us[us.dayofweek == 6][-1]; o = pd.date_range(f"{anno}-10-01", f"{anno}-10-31"); eu_out = o[o.dayofweek == 6][-1]
     return us_in, eu_in, eu_out, us_out
-if __name__ != "__main__": raise SystemExit
+
 coppie = ["EURUSD", "GBPUSD", "USDJPY", "AUDUSD"]
 R, ap = [], []
 for c in coppie:

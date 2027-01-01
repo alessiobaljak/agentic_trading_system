@@ -2,6 +2,7 @@
 
 Ogni prova ha una riga, numerata da 1, scritta **prima** del calcolo insieme al file delle sue regole. Ogni versione si registra, anche fallita, in `ricerca/prova_NNN/varianti.csv`. Questo file non si tronca, non si archivia e non si riassume.
 Gli autori dello studio stanno sempre nella riga: chi cerca idee vede solo i nomi. Nell'esito si scrive «esame intero: passa» o «esame intero: no», poi «2025-2026: passa» o «2025-2026: non passa»: il codice legge queste parole. Accanto, quanti mesi su 100 chiudono in guadagno nella versione che decide.
+**Le prove 1-18 usano gli strumenti com'erano al salvataggio `27a4f15d`.** Il revisore (`revisioni/2027-01-01-strumenti-comuni.md`) ha trovato spese doppie del vero in gran parte del 2020, troppo basse sulla lira nel 2020-2023 e acquisti in attesa finti vicino alle 17:00 di New York: nessuna cambia esito, perché ognuna perde anche in un altro anno e il t più alto è 1,49. Dalla 19 valgono gli strumenti corretti.
 
 | N. | Data | Idea | Tipo | Famiglia | Regole | Stato | Esito |
 |---|---|---|---|---|---|---|---|
