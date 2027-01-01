@@ -346,6 +346,9 @@ proprietario del 21 dicembre: rendere più della borsa senza scendere di più, i
 | 326 | Vendere i titoli saliti insieme a un'ondata di curiosità su Wikipedia | in corso | in coda (scarico delle visite) | non aperto |
 | 327 | Comprare le società andate male prima della loro assemblea dei soci | in corso | in calcolo | non aperto |
 | 328 | A novembre comprare i titoli in perdita che i fondi comuni hanno venduto per le tasse | no | C, E (4,1% contro 14,6% l'anno, discesa più piccola; perde in tre anni) | non aperto |
+| 329 | Comprare chi chiude appena sopra un dollaro intero, vendere chi chiude appena sotto | in corso | in calcolo | non aperto |
+| 330 | Scommettere sul ritorno indietro dei movimenti fatti da tanti piccoli scambi | in corso | in coda | non aperto |
+| 331 | Vendere dopo i grandi regali di azioni fatti dai dirigenti | in corso | in coda | non aperto |
 
 
 ## I numeri della versione migliore di ogni prova (2016-2024)
