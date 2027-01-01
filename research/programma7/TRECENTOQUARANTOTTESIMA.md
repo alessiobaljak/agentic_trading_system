@@ -76,3 +76,17 @@ riempimenti, durata media, quota vinte, vincita e perdita medie, uscite per tipo
 ## Adottata dalla sessione principale (1° gennaio 2027, prima di ogni calcolo)
 1. Regole come scritte. Lo scarico resta sotto 4 GB (sul disco ce ne sono 15 in tutto) e ogni file compresso si cancella appena ridotto.
 2. Il giudizio è sul 2021-2024; un anno in perdita basta per il no.
+
+## Chiuso prima del calcolo (sessione principale, 1° gennaio 2027, dopo la verifica di strategy-researcher; nessun rendimento calcolato)
+Cancello superato. Riempimenti a 5 minuti, con il riposo e senza il limite di 10 (2021 / 2022 / 2023 / 2024): A 1.025 / 328 / 569 / 675; B 2.511 / 1.222 / 1.515 / 1.577; C 456 / 113 / 231 / 342. Buchi: nessuna candela di Bitcoin, 21 di moneta su 20,2 milioni.
+1. Copertura: quantità di Bitcoin arrotondata in giù al passo di 0,001 (mediana 66-86 USDT invece di 100), saltata sotto 50 USDT; la moneta resta al 10%. È quello che succederebbe davvero con 1.000 USDT. Si riporta la parte scoperta.
+2. Universo: servono tutti i 30 giorni (241 monete). Le 58 monete senza filtri di Binance: nessun passo, minimo 5 USDT.
+3. Quota: 10% del conto dell'ultima 00:00, da 1.000 USDT, composto.
+4. Posto libero dalla candela dopo l'uscita; riposo di 288 candele; a parità di chiusura / L, ordine per nome.
+5. Scadenza: chiusura della 288ª candela dopo l'entrata; dati finiti o 31 dicembre 2024: ultimo prezzo. Senza candela di Bitcoin niente vendita limite.
+6. Ordine solo se ci sono le candele precedenti della moneta e di Bitcoin.
+7. Funding: i regolamenti dopo la candela d'entrata fino a quella d'uscita, al prezzo di chiusura della candela; 18 mesi-moneta su 2.400 senza dati contano zero e si dichiarano.
+8. Scarico: anche il mese dopo se il segnale cade nelle ultime 24 ore. Scarto sulla moneta 0,01% per ETH e SOL.
+9. Colonna severa: minimo sotto L × 0,995 e scarto dello 0,10% sulla gamba di Bitcoin, in entrata e in uscita.
+10. Il conto 2018-2020 a pronti si fa solo se una versione passa l'esame, prima della revisione: informa e non decide (prime 50 coppie in Bitcoin per volume, ordine sotto la chiusura dell'ora prima, conto in Bitcoin).
+11. Il file delle operazioni mette il giorno d'uscita nella prima colonna (`tests/test_vault.py` controlla le date).
