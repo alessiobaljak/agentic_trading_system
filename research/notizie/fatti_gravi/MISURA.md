@@ -1,6 +1,6 @@
 # La misura dei fatti gravi (idea 158)
 
-Regole: `research/notizie/FATTI_GRAVI.md`, punti 6-8. Script: `research/notizie/fatti_gravi_misura.py`. Generato il 2026-12-31T04:26:53+00:00 UTC. Prezzi mark a un'ora da data.binance.vision (file giornalieri, impronte in `misura.json`).
+Regole: `research/notizie/FATTI_GRAVI.md`, punti 6-8. Script: `research/notizie/fatti_gravi_misura.py`. Generato il 2027-01-01T04:26:15+00:00 UTC. Prezzi mark a un'ora da data.binance.vision (file giornalieri, impronte in `misura.json`).
 
 **Esito: NON SERVE.** Casi segnati 61, contati (senza i ripetuti nei 7 giorni) 57, con i 7 giorni completi 49. Media netta a 7 giorni +3.46%, t sui casi 1.34, t con i giorni insieme 1.62 (26 giorni), direzione giusta 31/49 (+63%), soglia del t di oggi 2.00 (da 15 casi; a 40 casi 2). Prima dei 40 casi non si dice mai «non serve».
 
@@ -8,8 +8,8 @@ Regole: `research/notizie/FATTI_GRAVI.md`, punti 6-8. Script: `research/notizie/
 
 | orizzonte | casi | media netta | t sui casi | giorni | t con i giorni insieme | direzione giusta |
 |---|---|---|---|---|---|---|
-| 1 giorni | 54 | -0.30% | -0.22 | 29 | -0.30 | 25/54 (+46%) |
-| 3 giorni | 53 | +1.16% | 0.58 | 28 | 0.25 | 30/53 (+57%) |
+| 1 giorni | 55 | -0.35% | -0.26 | 30 | -0.36 | 25/55 (+45%) |
+| 3 giorni | 54 | +1.28% | 0.66 | 29 | 0.35 | 31/54 (+57%) |
 | 7 giorni | 49 | +3.46% | 1.34 | 26 | 1.62 | 31/49 (+63%) |
 
 ## A 7 giorni, per gruppo
@@ -88,8 +88,8 @@ Rendimenti netti. «Partenza» = prima ora intera dopo il commit. «n/c» = oriz
 | 2026-12-25 | INITUSDT | giù | 1 | 19.6 | 12-25 05:00 | 6515cb5 | -12.52% | -10.55% | n/c |  |
 | 2026-12-25 | MANTRAUSDT | giù | 1 | 22.7 | 12-25 05:00 | 6515cb5 | -0.03% | +3.62% | n/c |  |
 | 2026-12-25 | RVNUSDT | giù | 1 | 22.7 | 12-25 05:00 | 6515cb5 | -3.03% | +9.72% | n/c |  |
-| 2026-12-27 | MANTAUSDT | giù | 1 | 21.1 | 12-27 05:00 | 8478ab5 | +6.98% | n/c | n/c |  |
-| 2026-12-29 | 1000XECUSDT | giù | 1 | 16.1 | 12-29 05:00 | 579f4d0 | n/c | n/c | n/c |  |
+| 2026-12-27 | MANTAUSDT | giù | 1 | 21.1 | 12-27 05:00 | 8478ab5 | +6.98% | +8.01% | n/c |  |
+| 2026-12-29 | 1000XECUSDT | giù | 1 | 16.1 | 12-29 05:00 | 579f4d0 | -3.08% | n/c | n/c |  |
 | 2026-12-30 | SKYAIUSDT | giù | 1 | 14 | 12-30 05:00 | e55dee6 | n/c | n/c | n/c |  |
 | 2026-12-31 | TAOUSDT | giù | 1 | 22.6 | 12-31 05:00 | ef0c63c | n/c | n/c | n/c |  |
 
