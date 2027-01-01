@@ -35,7 +35,7 @@ Parità prima dei rendimenti: la F5 ferma del programma ridà la serie salvata d
 | | A l'anno, discesa | B | F5TL |
 |---|---|---|---|
 | stop al minuto (prezzo di riferimento) | 315%, -36,3% (stop 13 febbraio 03:27) | 207%, -30,7% (nessuno) | 228%, -36,1% (stop 13 febbraio 03:00) |
-| fino a 20 posizioni | 374%, -35,5% | 236%, -29,4% | |
+| fino a 20 posizioni | 374%, -35,5% (letto a ore; al minuto il 19 maggio 2021 scatta lo stop: 330%, **-38,9%**, misura del revisore) | 236%, -29,4% | |
 | tutti i riempimenti della candela della decima | 429%, -35,7% | 253%, -29,5% | |
 | copertura esatta | 304%, -36,8% | 204%, -30,2% | |
 | senza la regola del margine | 314%, -35,9% | 207%, -29,9% | |

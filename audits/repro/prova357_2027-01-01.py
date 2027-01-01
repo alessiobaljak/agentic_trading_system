@@ -232,11 +232,14 @@ def giu(q, passo):
 
 # ------------------------------------------------------------------------------------------------ il motore
 def corri(d: D, ev, q=1 / 30, w5=1.0, modo="giorno", stop=0.35, leva=5.0, posti=10, volte=1.0, capitale=1000.0, cresce=False, esatta=False, margine=True, tetto=None,
-          minimi=True, riserva_cop=True, tieni=False, f5_tutti=False, extra_f5=0.0, riduci_f5=None, ogni_quota="mezzanotte", stop_crolli=True, minuto=False, riparte="prova", ora_f5=0):
+          minimi=True, riserva_cop=True, tieni=False, f5_tutti=False, extra_f5=0.0, riduci_f5=None, ogni_quota="mezzanotte", stop_crolli=True, minuto=False, riparte="prova", ora_f5=0, fondo_fuori=False, senza=None, fondo_lunedi=False):
     """Un conto. `modo`: «giorno» = F5 riportata ogni giorno ai pesi del lunedi' (come il programma della prova), «settimana» = quantita' ferme fino al
     lunedi' dopo (come il bot). `cresce`: i minimi si guardano sul conto vero che cresce da `capitale`, altrimenti sempre come a `capitale` USDT.
     `minuto`: nei giorni scaricati (`d.minuti`) lo stop si guarda ogni minuto sul prezzo mark, come il bot. `riparte`: «prova» = primo lunedi' dopo
-    almeno 3 giorni, «bot» = il lunedi' dopo. `tetto`: lordo massimo del conto insieme: un'entrata dei crolli che lo supera non parte. `riduci_f5`: lordo massimo, e F5 si taglia per farle posto."""
+    almeno 3 giorni, «bot» = il lunedi' dopo.
+    `fondo_fuori`: stop e discesa sul conto senza il funding di F5 maturato dal lunedi' (come il motore della 275); falso = con il funding, come il bot.
+    `fondo_lunedi`: il funding di F5 si paga sul valore del lunedi' (come il programma), non su quello del momento.
+    `senza`: giorni in cui i crolli non entrano ne' restano (entrate che li toccano tolte). `tetto`: lordo massimo del conto insieme: un'entrata dei crolli che lo supera non parte. `riduci_f5`: lordo massimo, e F5 si taglia per farle posto."""
     n = len(d.usate)
     Q = np.zeros(n)                                                # quantita' di F5 (conto iniziale = 1)
     cassa = 1.0
@@ -254,6 +257,7 @@ def corri(d: D, ev, q=1 / 30, w5=1.0, modo="giorno", stop=0.35, leva=5.0, posti=
     cap = lambda E0: capitale * E0 if cresce else capitale
     spostate = 0.0
     fondo = []
+    fs = 0.0
     for g in range(ND):
         # ---- mezzanotte: prezzi d'apertura, conto
         o = np.where(np.isfinite(d.O[g]), d.O[g], px)
@@ -261,6 +265,9 @@ def corri(d: D, ev, q=1 / 30, w5=1.0, modo="giorno", stop=0.35, leva=5.0, posti=
         E0 = cassa + float(Q @ o) + valc
         if g:
             E[g - 1] = E0
+        if g % 7 == 0:
+            fs, plun = 0.0, o.copy()
+            massimo = max(massimo, E0) if fondo_fuori else massimo
         px = o
         if g >= fermo_fino and fermo_fino >= 0:
             massimo, fermo_fino = E0, -1
@@ -301,6 +308,8 @@ def corri(d: D, ev, q=1 / 30, w5=1.0, modo="giorno", stop=0.35, leva=5.0, posti=
                     i += 1
                     s, t = x["s"], x["t"]
                     if x["t"] < a5:
+                        continue
+                    if senza and any(z in senza for z in range((t - off) // M5, (x["u"] - off) // M5 + 1)):
                         continue
                     if t <= riposo.get(s, -1):
                         cont["riposo"] += 1
@@ -358,12 +367,12 @@ def corri(d: D, ev, q=1 / 30, w5=1.0, modo="giorno", stop=0.35, leva=5.0, posti=
             p = d.P[g, h]
             if guarda:
                 tutte = foto[1] + ops[prima_ops:]
-                via, nom = al_minuto(d, g, h, a5, foto[0], Q, np.where(np.isfinite(p), p, px), tutte)
+                via, nom = al_minuto(d, g, h, a5, foto[0] - (fs if fondo_fuori else 0.0), Q, np.where(np.isfinite(p), p, px), tutte)
                 mx = np.maximum.accumulate(np.r_[massimo, via])[1:]
                 dm = via / mx - 1
-                zz = int(dm.argmin())
-                fondo.append((float(dm[zz]), hh * 60 + zz, float(nom[zz] / via[zz]), float(via[zz])))
                 giu_ = np.flatnonzero(dm <= -stop + 1e-15) if stop else []
+                zz = int(dm[:(int(giu_[0]) + 1 if len(giu_) else 60)].argmin())      # dopo lo stop il conto e' fermo
+                fondo.append((float(dm[zz]), hh * 60 + zz, float(nom[zz] / via[zz]), float(via[zz])))
                 if len(giu_):
                     z = int(giu_[0])
                     c0 = a5 + z // 5
@@ -393,14 +402,17 @@ def corri(d: D, ev, q=1 / 30, w5=1.0, modo="giorno", stop=0.35, leva=5.0, posti=
             # funding del regolamento alla fine di quest'ora
             f = d.fo[hh + 1]
             if Q.any() and f.any():
-                cassa -= float((Q * px) @ f)
+                pf = float((Q * (plun if fondo_lunedi else px)) @ f)
+                cassa -= pf
+                fs -= pf
             fin5 = a5 + 11
             for y in [y for y in aperte if y["u"] <= fin5]:
                 cassa += vale(d, y, fin5)
                 aperte.remove(y)
             vc = [vale(d, y, fin5) for y in aperte]
             val = cassa + float(Q @ px) + sum(vc)
-            X[hh] = val
+            segnato = val - (fs if fondo_fuori else 0.0)
+            X[hh] = segnato
             nomc = sum(y["q"] * d.cF[y["s"]][fin5] + y["qb"] * btcF[fin5] for y in aperte)
             n5 = float(np.abs(Q) @ px)
             lordo[hh] = (n5 + nomc) / val
@@ -415,8 +427,8 @@ def corri(d: D, ev, q=1 / 30, w5=1.0, modo="giorno", stop=0.35, leva=5.0, posti=
                 netto_lordo[hh] = lordo[hh]
             if tieni:
                 libri.append((Q.copy(), [(y["s"], y["q"], y["qb"], y["t"], y["u"]) for y in aperte], cassa, val, massimo))
-            massimo = max(massimo, val)
-            if attivo and stop and val <= (1 - stop) * massimo:
+            massimo = max(massimo, segnato)
+            if attivo and stop and segnato <= (1 - stop) * massimo:
                 sp = float((np.abs(Q) * px) @ d.c) * volte
                 cassa += float(Q @ px) - sp
                 Q = np.zeros(n)
@@ -1075,6 +1087,46 @@ def dati(C):
             m = mis(r)
             e = ast.esame({"mia": s}, {"mia": {**te.numeri_settimana(s), "annuo": m["annuo"], "per_anno": m["anni"]}})["candidate"]["mia"]["in_vigore"]
             print(nome, mo, {q: e[q] for q in ("t", "probabilita", "ogni_anno_positivo", "esito")})
+
+
+def seconda(C):
+    """Seconda lettura: il programma corretto (F5 ferma) contro il mio motore; i criteri 1 e 5 con ogni lettura del funding nello stop, della ripartenza e del minuto."""
+    d = D(C)
+    carica_minuti(d, C)
+    ev = pickle.load(open(C / "ev_0.12.pkl", "rb"))
+    c1 = lambda v, b: bool((v[0] > b[0] and v[1] >= b[1]) or (v[0] >= b[0] and v[1] >= b[1] + 0.05))
+    oh = lambda r: np.r_[1.0, r["X"]][1:] / np.r_[1.0, r["X"]][:-1] - 1
+    off = (PRIMO - G0) * M5
+
+    def serie(rg, rh):
+        X = np.r_[1.0, np.cumprod(1 + rh)]
+        return float(np.prod(1 + rg) ** (365 / len(rg)) - 1), float((X / np.maximum.accumulate(X) - 1).min())
+
+    def crolli(r):
+        g = np.zeros(ND)
+        for o in r["ops"]:
+            for z in range((o["t"] - off) // M5, min(ND - 1, (o["u"] - off) // M5) + 1):
+                g[z] += (vale(d, o, off + (z + 1) * M5 - 1) - vale(d, o, off + z * M5 - 1)) / np.r_[1.0, r["E"]][z]
+        return g
+    for lett, k in (("funding fuori dallo stop, come la prova 275", dict(fondo_fuori=True, fondo_lunedi=True)), ("funding dentro, come il bot", {})):
+        for mi in (False, True):
+            for rip in ("prova", "bot"):
+                k0 = dict(modo="settimana", minuto=mi, riparte=rip, **k)
+                a, b, bs = corri(d, ev, **k0), corri(d, [], **k0), corri(d, [], f5_tutti=True, **k0)
+                dd = lambda r: min(mis(r)["discesa"], min((x[0] for x in r["fondo"]), default=0))
+                A, B, S = [(mis(r)["annuo"], dd(r)) for r in (a, b, bs)]
+                print(f"{lett} | stop {'al minuto' if mi else 'ogni ora'} | riparte {rip}: A {A[0]:.1%} {A[1]:.2%} {a['stops']}, F5TL nel conto {B[0]:.1%} {B[1]:.2%} {b['stops']}, senza minimi {S[0]:.1%} {S[1]:.2%} -> criterio 1 {c1(A, B) and c1(A, S)} (margine {100 * (A[1] - max(B[1], S[1])):+.2f} punti)")
+                top = np.argsort(-crolli(a))[:10]
+                for nome, x in (("conto", b), ("senza minimi", bs)):
+                    rg, rh, bh = a["rg"].copy(), oh(a).copy(), oh(x)
+                    for q in top:
+                        rg[q] = x["rg"][q]
+                        rh[q * 24:(q + 1) * 24] = bh[q * 24:(q + 1) * 24]
+                    u, v = serie(rg, rh), serie(x["rg"], bh)
+                    print(f"      senza i 10 giorni, contro F5TL {nome}: A {u[0]:.1%} {u[1]:.2%}, F5TL {v[0]:.1%} {v[1]:.2%} -> {c1(u, v)} (margine {100 * (u[1] - v[1]):+.2f} punti)")
+                z = corri(d, ev, senza=set(int(q) for q in top), **k0)
+                Z = (mis(z)["annuo"], dd(z))
+                print(f"      rifacendo il conto senza le entrate che toccano quei 10 giorni ({len(a['ops']) - len(z['ops'])} in meno): A {Z[0]:.1%} {Z[1]:.2%} {z['stops']} -> {c1(Z, B) and c1(Z, S)} (margine {100 * (Z[1] - max(B[1], S[1])):+.2f})", flush=True)
 
 
 if __name__ == "__main__":
