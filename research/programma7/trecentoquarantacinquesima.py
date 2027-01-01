@@ -31,7 +31,10 @@ def prepara(m0, pronti, contratto, molt):
     po, ph, pl, pc, pv = pronti
     co, ch, cl, cc = (x / molt for x in contratto)
     b = pd.Series(pc / cc - 1).rolling(60, min_periods=30).median().shift(1).to_numpy()     # fino al minuto m-1
-    return {"m0": int(m0), "po": po, "ph": ph, "pl": pl, "pc": pc, "pv": pv, "co": co, "cl": cl, "cc": cc, "b": b,
+    # punto 1 chiuso: nei 60 minuti fino a m-1 il prezzo del contratto non si e' mai mosso
+    alto, basso = pd.Series(ch).rolling(60, min_periods=1).max(), pd.Series(cl).rolling(60, min_periods=1).min()
+    fermo = (alto == basso).shift(1, fill_value=False).to_numpy()
+    return {"fermo": fermo, "m0": int(m0), "po": po, "ph": ph, "pl": pl, "pc": pc, "pv": pv, "co": co, "cl": cl, "cc": cc, "b": b,
             "cc1": np.r_[np.nan, cc[:-1]], "pc1": np.r_[np.nan, pc[:-1]]}
 
 
@@ -61,10 +64,13 @@ def opera(x, d, mese_da, mese_a, libero, filtro, funding, s_c, severo=0):
     m0, n = x["m0"], len(x["po"])
     t = np.arange(n) + m0
     idx, lim = candidati(x, d, (t >= mese_da) & (t < mese_a), severo)
-    righe, saltate = [], 0
+    righe, saltate, ferme = [], 0, 0
     passo, minimo = filtro
     for m in idx:
         if t[m] < libero:
+            continue
+        if x["fermo"][m]:
+            ferme += 1                                # minuti in cui si sarebbe riempito
             continue
         p, bb = float(lim[m]), float(x["b"][m])
         q = math.floor(ORDINE / p / passo + 1e-9) * passo
@@ -107,7 +113,7 @@ def opera(x, d, mese_da, mese_a, libero, filtro, funding, s_c, severo=0):
         righe.append({"entra": m0 + m, "esce": chiusa, "uscita": uscita, "quantita": q, "prezzo": p, "b": bb, "lordo": lordo,
                       "spese": spese, "funding": fin, "netto": lordo - spese + fin, "durata": chiusa - (m0 + m)})
         libero = chiusa + PAUSA                           # LETTURA: primo ordine 60 minuti dopo la chiusura
-    return righe, libero, saltate
+    return righe, libero, saltate, ferme
 
 
 def casi_strategist(x, d, mese_da, mese_a):
@@ -115,7 +121,7 @@ def casi_strategist(x, d, mese_da, mese_a):
     t = np.arange(len(x["po"])) + x["m0"]
     out, lib = [], 0
     for m in candidati(x, d, (t >= mese_da) & (t < mese_a))[0]:
-        if t[m] >= lib:
+        if t[m] >= lib and not x["fermo"][m]:
             out.append(int(t[m]))
             lib = t[m] + 120
     return out
@@ -194,7 +200,17 @@ def riassunto(d):
             "funding": float(d.funding.sum()), "costo_medio": float(d.spese.mean()), "durata_media": float(d.durata.mean()),
             "quota_vinte": float(len(v) / len(d)), "vincita_media": float(v.mean()) if len(v) else 0.0,
             "perdita_media": float(p.mean()) if len(p) else 0.0, "uscite": d.uscita.value_counts().to_dict(),
-            "peggiori": [float(a) for a in d.netto.nsmallest(5)], "dieci_giorni_migliori": float(g.nlargest(10).sum())}
+            "peggiori": [float(a) for a in d.netto.nsmallest(5)], "dieci_giorni_migliori": float(g.nlargest(10).sum()),
+            "quota_dieci_giorni": float(g.nlargest(10).sum() / d.netto.sum()) if d.netto.sum() > 0 else None,
+            "dieci_giorni": {str(pd.Timestamp(int(k) * 86400, unit="s").date()): float(q) for k, q in g.nlargest(10).items()}}
+
+
+def aperte(d):
+    """Il massimo di posizioni aperte insieme (capitale impegnato)."""
+    if not len(d):
+        return 0
+    e = sorted([(a, 1) for a in d.entra] + [(a + 1, -1) for a in d.esce])
+    return int(np.cumsum([x for _, x in e]).max())
 
 
 def filtri_di(contratto, molt, filtri):
@@ -210,6 +226,7 @@ def calcola():
     filtri = json.loads((QUI / "risultati_ottantaseiesima" / "filtri_binance_2026-11-06.json").read_text())["vero"]
     casi_v = [(v, s) for v in VARIANTI for s in (0, 1, 2)]
     libri, libero, saltate, fund = {k: [] for k in casi_v}, {}, {k: 0 for k in casi_v}, {}
+    ferme = {k: 0 for k in casi_v}
     for r in universo().itertuples():
         x = carica(r.contratto, r.mese, r.moltiplicatore)
         if r.contratto not in fund:
@@ -218,11 +235,12 @@ def calcola():
             fund[r.contratto] = (a.ts.to_numpy() // 60_000, a.tasso.to_numpy())
         da, fin = limiti_mese(r.mese)
         for v, s in casi_v:
-            righe, lib, salt = opera(x, VARIANTI[v], da, fin, libero.get((v, s, r.contratto), 0),
+            righe, lib, salt, fer = opera(x, VARIANTI[v], da, fin, libero.get((v, s, r.contratto), 0),
                                      filtri_di(r.contratto, r.moltiplicatore, filtri), fund[r.contratto],
                                      scarto_contratto(r.contratto), s)
             libero[(v, s, r.contratto)] = lib
             saltate[(v, s)] += salt
+            ferme[(v, s)] += fer
             libri[(v, s)] += [{"contratto": r.contratto, **q} for q in righe]
     ris, serie = {}, {}
     for (v, s), righe in libri.items():
@@ -232,20 +250,24 @@ def calcola():
         vault.controlla_serie(giorni)
         w = settimane(giorni)
         vault.controlla_serie(w, "settimane")
+        if s == 0:
+            g = d.esce // 1440
+            tab = pd.DataFrame({c: settimane(d.groupby(g)[c].sum()) for c in ("lordo", "spese", "funding", "netto")})
+            tab.rename_axis("lunedi").to_csv(RIS / f"settimane_{v}.csv.gz")
+            o = d.copy()
+            o.insert(0, "giorno", g)
+            o.sort_values(["esce", "contratto"]).to_csv(RIS / f"operazioni_{v}.csv.gz", index=False, float_format="%.10g")
         serie[nome] = w
         curva = (giorni.sort_index() / CONTO).cumsum()
         anni = pd.to_datetime(w.index, unit="D").year
         d["anno"] = pd.to_datetime(d.esce * 60, unit="s").dt.year if len(d) else []
-        ris[nome] = {**riassunto(d), "saltate": saltate[(v, s)],
+        ris[nome] = {**riassunto(d), "saltate_sotto_minimo": saltate[(v, s)], "minuti_saltati_contratto_fermo": ferme[(v, s)],
+                     "aperte_insieme_massimo": aperte(d), "netto_anno_medio": float(w.sum() / 4),
                      "somma_per_anno": {int(a): float(q) for a, q in w.groupby(anni).sum().items()},
                      "composto_per_anno": {int(a): float((1 + q).prod() - 1) for a, q in w.groupby(anni)},
                      "discesa": float((curva.cummax().clip(lower=0) - curva).max()) if len(curva) else 0.0,
                      "sharpe_52": float(w.mean() / w.std() * np.sqrt(52)) if w.std() > 0 else 0.0,
                      "anni": {int(a): riassunto(q) for a, q in d.groupby("anno")} if len(d) else {}}
-        if s == 0:
-            RIS.mkdir(exist_ok=True)
-            d.to_csv(RIS / f"libro_{v}.csv.gz", index=False, float_format="%.10g")
-    pd.DataFrame(serie).to_csv(RIS / "settimane.csv")
     nomi = [f"345 {v}" for v in VARIANTI]
     es = asticella.esame({n: serie[n] for n in nomi}, nomi)
     for n in nomi:
@@ -264,6 +286,7 @@ def calcola():
 def inventati(n=400):
     p = np.tile(np.array([[10.0], [10.0], [10.0], [10.0], [1000.0]]), (1, n))
     c = np.full((4, n), 10.0)
+    c[1] = 10.001                                     # contratto vivo
     p[2, 100] = 9.0                                   # al minuto 100 il pronti scende a 9: limite 9,7
     return p, c
 
@@ -302,6 +325,10 @@ def prove():
     p7, c7 = inventati()
     assert len(giro(p7, c7 * 1000, molt=1000)[0]) == 1              # contratto «1000X»
     assert giro(p7, c7, filtro=(0.001, 50.0))[2] == 1              # sotto il minimo: saltata
+    pf, cf = inventati()
+    cf[1] = 10.0                                      # contratto fermo: ordine saltato e contato
+    r = giro(pf, cf)
+    assert not r[0] and r[3] == 1
     p8, c8 = inventati()
     p8[:, 99] = np.nan                                # manca m-1: nessun ordine
     assert not giro(p8, c8)[0]

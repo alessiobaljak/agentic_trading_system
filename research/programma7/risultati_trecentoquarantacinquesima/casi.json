@@ -1,13 +1,13 @@
 {
  "A": {
-  "totale": 3379,
+  "totale": 3331,
   "per_anno": {
    "2021": 1485,
-   "2022": 538,
+   "2022": 491,
    "2023": 629,
-   "2024": 727
+   "2024": 726
   },
-  "giorni": 727,
+  "giorni": 721,
   "massimo_in_un_giorno": 72,
   "nei_10_giorni_piu_pieni": 388,
   "campione_per_mese": {
@@ -22,14 +22,14 @@
   }
  },
  "B": {
-  "totale": 9246,
+  "totale": 9167,
   "per_anno": {
    "2021": 4446,
-   "2022": 1701,
+   "2022": 1632,
    "2023": 1481,
-   "2024": 1618
+   "2024": 1608
   },
-  "giorni": 1121,
+  "giorni": 1120,
   "massimo_in_un_giorno": 138,
   "nei_10_giorni_piu_pieni": 777,
   "campione_per_mese": {
@@ -44,14 +44,14 @@
   }
  },
  "C": {
-  "totale": 897,
+  "totale": 877,
   "per_anno": {
    "2021": 319,
-   "2022": 130,
+   "2022": 110,
    "2023": 178,
    "2024": 270
   },
-  "giorni": 296,
+  "giorni": 290,
   "massimo_in_un_giorno": 40,
   "nei_10_giorni_piu_pieni": 245,
   "campione_per_mese": {

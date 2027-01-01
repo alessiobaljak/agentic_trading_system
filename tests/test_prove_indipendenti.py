@@ -41,7 +41,7 @@ def test_la_regola_si_rilegge_a_ogni_avvio_e_il_blocco_e_acceso():
     assert "regola di pietra" in (RADICE / ".claude" / "agents" / "strategy-researcher.md").read_text(encoding="utf-8")
 
 
-@pytest.mark.parametrize("chi", ["strategy-scout", "strategy-scout-azioni"])
+@pytest.mark.parametrize("chi", ["strategy-scout", "strategy-scout-azioni", "strategy-scout-forex"])
 @pytest.mark.parametrize("percorso", ["stock/PROGRAMMA_OGNI_GIORNO.md", "stock/METODO_REVISIONE.md", "stock/insieme/RISULTATI_224.md", "stock/miglioramenti/LOG.md", "domande/azioni.json",
                                       "stock/STATO.md", "audits/INDEX.md", "research/insieme/INDEX.md"])
 def test_il_blocco_vale_per_i_due_scout_e_copre_anche_le_azioni(chi, percorso):
