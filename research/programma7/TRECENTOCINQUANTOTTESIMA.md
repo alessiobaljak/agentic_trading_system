@@ -92,5 +92,13 @@ Le sorelle non salgono più delle monete a caso; la salita avviene tutta nei pri
 ## Adottata dalla sessione principale (1° gennaio 2027, prima di ogni calcolo)
 Regole com'erano, nessun cambio.
 
-## Chiuso prima del calcolo
-Lo riempie la sessione principale dopo la verifica.
+## Chiuso prima del calcolo (sessione principale, 1° gennaio 2027, dopo la verifica di strategy-researcher; nessun rendimento calcolato)
+1. **Testi mancanti scaricati**: 143 annunci in più (Launchpool, Launchpad, Megadrop, HODLer); ora `testi_annunci()` ne ha 2.935 e quelli che rispettano l'espressione del titolo sono 50, 94, 22, 29, 50 dal 2020 al 2024. I conteggi delle operazioni si rifanno prima dei rendimenti.
+2. **Spazi speciali** (`&nbsp;`) convertiti in spazi normali prima di ogni ricerca.
+3. **Minuto senza scambi**: se i quattro prezzi si muovono ha scambi; se sono tutti uguali si legge il volume nel file giornaliero di Binance.
+4. **Posti**: si scelgono le 5; chi è già in posizione si salta senza sostituta. «50%» vuol dire al massimo 5 posizioni aperte, anche se il loro valore poi sale.
+5. **C**: le 5 sorelle dell'universo con il volume più basso. Si scrive quante operazioni ha in comune con A: se sono più di quattro su cinque le due versioni valgono come una.
+6. **Apertura non dopo il minuto d'entrata**: l'evento si salta in tutte le versioni, anche in B.
+7. **Sigle**: «annuncio precedente» e «monete nominate» sono le sigle fra parentesi nel titolo; `1M` vale come `1000` anche nel controllo della moneta nuova; un annuncio con più monete dà a tutte la stessa categoria.
+8. **Monete a caso**: dall'universo senza sorelle, monete nominate e Bitcoin; chi non ha il minuto si ripesca; stessi minuti d'entrata e uscita della versione.
+9. **Scarico autorizzato**: solo i minuti che mancano (sorelle, monete a caso, i due minuti fermi), circa 11 megabyte, mai dal 2025.

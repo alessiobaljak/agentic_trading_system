@@ -4,7 +4,7 @@ Richiesta del proprietario («Fai tutte e 5»): dati mai usati, scaricati quando
 
 | Programma | Dato | Peso | Scarico |
 |---|---|---|---|
-| `annunci.py` | annunci di Binance con il testo intero (4.180 testi) | 15 MB | pochi minuti |
+| `annunci.py` | annunci di Binance con il testo intero (4.323 testi) | 15 MB | pochi minuti |
 | `saldi_ethereum.py`, `tassi_ethereum.py` | saldi dei portafogli di Binance e tassi dei prestiti, letti dai nodi pubblici di Ethereum | 213 MB | circa 20 minuti |
 | `coinmetrics.py` | valore di mercato su valore al costo; Bitcoin ed Ether nelle borse | 4 MB | pochi minuti |
 | `trimestrali.py` | contratti a tre mesi di Binance e Deribit | 258 MB | pochi minuti |

@@ -21,6 +21,7 @@ SERVE = {
     "chiusura": r"delist|remov|cease|discontinu|settle",
     "quotazione": r"will (list|launch|add)|lists |perpetual",
     "rete": r"hard fork|network upgrade|token swap|rebrand|migration",
+    "lancio": r"launchpool|launchpad|megadrop|hodler",          # mancavano alla prova 358 (1° gennaio 2027, sera)
 }
 RE = {k: re.compile(v, re.I) for k, v in SERVE.items()}
 passo = c.Passo(0.12)
@@ -51,7 +52,7 @@ def testo_di(corpo):
 def elenco():
     f = OUT / "elenco.jsonl"
     if f.exists():
-        return [json.loads(r) for r in f.read_text(encoding="utf-8").splitlines()]
+        return [{**x, "gruppi": [k for k, r in RE.items() if r.search(x["titolo"])]} for x in map(json.loads, f.read_text(encoding="utf-8").splitlines())]
     tutti = []
     for s, nome in SEZIONI.items():
         p, tot, n = 1, 1, 0
