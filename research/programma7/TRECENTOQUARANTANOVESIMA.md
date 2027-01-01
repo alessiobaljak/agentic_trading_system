@@ -54,5 +54,13 @@ I saldi riflettono spostamenti interni della borsa e non depositi dei clienti; c
 ## Adottata dalla sessione principale (1° gennaio 2027, prima di ogni calcolo)
 Regole com'erano, nessun cambio. La 226 non è mai stata calcolata: questa prende il suo posto.
 
-## Chiuso prima del calcolo
-Lo riempie la sessione principale dopo la verifica.
+## Chiuso prima del calcolo (sessione principale, 1° gennaio 2027, dopo la verifica di strategy-researcher; nessun rendimento calcolato)
+1. **Esclusi**: i gettoni «fuori» occupano il loro posto fra le 100, come Bitcoin ed Ether, senza sostituti.
+2. **TLM** prima del 29 marzo 2023 è dentro (colonna `TLMUSDT_prima_del_2023-03-29`): A nel 2021 e 2022 diventa 860 e 1.024.
+3. **BABYDOGE** resta fuori (ha solo il contratto con `1M`).
+4. **XRP fuori** anche lui: il suo saldo su Ethereum è quello di una copia, non della moneta vera, come per BCH o DOT. Deciso qui, prima di ogni rendimento; i conteggi si rifanno.
+5. **Primo e ultimo giorno di B**: decisioni dal 1° gennaio 2021 al 31 dicembre 2024 compreso, chiusura finale all'ultima chiusura del 31.
+6. **|flusso| sopra 1**: il risultato di quelle posizioni, spese e funding compresi, va a zero senza rifare la classifica.
+7. **Lati da soli**: un conto per lato, al 50%, senza copertura.
+8. **200 classifiche a caso**: a ogni decisione si rimescola il flusso fra le ammesse, stesso numero per lato; per C vendite a caso con la stessa copertura.
+9. 2018-2020: non si fa (tutte le versioni usano la candela delle 01:00). Le altre monete con una rete propria (BAND, IOTX, WAXP, FLUX) restano e si dichiarano fra le riserve; `NEIRO` come da regola.

@@ -1,0 +1,230 @@
+{
+ "BTCUSDT": {
+  "minuti_perp_mancanti": 0,
+  "regolamenti": 4382,
+  "contratti": [
+   {
+    "nome": "BTCUSDT_210326",
+    "righe": 73420,
+    "minuti_a_volume_zero": 1230,
+    "primo_giorno": 18661
+   },
+   {
+    "nome": "BTCUSDT_210625",
+    "righe": 145486,
+    "minuti_a_volume_zero": 829,
+    "primo_giorno": 18702
+   },
+   {
+    "nome": "BTCUSDT_210924",
+    "righe": 141390,
+    "minuti_a_volume_zero": 457,
+    "primo_giorno": 18796
+   },
+   {
+    "nome": "BTCUSDT_211231",
+    "righe": 144267,
+    "minuti_a_volume_zero": 307,
+    "primo_giorno": 18892
+   },
+   {
+    "nome": "BTCUSDT_220325",
+    "righe": 131309,
+    "minuti_a_volume_zero": 320,
+    "primo_giorno": 18985
+   },
+   {
+    "nome": "BTCUSDT_220624",
+    "righe": 135629,
+    "minuti_a_volume_zero": 1629,
+    "primo_giorno": 19073
+   },
+   {
+    "nome": "BTCUSDT_220930",
+    "righe": 147194,
+    "minuti_a_volume_zero": 1393,
+    "primo_giorno": 19163
+   },
+   {
+    "nome": "BTCUSDT_221230",
+    "righe": 141450,
+    "minuti_a_volume_zero": 3049,
+    "primo_giorno": 19258
+   },
+   {
+    "nome": "BTCUSDT_230331",
+    "righe": 141449,
+    "minuti_a_volume_zero": 6853,
+    "primo_giorno": 19349
+   },
+   {
+    "nome": "BTCUSDT_230630",
+    "righe": 137122,
+    "minuti_a_volume_zero": 3334,
+    "primo_giorno": 19443
+   },
+   {
+    "nome": "BTCUSDT_230929",
+    "righe": 138564,
+    "minuti_a_volume_zero": 8724,
+    "primo_giorno": 19533
+   },
+   {
+    "nome": "BTCUSDT_231229",
+    "righe": 191280,
+    "minuti_a_volume_zero": 12021,
+    "primo_giorno": 19587
+   },
+   {
+    "nome": "BTCUSDT_240329",
+    "righe": 262079,
+    "minuti_a_volume_zero": 17056,
+    "primo_giorno": 19629
+   },
+   {
+    "nome": "BTCUSDT_240628",
+    "righe": 262076,
+    "minuti_a_volume_zero": 7596,
+    "primo_giorno": 19720
+   },
+   {
+    "nome": "BTCUSDT_240927",
+    "righe": 262070,
+    "minuti_a_volume_zero": 3106,
+    "primo_giorno": 19811
+   },
+   {
+    "nome": "BTCUSDT_241227",
+    "righe": 262055,
+    "minuti_a_volume_zero": 4159,
+    "primo_giorno": 19902
+   },
+   {
+    "nome": "BTCUSDT_250328",
+    "righe": 137753,
+    "minuti_a_volume_zero": 3070,
+    "primo_giorno": 19993
+   },
+   {
+    "nome": "BTCUSDT_250627",
+    "righe": 6715,
+    "minuti_a_volume_zero": 572,
+    "primo_giorno": 20084
+   }
+  ]
+ },
+ "ETHUSDT": {
+  "minuti_perp_mancanti": 0,
+  "regolamenti": 4382,
+  "contratti": [
+   {
+    "nome": "ETHUSDT_210326",
+    "righe": 72060,
+    "minuti_a_volume_zero": 1970,
+    "primo_giorno": 18662
+   },
+   {
+    "nome": "ETHUSDT_210625",
+    "righe": 145484,
+    "minuti_a_volume_zero": 2184,
+    "primo_giorno": 18702
+   },
+   {
+    "nome": "ETHUSDT_210924",
+    "righe": 141389,
+    "minuti_a_volume_zero": 380,
+    "primo_giorno": 18796
+   },
+   {
+    "nome": "ETHUSDT_211231",
+    "righe": 144266,
+    "minuti_a_volume_zero": 248,
+    "primo_giorno": 18892
+   },
+   {
+    "nome": "ETHUSDT_220325",
+    "righe": 131307,
+    "minuti_a_volume_zero": 1263,
+    "primo_giorno": 18985
+   },
+   {
+    "nome": "ETHUSDT_220624",
+    "righe": 135627,
+    "minuti_a_volume_zero": 1998,
+    "primo_giorno": 19073
+   },
+   {
+    "nome": "ETHUSDT_220930",
+    "righe": 147192,
+    "minuti_a_volume_zero": 1001,
+    "primo_giorno": 19163
+   },
+   {
+    "nome": "ETHUSDT_221230",
+    "righe": 141448,
+    "minuti_a_volume_zero": 1855,
+    "primo_giorno": 19258
+   },
+   {
+    "nome": "ETHUSDT_230331",
+    "righe": 141431,
+    "minuti_a_volume_zero": 8561,
+    "primo_giorno": 19349
+   },
+   {
+    "nome": "ETHUSDT_230630",
+    "righe": 137120,
+    "minuti_a_volume_zero": 3691,
+    "primo_giorno": 19443
+   },
+   {
+    "nome": "ETHUSDT_230929",
+    "righe": 138565,
+    "minuti_a_volume_zero": 5519,
+    "primo_giorno": 19533
+   },
+   {
+    "nome": "ETHUSDT_231229",
+    "righe": 191264,
+    "minuti_a_volume_zero": 5760,
+    "primo_giorno": 19587
+   },
+   {
+    "nome": "ETHUSDT_240329",
+    "righe": 261869,
+    "minuti_a_volume_zero": 13437,
+    "primo_giorno": 19629
+   },
+   {
+    "nome": "ETHUSDT_240628",
+    "righe": 262074,
+    "minuti_a_volume_zero": 8397,
+    "primo_giorno": 19720
+   },
+   {
+    "nome": "ETHUSDT_240927",
+    "righe": 262070,
+    "minuti_a_volume_zero": 3363,
+    "primo_giorno": 19811
+   },
+   {
+    "nome": "ETHUSDT_241227",
+    "righe": 262049,
+    "minuti_a_volume_zero": 7057,
+    "primo_giorno": 19902
+   },
+   {
+    "nome": "ETHUSDT_250328",
+    "righe": 137750,
+    "minuti_a_volume_zero": 7976,
+    "primo_giorno": 19993
+   },
+   {
+    "nome": "ETHUSDT_250627",
+    "righe": 6712,
+    "minuti_a_volume_zero": 449,
+    "primo_giorno": 20084
+   }
+  ]
+ }
+}
