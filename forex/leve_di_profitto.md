@@ -53,7 +53,7 @@ Guadagno atteso = guadagno se riesce × probabilità di passare l'esame. **Sono 
 | 47 | Un programma che impara dalle candele di 4 ore e di 1 ora | in giornata | chi scambia per necessità a ore fisse; idea nostra | 0-20%, 0,07 | prova 22 |
 | 48 | Ogni valuta scende nelle ore d'ufficio di casa | ogni giorno | chi cambia in orario d'ufficio; Ranaldo 2009, Breedon, Ranaldo 2013 | 0-12%, 0,07 | prova 24 |
 | 49 | Candela di 1 ora estrema, senza notizie, che rientra | in giornata | chi ha fretta; Nagel 2012, Osler 2005 | 4%, 0,06 | prova 26 |
-| 50 | Stessa ora, stesso verso, giorno dopo giorno | in giornata | flussi che si ripetono; Heston, Korajczyk, Sadka 2010 (azioni) | 0-3%, 0,03 | da scrivere |
+| 50 | Stessa ora, stesso verso, giorno dopo giorno | in giornata | flussi che si ripetono; Heston, Korajczyk, Sadka 2010 (azioni) | 0-3%, 0,03 | prova 34 |
 | 51 | Dollaro contro tutte secondo la differenza media dei tassi | al mese | chi teme il ciclo del dollaro; Lustig, Roussanov, Verdelhan 2014 | 2-3%, 0,03 | da scrivere |
 | 52 | Valore: le valute troppo basse risalgono | al mese | chi ha paura; Asness, Moskowitz, Pedersen 2013 | dentro i tre stili: 3-4%, 0,04 | prova 27 |
 | 53 | Un programma che impara dalle candele, con ora e giorno moltiplicati per i movimenti | in giornata | chi scambia per necessità a ore fisse; idea nostra, dalla prova 22 | poca, 0,03 | da scrivere |
@@ -62,7 +62,7 @@ Guadagno atteso = guadagno se riesce × probabilità di passare l'esame. **Sono 
 | 56 | Acquisti di valuta annunciati dalla banca centrale norvegese a fine mese | a eventi | chi non li prevede; riassunto 2015-2026 non verificato | 1-2%, 0,03 | da scrivere |
 | 57 | Ultima mezz'ora nella direzione del giorno | in giornata | chi copre opzioni; Baltussen e altri 2021 | sotto zero con le spese, 0,01 | da scrivere, in fondo |
 | 58 | Contro la media di 4-12 ore fra le 10 e le 15 di New York | in giornata | chi ha fretta; LeBaron e Zhao 2008 | poca, 0,02 | vicina alla prova 19, da scrivere |
-| 59 | Bordi dei cambi legati (Hong Kong, Danimarca) | a settimana | la banca centrale; idea nostra | 0-2%, 0,02 | da scrivere |
+| 59 | Bordi dei cambi legati (Hong Kong, Danimarca) | a settimana | la banca centrale; idea nostra | 0-2%, 0,02 | prova 35 |
 | 60 | Seguire gli interventi sullo yen | a eventi | chi resta contro il governo; idea nostra | pochi casi (2022 e 2024), 0,02 | da scrivere |
 | 61 | Dollaro a fine trimestre | a eventi | banche con limiti di bilancio; Du, Tepper, Verdelhan 2018 | 1%, 0,03 | da scrivere |
 | 62 | Due ordini in attesa prima dei dati economici | a eventi | chi copre in fretta; forum e video | sotto zero con spesa tripla, 0,01 | da scrivere, in fondo |
@@ -72,3 +72,14 @@ Guadagno atteso = guadagno se riesce × probabilità di passare l'esame. **Sono 
 | 66 | Uscita a Londra dalla fascia di prezzo della notte di Tokyo | in giornata | protezioni ai bordi; video, autore e data non letti | 0-4%, 0,04 | da scrivere, controllare i doppioni con le prove a candele |
 | 67 | Dollaro prima di un cambio dei tassi americani | a eventi | chi si copre tardi; Karnaukh 2022 | 1-2%, 0,03 | da scrivere |
 | 68 | Rientro dei capitali giapponesi a marzo e stagione dei dividendi | a eventi | chi rimpatria; commenti di mercato | sotto 1%, 0,02 | da scrivere, in fondo |
+| 69 | Petrolio e borsa a un minuto che anticipano di un'ora corona norvegese, dollaro canadese e yen | in giornata | chi aggiorna tardi; nessuno studio solido | 5%, 0,02 | da scrivere |
+| 70 | Venerdì pomeriggio contro il movimento della settimana, 48 coppie | a settimana | chi chiude prima del fine settimana; idea nostra | 3%, 0,03 | da scrivere |
+| 71 | Tendenza giornaliera su più durate, 48 coppie | ogni giorno | chi si copre; Moskowitz, Ooi, Pedersen 2012 | 6%, 0,02 | da scrivere, controllare i doppioni |
+| 72 | Dopo un crollo della borsa americana, vendere gli incroci dello yen a Tokyo | a eventi | piccoli risparmiatori giapponesi costretti a chiudere; idea nostra | 3%, 0,02 | da scrivere |
+| 73 | Giorni delle tasse degli esportatori per fiorino, zloty e corona ceca | a eventi | chi deve comprare valuta di casa; idea nostra | 2%, 0,02 | da scrivere, in fondo |
+| 74 | Attrazione verso le opzioni in scadenza alle 10:00 di New York | in giornata | chi copre le opzioni | non si può provare: manca lo storico delle scadenze, costo non verificato | ferma per il dato |
+| 75 | La valuta mossa con pochi scambi torna indietro il giorno dopo | ogni giorno | chi converte quando scambiano in pochi; Cespa, Gargano, Riddiough, Sarno 2022 | da -4% a +4%, 0,05 | prova 36 |
+| 76 | Tendenza del dollaro e della differenza dei tassi | al mese | fondi e imprese lenti; Zhang 2022 | 2%, 0,02 | prova 37 |
+| 77 | Cifra tonda superata, si segue, 48 coppie | in giornata | protezioni raccolte lì; Osler 2005 | da -2% a +2%, 0,02 | da scrivere |
+| 78 | Yen in giornata: la prima parte del giorno continua | in giornata | chi si copre tardi; Seeck | 1-3%, 0,03 | da scrivere |
+| 79 | Acquisti settimanali di titoli esteri dei giapponesi, poi lo yen | a settimana | fondi lenti; Ministero delle finanze giapponese | 0-2%, 0,02 | da scrivere |
