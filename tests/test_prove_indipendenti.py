@@ -163,3 +163,66 @@ def test_il_voto_minimo_non_conta_le_altre_prove():
         r = a.esame(None, ["900 A"], base=({**dict(list(altre.items())[:n]), "900 A": x}, []))["candidate"]["900 A"]
         voti.append((r["in_vigore"]["probabilita"], r["in_vigore"]["t"], r["in_vigore"]["esito"], r["non_ufficiali"]["regola_fino_al_29_dicembre"]["probabilita"]))
     assert voti[0][:3] == voti[1][:3] and voti[0][3] > voti[1][3] and "29 dicembre 2026" in a.REGOLA_IN_VIGORE
+
+
+hook = _gancio()
+
+
+# ---- chi calcola vede solo la sua prova (1° gennaio 2027, «Fai tutte e 5») ----
+@pytest.fixture
+def calcola(tmp_path, monkeypatch):
+    monkeypatch.setattr(hook, "MEMORIA", tmp_path / "prove")
+
+    def chiede(strumento, agente="a1", chi="strategy-researcher", **x):
+        return hook.motivo({"agent_type": chi, "agent_id": agente, "tool_name": strumento, "tool_input": x})
+    return chiede
+
+
+SUA = "cat research/programma7/TRECENTOQUARANTOTTESIMA.md"
+
+
+def test_chi_calcola_apre_la_sua_prova_e_non_le_altre(calcola):
+    assert not calcola("Bash", command=SUA)
+    for lecito in ("sed -n 1,40p research/programma7/RISULTATI_TRECENTOQUARANTOTTESIMA.md", "zcat research/programma7/risultati_trecentoquarantottesima/giorni_A.csv.gz | head", "cat research/trials/trecentoquarantottesima.csv",
+                   "cat audits/repro/prova348_2027-01-01_esito.json", "cat research/programma7/trecentotrentaduesima.py", "grep -rn STABILI research/programma7/*.py", "grep -rn --include=*.py funding research/programma6",
+                   "git log -1 --format=%h -- research/programma7/TRECENTOQUARANTOTTESIMA.md", "git status --short", "git ls-files --error-unmatch research/programma7/TRECENTOQUARANTOTTESIMA.md", "cat research/vault/aperture.json",
+                   "python3 -m research.src.registro --doppioni funding", "ls research/programma7/risultati_trecentesima", "python3 -m pytest -q tests/test_vault.py", "cat research/programma7/risultati_ottantaseiesima/filtri_binance_2026-11-06.json",
+                   "cat research/programma7/METODO_PROVE.md", "cat /tmp/x/vault_operazioni.csv"):
+        assert not calcola("Bash", command=lecito), lecito
+    for vietato in ("cat research/programma7/RISULTATI_TRECENTOQUARANTASEIESIMA.md", "zcat research/programma7/risultati_trecentoquarantaquattresima/settimane_A.csv.gz | head -2", "cat research/trials/trecentoquarantasettesima.csv",
+                    "git log --oneline -3", "git log -3 --format='%h %s'", "python3 -m research.src.registro --riepilogo", "python3 -m research.src.registro --prova 346", "grep -rn t research/programma7", "tail docs/andremo_live.md", "cat docs/leve_di_profitto.md",
+                    "cat audits/reports/2027-01-01-REVISIONE_AGENTI.md", "cat research/REGISTRO.md", "cat docs/decisioni_del_proprietario.md", "cat research/programma7/TRECENTOQUARANTASEIESIMA.md"):
+        assert calcola("Bash", command=vietato), vietato
+    assert calcola("Read", file_path="/r/research/programma7/RISULTATI_TRECENTESIMA.md") and not calcola("Read", file_path="/r/research/programma7/RISULTATI_TRECENTOQUARANTOTTESIMA.md")
+    assert calcola("Grep", pattern="t", path="/r/research/programma7") and not calcola("Grep", pattern="t", path="/r/research/programma7", glob="*.py")
+
+
+def test_ogni_ricercatore_ha_la_sua_prova_anche_se_lavorano_insieme(calcola):
+    """Il criterio non può essere «non ancora salvato in git»: i risultati degli altri due al lavoro non lo sono ancora."""
+    calcola("Bash", command=SUA)
+    calcola("Bash", agente="a2", command="cat research/programma7/TRECENTOQUARANTASETTESIMA.md")
+    altrui = "cat research/programma7/RISULTATI_TRECENTOQUARANTASETTESIMA.md"
+    assert calcola("Bash", command=altrui) and not calcola("Bash", agente="a2", command=altrui)
+    assert calcola("Bash", agente="a3", command=altrui)                     # senza una prova sua non apre i risultati di nessuno
+
+
+@pytest.mark.parametrize("area,chi", [("stock", "strategy-researcher-azioni"), ("forex", "strategy-researcher-forex")])
+def test_vale_anche_per_azioni_e_forex(calcola, area, chi):
+    assert not calcola("Bash", chi=chi, command=f"cat {area}/ricerca/prova_012/REGOLE.md {area}/README.md")
+    assert not calcola("Bash", chi=chi, command=f"cat {area}/ricerca/prova_012/RISULTATI.md {area}/ricerca/prova_012/varianti.csv")
+    assert calcola("Bash", chi=chi, command=f"cat {area}/ricerca/prova_011/RISULTATI.md") and calcola("Bash", chi=chi, command=f"cat {area}/ricerca/prova_0121/RISULTATI.md") and calcola("Bash", chi=chi, command=f"cat {area}/STATO.md")
+    assert not calcola("Bash", chi=chi, command=f"cat {area}/ricerca/prova_011/calcolo.py")
+
+
+def test_chi_scrive_le_idee_non_aggira_il_blocco_con_un_programma():
+    def scrive(**x):
+        return hook.motivo({"agent_type": "strategy-scout", "tool_name": "Write", "tool_input": x})
+    assert scrive(file_path="/tmp/x/conta.py", content="open('research/programma7/RISULTATI_TRECENTESIMA.md').read()")
+    assert not scrive(file_path="/tmp/x/conta.py", content="from research.src import vault\npan = vault.pannello_sviluppo()")
+    assert not scrive(file_path="research/programma7/TRECENTOCINQUANTESIMA.md", content="Si consegna RISULTATI_TRECENTOCINQUANTESIMA.md e il registro in research/trials/")
+
+
+def test_il_blocco_e_collegato_anche_a_chi_scrive_file():
+    d = json.loads((RADICE / ".claude" / "settings.json").read_text(encoding="utf-8"))
+    collegati = {g["matcher"] for g in d["hooks"]["PreToolUse"] if any("prove_indipendenti.py" in h["command"] for h in g["hooks"])}
+    assert collegati == {"Bash|Read|Grep|Glob", "Edit|Write"}
