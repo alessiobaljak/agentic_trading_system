@@ -45,7 +45,7 @@ def prepara(coppia: str, dec: dict) -> dict:
     molt = np.where(finestre(coppia, idx, dec), 3.0, 1.0)
     minuto_ny = np.asarray(ny.hour) * 60 + np.asarray(ny.minute)
     cambio = dati.in_dollari(coppia[3:])
-    return dict(coppia=coppia, d=d, t=idx.to_numpy(), o=d["o"].to_numpy(), h=d["h"].to_numpy(), l=d["l"].to_numpy(), c=d["c"].to_numpy(),
+    return dict(coppia=coppia, d=d, t=idx.to_numpy().astype("datetime64[ns]"), o=d["o"].to_numpy(), h=d["h"].to_numpy(), l=d["l"].to_numpy(), c=d["c"].to_numpy(),
                 diff=spese.differenza(coppia, idx) * molt, scarto=spese.scarto(coppia) * molt, giorno=giorno,
                 chiuso_acquisti=(minuto_ny >= 16 * 60 + 55) & (minuto_ny < 18 * 60),
                 cambio_g=cambio.index.to_numpy().astype("datetime64[D]"), cambio_v=cambio.to_numpy(), limite={})
@@ -80,7 +80,7 @@ def limite_giorno(m: dict, giorno) -> np.datetime64:
     """Le 15:55 di New York del giorno di scambio, in ora di Greenwich."""
     if giorno not in m["limite"]:
         t = (pd.Timestamp(giorno) + pd.Timedelta(hours=15, minutes=55)).tz_localize(s.NY).tz_convert("UTC").tz_localize(None)
-        m["limite"][giorno] = t.to_datetime64()
+        m["limite"][giorno] = t.to_datetime64().astype("datetime64[ns]")
     return m["limite"][giorno]
 
 

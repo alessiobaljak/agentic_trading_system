@@ -67,3 +67,8 @@ Guadagno atteso = guadagno se riesce × probabilità di passare l'esame. **Sono 
 | 61 | Dollaro a fine trimestre | a eventi | banche con limiti di bilancio; Du, Tepper, Verdelhan 2018 | 1%, 0,03 | da scrivere |
 | 62 | Due ordini in attesa prima dei dati economici | a eventi | chi copre in fretta; forum e video | sotto zero con spesa tripla, 0,01 | da scrivere, in fondo |
 | 63 | Interessi tripli del mercoledì sulla lira | a settimana | nessuno: il prezzo si aggiusta alla chiusura; idea nostra | probabile guadagno finto, 0,01 | da scrivere, in fondo |
+| 64 | Quello che le valute fanno mentre New York dorme torna indietro di giorno | in giornata | chi ha dovuto cambiare fuori orario; Della Corte, Kosowski, Wang 2015-2016 | da -4% a +6%, 0,07 | prova 32 |
+| 65 | Il movimento che le altre valute non spiegano torna indietro | ogni giorno | chi aveva fretta di convertire; Avellaneda e Lee 2010, Nagel 2012 | 2-7%, 0,08 | prova 33 |
+| 66 | Uscita a Londra dalla fascia di prezzo della notte di Tokyo | in giornata | protezioni ai bordi; video, autore e data non letti | 0-4%, 0,04 | da scrivere, controllare i doppioni con le prove a candele |
+| 67 | Dollaro prima di un cambio dei tassi americani | a eventi | chi si copre tardi; Karnaukh 2022 | 1-2%, 0,03 | da scrivere |
+| 68 | Rientro dei capitali giapponesi a marzo e stagione dei dividendi | a eventi | chi rimpatria; commenti di mercato | sotto 1%, 0,02 | da scrivere, in fondo |

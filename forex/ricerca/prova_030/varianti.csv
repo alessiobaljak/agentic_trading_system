@@ -1,0 +1,4 @@
+quando_utc,impronta,versione,descrizione,operazioni,rendimento_annuo,sharpe,t_robusto,probabilita,esito
+2027-01-01 14:43:57,ddd6a341,A,"fissata: 8-16 di Londra di t, quota uguale",954,-0.01801,-0.55,-1.648,0.003,"esame intero: no (netto non positivo; anni in perdita 2016, 2018, 2020, 2021, 2022, 2023; t robusto -1.65 sotto 3; probabilità 0.00 sotto 0,80)"
+2027-01-01 14:43:57,ddd6a341,B,quota secondo la forza del segnale,954,-0.00627,-0.365,-1.094,0.018,"esame intero: no (netto non positivo; anni in perdita 2016, 2019, 2021, 2022, 2023; t robusto -1.09 sotto 3; probabilità 0.02 sotto 0,80)"
+2027-01-01 14:43:58,ddd6a341,C,"dal terzultimo giorno, due notti",966,0.0102,0.192,0.576,0.342,"esame intero: no (anni in perdita 2016, 2021, 2022, 2023; t robusto 0.58 sotto 3; probabilità 0.34 sotto 0,80)"

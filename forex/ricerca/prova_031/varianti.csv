@@ -1,0 +1,4 @@
+ora,versione,soglia,entrata_londra,esito,rendimento_annuo,sharpe,operazioni,seme
+2027-01-01 14:48:23,A,1.5,8:00,"esame intero: no (netto non positivo; anni in perdita 2016, 2018, 2019, 2020, 2021, 2022, 2023, 2024; t robusto -0.70 sotto 3; probabilità 0.20 sotto 0,80)",-0.022748611156356735,-0.23411513725461466,2331,31
+2027-01-01 14:48:26,B,0.5,8:00,"esame intero: no (netto non positivo; anni in perdita 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024; t robusto -3.35 sotto 3; probabilità 0.00 sotto 0,80)",-0.15972015398722716,-1.116961397111503,10659,31
+2027-01-01 14:48:27,C,1.5,12:30,"esame intero: no (netto non positivo; anni in perdita 2016, 2018, 2019, 2020, 2021, 2023, 2024; t robusto -0.45 sotto 3; probabilità 0.27 sotto 0,80)",-0.010304788094658734,-0.1514752595570938,2319,31

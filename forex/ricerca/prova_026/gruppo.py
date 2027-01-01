@@ -17,11 +17,13 @@ QUI = Path(__file__).parent
 GRUPPO = [c for c in TUTTE if c in PRINCIPALI + INCROCI]
 ALTRE = [c for c in TUTTE if c not in GRUPPO]
 QUOTA, MASSIMO = 0.2, 25
+COLONNE = ("quando commit_regole versione gruppo tipo candela_ore k tenuta_ore operazioni rendimento_anno sharpe "
+           "t_robusto probabilita discesa anni_in_perdita esame").split()
 
 
 def registra(righe: list):
     f = QUI / "varianti.csv"
-    pd.DataFrame(righe).to_csv(f, mode="a", index=False, header=not f.exists())
+    pd.DataFrame(righe, columns=COLONNE).to_csv(f, mode="a", index=False, header=not f.exists())
 
 
 def scegli(schede: pd.DataFrame, massimo: int | None):
