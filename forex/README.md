@@ -65,6 +65,7 @@ risultati delle altre, nemmeno di crypto e azioni; vede prima il **2016-2024** (
 | Prezzi di acquisto e vendita a ogni scambio | HistData, archivi tick, mese per mese (fino a 100 MB l'uno) | solo se la prova ne ha bisogno, pochi mesi |
 | Tassi ufficiali | Banca dei regolamenti internazionali, Banca centrale europea, FRED | `spese.tassi()` li sposta di un giorno: nessuno sguardo avanti |
 | Posizioni dei grandi operatori | CFTC, `publicreporting.cftc.gov` (gratis, senza chiave) | fotografia del martedì, **pubblicata il venerdì alle 15:30** di New York |
+| Decisioni delle banche centrali 2016-2024 | `ricerca/banche_centrali.csv` (banca, data, ora locale, pagina): Stati Uniti, area euro, Inghilterra, Giappone, Australia, Svizzera, Svezia, Norvegia; 543 riunioni programmate | date controllate a campione; le ore di Australia, Svizzera, Svezia e Norvegia no. Canada e Nuova Zelanda da qui rifiutano la richiesta. Nell'ora dopo l'annuncio la valuta si muove oltre il doppio del normale in 68 casi su 100 (1° gennaio 2027) |
 | Prezzi di adesso | Swissquote, quotazioni pubbliche con i due prezzi | per il paper |
 | Dukascopy | da qui non risponde o dice «troppe richieste» | non contarci |
 
@@ -87,7 +88,7 @@ risultati delle altre, nemmeno di crypto e azioni; vede prima il **2016-2024** (
 * **Niente acquisti in attesa fra le 16:55 e le 18:00 di New York**: in quella fascia un ordine a limite di chi compra, o la chiusura a limite di chi ha venduto, non si considera eseguito. Il prezzo d'acquisto lì è ricostruito male: da 21 a 40 esecuzioni su 100 sarebbero finte (misurato sugli scambi veri).
 * **Un segnale o un filtro non usa la tabella delle differenze** (contiene anche anni futuri, serve alle spese). Unica eccezione: il prezzo di mezzo, `prezzo × (1 + differenza/2)`, che serve quando un segnale è misurato vicino alle 17:00 di New York o alla riapertura della domenica.
 * **Leva e perdita nel giorno**: accanto alla discesa si scrive la perdita peggiore **dentro** il giorno, minuto per minuto, non solo alle 17:00. Movimenti da ricordare contro il giorno prima: sterlina-yen −15,6% (24 giugno 2016), dollaro-lira +20,2% (10 agosto 2018) e −16,7% (21 dicembre 2021), dollaro-peso +13,4% (9 novembre 2016). Una coppia sola a 5 volte il conto lo azzererebbe.
-* **Ore in cui la spesa va per 3**, ogni giorno, per 5 minuti (non abbiamo un calendario dei dati): 8:30, 10:00 e 14:00 di New York; 7:00 (dal 2020), 9:30 (prima) e 12:00 di Londra; 13:45 (fino a giugno 2022) o 14:15 di Francoforte.
+* **Ore in cui la spesa va per 3**, ogni giorno, per 5 minuti (non abbiamo un calendario dei dati economici; per le banche centrali c'è `ricerca/banche_centrali.csv`): 8:30, 10:00 e 14:00 di New York; 7:00 (dal 2020), 9:30 (prima) e 12:00 di Londra; 13:45 (fino a giugno 2022) o 14:15 di Francoforte.
 * **Prezzo mancante**: si entra solo se c'è entro 5 minuti (30 per le candele di ore); si esce al primo prezzo dopo, e se nel frattempo passano le 17:00 di New York si conta la notte.
 * **Candele di ore**: cominciano dalle 17:00 di New York; valgono con almeno 15 minuti presenti per ogni ora.
 * **Guadagno in dollari** con il cambio del giorno prima. Posizioni aperte valutate ogni giorno alle 17:00 di New York.
