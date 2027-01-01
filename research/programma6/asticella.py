@@ -696,6 +696,23 @@ def serie_programma7() -> dict:
             x = pd.read_csv(f, index_col=0)
             for v in ("A", "B", "C"):
                 out[f"{n} {v}"] = x[v]
+    for regole in sorted(p7.glob("TRECENTO*.md")) + sorted(p7.glob("QUATTROCENTO*.md")):      # dalla 349 in poi la cartella si trova da sola, dal nome del file delle regole
+        m = re.match(r"# Prova (\d+)", regole.read_text(encoding="utf-8", errors="replace"))
+        if not m or int(m[1]) < 349:
+            continue
+        cartella = p7 / f"risultati_{regole.stem.lower()}"
+        for v in ("A", "B", "C"):
+            f = next((x for x in (cartella / f"settimane_{v}.csv.gz", cartella / f"settimane_{v}.csv") if x.exists()), None)
+            if f:
+                x = pd.read_csv(f, index_col=0)
+                out[f"{m[1]} {v}"] = x["netto"] if "netto" in x else x.iloc[:, 0]
+        f = cartella / "settimane.csv"
+        if f.exists():
+            x = pd.read_csv(f, index_col=0)
+            for v in ("A", "B", "C"):
+                colonna = next((c for c in (v, f"{m[1]}-{v}") if c in x), None)
+                if colonna:
+                    out[f"{m[1]} {v}"] = x[colonna]
     for v in ("A", "B", "C"):                                                  # 323: le strategie del paper in un conto solo (il regista, 30 dicembre)
         f = p7.parent / "insieme" / "risultati_323" / f"settimane_{v}.csv.gz"
         if f.exists():

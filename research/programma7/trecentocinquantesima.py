@@ -575,7 +575,7 @@ def anni_2018_2020():
     """Controllo a pronti (metodo, parte 1, punto 9): informa, non blocca."""
     d = Dati(pronti=True)
     fine = giorno("2020-12-27")
-    lun = [g for g in range(giorno("2018-01-01"), fine - 6, 7) if g >= d.t0 + 183]
+    lun = [g for g in range(giorno("2018-01-01"), fine - 5, 7) if g >= d.t0 + 183]
     amm = {g: ammesse(d, g) for g in lun}
     primo = next(g for g in lun if len(amm[g]) >= 20)
     lun = [g for g in lun if g >= primo]
