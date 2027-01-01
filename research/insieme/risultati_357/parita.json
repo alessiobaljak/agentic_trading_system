@@ -1,0 +1,30 @@
+{
+ "crolli_348": {
+  "operazioni": [
+   581,
+   581
+  ],
+  "scarto_netto": 2.842170943040401e-14,
+  "scarto_giorni": 9.784924606681678e-17,
+  "regge": true
+ },
+ "F5TL": {
+  "finale_rifatto": 111.59961291842727,
+  "finale_salvato": 111.59961291843106,
+  "scarto": 3.397282455352979e-14,
+  "regge": true
+ },
+ "q_zero": {
+  "scarto": 0.0,
+  "regge": true
+ },
+ "ciclo_nuovo": {
+  "operazioni": [
+   581,
+   581
+  ],
+  "scarto_netto": 5.684341886080802e-14,
+  "scarto_equity": 2.220446049250313e-16,
+  "regge": true
+ }
+}

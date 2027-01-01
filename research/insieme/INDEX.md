@@ -21,6 +21,7 @@ Mai provate insieme: tutte quelle che sono nel paper oggi, con F5 con la tendenz
 ## Le prove del regista
 | 323 | tutte quelle del paper in un conto solo, 3 versioni (A conto unico con eventi, B solo dove le famiglie sono d'accordo, C leva secondo l'agitazione) | **no tutte e tre** (30 dicembre 2026): 163% / 137% / 148% l'anno contro 226% della migliore da sola; Sharpe 2,31 / 1,91 / 2,28 contro 2,57 delle parti uguali; caso 77°, 51°, 58° percentile. 2025-2026 non aperto. Proposta: parti uguali (`RISULTATI_323.md`) |
 | 324 | le sole strategie con la tendenza, una per famiglia: A F5 tendenza solo sulle comprate + G1 con la tendenza, B F5 con la tendenza + G1 con la tendenza, a metà, conto unico da 1.000 USDT (`PROVA_324.md`) | **no tutte e due** (30 dicembre 2026): 209% / -35,0% e 201% / -27,4% contro 226% / -34,3% della migliore da sola; caso 100° percentile; 2025-2026 non aperto. Versioni in tutto 17 (`RISULTATI_324.md`) |
+| 357 | «Comprare i crolli» sopra F5 tendenza solo sulle comprate, 2 versioni (A sopra, q 1/30; B 80/20) (`PROVA_357.md`) | **A passa** (328% / -29,4% contro 232% / -33,6% di F5TL nel conto; caso 100° percentile), B no; in attesa del revisore, 2025-2026 non aperto (1° gennaio 2027). Versioni in tutto 19. Con 1.000 USDT i crolli non sono mai coperti (`RISULTATI_357.md`) |
 
 ## Misure di partenza (2021-2024, `misure_323.py`)
 * Versioni già provate su strategie insieme negli stessi anni: 12 (168, 228, 239, 256, 284); con la 323 sono 15.

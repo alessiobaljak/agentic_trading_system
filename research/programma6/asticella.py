@@ -710,7 +710,7 @@ def serie_programma7() -> dict:
         if f.exists():
             x = pd.read_csv(f, index_col=0)
             for v in ("A", "B", "C"):
-                colonna = next((c for c in (v, f"{m[1]}-{v}") if c in x), None)
+                colonna = next((c for c in (v, f"{m[1]}-{v}", f"{m[1]} {v}", f"{m[1]}_{v}") if c in x), None)
                 if colonna:
                     out[f"{m[1]} {v}"] = x[colonna]
     for v in ("A", "B", "C"):                                                  # 323: le strategie del paper in un conto solo (il regista, 30 dicembre)
@@ -721,6 +721,12 @@ def serie_programma7() -> dict:
         f = p7.parent / "insieme" / "risultati_324" / f"settimane_{v}.csv.gz"
         if f.exists():
             out[f"324 {v}"] = pd.read_csv(f, index_col=0)["netto"]
+    for regole in sorted((p7.parent / "insieme").glob("PROVA_*.md")):           # le altre prove del regista si trovano da sole
+        n = int(regole.stem.split("_")[1])
+        for v in ("A", "B", "C") if n > 324 else ():
+            f = p7.parent / "insieme" / f"risultati_{n}" / f"settimane_{v}.csv.gz"
+            if f.exists():
+                out[f"{n} {v}"] = pd.read_csv(f, index_col=0)["netto"]
     # >>> libreria
     for v in ("A", "B", "C"):                                          # 222: l'illusione del prezzo basso (13 dicembre; sviluppo fino al
         f = p7 / "risultati_duecentoventiduesima" / f"settimane_{v}.csv.gz"  # 2024; i riferimenti non contano)

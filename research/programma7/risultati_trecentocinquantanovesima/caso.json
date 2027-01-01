@@ -1,0 +1,35 @@
+{
+ "A": {
+  "mediana_composto": 0.03804598063233444,
+  "p05": -0.102097937339811,
+  "p95": 0.16092344309003936,
+  "quota_estrazioni_sotto_la_strategia": 0.045,
+  "mediana_somma": 0.0437192797854955,
+  "quota_sotto_somma": 0.05,
+  "mediana_sharpe": 0.22234450087528443,
+  "quota_sotto_sharpe": 0.095,
+  "operazioni_medie": 59.815
+ },
+ "B": {
+  "mediana_composto": 0.035504696022584326,
+  "p05": -0.051695879588390746,
+  "p95": 0.10530123591082813,
+  "quota_estrazioni_sotto_la_strategia": 0.25,
+  "mediana_somma": 0.03766487052529699,
+  "quota_sotto_somma": 0.265,
+  "mediana_sharpe": 0.2874418229850668,
+  "quota_sotto_sharpe": 0.255,
+  "operazioni_medie": 59.825
+ },
+ "C": {
+  "mediana_composto": 0.05066417102321763,
+  "p05": -0.4272861135733965,
+  "p95": 0.2908337084122484,
+  "quota_estrazioni_sotto_la_strategia": 0.045,
+  "mediana_somma": 0.08623549150258114,
+  "quota_sotto_somma": 0.02,
+  "mediana_sharpe": 0.16754895086413213,
+  "quota_sotto_sharpe": 0.045,
+  "operazioni_medie": 47.585
+ }
+}

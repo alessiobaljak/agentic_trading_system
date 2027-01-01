@@ -1474,6 +1474,7 @@ l'approvazione della versione con il suo identificativo, come già previsto per 
 
 ### P80 — La prova 348 prima del demo o dei soldi veri (1° gennaio 2027)
 Da `audits/reports/2027-01-01-PROVA_348.md`. (1) La quota per posizione: al 10% il 10 ottobre 2025 costa il 54-57% dentro la giornata, al 5% circa il 29%. (2) Lo stop del conto a −35% dal massimo (`bot/portafoglio/demo_binance.py`) scatterebbe quasi sul fondo: con quello stop il 2025 fa −14% e la prova non passa; serve uno stop diverso o la quota più piccola. (3) Togliere 40 ordini entro 53 secondi dalla decima esecuzione, partendo dagli avvisi della borsa e non da un giro a minuti: da misurare sul demo. (4) Le fasce di margine del 10 ottobre 2025 non sono pubblicate: il conto usa quelle di oggi.
+Dal regista (1° gennaio): con leva 5 e il 10% per posizione i 50 ordini occupano tutto il margine; con una posizione aperta non ci stanno più tutti. Prima di qualunque demo va scritto quali si tolgono (proposta: prima le monete con meno volume).
 
 ### P81 — Dati che spariscono se non si salvano (1° gennaio 2027)
 Dalla ricerca dei dati mai usati. Le liquidazioni di Gate si possono rileggere solo per 180 giorni, le cautele di Upbit (`api.upbit.com/v1/market/all?is_details=true`) solo nel giorno, gli scambi di opzioni di Deribit prima del 21 novembre 2024 sono già spariti. Nessuna idea pronta li chiede oggi
@@ -1496,6 +1497,9 @@ Rapporto `audits/reports/2027-01-01-REVISIONE_AGENTI.md`. Rimandate apposta (un 
 * un solo modo di contare i giorni nell'esame delle tre aree: prima si conta quante prove cambierebbero esito;
 * quanto consumano gli agenti delle tre sessioni: un conto il lunedì, prima di aumentare i giri dello scout;
 * la prova della fuga una volta al mese: la prima (1° gennaio) dice che le pagine dei fatti sono pulite, ma una sessione già aperta passa ai suoi agenti la versione di `CLAUDE.md` che aveva in memoria: dopo ogni riassunto si ricontrolla.
+
+### P86 — Il blocco delle prove indipendenti ferma due comandi innocui di chi scrive le idee (1° gennaio 2027)
+Visto stasera: tre comandi di uno scout fermati senza motivo. Cause, in `.claude/hooks/prove_indipendenti.py`: `_LARGHE` prende per il comando `find` anche il metodo Python `.find(`; `_UN_FILE_DI_CODICE` non riconosce `grep "a\|b" file.py` perché si ferma alla barra. Correzione pronta: `(?<![.\w])` davanti a `find` e, prima del controllo, togliere la stringa cercata dopo `grep`. I nomi vietati si cercherebbero sempre in tutto il testo, quindi non si apre niente. Non fatta: allenta una protezione voluta dal proprietario, serve il suo sì. Intanto i conteggi fermati li fa chi verifica le regole.
 
 ### P84 — FATTO il 1° gennaio 2027: la ricerca giorno per giorno per F5, F5 con la tendenza e il tetto, G1
 `python3 -W ignore -m gate2.confronto_giorni` (ogni lunedì, e quando serve): rifà i pesi con le regole del bot, legge il valore dei conti paper da `docs/state.md` e scrive `gate2/confronto_giorni.md`. Controllato sui conti del 21-25 dicembre del controllore: F5 con la tendenza e il tetto identico. Il pannello arriva a due giorni fa: gli ultimi giorni si aggiungono al giro dopo.

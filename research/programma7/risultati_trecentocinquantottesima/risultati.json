@@ -1,0 +1,953 @@
+{
+ "A": {
+  "operazioni": 359,
+  "annunci": 95,
+  "netto_composto": -0.14696136259274006,
+  "somma_settimane": -0.15150201228110272,
+  "discesa_giorni": -0.19087002720801272,
+  "discesa_minuti": -0.20372828875531146,
+  "discesa_prezzi_peggiori": -0.2060454052146704,
+  "sharpe_365": -0.5462061877632441,
+  "sharpe_52": -0.5592232822436575,
+  "lordo_usdt": -59.13017362852381,
+  "spese_usdt": 86.76514369995002,
+  "funding_usdt": -1.0660452642671685,
+  "netto_usdt": -146.96136259274098,
+  "per_anno": {
+   "2021": 0.014989704514815294,
+   "2022": -0.006212229946143566,
+   "2023": -0.04833219493692853,
+   "2024": -0.11135553490372951
+  },
+  "netto_medio_op": -0.004215569606560212,
+  "costo_medio": 0.0025161514863814485,
+  "lordo_medio_moneta": -0.002063485455236444,
+  "ore_medie": 12.832404828226556,
+  "quota_vinte": 0.38440111420612816,
+  "vincita_media": 0.03728241542074065,
+  "perdita_media": -0.03012833853763496,
+  "peggiori": [
+   -0.216,
+   -0.2042,
+   -0.1584,
+   -0.1484,
+   -0.146
+  ],
+  "uscite": {
+   "24 ore": 151,
+   "apertura moneta nuova": 208
+  },
+  "funding_mancanti": 0,
+  "conteggi": {
+   "scoperto_usdt": 2350.39,
+   "valore_comprato": 34477.1,
+   "saltate_per_copertura_sotto_minimo": 5.0,
+   "gia_in_posizione": 24.0,
+   "posti_pieni": 4.0
+  },
+  "anni_operazioni": {
+   "2021": {
+    "operazioni": 117,
+    "annunci": 40,
+    "lordo": 46.24,
+    "spese": 28.98,
+    "funding": -2.26,
+    "netto": 14.99,
+    "vinte": 0.496,
+    "vincita_media": 0.0259,
+    "perdita_media": -0.0228,
+    "ore": 6.29
+   },
+   "2022": {
+    "operazioni": 43,
+    "annunci": 11,
+    "lordo": 4.16,
+    "spese": 10.97,
+    "funding": 0.5,
+    "netto": -6.31,
+    "vinte": 0.395,
+    "vincita_media": 0.019,
+    "perdita_media": -0.015,
+    "ore": 10.36
+   },
+   "2023": {
+    "operazioni": 48,
+    "annunci": 13,
+    "lordo": -37.3,
+    "spese": 11.87,
+    "funding": 0.42,
+    "netto": -48.75,
+    "vinte": 0.292,
+    "vincita_media": 0.0269,
+    "perdita_media": -0.0257,
+    "ore": 15.22
+   },
+   "2024": {
+    "operazioni": 151,
+    "annunci": 31,
+    "lordo": -72.22,
+    "spese": 34.95,
+    "funding": 0.28,
+    "netto": -106.89,
+    "vinte": 0.325,
+    "vincita_media": 0.06,
+    "perdita_media": -0.0397,
+    "ore": 17.85
+   }
+  },
+  "dieci_giorni_peggiori_al_minuto": {
+   "19825": -0.12584,
+   "19725": -0.1104,
+   "20041": -0.03333,
+   "19436": -0.03235,
+   "20053": -0.02716,
+   "19817": -0.02501,
+   "19753": -0.02447,
+   "19979": -0.0234,
+   "19811": -0.02261,
+   "19866": -0.0225
+  },
+  "senza_5_giorni_migliori": -0.2476269604203496,
+  "senza_settimana_migliore": -0.1923951169903364,
+  "esame": {
+   "probabilita": 0.1368761569738699,
+   "t": -1.0362531561084372,
+   "settimane_efficaci": 179,
+   "settimane_usate": "efficaci (Newey e West, 4 settimane di ritardo)",
+   "rapporto": 0.8584228173530515,
+   "ritardi": 4,
+   "t_semplice": -1.118446564487315,
+   "altre_prove": "non contano (29 dicembre 2026)",
+   "per_anno": {
+    "2021": 0.016075519699363716,
+    "2022": -0.006172214306895851,
+    "2023": -0.0486938027062338,
+    "2024": -0.11271151496733678
+   },
+   "ogni_anno_positivo": false,
+   "esito": "NON PROMETTENTE: netto non positivo; anni non positivi 2022,2023,2024; t robusto -1.04 sotto 3; probabilita' che non sia fortuna 0.14 sotto 0,80"
+  },
+  "ritardo_un_minuto": {
+   "operazioni": 360,
+   "netto_composto": -0.1582133278615082,
+   "somma_settimane": -0.16461560651287144,
+   "netto_medio_op": -0.0045630538257902305,
+   "sharpe_52": -0.60603594455758,
+   "discesa_minuti": -0.2159945055263106,
+   "per_anno": {
+    "2021": 0.015958078578941715,
+    "2022": -0.007078736297230992,
+    "2023": -0.04990824497481117,
+    "2024": -0.12169390468125074
+   },
+   "conteggi": {
+    "scoperto_usdt": 2390.1,
+    "valore_comprato": 34506.11,
+    "saltate_per_copertura_sotto_minimo": 4.0,
+    "gia_in_posizione": 24.0,
+    "posti_pieni": 4.0
+   }
+  },
+  "senza_copertura": {
+   "operazioni": 364,
+   "netto_composto": -0.12743949557650736,
+   "somma_settimane": -0.12744032311554276,
+   "netto_medio_op": -0.0034341620314035336,
+   "sharpe_52": -0.42117275861312997,
+   "discesa_minuti": -0.23144445754335374,
+   "per_anno": {
+    "2021": 0.060768795989767366,
+    "2022": 0.0073382643512780454,
+    "2023": -0.059436073462292294,
+    "2024": -0.13181722332059298
+   },
+   "conteggi": {
+    "valore_comprato": 36396.07,
+    "gia_in_posizione": 24.0,
+    "posti_pieni": 4.0
+   }
+  },
+  "conto_severo": {
+   "operazioni": 359,
+   "netto_composto": -0.2399850735482819,
+   "somma_settimane": -0.2652699586865739,
+   "netto_medio_op": -0.007467035597248137,
+   "sharpe_52": -0.9861598537091507,
+   "discesa_minuti": -0.26581200692606777,
+   "per_anno": {
+    "2021": -0.022657908242391334,
+    "2022": -0.021145468368256815,
+    "2023": -0.06290715361713695,
+    "2024": -0.1522364493132473
+   },
+   "conteggi": {
+    "scoperto_usdt": 2338.42,
+    "valore_comprato": 32597.9,
+    "saltate_per_copertura_sotto_minimo": 5.0,
+    "gia_in_posizione": 24.0,
+    "posti_pieni": 4.0
+   }
+  },
+  "senza_5_eventi_migliori": {
+   "operazioni": 338,
+   "netto_composto": -0.25729274802697133,
+   "somma_settimane": -0.2923726320611786,
+   "netto_medio_op": -0.008674419970339594,
+   "per_anno": {
+    "2021": -0.02393671791737939,
+    "2022": -0.007168343973042446,
+    "2023": -0.048114608517808244,
+    "2024": -0.1948451541859334
+   }
+  },
+  "cinque_eventi_migliori": [
+   [
+    "Introducing AEVO (AEVO) on Binance Launchpool! Farm AEVO by ",
+    51.51
+   ],
+   [
+    "Introducing Mines of Dalarnia (DAR) on Binance Launchpool! F",
+    22.05
+   ],
+   [
+    "Introducing Manta (MANTA) on Binance Launchpool! Farm MANTA ",
+    21.93
+   ],
+   [
+    "Introducing Lista (LISTA) on Binance Megadrop! Lock Your BNB",
+    21.61
+   ],
+   [
+    "Binance Will List Mdex (MDX) in the Innovation Zone",
+    18.45
+   ]
+  ],
+  "eventi": {
+   "quanti": 95,
+   "positivi": 41.0,
+   "netto_usdt": -146.96,
+   "mediana_usdt": -1.007
+  },
+  "per_categoria": {
+   "defi": {
+    "operazioni": 240,
+    "annunci": 57,
+    "netto_usdt": 32.91,
+    "netto_medio": 0.0015
+   },
+   "gioco": {
+    "operazioni": 53,
+    "annunci": 19,
+    "netto_usdt": 15.51,
+    "netto_medio": 0.00306
+   },
+   "ia": {
+    "operazioni": 3,
+    "annunci": 3,
+    "netto_usdt": -13.97,
+    "netto_medio": -0.04972
+   },
+   "meme": {
+    "operazioni": 24,
+    "annunci": 6,
+    "netto_usdt": -29.58,
+    "netto_medio": -0.01293
+   },
+   "reti": {
+    "operazioni": 39,
+    "annunci": 10,
+    "netto_usdt": -151.83,
+    "netto_medio": -0.04043
+   }
+  },
+  "mosso_prima_dell_entrata": {
+   "media": 0.000565829893787114,
+   "mediana": 0.0007434288612315765,
+   "per_anno": {
+    "2021": 0.000711127944478149,
+    "2022": 0.0004605561307672958,
+    "2023": 0.000922062608952362,
+    "2024": 0.00036998704313194307
+   }
+  },
+  "monete_a_caso": {
+   "composto": {
+    "vero": -0.14696136259274006,
+    "media": -0.163804120799304,
+    "p95": -0.06082425829641565,
+    "quota_battute": 0.685
+   },
+   "somma": {
+    "vero": -0.15150201228110272,
+    "media": -0.15943942429477506,
+    "p95": -0.03388393866060759,
+    "quota_battute": 0.55
+   },
+   "medio": {
+    "vero": -0.004215569606560212,
+    "media": -0.004908081735572935,
+    "p95": -0.0014340966897341656,
+    "quota_battute": 0.695
+   },
+   "a2021": {
+    "vero": 0.014989704514815294,
+    "media": 0.023940167193539814,
+    "p95": 0.10090692927687815,
+    "quota_battute": 0.485
+   },
+   "a2022": {
+    "vero": -0.006212229946143566,
+    "media": -0.014900374876352566,
+    "p95": 0.015534679264023193,
+    "quota_battute": 0.76
+   },
+   "a2023": {
+    "vero": -0.04833219493692853,
+    "media": -0.023210853350218077,
+    "p95": 0.007589327780910051,
+    "quota_battute": 0.07
+   },
+   "a2024": {
+    "vero": -0.11135553490372951,
+    "media": -0.15152407527815154,
+    "p95": -0.07551649151764915,
+    "quota_battute": 0.875
+   },
+   "operazioni_medie": 358.05
+  }
+ },
+ "B": {
+  "operazioni": 353,
+  "annunci": 95,
+  "netto_composto": -0.19895104379926642,
+  "somma_settimane": -0.2071608735164462,
+  "discesa_giorni": -0.3168016190588826,
+  "discesa_minuti": -0.33615162590305503,
+  "discesa_prezzi_peggiori": -0.33814486427055457,
+  "sharpe_365": -0.5802185782227134,
+  "sharpe_52": -0.5742331170346532,
+  "lordo_usdt": -106.8464030180726,
+  "spese_usdt": 87.4823069640619,
+  "funding_usdt": -4.622333817132596,
+  "netto_usdt": -198.95104379926707,
+  "per_anno": {
+   "2021": 0.09594763500265335,
+   "2022": -0.02705543921835951,
+   "2023": -0.05353003225745889,
+   "2024": -0.20626720877752092
+  },
+  "netto_medio_op": -0.005809481513505269,
+  "costo_medio": 0.0025171828506575776,
+  "lordo_medio_moneta": -0.002411608242555258,
+  "ore_medie": 24.000047214353163,
+  "quota_vinte": 0.4192634560906516,
+  "vincita_media": 0.050433710006508405,
+  "perdita_media": -0.04641432222063709,
+  "peggiori": [
+   -0.2176,
+   -0.2063,
+   -0.2037,
+   -0.1495,
+   -0.1479
+  ],
+  "uscite": {
+   "24 ore": 352,
+   "rinviata": 1
+  },
+  "funding_mancanti": 0,
+  "conteggi": {
+   "scoperto_usdt": 2348.89,
+   "valore_comprato": 34751.31,
+   "saltate_per_copertura_sotto_minimo": 3.0,
+   "gia_in_posizione": 30.0,
+   "posti_pieni": 6.0
+  },
+  "anni_operazioni": {
+   "2021": {
+    "operazioni": 111,
+    "annunci": 40,
+    "lordo": 130.79,
+    "spese": 29.0,
+    "funding": -5.84,
+    "netto": 95.95,
+    "vinte": 0.532,
+    "vincita_media": 0.0545,
+    "perdita_media": -0.0434,
+    "ore": 24.0
+   },
+   "2022": {
+    "operazioni": 43,
+    "annunci": 11,
+    "lordo": -19.23,
+    "spese": 11.68,
+    "funding": 1.26,
+    "netto": -29.65,
+    "vinte": 0.372,
+    "vincita_media": 0.0337,
+    "perdita_media": -0.0301,
+    "ore": 24.0
+   },
+   "2023": {
+    "operazioni": 48,
+    "annunci": 13,
+    "lordo": -45.36,
+    "spese": 12.32,
+    "funding": 0.6,
+    "netto": -57.08,
+    "vinte": 0.375,
+    "vincita_media": 0.0323,
+    "perdita_media": -0.0373,
+    "ore": 24.0
+   },
+   "2024": {
+    "operazioni": 151,
+    "annunci": 31,
+    "lordo": -173.04,
+    "spese": 34.48,
+    "funding": -0.65,
+    "netto": -208.17,
+    "vinte": 0.364,
+    "vincita_media": 0.0569,
+    "perdita_media": -0.0554,
+    "ore": 24.0
+   }
+  },
+  "dieci_giorni_peggiori_al_minuto": {
+   "19825": -0.12584,
+   "19725": -0.10845,
+   "19798": -0.06737,
+   "19892": -0.06633,
+   "20038": -0.04769,
+   "19891": -0.0434,
+   "18947": -0.04184,
+   "19375": -0.04041,
+   "19031": -0.03647,
+   "19753": -0.03349
+  },
+  "senza_5_giorni_migliori": -0.30565062342143035,
+  "senza_settimana_migliore": -0.24214115512196244,
+  "esame": {
+   "probabilita": 0.1193786610038865,
+   "t": -1.1196848752620403,
+   "settimane_efficaci": 198,
+   "settimane_usate": "efficaci (Newey e West, 4 settimane di ritardo)",
+   "rapporto": 0.9505066538711965,
+   "ritardi": 4,
+   "t_semplice": -1.1484662340693064,
+   "altre_prove": "non contano (29 dicembre 2026)",
+   "per_anno": {
+    "2021": 0.09462134026118707,
+    "2022": -0.026585315557931755,
+    "2023": -0.053686106460232974,
+    "2024": -0.2215107917594685
+   },
+   "ogni_anno_positivo": false,
+   "esito": "NON PROMETTENTE: netto non positivo; anni non positivi 2022,2023,2024; t robusto -1.12 sotto 3; probabilita' che non sia fortuna 0.12 sotto 0,80"
+  },
+  "ritardo_un_minuto": {
+   "operazioni": 353,
+   "netto_composto": -0.1998042825742189,
+   "somma_settimane": -0.2080324627119604,
+   "netto_medio_op": -0.005807702531593422,
+   "sharpe_52": -0.575268513271782,
+   "discesa_minuti": -0.33934864859394454,
+   "per_anno": {
+    "2021": 0.09981842416677922,
+    "2022": -0.02694438836155344,
+    "2023": -0.053908351227677676,
+    "2024": -0.20967747217495392
+   },
+   "conteggi": {
+    "scoperto_usdt": 2436.67,
+    "valore_comprato": 34846.49,
+    "saltate_per_copertura_sotto_minimo": 3.0,
+    "gia_in_posizione": 30.0,
+    "posti_pieni": 6.0
+   }
+  },
+  "senza_copertura": {
+   "operazioni": 356,
+   "netto_composto": -0.15961330429954823,
+   "somma_settimane": -0.15227603195951067,
+   "netto_medio_op": -0.004052200788375457,
+   "sharpe_52": -0.34704350547601065,
+   "discesa_minuti": -0.35080428230142346,
+   "per_anno": {
+    "2021": 0.1380790896766304,
+    "2022": 0.012569424850926936,
+    "2023": -0.07905676452446331,
+    "2024": -0.20813882005256923
+   },
+   "conteggi": {
+    "valore_comprato": 36504.86,
+    "gia_in_posizione": 30.0,
+    "posti_pieni": 6.0
+   }
+  },
+  "conto_severo": {
+   "operazioni": 353,
+   "netto_composto": -0.2828659331660609,
+   "somma_settimane": -0.31622487070657035,
+   "netto_medio_op": -0.008990519053052821,
+   "sharpe_52": -0.8756475007214304,
+   "discesa_minuti": -0.38424856030390064,
+   "per_anno": {
+    "2021": 0.05885548846171007,
+    "2022": -0.04252838972627648,
+    "2023": -0.06908678318553285,
+    "2024": -0.24014878946320395
+   },
+   "conteggi": {
+    "scoperto_usdt": 2367.6,
+    "valore_comprato": 32899.6,
+    "saltate_per_copertura_sotto_minimo": 3.0,
+    "gia_in_posizione": 30.0,
+    "posti_pieni": 6.0
+   }
+  },
+  "senza_5_eventi_migliori": {
+   "operazioni": 331,
+   "netto_composto": -0.329617421926503,
+   "somma_settimane": -0.3880913460204045,
+   "netto_medio_op": -0.01172428174871757,
+   "per_anno": {
+    "2021": -0.032715374068481906,
+    "2022": -0.025472767726823498,
+    "2023": -0.05563675367770604,
+    "2024": -0.24692994593371465
+   }
+  },
+  "cinque_eventi_migliori": [
+   [
+    "Introducing AEVO (AEVO) on Binance Launchpool! Farm AEVO by ",
+    52.99
+   ],
+   [
+    "Binance Will List Alpaca Finance (ALPACA) and Harvest Financ",
+    45.11
+   ],
+   [
+    "Binance Will List Amp (AMP) and PlayDapp (PLA)",
+    33.09
+   ],
+   [
+    "Binance Will List BarnBridge (BOND) and Enzyme  (MLN)",
+    26.77
+   ],
+   [
+    "Binance Will List SuperFarm (SUPER) in the Innovation Zone",
+    26.54
+   ]
+  ],
+  "eventi": {
+   "quanti": 95,
+   "positivi": 43.0,
+   "netto_usdt": -198.95,
+   "mediana_usdt": -0.933
+  },
+  "per_categoria": {
+   "defi": {
+    "operazioni": 232,
+    "annunci": 55,
+    "netto_usdt": 113.64,
+    "netto_medio": 0.00499
+   },
+   "gioco": {
+    "operazioni": 55,
+    "annunci": 21,
+    "netto_usdt": -11.29,
+    "netto_medio": -0.00186
+   },
+   "ia": {
+    "operazioni": 3,
+    "annunci": 3,
+    "netto_usdt": -15.12,
+    "netto_medio": -0.04977
+   },
+   "meme": {
+    "operazioni": 24,
+    "annunci": 6,
+    "netto_usdt": -45.67,
+    "netto_medio": -0.01897
+   },
+   "reti": {
+    "operazioni": 39,
+    "annunci": 10,
+    "netto_usdt": -240.51,
+    "netto_medio": -0.06413
+   }
+  },
+  "mosso_prima_dell_entrata": {
+   "media": 0.0006609791471324993,
+   "mediana": 0.0008312143735058619,
+   "per_anno": {
+    "2021": 0.0010215736628120878,
+    "2022": 0.0004605561307672958,
+    "2023": 0.000922062608952362,
+    "2024": 0.00036998704313194307
+   }
+  },
+  "monete_a_caso": {
+   "composto": {
+    "vero": -0.19895104379926642,
+    "media": -0.1295991019173743,
+    "p95": 0.0046491614415450746,
+    "quota_battute": 0.18
+   },
+   "somma": {
+    "vero": -0.2071608735164462,
+    "media": -0.11122944819170998,
+    "p95": 0.03310449179473213,
+    "quota_battute": 0.09
+   },
+   "medio": {
+    "vero": -0.005809481513505269,
+    "media": -0.0036076910104490293,
+    "p95": 0.0005412797908746946,
+    "quota_battute": 0.215
+   },
+   "a2021": {
+    "vero": 0.09594763500265335,
+    "media": 0.1792925131510269,
+    "p95": 0.3000339368099048,
+    "quota_battute": 0.105
+   },
+   "a2022": {
+    "vero": -0.02705543921835951,
+    "media": -0.02574299677707065,
+    "p95": 0.01986292845909668,
+    "quota_battute": 0.495
+   },
+   "a2023": {
+    "vero": -0.05353003225745889,
+    "media": -0.03006053024037877,
+    "p95": 0.0034381028769090833,
+    "quota_battute": 0.11
+   },
+   "a2024": {
+    "vero": -0.20626720877752092,
+    "media": -0.21849508874219936,
+    "p95": -0.14240984071849744,
+    "quota_battute": 0.615
+   },
+   "operazioni_medie": 352.365
+  }
+ },
+ "C": {
+  "operazioni": 359,
+  "annunci": 95,
+  "netto_composto": -0.1688138845667866,
+  "somma_settimane": -0.15438095817441766,
+  "discesa_giorni": -0.19188871653624073,
+  "discesa_minuti": -0.2050980218710664,
+  "discesa_prezzi_peggiori": -0.207198302436165,
+  "sharpe_365": -0.7119595384051036,
+  "sharpe_52": -0.5904319589957088,
+  "lordo_usdt": -80.0432480011388,
+  "spese_usdt": 86.28223494198427,
+  "funding_usdt": -2.4884016236628455,
+  "netto_usdt": -168.813884566786,
+  "per_anno": {
+   "2021": 0.00029658799856702167,
+   "2022": -0.002679970397884257,
+   "2023": -0.03319617757892923,
+   "2024": -0.1382196396634452
+  },
+  "netto_medio_op": -0.004999878119889383,
+  "costo_medio": 0.002515344429678775,
+  "lordo_medio_moneta": -0.002768785828078988,
+  "ore_medie": 12.832404828226556,
+  "quota_vinte": 0.3955431754874652,
+  "vincita_media": 0.03143014902414974,
+  "perdita_media": -0.028838882057463378,
+  "peggiori": [
+   -0.216,
+   -0.1787,
+   -0.1584,
+   -0.1513,
+   -0.1497
+  ],
+  "uscite": {
+   "24 ore": 151,
+   "apertura moneta nuova": 208
+  },
+  "funding_mancanti": 0,
+  "conteggi": {
+   "scoperto_usdt": 2345.13,
+   "valore_comprato": 34293.26,
+   "saltate_per_copertura_sotto_minimo": 5.0,
+   "gia_in_posizione": 24.0,
+   "posti_pieni": 4.0
+  },
+  "anni_operazioni": {
+   "2021": {
+    "operazioni": 117,
+    "annunci": 40,
+    "lordo": 31.39,
+    "spese": 28.91,
+    "funding": -2.18,
+    "netto": 0.3,
+    "vinte": 0.53,
+    "vincita_media": 0.023,
+    "perdita_media": -0.0257,
+    "ore": 6.29
+   },
+   "2022": {
+    "operazioni": 43,
+    "annunci": 11,
+    "lordo": 7.85,
+    "spese": 10.92,
+    "funding": 0.39,
+    "netto": -2.68,
+    "vinte": 0.419,
+    "vincita_media": 0.0186,
+    "perdita_media": -0.0145,
+    "ore": 10.36
+   },
+   "2023": {
+    "operazioni": 48,
+    "annunci": 13,
+    "lordo": -21.39,
+    "spese": 11.83,
+    "funding": 0.1,
+    "netto": -33.12,
+    "vinte": 0.396,
+    "vincita_media": 0.0237,
+    "perdita_media": -0.0271,
+    "ore": 15.22
+   },
+   "2024": {
+    "operazioni": 151,
+    "annunci": 31,
+    "lordo": -97.89,
+    "spese": 34.62,
+    "funding": -0.8,
+    "netto": -133.31,
+    "vinte": 0.285,
+    "vincita_media": 0.0523,
+    "perdita_media": -0.0342,
+    "ore": 17.85
+   }
+  },
+  "dieci_giorni_peggiori_al_minuto": {
+   "19725": -0.11062,
+   "19825": -0.10252,
+   "19436": -0.03252,
+   "19795": -0.02528,
+   "19794": -0.02502,
+   "20041": -0.02423,
+   "20053": -0.02377,
+   "20063": -0.02376,
+   "19979": -0.0234,
+   "20042": -0.02214
+  },
+  "senza_5_giorni_migliori": -0.2625438297050793,
+  "senza_settimana_migliore": -0.18072494566425956,
+  "esame": {
+   "probabilita": 0.0928640467186218,
+   "t": -1.2280769057276966,
+   "settimane_efficaci": 225,
+   "settimane_usate": "efficaci (Newey e West, 4 settimane di ritardo)",
+   "rapporto": 1.0815620082460176,
+   "ritardi": 4,
+   "t_semplice": -1.1808639179914175,
+   "altre_prove": "non contano (29 dicembre 2026)",
+   "per_anno": {
+    "2021": 0.0017282424799388574,
+    "2022": -0.0025706884762101145,
+    "2023": -0.032926423835535124,
+    "2024": -0.12061208834261128
+   },
+   "ogni_anno_positivo": false,
+   "esito": "NON PROMETTENTE: netto non positivo; anni non positivi 2022,2023,2024; t robusto -1.23 sotto 3; probabilita' che non sia fortuna 0.09 sotto 0,80"
+  },
+  "ritardo_un_minuto": {
+   "operazioni": 359,
+   "netto_composto": -0.1760989693087569,
+   "somma_settimane": -0.16312869429084498,
+   "netto_medio_op": -0.005230318269684763,
+   "sharpe_52": -0.619567032347718,
+   "discesa_minuti": -0.214465295566316,
+   "per_anno": {
+    "2021": 0.0010566131181242167,
+    "2022": -0.0013453228501872916,
+    "2023": -0.034475689708945656,
+    "2024": -0.14643253340235418
+   },
+   "conteggi": {
+    "scoperto_usdt": 2329.76,
+    "valore_comprato": 34337.93,
+    "saltate_per_copertura_sotto_minimo": 5.0,
+    "gia_in_posizione": 24.0,
+    "posti_pieni": 4.0
+   }
+  },
+  "senza_copertura": {
+   "operazioni": 364,
+   "netto_composto": -0.14924628463080625,
+   "somma_settimane": -0.12906057917057812,
+   "netto_medio_op": -0.004170981899075193,
+   "sharpe_52": -0.43176114050708125,
+   "discesa_minuti": -0.23020139029006914,
+   "per_anno": {
+    "2021": 0.04518559876424688,
+    "2022": 0.011406819735444884,
+    "2023": -0.04424699695075884,
+    "2024": -0.15794804531739293
+   },
+   "conteggi": {
+    "valore_comprato": 36214.8,
+    "gia_in_posizione": 24.0,
+    "posti_pieni": 4.0
+   }
+  },
+  "conto_severo": {
+   "operazioni": 359,
+   "netto_composto": -0.25986697437503836,
+   "somma_settimane": -0.26900157578833916,
+   "netto_medio_op": -0.008252509589958325,
+   "sharpe_52": -1.0162244966217615,
+   "discesa_minuti": -0.26605771788370336,
+   "per_anno": {
+    "2021": -0.03702003500084672,
+    "2022": -0.016453126550127317,
+    "2023": -0.047404078703359165,
+    "2024": -0.1796697022343926
+   },
+   "conteggi": {
+    "scoperto_usdt": 2615.31,
+    "valore_comprato": 32441.68,
+    "saltate_per_copertura_sotto_minimo": 5.0,
+    "gia_in_posizione": 24.0,
+    "posti_pieni": 4.0
+   }
+  },
+  "senza_5_eventi_migliori": {
+   "operazioni": 338,
+   "netto_composto": -0.2650338743596974,
+   "somma_settimane": -0.27986176915944405,
+   "netto_medio_op": -0.009040299749094795,
+   "per_anno": {
+    "2021": -0.038253949879429094,
+    "2022": -0.002432841732793123,
+    "2023": -0.03274643857547044,
+    "2024": -0.20800136825795434
+   }
+  },
+  "cinque_eventi_migliori": [
+   [
+    "Introducing Manta (MANTA) on Binance Launchpool! Farm MANTA ",
+    38.06
+   ],
+   [
+    "Introducing Lista (LISTA) on Binance Megadrop! Lock Your BNB",
+    28.12
+   ],
+   [
+    "Introducing Mines of Dalarnia (DAR) on Binance Launchpool! F",
+    22.09
+   ],
+   [
+    "Binance Will List Mdex (MDX) in the Innovation Zone",
+    18.45
+   ],
+   [
+    "Introducing BIO Protocol (BIO) on Binance Launchpool! Farm B",
+    18.27
+   ]
+  ],
+  "eventi": {
+   "quanti": 95,
+   "positivi": 41.0,
+   "netto_usdt": -168.81,
+   "mediana_usdt": -1.31
+  },
+  "per_categoria": {
+   "defi": {
+    "operazioni": 240,
+    "annunci": 57,
+    "netto_usdt": -16.44,
+    "netto_medio": -0.00071
+   },
+   "gioco": {
+    "operazioni": 53,
+    "annunci": 19,
+    "netto_usdt": 19.4,
+    "netto_medio": 0.00364
+   },
+   "ia": {
+    "operazioni": 3,
+    "annunci": 3,
+    "netto_usdt": -14.31,
+    "netto_medio": -0.0498
+   },
+   "meme": {
+    "operazioni": 24,
+    "annunci": 6,
+    "netto_usdt": -29.6,
+    "netto_medio": -0.01339
+   },
+   "reti": {
+    "operazioni": 39,
+    "annunci": 10,
+    "netto_usdt": -127.85,
+    "netto_medio": -0.03453
+   }
+  },
+  "mosso_prima_dell_entrata": {
+   "media": 0.0006327130731407761,
+   "mediana": 0.0006998341704345101,
+   "per_anno": {
+    "2021": 8.375878753326392e-05,
+    "2022": 0.0001835062133892429,
+    "2023": 0.0010537792929227487,
+    "2024": 0.0010521327276828967
+   }
+  },
+  "monete_a_caso": {
+   "composto": {
+    "vero": -0.1688138845667866,
+    "media": -0.163804120799304,
+    "p95": -0.06082425829641565,
+    "quota_battute": 0.475
+   },
+   "somma": {
+    "vero": -0.15438095817441766,
+    "media": -0.15943942429477506,
+    "p95": -0.03388393866060759,
+    "quota_battute": 0.525
+   },
+   "medio": {
+    "vero": -0.004999878119889383,
+    "media": -0.004908081735572935,
+    "p95": -0.0014340966897341656,
+    "quota_battute": 0.47
+   },
+   "a2021": {
+    "vero": 0.00029658799856702167,
+    "media": 0.023940167193539814,
+    "p95": 0.10090692927687815,
+    "quota_battute": 0.29
+   },
+   "a2022": {
+    "vero": -0.002679970397884257,
+    "media": -0.014900374876352566,
+    "p95": 0.015534679264023193,
+    "quota_battute": 0.805
+   },
+   "a2023": {
+    "vero": -0.03319617757892923,
+    "media": -0.023210853350218077,
+    "p95": 0.007589327780910051,
+    "quota_battute": 0.3
+   },
+   "a2024": {
+    "vero": -0.1382196396634452,
+    "media": -0.15152407527815154,
+    "p95": -0.07551649151764915,
+    "quota_battute": 0.64
+   },
+   "operazioni_medie": 358.05
+  }
+ }
+}

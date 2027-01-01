@@ -1,0 +1,135 @@
+{
+ "annunci": {
+  "2017": {
+   "annunci": 2,
+   "senza_sigla": 2
+  },
+  "2018": {
+   "annunci": 13,
+   "senza_categoria": 9,
+   "senza_sigla": 4
+  },
+  "2019": {
+   "annunci": 17,
+   "senza_categoria": 13,
+   "senza_sigla": 4
+  },
+  "2020": {
+   "annunci": 47,
+   "senza_sigla": 20,
+   "senza_categoria": 23
+  },
+  "2021": {
+   "annunci": 94,
+   "senza_categoria": 33,
+   "validi": 54,
+   "senza_ora": 8,
+   "con_sorelle": 45,
+   "piu_di_5_sorelle": 9,
+   "senza_sorelle": 9,
+   "senza_sigla": 1,
+   "nessuna_nuova": 6
+  },
+  "2022": {
+   "annunci": 22,
+   "validi": 13,
+   "con_sorelle": 13,
+   "piu_di_5_sorelle": 8,
+   "senza_categoria": 8,
+   "nessuna_nuova": 1,
+   "senza_ora": 2
+  },
+  "2023": {
+   "annunci": 29,
+   "validi": 16,
+   "con_sorelle": 15,
+   "piu_di_5_sorelle": 5,
+   "senza_categoria": 8,
+   "nessuna_nuova": 5,
+   "senza_ora": 8,
+   "senza_sorelle": 1
+  },
+  "2024": {
+   "annunci": 50,
+   "validi": 33,
+   "senza_ora": 22,
+   "con_sorelle": 33,
+   "piu_di_5_sorelle": 27,
+   "nessuna_nuova": 4,
+   "senza_categoria": 12,
+   "senza_sigla": 1
+  }
+ },
+ "comuni_A_C": 201,
+ "versioni": {
+  "A": {
+   "operazioni": {
+    "2021": 117,
+    "2022": 43,
+    "2023": 48,
+    "2024": 151
+   },
+   "totale": 359,
+   "annunci": {
+    "2021": 40,
+    "2022": 11,
+    "2023": 13,
+    "2024": 31
+   },
+   "annunci_totale": 95,
+   "saltate": {
+    "scoperto_usdt": 2350.389024278523,
+    "valore_comprato": 34477.09534068478,
+    "saltate_per_copertura_sotto_minimo": 5,
+    "gia_in_posizione": 24,
+    "posti_pieni": 4
+   }
+  },
+  "B": {
+   "operazioni": {
+    "2021": 111,
+    "2022": 43,
+    "2023": 48,
+    "2024": 151
+   },
+   "totale": 353,
+   "annunci": {
+    "2021": 40,
+    "2022": 11,
+    "2023": 13,
+    "2024": 31
+   },
+   "annunci_totale": 95,
+   "saltate": {
+    "scoperto_usdt": 2348.8914241450643,
+    "valore_comprato": 34751.30895148881,
+    "saltate_per_copertura_sotto_minimo": 3,
+    "gia_in_posizione": 30,
+    "posti_pieni": 6
+   }
+  },
+  "C": {
+   "operazioni": {
+    "2021": 117,
+    "2022": 43,
+    "2023": 48,
+    "2024": 151
+   },
+   "totale": 359,
+   "annunci": {
+    "2021": 40,
+    "2022": 11,
+    "2023": 13,
+    "2024": 31
+   },
+   "annunci_totale": 95,
+   "saltate": {
+    "scoperto_usdt": 2345.1338753900354,
+    "valore_comprato": 34293.26419374941,
+    "saltate_per_copertura_sotto_minimo": 5,
+    "gia_in_posizione": 24,
+    "posti_pieni": 4
+   }
+  }
+ }
+}
