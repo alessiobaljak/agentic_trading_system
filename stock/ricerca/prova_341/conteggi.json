@@ -1,0 +1,42 @@
+{
+ "scarti": {
+  "senza barre": 116,
+  "non tornano": 519,
+  "prima del primo minuto": 124,
+  "senza minuto di entrata": 0,
+  "senza SPY": 0
+ },
+ "candidati": {
+  "caso": 6271,
+  "caso_a_sorte": 6270
+ },
+ "letti": {
+  "caso": 5891,
+  "caso_a_sorte": 5891
+ },
+ "reazione_forte": {
+  "caso": 63,
+  "caso_a_sorte": 16
+ },
+ "non_gia_mossi": {
+  "caso": 25,
+  "caso_a_sorte": 5
+ },
+ "casi": {
+  "caso": 25,
+  "caso_a_sorte": 5
+ },
+ "per_anno": {
+  "2016": 2,
+  "2017": 3,
+  "2018": 1,
+  "2019": 5,
+  "2020": 6,
+  "2021": 1,
+  "2022": 2,
+  "2023": 3,
+  "2024": 2
+ },
+ "in_su": 0.6,
+ "simboli": 30
+}

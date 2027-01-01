@@ -16591,9 +16591,14 @@
   {
    "numero": 341,
    "nome": "Seguire le notizie ufficiali uscite a borsa aperta, fino alla chiusura",
-   "esito": "in corso",
-   "perche": "in calcolo",
-   "motivi": [],
+   "esito": "no",
+   "perche": "F (solo 25 casi in nove anni: le notizie ufficiali a borsa aperta quasi non muovono i titoli)",
+   "motivi": [
+    {
+     "lettera": "F",
+     "frase": "Non misurabile"
+    }
+   ],
    "con_numeri": false,
    "riga_tabella": null,
    "versione": null,
