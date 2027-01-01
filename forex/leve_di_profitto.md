@@ -56,3 +56,4 @@ Guadagno atteso = guadagno se riesce × probabilità di passare l'esame. **Sono 
 | 50 | Stessa ora, stesso verso, giorno dopo giorno | in giornata | flussi che si ripetono; Heston, Korajczyk, Sadka 2010 (azioni) | 0-3%, 0,03 | da scrivere |
 | 51 | Dollaro contro tutte secondo la differenza media dei tassi | al mese | chi teme il ciclo del dollaro; Lustig, Roussanov, Verdelhan 2014 | 2-3%, 0,03 | da scrivere |
 | 52 | Valore: le valute troppo basse risalgono | al mese | chi ha paura; Asness, Moskowitz, Pedersen 2013 | 1-3%, 0,02 | da scrivere |
+| 53 | Un programma che impara dalle candele, con ora e giorno moltiplicati per i movimenti | in giornata | chi scambia per necessità a ore fisse; idea nostra, dalla prova 22 | poca, 0,03 | da scrivere |
