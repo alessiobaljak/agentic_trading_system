@@ -249,10 +249,17 @@ def _giu(q, passo):
     return q if passo <= 0 else np.floor(q / passo + 1e-9) * passo
 
 
-def portafoglio(cand, funding, filtri, n=N, severa=False, capitale=CAPITALE):
+def portafoglio(cand, funding, filtri, n=N, severa=False, capitale=CAPITALE, solo_copertura=False, fisso=None, esatta=False,
+                tempi=None, ritardo=0.0, piene=None):
     """Conto cronologico. funding(simbolo, t, u) -> [(candela, tasso, prezzo moneta, prezzo BTC)] con t < candela <= u.
-    Rende (equity alle 00:00, operazioni, saltate)."""
-    cand = sorted(cand, key=lambda x: (x["t"], x["cl"] / x["L"], x["s"]))
+    Rende (equity alle 00:00, operazioni, saltate).
+    Parametri del periodo chiuso (spenti: il conto pubblicato non cambia): solo_copertura = sotto il minimo di Bitcoin si salta la sola
+    copertura, non l'operazione; fisso = posizione fissa in USDT; esatta = copertura senza passo né minimo; tempi {(s, t): secondo del
+    riempimento} e ritardo = gli altri ordini si tolgono `ritardo` secondi dopo la decima posizione; piene = insieme dove segnare le
+    candele con posti liberi ma meno dei riempimenti possibili."""
+    secondi = tempi or {}
+    cand = sorted(cand, key=lambda x: (x["t"], secondi.get((x["s"], x["t"]), 0.0), x["cl"] / x["L"], x["s"]))
+    decima, prese = {}, set()
     giorni = n // M5
     E = np.full(giorni + 1, np.nan)
     E[0] = capitale
@@ -282,15 +289,24 @@ def portafoglio(cand, funding, filtri, n=N, severa=False, capitale=CAPITALE):
             saltate["riposo"] += 1
             continue
         if sum(op["u"] >= t for op in aperte) >= POSTI:   # LETTURA 5: il posto è libero dalla candela dopo l'uscita
-            saltate["posti"] += 1
-            continue
-        valore = QUOTA * E[t // M5]                        # LETTURA 6: 10% del conto dell'ultima 00:00
+            if not (t in decima and (s, t) in secondi and secondi[(s, t)] <= decima[t] + ritardo):
+                saltate["posti"] += 1
+                if piene is not None and t in prese:
+                    piene.add(t)
+                continue
+        valore = fisso or QUOTA * E[t // M5]               # LETTURA 6: 10% del conto dell'ultima 00:00
         f, fb = filtri.get(s, {}), filtri[BTC]
         q = _giu(valore / x["L"], f.get("passo", 0))
         qb = _giu(valore / x["b0"], fb["passo"])           # LETTURA 7: arrotondata in giù; sotto il minimo si salta
-        if q * x["L"] < f.get("valore_minimo", 5.0) or qb * x["b0"] < fb["valore_minimo"]:
+        if esatta:
+            qb = valore / x["b0"]
+        scoperta = not esatta and qb * x["b0"] < fb["valore_minimo"]
+        if q * x["L"] < f.get("valore_minimo", 5.0) or (scoperta and not solo_copertura):
             saltate["minimi"] += 1
             continue
+        if scoperta:
+            qb = 0.0
+            saltate["senza_copertura"] = saltate.get("senza_copertura", 0) + 1
         sm, sb = scarto(s), 0.001 if severa else scarto(BTC)
         fee_u = LIMITE if x["tipo"] == "limite" else MERCATO
         sl_u = 0.0 if x["tipo"] == "limite" else sm
@@ -304,6 +320,9 @@ def portafoglio(cand, funding, filtri, n=N, severa=False, capitale=CAPITALE):
                   funding=fnd, netto=lordo - spese_in - spese_out + fnd, valore=q * x["L"])
         ops.append(op)
         aperte.append(op)
+        prese.add(t)
+        if sum(o["u"] >= t for o in aperte) == POSTI:
+            decima[t] = secondi.get((s, t), 0.0)
         riposo[s] = u + M5                                  # 24 ore di riposo dopo l'uscita
     segna(giorni)
     return E, ops, saltate
@@ -353,7 +372,7 @@ def cancello():
 
 
 # ---------------------------------------------------------------- calcolo vero (NON prima della chiusura delle letture)
-def calcola(var, severa, pan, u, filtri):
+def calcola(var, severa, pan, u, filtri, raccolta=None, **opzioni):
     X = VERSIONI[var]
     B = cinque(BTC)
     Bp = np.r_[np.nan, B[3][:-1]]                          # LETTURA 8: la prima candela del 2021 non ha ordine
@@ -401,7 +420,9 @@ def calcola(var, severa, pan, u, filtri):
             out.append((int(i), float(r), segnati.get(simbolo, {}).get(int(i), np.nan), float(pb)))
         return out
 
-    return portafoglio(cand, funding, filtri, N, severa)
+    if raccolta is not None:
+        raccolta.update(cand=cand, funding=funding)
+    return portafoglio(cand, funding, filtri, N, severa, **opzioni)
 
 
 def riassunto(E, ops, saltate):
