@@ -1474,6 +1474,7 @@ l'approvazione della versione con il suo identificativo, come già previsto per 
 
 ### P80 — La prova 348 prima del demo o dei soldi veri (1° gennaio 2027)
 Da `audits/reports/2027-01-01-PROVA_348.md`. (1) La quota per posizione: al 10% il 10 ottobre 2025 costa il 54-57% dentro la giornata, al 5% circa il 29%. (2) Lo stop del conto a −35% dal massimo (`bot/portafoglio/demo_binance.py`) scatterebbe quasi sul fondo: con quello stop il 2025 fa −14% e la prova non passa; serve uno stop diverso o la quota più piccola. (3) Togliere 40 ordini entro 53 secondi dalla decima esecuzione, partendo dagli avvisi della borsa e non da un giro a minuti: da misurare sul demo. (4) Le fasce di margine del 10 ottobre 2025 non sono pubblicate: il conto usa quelle di oggi.
+Dal regista (1° gennaio): con leva 5 e il 10% per posizione i 50 ordini occupano tutto il margine; con una posizione aperta non ci stanno più tutti. Prima di qualunque demo va scritto quali si tolgono (proposta: prima le monete con meno volume).
 
 ### P81 — Dati che spariscono se non si salvano (1° gennaio 2027)
 Dalla ricerca dei dati mai usati. Le liquidazioni di Gate si possono rileggere solo per 180 giorni, le cautele di Upbit (`api.upbit.com/v1/market/all?is_details=true`) solo nel giorno, gli scambi di opzioni di Deribit prima del 21 novembre 2024 sono già spariti. Nessuna idea pronta li chiede oggi
