@@ -56,6 +56,7 @@ Il mercato legge già i ricavi di Taiwan (i grandi nomi sono seguiti); correlazi
 
 ## Nota della sessione (1° gennaio 2027, prima di ogni rendimento)
 Cambia solo la fonte dei ricavi. Il sito della borsa di Taiwan vieta gli scarichi automatici (`robots.txt`), quindi non si usa. Gli stessi ricavi mensili si prendono da FinMind, una raccolta pubblica che ammette le richieste automatiche senza registrazione (al massimo 300 l'ora):
-* `scarica.py`, una richiesta ogni 15 secondi, circa 2.000 società della borsa principale e del mercato OTC, da gennaio 2013 a novembre 2024: `dati/p338/societa.csv` e `dati/p338/ricavi/{codice}.csv` (`revenue_year` e `revenue_month` = il mese del ricavo; `date` = il primo del mese in cui si pubblica).
+* `scarica.py`, una richiesta ogni 15 secondi, le società dell'elettronica della borsa principale e del mercato OTC, da gennaio 2013 a novembre 2024: `dati/p338/societa.csv` e `dati/p338/ricavi/{codice}.csv` (`revenue_year` e `revenue_month` = il mese del ricavo; `date` = il primo del mese in cui si pubblica).
 * Il ricercatore parte quando `dati/p338/scarico.log` dice «SCARICO COMPLETO», e prima dei rendimenti scrive quante società uscite dalla borsa di Taiwan ci sono: se mancano, lo dice fra i limiti.
+* **Solo società di Taiwan dell'elettronica** (le undici categorie di settore scritte in `scarica.py`, circa 1.060 su 2.176): sono quelle che possono rifornire le società americane di questa prova, e la quota gratuita della fonte è quasi sempre piena (18 società in 35 minuti). Le correlazioni con alimentari, banche o edilizia non sarebbero legami di fornitura.
 * Il segnale resta noto il 13 del mese: la data di pubblicazione vera non si usa.

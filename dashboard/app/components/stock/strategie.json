@@ -16372,9 +16372,14 @@
   {
    "numero": 336,
    "nome": "Scommettere contro la reazione che la società aveva avuto ai conti precedenti",
-   "esito": "in corso",
-   "perche": "in calcolo",
-   "motivi": [],
+   "esito": "no",
+   "perche": "E (2,8% contro 14,4% l'anno, discesa −50%; perde in tre anni)",
+   "motivi": [
+    {
+     "lettera": "E",
+     "frase": "Perde soldi in qualche anno"
+    }
+   ],
    "con_numeri": false,
    "riga_tabella": null,
    "versione": null,
@@ -16411,9 +16416,18 @@
   {
    "numero": 337,
    "nome": "Scommettere di notte contro la spinta che i fondi a leva danno ai settori in chiusura",
-   "esito": "in corso",
-   "perche": "in calcolo",
-   "motivi": [],
+   "esito": "no",
+   "perche": "B, E (−11,5% contro 14,4% l'anno: di notte il movimento continua invece di tornare indietro)",
+   "motivi": [
+    {
+     "lettera": "B",
+     "frase": "Non c'è proprio un vantaggio"
+    },
+    {
+     "lettera": "E",
+     "frase": "Perde soldi in qualche anno"
+    }
+   ],
    "con_numeri": false,
    "riga_tabella": null,
    "versione": null,

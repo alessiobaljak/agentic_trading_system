@@ -18,7 +18,7 @@ risultati delle altre, nemmeno di crypto e azioni; vede prima il **2016-2024** (
 ## Il mercato
 * **48 coppie** (`ricerca/coppie.py`): 7 principali, 21 incroci fra le valute più scambiate, 6 scandinave, 11 emergenti (lira turca, rand, peso messicano, fiorino, zloty, corona ceca), 2 con Singapore, Hong Kong. Tre hanno il cambio fisso o quasi (`LEGATE`).
 * **Il gruppo di coppie si decide prima** e la regola si giudica su tutto il gruppo. Mai scegliere la coppia migliore dopo.
-* Conto: **10.000 $ per strategia**; leva scritta nelle regole, al massimo 5 volte (somma dei valori in dollari di tutte le posizioni aperte, divisa per il conto). Anno = 260 giorni di scambi.
+* Conto: **10.000 $ per strategia**; leva scritta nelle regole, al massimo 5 volte (somma dei valori in dollari di tutte le posizioni aperte, divisa per il conto **quando si apre**; se dopo una perdita sale oltre 5 non si taglia, ma si scrive il massimo raggiunto). Il 25 dicembre non è nel calendario: un'operazione di quel giorno si somma al giorno dopo. Anno = 260 giorni di scambi.
 
 ## Gli orari (ora del posto; cambiano con l'ora legale di ciascuno, che non scatta lo stesso giorno)
 | Cosa | Quando |
@@ -28,7 +28,9 @@ risultati delle altre, nemmeno di crypto e azioni; vede prima il **2016-2024** (
 | Notte tripla | mercoledì alle 17:00; **giovedì** per USDCAD e USDTRY (si regolano in un giorno) |
 | Piazze più attive | Tokyo 9-15, Londra 8-16, New York 8-17; Londra e New York insieme è l'ora che costa meno |
 | Cambi di riferimento | Tokyo 9:55, Banca centrale europea 14:15 di Francoforte, Londra 16:00 |
-| Dati americani | quasi tutti alle 8:30 di New York |
+| Dati americani | quasi tutti alle 8:30 di New York, altri alle 10:00; l'occupazione privata (un mercoledì al mese) alle 8:15 |
+| Dati britannici | dal 2020 alle 7:00 di Londra, prima alle 9:30 (da controllare sul calendario quando una regola scambia a quell'ora) |
+| Banca centrale europea | decisione alle 13:45 di Francoforte fino a giugno 2022, alle 14:15 da luglio 2022 |
 
 ## Le spese vere (per le prove): `ricerca/spese.py`, sempre accese
 | Voce | Valore | Fonte |
@@ -57,6 +59,7 @@ risultati delle altre, nemmeno di crypto e azioni; vede prima il **2016-2024** (
 **Difetti noti dei prezzi** (`ricerca/controllo_dati.py`, tabella `ricerca/controllo_dati.csv`):
 * **L'ora**: la fonte dichiara «New York senza ora legale», ma non è vero. Misurato con l'apertura della domenica, la chiusura del venerdì e i dati delle 8:30: fino al 2018 segue l'ora legale di New York, dal 2019 quella di Londra meno 5 ore. `scarica.ora_vera` la corregge; i file salvati e `dati.py` sono in **ora di Greenwich**. Chi scarica altro da HistData usa la stessa funzione.
 * **Buchi del 2023**: da febbraio a luglio mancano ore intere, soprattutto fra le 6 e le 20 di New York (circa il 13% dei minuti dell'anno), su tutte le coppie. Un'ora che manca non si riempie: se manca il prezzo del segnale o dell'entrata, quel giorno non si entra; se manca quello dell'uscita, si esce al primo prezzo dopo. Il numero dei giorni saltati si scrive nei risultati.
+* **Settimana mancante**: dal 20 al 24 febbraio 2017 non ci sono prezzi per lira turca, rand, peso, EURPLN, USDPLN, USDHUF e USDCZK. GBPCAD manca il 3 e 4 gennaio 2019.
 * Mancano un'ora la domenica di fine marzo e, nel 2024, una di fine ottobre. Le feste hanno pochi minuti: `giorni()` scarta i giorni con meno di 60 minuti e ha la colonna `minuti`.
 * `dati.pulisci` toglie i prezzi isolati che si staccano oltre il 2% e tornano indietro; un salto vero resta.
 

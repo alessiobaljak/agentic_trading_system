@@ -1,0 +1,66 @@
+
+== A giudicato | esame intero: no (netto non positivo; anni in perdita 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024; t robusto -11.26 sotto 3; probabilità 0.00 sotto 0,80)
+operazioni 4765 (529/anno) rend -13.21% discesa -72.31% Sharpe -4.715 t -11.26 p 0.0000 giorni eff 1483/2336 finale 2799$
+anni {2016: -11.16, 2017: -12.91, 2018: -12.05, 2019: -13.59, 2020: -21.61, 2021: -13.62, 2022: -15.53, 2023: -4.11, 2024: -13.22}
+medie punti base per operazione: lordo -2.15 differenza 2.94 scarto 0.236 interessi -0.0 netto -5.326 | vinte % 33.1
+sul conto, somma % (9 anni): lordo -51.22 differenza 70.04 scarto 5.63 interessi incassati 0.0007 pagati -0.0024 netto -126.89
+per coppia: CADCHF: n 427, conto -14.98%, media -7.01pb; EURCAD: n 462, conto -10.16%, media -4.40pb; EURCHF: n 360, conto -9.07%, media -5.04pb; EURGBP: n 439, conto -11.55%, media -5.26pb; EURUSD: n 602, conto -7.70%, media -2.56pb; GBPCAD: n 392, conto -16.44%, media -8.39pb; GBPCHF: n 411, conto -17.47%, media -8.50pb; GBPUSD: n 540, conto -15.50%, media -5.74pb; USDCAD: n 591, conto -12.54%, media -4.24pb; USDCHF: n 541, conto -11.47%, media -4.24pb
+per uscita: obiettivo: n 478, conto +37.52%, media +15.70pb; ora: n 3770, conto -92.48%, media -4.91pb; stop: n 517, conto -71.93%, media -27.83pb
+per ora NY di entrata: 19: n 511, conto -18.94%, media -7.41pb; 20: n 1077, conto -28.62%, media -5.32pb; 21: n 1402, conto -37.64%, media -5.37pb; 22: n 1094, conto -22.04%, media -4.03pb; 23: n 681, conto -19.66%, media -5.77pb
+per lato: -1: n 2905, conto -79.47%, media -5.47pb; 1: n 1860, conto -47.42%, media -5.10pb
+per valuta (somma % sul conto, ogni operazione conta per le due): USD -47.22 (senza: -79.67); EUR -38.49 (senza: -88.40); GBP -60.97 (senza: -65.93); CHF -52.99 (senza: -73.90); CAD -54.12 (senza: -72.78)
+giorni %: 2016-06-24: -1.45 (10 op); 2016-10-07: -3.23 (8 op); 2019-01-03: -0.69 (8 op); 2024-08-05: -0.69 (8 op)
+peggiori %: {'2016-10-07': -3.23, '2020-03-20': -1.96, '2016-06-24': -1.45, '2020-03-23': -1.26, '2020-03-10': -1.25} migliori %: {'2022-12-20': 0.7, '2022-10-12': 0.68, '2016-02-19': 0.52}
+massimo posizioni insieme 9 | conteggi {'senza_p0': 684, 'senza_s': 767, 'due_livelli': 0, 'rifiutate': 0, 'possibili': 23470} | uscite in ritardo oltre 5 min sulle uscite a ora: 4 | con interessi 3
+
+== A differenza doppia | esame intero: no (netto non positivo; anni in perdita 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024; t robusto -11.72 sotto 3; probabilità 0.00 sotto 0,80)
+operazioni 3003 (334/anno) rend -15.82% discesa -78.72% Sharpe -5.811 t -11.72 p 0.0000 giorni eff 1057/2336 finale 2128$
+anni {2016: -18.82, 2017: -15.74, 2018: -15.0, 2019: -14.49, 2020: -23.93, 2021: -15.02, 2022: -18.58, 2023: -5.32, 2024: -14.1}
+
+== A senza per 3 | esame intero: no (netto non positivo; anni in perdita 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024; t robusto -10.42 sotto 3; probabilità 0.00 sotto 0,80)
+operazioni 4765 (529/anno) rend -11.69% discesa -67.63% Sharpe -4.221 t -10.42 p 0.0000 giorni eff 1584/2336 finale 3274$
+anni {2016: -11.16, 2017: -12.91, 2018: -12.05, 2019: -13.59, 2020: -18.23, 2021: -10.88, 2022: -11.82, 2023: -2.68, 2024: -10.96}
+
+== B giudicato | esame intero: no (netto non positivo; anni in perdita 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024; t robusto -6.83 sotto 3; probabilità 0.00 sotto 0,80)
+operazioni 1818 (202/anno) rend -5.10% discesa -38.09% Sharpe -2.560 t -6.83 p 0.0000 giorni eff 1849/2336 finale 6249$
+anni {2016: -5.12, 2017: -5.25, 2018: -5.09, 2019: -4.54, 2020: -9.83, 2021: -5.33, 2022: -4.8, 2023: -0.66, 2024: -4.97}
+medie punti base per operazione: lordo -2.126 differenza 2.8 scarto 0.225 interessi 0.0 netto -5.151 | vinte % 34.7
+sul conto, somma % (9 anni): lordo -19.33 differenza 25.45 scarto 2.04 interessi incassati 0.0 pagati 0.0 netto -46.82
+per coppia: CADCHF: n 164, conto -5.16%, media -6.29pb; EURCAD: n 183, conto -3.29%, media -3.60pb; EURCHF: n 150, conto -3.14%, media -4.19pb; EURGBP: n 171, conto -4.34%, media -5.08pb; EURUSD: n 229, conto -3.32%, media -2.90pb; GBPCAD: n 148, conto -5.57%, media -7.53pb; GBPCHF: n 161, conto -7.29%, media -9.06pb; GBPUSD: n 202, conto -6.67%, media -6.61pb; USDCAD: n 218, conto -3.92%, media -3.60pb; USDCHF: n 192, conto -4.10%, media -4.27pb
+per uscita: obiettivo: n 149, conto +16.70%, media +22.42pb; ora: n 1171, conto -9.87%, media -1.69pb; stop: n 498, conto -53.65%, media -21.55pb
+per ora NY di entrata: 19: n 214, conto -9.07%, media -8.47pb; 20: n 351, conto -10.00%, media -5.70pb; 21: n 500, conto -13.68%, media -5.47pb; 22: n 438, conto -8.19%, media -3.74pb; 23: n 315, conto -5.88%, media -3.73pb
+per lato: -1: n 1059, conto -27.88%, media -5.27pb; 1: n 759, conto -18.94%, media -4.99pb
+per valuta (somma % sul conto, ogni operazione conta per le due): USD -18.02 (senza: -28.80); EUR -14.10 (senza: -32.72); GBP -23.88 (senza: -22.94); CHF -19.69 (senza: -27.12); CAD -17.94 (senza: -28.88)
+giorni %: 2016-06-24: -0.98 (10 op); 2016-10-07: -3.00 (6 op); 2019-01-03: -0.45 (6 op); 2024-08-05: -0.55 (7 op)
+peggiori %: {'2016-10-07': -3.0, '2020-03-20': -1.47, '2016-06-24': -0.98, '2022-09-26': -0.9, '2020-03-10': -0.89} migliori %: {'2022-12-20': 0.84, '2022-09-30': 0.73, '2016-07-15': 0.53}
+massimo posizioni insieme 8 | conteggi {'senza_p0': 684, 'senza_s': 767, 'due_livelli': 0, 'rifiutate': 0, 'possibili': 23470} | uscite in ritardo oltre 5 min sulle uscite a ora: 1 | con interessi 0
+
+== B differenza doppia | esame intero: no (netto non positivo; anni in perdita 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024; t robusto -7.41 sotto 3; probabilità 0.00 sotto 0,80)
+operazioni 1207 (134/anno) rend -6.69% discesa -46.38% Sharpe -3.474 t -7.41 p 0.0000 giorni eff 1183/2336 finale 5369$
+anni {2016: -9.33, 2017: -6.97, 2018: -6.76, 2019: -6.58, 2020: -12.05, 2021: -4.83, 2022: -6.38, 2023: -1.0, 2024: -5.8}
+
+== B senza per 3 | esame intero: no (netto non positivo; anni in perdita 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024; t robusto -6.40 sotto 3; probabilità 0.00 sotto 0,80)
+operazioni 1818 (202/anno) rend -4.65% discesa -35.48% Sharpe -2.352 t -6.40 p 0.0000 giorni eff 1927/2336 finale 6516$
+anni {2016: -5.12, 2017: -5.25, 2018: -5.09, 2019: -4.54, 2020: -8.61, 2021: -4.68, 2022: -3.68, 2023: -0.32, 2024: -4.36}
+
+== C giudicato | esame intero: no (netto non positivo; anni in perdita 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024; t robusto -10.77 sotto 3; probabilità 0.00 sotto 0,80)
+operazioni 4765 (529/anno) rend -13.69% discesa -73.40% Sharpe -4.594 t -10.77 p 0.0000 giorni eff 1429/2336 finale 2664$
+anni {2016: -14.32, 2017: -12.16, 2018: -11.37, 2019: -13.06, 2020: -22.89, 2021: -14.21, 2022: -16.14, 2023: -4.2, 2024: -13.56}
+medie punti base per operazione: lordo -2.261 differenza 3.006 scarto 0.264 interessi -0.0 netto -5.531 | vinte % 31.7
+sul conto, somma % (9 anni): lordo -53.86 differenza 71.63 scarto 6.28 interessi incassati 0.0007 pagati -0.0024 netto -131.77
+per coppia: CADCHF: n 427, conto -15.21%, media -7.12pb; EURCAD: n 462, conto -9.96%, media -4.31pb; EURCHF: n 360, conto -9.46%, media -5.25pb; EURGBP: n 439, conto -12.40%, media -5.65pb; EURUSD: n 602, conto -7.53%, media -2.50pb; GBPCAD: n 392, conto -16.98%, media -8.67pb; GBPCHF: n 411, conto -18.49%, media -9.00pb; GBPUSD: n 540, conto -16.80%, media -6.22pb; USDCAD: n 591, conto -12.71%, media -4.30pb; USDCHF: n 541, conto -12.23%, media -4.52pb
+per uscita: ora: n 4228, conto -56.81%, media -2.69pb; stop: n 537, conto -74.97%, media -27.92pb
+per ora NY di entrata: 19: n 511, conto -22.58%, media -8.84pb; 20: n 1077, conto -28.49%, media -5.29pb; 21: n 1402, conto -38.59%, media -5.50pb; 22: n 1094, conto -22.37%, media -4.09pb; 23: n 681, conto -19.74%, media -5.80pb
+per lato: -1: n 2905, conto -81.74%, media -5.63pb; 1: n 1860, conto -50.04%, media -5.38pb
+per valuta (somma % sul conto, ogni operazione conta per le due): USD -49.27 (senza: -82.50); EUR -39.34 (senza: -92.43); GBP -64.68 (senza: -67.10); CHF -55.39 (senza: -76.38); CAD -54.87 (senza: -76.91)
+giorni %: 2016-06-24: -1.93 (10 op); 2016-10-07: -3.23 (8 op); 2019-01-03: -0.64 (8 op); 2024-08-05: -0.83 (8 op)
+peggiori %: {'2016-10-07': -3.23, '2020-03-20': -1.96, '2016-06-24': -1.93, '2016-11-09': -1.72, '2020-03-23': -1.56} migliori %: {'2017-04-27': 1.24, '2022-10-12': 0.89, '2018-01-17': 0.82}
+massimo posizioni insieme 10 | conteggi {'senza_p0': 684, 'senza_s': 767, 'due_livelli': 0, 'rifiutate': 0, 'possibili': 23470} | uscite in ritardo oltre 5 min sulle uscite a ora: 5 | con interessi 3
+
+== C differenza doppia | esame intero: no (netto non positivo; anni in perdita 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024; t robusto -11.57 sotto 3; probabilità 0.00 sotto 0,80)
+operazioni 3003 (334/anno) rend -15.89% discesa -78.86% Sharpe -5.636 t -11.57 p 0.0000 giorni eff 1096/2336 finale 2114$
+anni {2016: -20.15, 2017: -15.14, 2018: -14.35, 2019: -13.94, 2020: -24.16, 2021: -15.31, 2022: -19.31, 2023: -5.12, 2024: -13.94}
+
+== C senza per 3 | esame intero: no (netto non positivo; anni in perdita 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024; t robusto -9.92 sotto 3; probabilità 0.00 sotto 0,80)
+operazioni 4765 (529/anno) rend -11.98% discesa -68.31% Sharpe -4.041 t -9.92 p 0.0000 giorni eff 1568/2336 finale 3178$
+anni {2016: -14.32, 2017: -12.16, 2018: -11.37, 2019: -13.06, 2020: -19.14, 2021: -11.22, 2022: -11.76, 2023: -2.64, 2024: -11.13}

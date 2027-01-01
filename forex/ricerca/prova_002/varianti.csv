@@ -1,0 +1,4 @@
+ora_utc,commit,versione,parametri,esito,operazioni,rendimento_annuo,discesa,sharpe,t_robusto,probabilita,nota
+2027-01-01 10:44,5394f16a,A,giorni=20 soglia=2.0 durata=20,"esame intero: no (anni in perdita 2016, 2018, 2022; t robusto 0.54 sotto 3; probabilità 0.52 sotto 0,80)",465,0.01471,-0.25077,0.181,0.542,0.523,
+2027-01-01 10:44,5394f16a,B,giorni=60 soglia=2.0 durata=40,"esame intero: no (anni in perdita 2018, 2019, 2022, 2023; t robusto 1.42 sotto 3)",201,0.05066,-0.20114,0.475,1.423,0.827,
+2027-01-01 10:44,5394f16a,C,giorni=20 soglia=1.5 durata=20,"esame intero: no (anni in perdita 2016, 2018, 2022; t robusto 0.36 sotto 3; probabilità 0.45 sotto 0,80)",616,0.00715,-0.2252,0.12,0.36,0.45,
