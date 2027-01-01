@@ -359,6 +359,8 @@ proprietario del 21 dicembre: rendere più della borsa senza scendere di più, i
 | 339 | Comprare le società che qualcuno ha proposto di comprare, prima del contratto | in corso | in calcolo | non aperto |
 | 340 | Comprare dopo l'annuncio di una cedola straordinaria | in corso | in calcolo | non aperto |
 | 341 | Seguire le notizie ufficiali uscite a borsa aperta, fino alla chiusura | in corso | in calcolo | non aperto |
+| 342 | Vendere le società da cui un consigliere se ne va di colpo | in corso | in coda | non aperto |
+| 343 | Seguire il petrolio nell'ultima mezz'ora dei giorni in cui escono le scorte | in corso | in coda | non aperto |
 
 
 ## I numeri della versione migliore di ogni prova (2016-2024)
