@@ -16832,9 +16832,14 @@
   {
    "numero": 346,
    "nome": "Le quattro strategie accese in un conto solo",
-   "esito": "in corso",
-   "perche": "in calcolo",
-   "motivi": [],
+   "esito": "no",
+   "perche": "E (39,3% contro 13,7% l'anno e discesa −13%, ma perde nel 2018: −1,1%)",
+   "motivi": [
+    {
+     "lettera": "E",
+     "frase": "Perde soldi in qualche anno"
+    }
+   ],
    "con_numeri": false,
    "riga_tabella": null,
    "versione": null,
