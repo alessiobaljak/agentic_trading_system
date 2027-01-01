@@ -1,0 +1,239 @@
+{
+ "per_anno": {
+  "2021": {
+   "casi": 239,
+   "al_mese": 19.9,
+   "giorni_con_entrate": 68,
+   "media": 0.0628,
+   "dev": 0.0856
+  },
+  "2022": {
+   "casi": 79,
+   "al_mese": 6.6,
+   "giorni_con_entrate": 35,
+   "media": 0.0451,
+   "dev": 0.0992
+  },
+  "2023": {
+   "casi": 114,
+   "al_mese": 9.5,
+   "giorni_con_entrate": 40,
+   "media": 0.0378,
+   "dev": 0.0866
+  },
+  "2024": {
+   "casi": 149,
+   "al_mese": 12.4,
+   "giorni_con_entrate": 37,
+   "media": 0.0377,
+   "dev": 0.1053
+  },
+  "2025": {
+   "casi": 173,
+   "al_mese": 14.4,
+   "giorni_con_entrate": 100,
+   "media": 0.0178,
+   "dev": 0.1505
+  },
+  "2026": {
+   "casi": 464,
+   "al_mese": 38.7,
+   "giorni_con_entrate": 264,
+   "media": 0.0114,
+   "dev": 0.17
+  }
+ },
+ "casi_al_mese_2025_2026": {
+  "2025-01": 2,
+  "2025-02": 17,
+  "2025-03": 5,
+  "2025-04": 11,
+  "2025-05": 13,
+  "2025-06": 3,
+  "2025-07": 10,
+  "2025-08": 9,
+  "2025-09": 16,
+  "2025-10": 23,
+  "2025-11": 43,
+  "2025-12": 21,
+  "2026-01": 45,
+  "2026-02": 19,
+  "2026-03": 25,
+  "2026-04": 33,
+  "2026-05": 32,
+  "2026-06": 52,
+  "2026-07": 37,
+  "2026-08": 50,
+  "2026-09": 51,
+  "2026-10": 29,
+  "2026-11": 38,
+  "2026-12": 53
+ },
+ "quanti mesi per la sparizione": {
+  "1": {
+   "errore": 0.0295,
+   "prob_media_negativa_col_vantaggio": 0.326,
+   "prob_media_negativa_senza": 0.494,
+   "scopre_la_sparizione": 0.107,
+   "soglia": -0.0376
+  },
+  "2": {
+   "errore": 0.0207,
+   "prob_media_negativa_col_vantaggio": 0.257,
+   "prob_media_negativa_senza": 0.492,
+   "scopre_la_sparizione": 0.142,
+   "soglia": -0.0221
+  },
+  "3": {
+   "errore": 0.017,
+   "prob_media_negativa_col_vantaggio": 0.216,
+   "prob_media_negativa_senza": 0.489,
+   "scopre_la_sparizione": 0.179,
+   "soglia": -0.0154
+  },
+  "4": {
+   "errore": 0.0147,
+   "prob_media_negativa_col_vantaggio": 0.188,
+   "prob_media_negativa_senza": 0.501,
+   "scopre_la_sparizione": 0.217,
+   "soglia": -0.0116
+  },
+  "6": {
+   "errore": 0.012,
+   "prob_media_negativa_col_vantaggio": 0.138,
+   "prob_media_negativa_senza": 0.491,
+   "scopre_la_sparizione": 0.276,
+   "soglia": -0.007
+  },
+  "9": {
+   "errore": 0.0098,
+   "prob_media_negativa_col_vantaggio": 0.097,
+   "prob_media_negativa_senza": 0.5,
+   "scopre_la_sparizione": 0.364,
+   "soglia": -0.0034
+  },
+  "12": {
+   "errore": 0.0085,
+   "prob_media_negativa_col_vantaggio": 0.061,
+   "prob_media_negativa_senza": 0.498,
+   "scopre_la_sparizione": 0.458,
+   "soglia": -0.0008
+  },
+  "18": {
+   "errore": 0.007,
+   "prob_media_negativa_col_vantaggio": 0.032,
+   "prob_media_negativa_senza": 0.49,
+   "scopre_la_sparizione": 0.578,
+   "soglia": 0.0015
+  },
+  "24": {
+   "errore": 0.006,
+   "prob_media_negativa_col_vantaggio": 0.014,
+   "prob_media_negativa_senza": 0.495,
+   "scopre_la_sparizione": 0.698,
+   "soglia": 0.0032
+  },
+  "36": {
+   "errore": 0.0049,
+   "prob_media_negativa_col_vantaggio": 0.004,
+   "prob_media_negativa_senza": 0.497,
+   "scopre_la_sparizione": 0.847,
+   "soglia": 0.005
+  }
+ },
+ "riempimenti": {
+  "95% in 1 mesi": {
+   "casi": 39,
+   "allarme_da": 3,
+   "prob": 0.31
+  },
+  "95% in 2 mesi": {
+   "casi": 77,
+   "allarme_da": 3,
+   "prob": 0.75
+  },
+  "95% in 3 mesi": {
+   "casi": 116,
+   "allarme_da": 4,
+   "prob": 0.84
+  },
+  "95% in 4 mesi": {
+   "casi": 155,
+   "allarme_da": 5,
+   "prob": 0.89
+  },
+  "95% in 6 mesi": {
+   "casi": 232,
+   "allarme_da": 6,
+   "prob": 0.98
+  },
+  "90% in 1 mesi": {
+   "casi": 39,
+   "allarme_da": 3,
+   "prob": 0.76
+  },
+  "90% in 2 mesi": {
+   "casi": 77,
+   "allarme_da": 3,
+   "prob": 0.99
+  },
+  "90% in 3 mesi": {
+   "casi": 116,
+   "allarme_da": 4,
+   "prob": 1.0
+  },
+  "90% in 4 mesi": {
+   "casi": 155,
+   "allarme_da": 5,
+   "prob": 1.0
+  },
+  "90% in 6 mesi": {
+   "casi": 232,
+   "allarme_da": 6,
+   "prob": 1.0
+  },
+  "80% in 1 mesi": {
+   "casi": 39,
+   "allarme_da": 3,
+   "prob": 0.99
+  },
+  "80% in 2 mesi": {
+   "casi": 77,
+   "allarme_da": 3,
+   "prob": 1.0
+  },
+  "80% in 3 mesi": {
+   "casi": 116,
+   "allarme_da": 4,
+   "prob": 1.0
+  },
+  "80% in 4 mesi": {
+   "casi": 155,
+   "allarme_da": 5,
+   "prob": 1.0
+  },
+  "80% in 6 mesi": {
+   "casi": 232,
+   "allarme_da": 6,
+   "prob": 1.0
+  }
+ },
+ "conto a 3 mesi": {
+  "mediana": 0.1,
+  "q10": -0.1,
+  "q90": 0.319,
+  "in_perdita": 0.266
+ },
+ "conto a 6 mesi": {
+  "mediana": 0.201,
+  "q10": -0.091,
+  "q90": 0.564,
+  "in_perdita": 0.197
+ },
+ "conto a 12 mesi": {
+  "mediana": 0.443,
+  "q10": -0.028,
+  "q90": 1.092,
+  "in_perdita": 0.117
+ }
+}

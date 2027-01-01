@@ -1,0 +1,69 @@
+{
+ "sortino": 2.317466530842513,
+ "fattore": 1.2228732851308737,
+ "netto_medio": 0.013163788398664864,
+ "spese_medie": 0.0015932706310006239,
+ "tempo": 0.3616343226788432,
+ "discesa_giorni": 164,
+ "clima": {
+  "ribasso": {
+   "giorni": 302,
+   "al_giorno": 0.138
+  },
+  "laterale": {
+   "giorni": 140,
+   "al_giorno": 0.043
+  },
+  "rialzo": {
+   "giorni": 198,
+   "al_giorno": 0.104
+  }
+ },
+ "giorni_sotto_5": 13,
+ "funding": 0.25700954469558546,
+ "mesi_in_perdita": 7,
+ "10 posti da 5%": {
+  "2025": 0.1768,
+  "2026": 0.2266,
+  "composto": 0.4435,
+  "sharpe": 1.286,
+  "t": 1.73,
+  "p": 0.9567,
+  "discesa": -0.12,
+  "n": 637,
+  "criterio": true
+ },
+ "10 posti da 6%": {
+  "2025": 0.2126,
+  "2026": 0.3323,
+  "composto": 0.6156,
+  "sharpe": 1.435,
+  "t": 1.9,
+  "p": 0.9699,
+  "discesa": -0.15,
+  "n": 637,
+  "criterio": true
+ },
+ "5 posti da 10%": {
+  "2025": 0.2718,
+  "2026": 0.3721,
+  "composto": 0.7451,
+  "sharpe": 1.214,
+  "t": 1.53,
+  "p": 0.9274,
+  "discesa": -0.24,
+  "n": 596,
+  "criterio": true
+ },
+ "15 posti da 5%": {
+  "2025": 0.2379,
+  "2026": 0.2898,
+  "composto": 0.5966,
+  "sharpe": 1.456,
+  "t": 1.95,
+  "p": 0.9859,
+  "discesa": -0.126,
+  "n": 669,
+  "criterio": true
+ }
+}
