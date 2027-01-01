@@ -1,0 +1,551 @@
+{
+ "allora": {
+  "operazioni": 581,
+  "composto": 14.183693056818637,
+  "composto_pubblicato": 14.183693056818637,
+  "finale": 15311.561389405526,
+  "finale_pubblicato": 15311.561389405526,
+  "scarto_massimo_settimane": 9.71445146547012e-17,
+  "netto_operazioni": 14311.561389405528,
+  "netto_pubblicato": 14311.561389405528,
+  "saltate": {
+   "minimi": 0,
+   "posti": 1111,
+   "riposo": 662
+  },
+  "uguale": true
+ },
+ "buchi_riempiti": {
+  "operazioni": 585,
+  "composto": 14.299458350179897,
+  "differenza_composto": 0.11576529336126029,
+  "per_anno": {
+   "2021": 3.1888728396566934,
+   "2022": 0.41751241005213036,
+   "2023": 0.5296483267030607,
+   "2024": 0.6986444219592918
+  },
+  "sharpe_settimane": 2.8227571242411797,
+  "discesa": -0.09885231462543165,
+  "mesi_cambiati": 3,
+  "monete_in_piu": [
+   "BNXUSDT_prima_del_2023-02-22",
+   "COCOSUSDT",
+   "FILUSDT",
+   "FTMUSDT",
+   "GMTUSDT",
+   "KNCUSDT",
+   "LINAUSDT",
+   "LRCUSDT",
+   "LTCUSDT",
+   "LUNAUSDT",
+   "MANAUSDT",
+   "NEARUSDT",
+   "OGNUSDT",
+   "ONEUSDT",
+   "PEOPLEUSDT",
+   "ROSEUSDT",
+   "SANDUSDT",
+   "SOLUSDT",
+   "SUSHIUSDT",
+   "TRXUSDT",
+   "VETUSDT",
+   "WAVESUSDT",
+   "XLMUSDT",
+   "XRPUSDT",
+   "ZECUSDT",
+   "ZILUSDT"
+  ],
+  "saltate": {
+   "minimi": 0,
+   "posti": 1109,
+   "riposo": 755
+  }
+ },
+ "mancanti_per_mese": {
+  "allora": {
+   "2021-01": {
+    "con_un_buco": 0,
+    "che_sarebbero_fra_le_50": 0,
+    "nell_universo": 50
+   },
+   "2021-02": {
+    "con_un_buco": 0,
+    "che_sarebbero_fra_le_50": 0,
+    "nell_universo": 50
+   },
+   "2021-03": {
+    "con_un_buco": 0,
+    "che_sarebbero_fra_le_50": 0,
+    "nell_universo": 50
+   },
+   "2021-04": {
+    "con_un_buco": 0,
+    "che_sarebbero_fra_le_50": 0,
+    "nell_universo": 50
+   },
+   "2021-05": {
+    "con_un_buco": 0,
+    "che_sarebbero_fra_le_50": 0,
+    "nell_universo": 50
+   },
+   "2021-06": {
+    "con_un_buco": 0,
+    "che_sarebbero_fra_le_50": 0,
+    "nell_universo": 50
+   },
+   "2021-07": {
+    "con_un_buco": 0,
+    "che_sarebbero_fra_le_50": 0,
+    "nell_universo": 50
+   },
+   "2021-08": {
+    "con_un_buco": 0,
+    "che_sarebbero_fra_le_50": 0,
+    "nell_universo": 50
+   },
+   "2021-09": {
+    "con_un_buco": 0,
+    "che_sarebbero_fra_le_50": 0,
+    "nell_universo": 50
+   },
+   "2021-10": {
+    "con_un_buco": 0,
+    "che_sarebbero_fra_le_50": 0,
+    "nell_universo": 50
+   },
+   "2021-11": {
+    "con_un_buco": 0,
+    "che_sarebbero_fra_le_50": 0,
+    "nell_universo": 50
+   },
+   "2021-12": {
+    "con_un_buco": 0,
+    "che_sarebbero_fra_le_50": 0,
+    "nell_universo": 50
+   },
+   "2022-01": {
+    "con_un_buco": 0,
+    "che_sarebbero_fra_le_50": 0,
+    "nell_universo": 50
+   },
+   "2022-02": {
+    "con_un_buco": 0,
+    "che_sarebbero_fra_le_50": 0,
+    "nell_universo": 50
+   },
+   "2022-03": {
+    "con_un_buco": 46,
+    "che_sarebbero_fra_le_50": 30,
+    "nell_universo": 50
+   },
+   "2022-04": {
+    "con_un_buco": 0,
+    "che_sarebbero_fra_le_50": 0,
+    "nell_universo": 50
+   },
+   "2022-05": {
+    "con_un_buco": 49,
+    "che_sarebbero_fra_le_50": 27,
+    "nell_universo": 50
+   },
+   "2022-06": {
+    "con_un_buco": 0,
+    "che_sarebbero_fra_le_50": 0,
+    "nell_universo": 50
+   },
+   "2022-07": {
+    "con_un_buco": 2,
+    "che_sarebbero_fra_le_50": 1,
+    "nell_universo": 50
+   },
+   "2022-08": {
+    "con_un_buco": 1,
+    "che_sarebbero_fra_le_50": 0,
+    "nell_universo": 50
+   },
+   "2022-09": {
+    "con_un_buco": 2,
+    "che_sarebbero_fra_le_50": 0,
+    "nell_universo": 50
+   },
+   "2022-10": {
+    "con_un_buco": 1,
+    "che_sarebbero_fra_le_50": 0,
+    "nell_universo": 50
+   },
+   "2022-11": {
+    "con_un_buco": 0,
+    "che_sarebbero_fra_le_50": 0,
+    "nell_universo": 50
+   },
+   "2022-12": {
+    "con_un_buco": 0,
+    "che_sarebbero_fra_le_50": 0,
+    "nell_universo": 50
+   },
+   "2023-01": {
+    "con_un_buco": 0,
+    "che_sarebbero_fra_le_50": 0,
+    "nell_universo": 50
+   },
+   "2023-02": {
+    "con_un_buco": 0,
+    "che_sarebbero_fra_le_50": 0,
+    "nell_universo": 50
+   },
+   "2023-03": {
+    "con_un_buco": 0,
+    "che_sarebbero_fra_le_50": 0,
+    "nell_universo": 50
+   },
+   "2023-04": {
+    "con_un_buco": 0,
+    "che_sarebbero_fra_le_50": 0,
+    "nell_universo": 50
+   },
+   "2023-05": {
+    "con_un_buco": 0,
+    "che_sarebbero_fra_le_50": 0,
+    "nell_universo": 50
+   },
+   "2023-06": {
+    "con_un_buco": 0,
+    "che_sarebbero_fra_le_50": 0,
+    "nell_universo": 50
+   },
+   "2023-07": {
+    "con_un_buco": 0,
+    "che_sarebbero_fra_le_50": 0,
+    "nell_universo": 50
+   },
+   "2023-08": {
+    "con_un_buco": 0,
+    "che_sarebbero_fra_le_50": 0,
+    "nell_universo": 50
+   },
+   "2023-09": {
+    "con_un_buco": 0,
+    "che_sarebbero_fra_le_50": 0,
+    "nell_universo": 50
+   },
+   "2023-10": {
+    "con_un_buco": 0,
+    "che_sarebbero_fra_le_50": 0,
+    "nell_universo": 50
+   },
+   "2023-11": {
+    "con_un_buco": 0,
+    "che_sarebbero_fra_le_50": 0,
+    "nell_universo": 50
+   },
+   "2023-12": {
+    "con_un_buco": 0,
+    "che_sarebbero_fra_le_50": 0,
+    "nell_universo": 50
+   },
+   "2024-01": {
+    "con_un_buco": 0,
+    "che_sarebbero_fra_le_50": 0,
+    "nell_universo": 50
+   },
+   "2024-02": {
+    "con_un_buco": 0,
+    "che_sarebbero_fra_le_50": 0,
+    "nell_universo": 50
+   },
+   "2024-03": {
+    "con_un_buco": 0,
+    "che_sarebbero_fra_le_50": 0,
+    "nell_universo": 50
+   },
+   "2024-04": {
+    "con_un_buco": 0,
+    "che_sarebbero_fra_le_50": 0,
+    "nell_universo": 50
+   },
+   "2024-05": {
+    "con_un_buco": 0,
+    "che_sarebbero_fra_le_50": 0,
+    "nell_universo": 50
+   },
+   "2024-06": {
+    "con_un_buco": 0,
+    "che_sarebbero_fra_le_50": 0,
+    "nell_universo": 50
+   },
+   "2024-07": {
+    "con_un_buco": 0,
+    "che_sarebbero_fra_le_50": 0,
+    "nell_universo": 50
+   },
+   "2024-08": {
+    "con_un_buco": 0,
+    "che_sarebbero_fra_le_50": 0,
+    "nell_universo": 50
+   },
+   "2024-09": {
+    "con_un_buco": 0,
+    "che_sarebbero_fra_le_50": 0,
+    "nell_universo": 50
+   },
+   "2024-10": {
+    "con_un_buco": 0,
+    "che_sarebbero_fra_le_50": 0,
+    "nell_universo": 50
+   },
+   "2024-11": {
+    "con_un_buco": 0,
+    "che_sarebbero_fra_le_50": 0,
+    "nell_universo": 50
+   },
+   "2024-12": {
+    "con_un_buco": 0,
+    "che_sarebbero_fra_le_50": 0,
+    "nell_universo": 50
+   }
+  },
+  "riempiti": {
+   "2021-01": {
+    "con_un_buco": 0,
+    "che_sarebbero_fra_le_50": 0,
+    "nell_universo": 50
+   },
+   "2021-02": {
+    "con_un_buco": 0,
+    "che_sarebbero_fra_le_50": 0,
+    "nell_universo": 50
+   },
+   "2021-03": {
+    "con_un_buco": 0,
+    "che_sarebbero_fra_le_50": 0,
+    "nell_universo": 50
+   },
+   "2021-04": {
+    "con_un_buco": 0,
+    "che_sarebbero_fra_le_50": 0,
+    "nell_universo": 50
+   },
+   "2021-05": {
+    "con_un_buco": 0,
+    "che_sarebbero_fra_le_50": 0,
+    "nell_universo": 50
+   },
+   "2021-06": {
+    "con_un_buco": 0,
+    "che_sarebbero_fra_le_50": 0,
+    "nell_universo": 50
+   },
+   "2021-07": {
+    "con_un_buco": 0,
+    "che_sarebbero_fra_le_50": 0,
+    "nell_universo": 50
+   },
+   "2021-08": {
+    "con_un_buco": 0,
+    "che_sarebbero_fra_le_50": 0,
+    "nell_universo": 50
+   },
+   "2021-09": {
+    "con_un_buco": 0,
+    "che_sarebbero_fra_le_50": 0,
+    "nell_universo": 50
+   },
+   "2021-10": {
+    "con_un_buco": 0,
+    "che_sarebbero_fra_le_50": 0,
+    "nell_universo": 50
+   },
+   "2021-11": {
+    "con_un_buco": 0,
+    "che_sarebbero_fra_le_50": 0,
+    "nell_universo": 50
+   },
+   "2021-12": {
+    "con_un_buco": 0,
+    "che_sarebbero_fra_le_50": 0,
+    "nell_universo": 50
+   },
+   "2022-01": {
+    "con_un_buco": 0,
+    "che_sarebbero_fra_le_50": 0,
+    "nell_universo": 50
+   },
+   "2022-02": {
+    "con_un_buco": 0,
+    "che_sarebbero_fra_le_50": 0,
+    "nell_universo": 50
+   },
+   "2022-03": {
+    "con_un_buco": 0,
+    "che_sarebbero_fra_le_50": 0,
+    "nell_universo": 50
+   },
+   "2022-04": {
+    "con_un_buco": 0,
+    "che_sarebbero_fra_le_50": 0,
+    "nell_universo": 50
+   },
+   "2022-05": {
+    "con_un_buco": 0,
+    "che_sarebbero_fra_le_50": 0,
+    "nell_universo": 50
+   },
+   "2022-06": {
+    "con_un_buco": 0,
+    "che_sarebbero_fra_le_50": 0,
+    "nell_universo": 50
+   },
+   "2022-07": {
+    "con_un_buco": 1,
+    "che_sarebbero_fra_le_50": 1,
+    "nell_universo": 50
+   },
+   "2022-08": {
+    "con_un_buco": 1,
+    "che_sarebbero_fra_le_50": 0,
+    "nell_universo": 50
+   },
+   "2022-09": {
+    "con_un_buco": 1,
+    "che_sarebbero_fra_le_50": 0,
+    "nell_universo": 50
+   },
+   "2022-10": {
+    "con_un_buco": 1,
+    "che_sarebbero_fra_le_50": 0,
+    "nell_universo": 50
+   },
+   "2022-11": {
+    "con_un_buco": 0,
+    "che_sarebbero_fra_le_50": 0,
+    "nell_universo": 50
+   },
+   "2022-12": {
+    "con_un_buco": 0,
+    "che_sarebbero_fra_le_50": 0,
+    "nell_universo": 50
+   },
+   "2023-01": {
+    "con_un_buco": 0,
+    "che_sarebbero_fra_le_50": 0,
+    "nell_universo": 50
+   },
+   "2023-02": {
+    "con_un_buco": 0,
+    "che_sarebbero_fra_le_50": 0,
+    "nell_universo": 50
+   },
+   "2023-03": {
+    "con_un_buco": 0,
+    "che_sarebbero_fra_le_50": 0,
+    "nell_universo": 50
+   },
+   "2023-04": {
+    "con_un_buco": 0,
+    "che_sarebbero_fra_le_50": 0,
+    "nell_universo": 50
+   },
+   "2023-05": {
+    "con_un_buco": 0,
+    "che_sarebbero_fra_le_50": 0,
+    "nell_universo": 50
+   },
+   "2023-06": {
+    "con_un_buco": 0,
+    "che_sarebbero_fra_le_50": 0,
+    "nell_universo": 50
+   },
+   "2023-07": {
+    "con_un_buco": 0,
+    "che_sarebbero_fra_le_50": 0,
+    "nell_universo": 50
+   },
+   "2023-08": {
+    "con_un_buco": 0,
+    "che_sarebbero_fra_le_50": 0,
+    "nell_universo": 50
+   },
+   "2023-09": {
+    "con_un_buco": 0,
+    "che_sarebbero_fra_le_50": 0,
+    "nell_universo": 50
+   },
+   "2023-10": {
+    "con_un_buco": 0,
+    "che_sarebbero_fra_le_50": 0,
+    "nell_universo": 50
+   },
+   "2023-11": {
+    "con_un_buco": 0,
+    "che_sarebbero_fra_le_50": 0,
+    "nell_universo": 50
+   },
+   "2023-12": {
+    "con_un_buco": 0,
+    "che_sarebbero_fra_le_50": 0,
+    "nell_universo": 50
+   },
+   "2024-01": {
+    "con_un_buco": 0,
+    "che_sarebbero_fra_le_50": 0,
+    "nell_universo": 50
+   },
+   "2024-02": {
+    "con_un_buco": 0,
+    "che_sarebbero_fra_le_50": 0,
+    "nell_universo": 50
+   },
+   "2024-03": {
+    "con_un_buco": 0,
+    "che_sarebbero_fra_le_50": 0,
+    "nell_universo": 50
+   },
+   "2024-04": {
+    "con_un_buco": 0,
+    "che_sarebbero_fra_le_50": 0,
+    "nell_universo": 50
+   },
+   "2024-05": {
+    "con_un_buco": 0,
+    "che_sarebbero_fra_le_50": 0,
+    "nell_universo": 50
+   },
+   "2024-06": {
+    "con_un_buco": 0,
+    "che_sarebbero_fra_le_50": 0,
+    "nell_universo": 50
+   },
+   "2024-07": {
+    "con_un_buco": 0,
+    "che_sarebbero_fra_le_50": 0,
+    "nell_universo": 50
+   },
+   "2024-08": {
+    "con_un_buco": 0,
+    "che_sarebbero_fra_le_50": 0,
+    "nell_universo": 50
+   },
+   "2024-09": {
+    "con_un_buco": 0,
+    "che_sarebbero_fra_le_50": 0,
+    "nell_universo": 50
+   },
+   "2024-10": {
+    "con_un_buco": 0,
+    "che_sarebbero_fra_le_50": 0,
+    "nell_universo": 50
+   },
+   "2024-11": {
+    "con_un_buco": 0,
+    "che_sarebbero_fra_le_50": 0,
+    "nell_universo": 50
+   },
+   "2024-12": {
+    "con_un_buco": 0,
+    "che_sarebbero_fra_le_50": 0,
+    "nell_universo": 50
+   }
+  }
+ }
+}
