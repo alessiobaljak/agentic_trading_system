@@ -16635,9 +16635,18 @@
   {
    "numero": 342,
    "nome": "Vendere le società da cui un consigliere se ne va di colpo",
-   "esito": "in corso",
-   "perche": "in calcolo",
-   "motivi": [],
+   "esito": "no",
+   "perche": "A, E (0,05% contro 14,4% l'anno: l'effetto c'è ma il prestito costa tre volte tanto)",
+   "motivi": [
+    {
+     "lettera": "A",
+     "frase": "Il guadagno c'è ma i costi se lo mangiano"
+    },
+    {
+     "lettera": "E",
+     "frase": "Perde soldi in qualche anno"
+    }
+   ],
    "con_numeri": false,
    "riga_tabella": null,
    "versione": null,
@@ -16675,7 +16684,7 @@
    "numero": 343,
    "nome": "Seguire il petrolio nell'ultima mezz'ora dei giorni in cui escono le scorte",
    "esito": "in corso",
-   "perche": "in coda",
+   "perche": "in calcolo",
    "motivi": [],
    "con_numeri": false,
    "riga_tabella": null,
