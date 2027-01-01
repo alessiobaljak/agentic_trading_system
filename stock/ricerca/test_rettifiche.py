@@ -21,3 +21,13 @@ def test_i_tre_scorpori_visti_nella_259_sono_nell_elenco_e_diventano_neutri():
     assert {("IAC", "2020-07-01"), ("TNL", "2018-06-01"), ("UA", "2016-04-08")} <= noti and {(s, g) for s, g, _ in R.A_MANO} <= noti and not e.duplicated(["simbolo", "giorno"]).any()
     g = pd.to_datetime(["2018-05-30", "2018-05-31", "2018-06-01"]); C = pd.DataFrame({"TNL": [80.14, 78.42, 35.22]}, g); O = pd.DataFrame({"TNL": [79., 80., 36.]}, g)
     c, o = R.correggi(C, O); assert abs(o.TNL.iloc[2] / c.TNL.iloc[1] - 1) < 1e-12 and np.isclose(c.TNL.iloc[1] / c.TNL.iloc[0], 78.42 / 80.14)
+
+
+def test_il_frazionamento_con_la_data_sbagliata_di_un_giorno_riscala_solo_quel_giorno():
+    g = pd.to_datetime(["2021-07-29", "2021-07-30", "2021-08-02"]); C = pd.DataFrame({"SWI": [19.510, 9.593, 18.840]}, g); O = pd.DataFrame({"SWI": [19.290, 9.695, 18.940]}, g)
+    c, o = R.correggi(C, O); assert np.allclose(c.SWI, [19.510, 19.186, 18.840]) and np.allclose(o.SWI, [19.290, 19.390, 18.940])
+    d = R.correggi(C, mercato=pd.Series(.01, g)); assert np.allclose(d.SWI, [19.510, 19.186, 18.840])
+
+
+def test_gli_scorpori_trovati_nella_328_sono_nell_elenco():
+    e = pd.read_csv(R.ELENCO, keep_default_na=False); assert {("SITC", "2018-07-02"), ("SERV", "2018-10-01"), ("GB", "2016-03-14"), ("CYH", "2016-05-02")} <= set(zip(e.simbolo, e.giorno))

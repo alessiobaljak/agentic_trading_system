@@ -2,6 +2,8 @@
 UTX/RTX il 3/4/2020 (mezza Otis per azione) segna -71% invece di circa zero. Le barre «all» di quei giorni inventano un crollo o un balzo.
 trova() cerca questi giorni nei file già scaricati e li scrive in rettifiche_sbagliate.csv; correggi() li rende neutri: chi teneva il titolo ha ricevuto le azioni scorporate, quindi la notte vale zero
 (o, senza prezzi d'apertura, il giorno vale come il mercato). È un'approssimazione: il valore vero delle azioni ricevute non c'è nei dati.
+Dal 1/1/2027 le righe con la nota «un giorno solo» sono un altro errore: Alpaca sbaglia la data di un frazionamento di un giorno (SWI il 30/7/2021: −51% e il giorno dopo +96%); si riscala solo quel giorno.
+Attenzione: trova() riscrive l'elenco da capo; dopo si rimettono le righe di serie_piccole.py e quelle del 1/1/2027 (i test lo controllano).
 Uso: python3 -m stock.ricerca.rettifiche   |   from stock.ricerca.rettifiche import correggi"""
 import glob, re
 from multiprocessing import Pool
@@ -47,9 +49,12 @@ def correggi(C, O=None, mercato=None, altri=()):
     """C, O e altri: tavole giorni x titoli di prezzi corretti (tipo «all»); mercato: rendimenti giornalieri dello SPY, solo se manca O. Restituisce le stesse tavole, con i prezzi PRIMA di ogni giorno sbagliato riscalati."""
     if O is None and mercato is None: raise ValueError("serve O (notte zero) o mercato (giorno come lo SPY)")
     T = [x.copy() for x in ([C] if O is None else [C, O]) + list(altri)]; n = 0
-    for s, g in pd.read_csv(ELENCO, keep_default_na=False)[["simbolo", "giorno"]].itertuples(index=False):
+    for s, g, k, nota in pd.read_csv(ELENCO, keep_default_na=False)[["simbolo", "giorno", "fattore", "nota"]].itertuples(index=False):
         g = pd.Timestamp(g)
         if s not in C.columns or g not in C.index: continue
+        if nota.startswith("un giorno solo"):
+            for x in T: x.loc[g, s] /= float(k)
+            n += 1; continue
         c = T[0][s]; prima = c[:g - pd.Timedelta(days=1)].dropna()
         if prima.empty or not c[g] > 0: continue
         f = (T[1].at[g, s] if O is not None and T[1].at[g, s] > 0 else c[g] / (1 + (0 if mercato is None else mercato.get(g, 0)))) / prima.iloc[-1]; n += 1

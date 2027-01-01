@@ -345,7 +345,7 @@ proprietario del 21 dicembre: rendere più della borsa senza scendere di più, i
 | 325 | Comprare le società nella stagione in cui vendono poco e vendere quelle nella stagione in cui vendono molto | no | B, E (−15,3% contro 14,7% l'anno: la stagione bassa rende meno, non di più) | non aperto |
 | 326 | Vendere i titoli saliti insieme a un'ondata di curiosità su Wikipedia | in corso | in coda (scarico delle visite) | non aperto |
 | 327 | Comprare le società andate male prima della loro assemblea dei soci | in corso | in calcolo | non aperto |
-| 328 | A novembre comprare i titoli in perdita che i fondi comuni hanno venduto per le tasse | in corso | in calcolo | non aperto |
+| 328 | A novembre comprare i titoli in perdita che i fondi comuni hanno venduto per le tasse | no | C, E (4,1% contro 14,6% l'anno, discesa più piccola; perde in tre anni) | non aperto |
 
 
 ## I numeri della versione migliore di ogni prova (2016-2024)
