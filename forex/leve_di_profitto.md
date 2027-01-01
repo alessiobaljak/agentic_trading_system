@@ -33,7 +33,7 @@ Guadagno atteso = guadagno se riesce × probabilità di passare l'esame. **Sono 
 | 27 | Rottura della prima mezz'ora di Londra o New York | in giornata | chi fornisce liquidità; Crabel 1990, Fisher 2002 | 5%, 0,04 | da scrivere |
 | 28 | Giornata stretta e poi rottura | in giornata | ordini accumulati; Crabel 1990 | 9%, 0,06 | prova 14 |
 | 29 | Medie mobili in giornata | in giornata | Neely, Weller 2003 non trovano guadagno dopo le spese | 0-2%, 0,02 | da scrivere |
-| 30 | Posizioni dei grandi operatori sui contratti a termine | a settimana | chi è affollato dalla stessa parte; ente americano dei future, dato mai usato | 3%, 0,05 | da scrivere |
+| 30 | Posizioni dei grandi operatori sui contratti a termine | a settimana | chi è affollato dalla stessa parte; Tornell, Yuan 2012, dato mai usato | 3-8%, 0,07 | prova 23 |
 | 31 | Tendenza fra valute, ogni mese | al mese | chi reagisce lentamente; Menkhoff, Sarno, Schmeling, Schrimpf 2012 | 4%, 0,04 | da scrivere |
 | 32 | Rottura del canale di 55 candele, 1-4 ore | a settimana | chi frena il movimento e chi ha la protezione oltre; Faith 2007, Osler 2003 | 2-3%, 0,07 | prova 15 |
 | 33 | Primo ritorno in una tendenza forte, 1-4 ore | a settimana | chi vende il ritorno; Raschke, Connors 1995 | 2%, 0,07 | prova 16 |
@@ -50,3 +50,9 @@ Guadagno atteso = guadagno se riesce × probabilità di passare l'esame. **Sono 
 | 44 | Interessi fra valute solo di giorno, senza la notte | in giornata | chi si copre di giorno; Krohn, Mueller, Whelan 2018 | 3%, 0,05 | da scrivere, controllare se è un doppione della prova 3 |
 | 45 | Petrolio e oro che guidano corona norvegese, dollaro canadese e australiano | ogni giorno | chi reagisce tardi; Ferraro, Rogoff, Rossi 2015 | 1%, 0,02 | da scrivere |
 | 46 | Inversione oraria nelle ore di New York | in giornata | chi ha fretta; LeBaron | circa 0, 0,02 | da scrivere |
+| 47 | Un programma che impara dalle candele di 4 ore e di 1 ora | in giornata | chi scambia per necessità a ore fisse; idea nostra | 0-20%, 0,07 | prova 22 |
+| 48 | Ogni valuta scende nelle ore d'ufficio di casa | ogni giorno | chi cambia in orario d'ufficio; Ranaldo 2009, Breedon, Ranaldo 2013 | 0-12%, 0,07 | prova 24 |
+| 49 | Candela di 1 ora estrema, senza notizie, che rientra | in giornata | chi ha fretta; Nagel 2012, idea nostra | 0-6%, 0,04 | da scrivere |
+| 50 | Stessa ora, stesso verso, giorno dopo giorno | in giornata | flussi che si ripetono; Heston, Korajczyk, Sadka 2010 (azioni) | 0-3%, 0,03 | da scrivere |
+| 51 | Dollaro contro tutte secondo la differenza media dei tassi | al mese | chi teme il ciclo del dollaro; Lustig, Roussanov, Verdelhan 2014 | 2-3%, 0,03 | da scrivere |
+| 52 | Valore: le valute troppo basse risalgono | al mese | chi ha paura; Asness, Moskowitz, Pedersen 2013 | 1-3%, 0,02 | da scrivere |
