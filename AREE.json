@@ -15,6 +15,14 @@
         "ops/aree/stock/"
       ],
       "storia_chiusa_prima_del": "2026-12-11"
+    },
+    "forex": {
+      "descrizione": "Le valute (sessione «trading forex», dal 1° gennaio 2027)",
+      "cartelle": [
+        "forex/",
+        "dashboard/app/components/forex/",
+        "ops/aree/forex/"
+      ]
     }
   },
   "comuni": [

@@ -2,7 +2,7 @@
 
 Il proprietario, 30 dicembre 2026: «se hai delle domande per me mettile da qualche parte nella Dashboard, altrimenti con tutte queste conversazioni rischio di perderle».
 
-* Un file per area: `crypto.json` (sessione crypto), `azioni.json` (sessione «trading stock»). Ogni sessione scrive solo il suo. La dashboard li legge dal repository entro pochi minuti, senza
+* Un file per area: `crypto.json` (sessione crypto), `azioni.json` (sessione «trading stock»), `forex.json` (sessione «trading forex»). Ogni sessione scrive solo il suo. La dashboard li legge dal repository entro pochi minuti, senza
   pubblicazioni: la pagina è «Domande» (`dashboard/app/components/domande/`).
 * **La pagina mostra solo le domande aperte** (il proprietario, 31 dicembre 2026: «io voglio vedere solo le domande aperte e per ogni domanda devi poter anche prevedere un campo libero di testo di risposta»). Il numero nel menu, accanto al nome dell'area e in alto conta esattamente quelle
   dell'area che si guarda. Se ha già risposto, anche «aspettiamo» o «più avanti», la domanda **esce da `domande`** e va in `risposte`; si rimette quando serve davvero. Le risposte passate e i passi `daFare` si vedono in Archivio.

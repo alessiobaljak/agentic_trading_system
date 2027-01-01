@@ -40,6 +40,7 @@ RICERCA = Path(__file__).resolve().parents[1]
 REGISTRO = RICERCA / "REGISTRO.md"
 RADICE_P5 = Path(__file__).resolve().parents[1] / "programma5"
 REGISTRO_AZIONI = Path(__file__).resolve().parents[2] / "stock" / "REGISTRO.md"
+REGISTRO_FOREX = Path(__file__).resolve().parents[2] / "forex" / "REGISTRO.md"      # stessa forma di quello delle azioni
 _RIGA = re.compile(r"^\|\s*(\d+)\s*\|(.*)$")
 _CONTO = re.compile(r"Totale nel conto:.*?=\s*\*\*(\d+)\*\*")
 
@@ -188,19 +189,20 @@ def _regole_di(cella: str) -> list:
     return [RICERCA / x for x in re.findall(r"`((?:programma\d|insieme)/[\w./-]+\.md)`", cella) if "RISULTATI" not in x]
 
 
-def doppioni_azioni(parola: str) -> list:
-    """Le prove delle azioni con quella parola: numero, idea, tipo e famiglia di `stock/REGISTRO.md`, mai lo stato e l'esito. Prima chi ce l'ha nella riga, poi chi solo nelle regole."""
-    if not REGISTRO_AZIONI.exists():
+def doppioni_azioni(parola: str, registro: Path | None = None, area: str = "azioni") -> list:
+    """Le prove delle azioni (o del forex) con quella parola: numero, idea, tipo e famiglia del registro dell'area, mai lo stato e l'esito. Prima chi ce l'ha nella riga, poi chi solo nelle regole."""
+    registro = registro or REGISTRO_AZIONI
+    if not registro.exists():
         return []
     w, nome, regole = _piatto(parola), [], []
-    for r in REGISTRO_AZIONI.read_text(encoding="utf-8").splitlines():
+    for r in registro.read_text(encoding="utf-8").splitlines():
         c = [x.strip() for x in r.strip().strip("|").split("|")]
         if len(c) < 5 or not c[0].isdigit():
             continue
-        riga = f"azioni {c[0]}: {_corto(senza_numeri(c[2]), 150)} ({_corto(senza_numeri(c[3]), 40)}; {_corto(senza_numeri(c[4]), 50)})"
+        riga = f"{area} {c[0]}: {_corto(senza_numeri(c[2]), 150)} ({_corto(senza_numeri(c[3]), 40)}; {_corto(senza_numeri(c[4]), 50)})"
         if w in _piatto(" ".join(c[2:5])):
             nome.append(riga)
-        elif _nelle_regole(REGISTRO_AZIONI.parent / "ricerca" / f"prova_{int(c[0]):03d}" / "REGOLE.md", w):
+        elif _nelle_regole(registro.parent / "ricerca" / f"prova_{int(c[0]):03d}" / "REGOLE.md", w):
             regole.append(riga)
     return nome + regole
 
@@ -218,13 +220,13 @@ def doppioni(dati: dict, parola: str) -> list:
         testo = f.read_text(encoding="utf-8")
         if w in _piatto(testo):
             nome.append(f"scheda {f.parent.name}: {_corto(senza_numeri(testo.splitlines()[0].lstrip('# ')), 130)}")
-    return nome + regole + doppioni_azioni(w) or ["nessun doppione con questa parola: prova anche autore, titolo dello studio e meccanismo"]
+    return nome + regole + doppioni_azioni(w) + doppioni_azioni(w, REGISTRO_FOREX, "forex") or ["nessun doppione con questa parola: prova anche autore, titolo dello studio e meccanismo"]
 
 
 def a_schermo(righe: list, per_area: int = 60) -> list:
     """Le due aree hanno ognuna il suo spazio, e quello che resta fuori si dice: con una parola comune le azioni, in fondo, sparivano senza avviso (segnalato dalla sessione delle azioni il 1° gennaio 2027)."""
     out = []
-    for nome, gruppo in (("crypto", [r for r in righe if not r.startswith("azioni ")]), ("azioni", [r for r in righe if r.startswith("azioni ")])):
+    for nome, gruppo in (("crypto", [r for r in righe if not r.startswith(("azioni ", "forex "))]), *((a, [r for r in righe if r.startswith(f"{a} ")]) for a in ("azioni", "forex"))):
         out += gruppo[:per_area]
         if len(gruppo) > per_area:
             out.append(f"ATTENZIONE: altre {len(gruppo) - per_area} righe di {nome} non mostrate, cerca con una parola più precisa")

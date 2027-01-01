@@ -46,7 +46,7 @@ Ogni strategia è indipendente: chi la scrive e chi la calcola non vede né gli 
 Un conto finto da **10.000 dollari per ogni strategia**, con i prezzi veri in tempo reale: si compra al prezzo d'acquisto, si vende a quello di vendita, e ogni notte si contano gli interessi. Non chiedere al proprietario di aprire conti demo: se un giorno servirà, glielo proponi con il perché. Gira sulla macchina Hetzner con un servizio suo, separato da crypto e azioni.
 
 ## I primi passi
-1. Registrati (`python3 .claude/hooks/aree.py registra forex`) e salva `AREE.json`. Lavora solo sul ramo `claude/brave-albattani-1b12fv`, unendo sempre il lavoro degli altri prima di pubblicare; mai pubblicazioni forzate.
+1. Registrati (`python3 .claude/hooks/aree.py registra forex`) e salva `AREE.json`. Lavora solo sul ramo `claude/brave-albattani-1b12fv`, unendo sempre il lavoro degli altri prima di pubblicare; mai pubblicazioni forzate. Ogni salvataggio comincia con «Forex: …»: la dashboard divide le aree così.
 2. Costruisci `forex/`: `README.md` (mercato, spese, orari), `VAULT.md` (il periodo chiuso, con il blocco nel codice), `REGISTRO.md` (le prove, da 1), `INCARICHI.md`, `STATO.md`, `leve_di_profitto.md`, `da_fare_proprietario.md`, l'esame con i suoi test.
 3. Scarica i dati e controllali: ore mancanti, domeniche, feste, ora legale, prezzi sbagliati.
 4. **Lo stesso giorno** parte la ricerca: lo scout cerca, le due idee migliori si provano.

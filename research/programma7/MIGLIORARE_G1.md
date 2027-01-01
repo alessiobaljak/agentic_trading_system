@@ -687,3 +687,14 @@ sempre sopra 200%. Peggior moneta venduta: XRP, 25 gen 2021, +81% in settimana, 
 Fonte: `research/programma7/misure_g1/f5_peso_massimo.md`.
 
 - **5 dicembre 2026, prova 173 (volatilità a bersaglio di G1)**: regole `G1_VOL_BERSAGLIO.md`, risultati `RISULTATI_G1_VOL_BERSAGLIO.md`. Fattore m = bersaglio / volatilità dei 20 giorni prima di G1, tetto 1 (somma pesi 2,0), passi 0,1, minimo 0,3; A 25%, B 20%. Dal 24 gen 2021: G1 +52,8% l'anno, Sharpe 1,98, discesa −30,1%, peggior anno +7,6% (2023); A +42,2%, 1,88, −27,8%, +7,3%; B +37,6%, 1,86, −25,7%, +8,2%. Probabilità che non sia fortuna 0,68 e 0,65 (soglia 0,80); differenza con G1 t −3,1 e −3,6. Non superano l'esame e non battono G1: G1 rende di più nei giorni che la variante taglia (+87% l'anno contro +37%). Come prove 42 e 155. Fonte: `research/programma7/risultati_g1_vol_bersaglio/esame.json`.
+
+### Voce 6, G11 e G1 neutra contro G1 in avanti (1° gennaio 2027)
+Script `research/miglioramenti/misure_g1/g1_g11_g1n_avanti.py` (serie in `g1_g11_g1n_avanti.csv`), dalle risposte «stato»; paper del bot su 10.000.
+* **Dalla partenza (23 ottobre) al 1° gennaio 04:13 UTC** (`ops/results/0915-1gen-stato-0417.md`): G1 +13,78%, G11 +13,95%. G11 ha pagato più costi (210,66 contro 135,79, +55%: 0,75 punti) e incassato
+  più funding (1.466,22 contro 1.394,66: 0,72 punti); il prezzo fa il resto (+0,20). I 2,7 punti di vantaggio di G11 del 6 novembre non ci sono più.
+* **Confronto giorno per giorno, 31 ottobre - 1° gennaio** (57 intervalli; dal 25 al 30 ottobre mancano le letture): G1 +8,63%, G11 +7,82%, G1 neutra +5,62%; discesa −7,3%, −7,5%, −10,5%.
+  G11 meno G1: −0,52 punti (prezzo −0,32, funding +0,43, costi −0,64), t −0,08, 5 settimane su 10 a favore, correlazione 0,915.
+  G1 neutra meno G1: −2,76 punti (quasi tutto prezzo: −2,40), t −0,76, 5 settimane su 10, correlazione 0,970.
+* **Capito:** il funding più fresco in avanti non si vede; costa di sicuro di più (circa 4 punti l'anno di costi in più, stima da 70 giorni) e incassa circa altrettanto. La differenza giornaliera fra G11 e G1 oscilla dello
+  0,86%: per vedere 5 punti l'anno con t 2 servirebbero circa 40 anni (stima), quindi il paper non può scegliere fra i due: conta solo il conto dei costi. G1 neutra finora non ha ridotto la discesa.
+* **Esito:** voce 6 chiusa come misura («non distinguibile»); nessuna variante; G11 e G1 neutra restano accese come sono. Limite: letture a ore diverse (uguali per i tre conti), al 200% fino all'8 dicembre e al 300% dopo.

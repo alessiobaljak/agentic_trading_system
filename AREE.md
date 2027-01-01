@@ -9,6 +9,7 @@ legge è `AREE.json`.
 |---|---|---|
 | **crypto** | la sessione delle crypto | tutto quello che non è di un'altra area né in comune: `bot/`, `research/`, `ops/`, `scripts/`, `docs/`, `tests/`, `backtesting/`, `firebase/`, `allocazione/`, `gate2/`, `reviews/`, `audits/` e il resto |
 | **stock** (azioni) | la sessione «trading stock» | `stock/` e la sua scheda in dashboard, `dashboard/app/components/stock/` |
+| **forex** (valute, dal 1° gennaio 2027) | la sessione «trading forex» | `forex/`, `dashboard/app/components/forex/`, `ops/aree/forex/`; testo d'avvio `docs/avvio_sessioni/forex.md` |
 | **regole comuni** (dall'11 dicembre 2026) | solo la sessione custode (oggi «crypto»), su richiesta del proprietario | `REGOLE_COMUNI.md`, `AREE.md`, `CLAUDE.md`, `.claude/` |
 | **in comune** | tutte, con attenzione | `dashboard/` (ogni area tocca la sua scheda e una riga in `dashboard/app/components/aree.ts`), `.github/` (ogni area i suoi lavori), `ops/installazioni/` (gli ordini per l'installatore: li scrive la sessione principale dell'area), `domande/` (ogni area il suo file: le domande per il proprietario in dashboard, dal 30 dicembre 2026), `AREE.json` (per registrarsi), `README.md`, `.gitignore` |
 
@@ -26,12 +27,10 @@ legge è `AREE.json`.
   cartella (per le azioni `stock/revisioni/`), mai nelle cartelle di memoria delle crypto (`audits/`, `reviews/`, `gate2/`,
   `allocazione/`, `research/`).
 
-## Un'area nuova (per esempio Forex)
-1. Una cartella in cima al repository, `forex/`, con il suo `README.md`.
-2. In `AREE.json` una riga nelle `aree`: `"forex": {"descrizione": "...", "cartelle": ["forex/", "dashboard/app/components/forex/"]}`.
-3. Una sessione nuova per l'area, che si registra con `python3 .claude/hooks/aree.py registra forex`.
-4. In dashboard una riga in `dashboard/app/components/aree.ts` e la sua scheda in `dashboard/app/components/forex/`
-   (`dashboard/GUIDA_SCHEDA_AZIONI.md` vale come esempio).
+## Un'area nuova (così è nato il forex, 1° gennaio 2027)
+1. Il custode prepara: la riga in `AREE.json` e qui sopra, chi cerca e chi calcola specifici (`.claude/agents/strategy-scout-<area>.md`, `strategy-researcher-<area>.md`, parte comune identica), la colonna in `REGOLE_COMUNI.md` 5b, il testo d'avvio in `docs/avvio_sessioni/`, che il proprietario legge prima.
+2. Si apre la sessione nuova, che si registra con `python3 .claude/hooks/aree.py registra <area>` e costruisce la sua cartella.
+3. In dashboard la stessa struttura delle altre aree, con una riga in `dashboard/app/components/aree.ts`. I salvataggi dell'area cominciano con il suo nome («Forex: …»): la pagina «Agenti» li divide così.
 
 ## Il trasloco delle crypto in `crypto/` (rimandato)
 Spostare oggi il lavoro delle crypto in una cartella `crypto/` fermerebbe il bot sulla macchina (servizi, timer e percorsi da
