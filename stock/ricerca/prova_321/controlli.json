@@ -1,0 +1,45 @@
+{
+ "sedute": 2264,
+ "senza_file": 0,
+ "giorni_senza": [],
+ "legame_per_anno": {
+  "2016": {
+   "casi": 17486,
+   "senza_prezzi": 7
+  },
+  "2017": {
+   "casi": 12426,
+   "senza_prezzi": 6
+  },
+  "2018": {
+   "casi": 17322,
+   "senza_prezzi": 27
+  },
+  "2019": {
+   "casi": 18538,
+   "senza_prezzi": 18
+  },
+  "2020": {
+   "casi": 40809,
+   "senza_prezzi": 11
+  },
+  "2021": {
+   "casi": 24002,
+   "senza_prezzi": 28
+  },
+  "2022": {
+   "casi": 44010,
+   "senza_prezzi": 10
+  },
+  "2023": {
+   "casi": 41825,
+   "senza_prezzi": 66
+  },
+  "2024": {
+   "casi": 46354,
+   "senza_prezzi": 29
+  }
+ },
+ "casi_con_scatto_nell_universo": 32956,
+ "minimi_che_tornano_su_100": 100
+}

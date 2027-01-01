@@ -15674,9 +15674,22 @@
   {
    "numero": 321,
    "nome": "Comprare i titoli che la legge ha appena protetto dalle vendite allo scoperto e vendere quelli rimasti senza protezione",
-   "esito": "in corso",
-   "perche": "in calcolo",
-   "motivi": [],
+   "esito": "no",
+   "perche": "A, B, E (−15,7% contro 14,4% l'anno: il divieto non aiuta il titolo, nemmeno senza spese)",
+   "motivi": [
+    {
+     "lettera": "A",
+     "frase": "Il guadagno c'è ma i costi se lo mangiano"
+    },
+    {
+     "lettera": "B",
+     "frase": "Non c'è proprio un vantaggio"
+    },
+    {
+     "lettera": "E",
+     "frase": "Perde soldi in qualche anno"
+    }
+   ],
    "con_numeri": false,
    "riga_tabella": null,
    "versione": null,
@@ -16303,7 +16316,7 @@
    "numero": 335,
    "nome": "Comprare i titoli di moda prima dei conti e venderli allo scoperto dopo",
    "esito": "in corso",
-   "perche": "in coda",
+   "perche": "in calcolo",
    "motivi": [],
    "con_numeri": false,
    "riga_tabella": null,
