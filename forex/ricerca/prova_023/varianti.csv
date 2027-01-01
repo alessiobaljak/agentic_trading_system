@@ -1,0 +1,4 @@
+quando_utc,versione,stato,sharpe,t_robusto,probabilita,rendimento_annuo,esito,nota
+2027-01-01 13:40,A,calcolata,-0.1058,-0.279,0.0248,-0.02953,"esame intero: no (netto non positivo; anni in perdita 2016, 2017, 2020, 2021, 2023, 2024; t robusto -0.28 sotto 3; probabilità 0.02 sotto 0,80)",gruppo di 28 coppie
+2027-01-01 13:40,B,calcolata,0.6482,1.943,0.5136,0.09448,"esame intero: no (anni in perdita 2016, 2023; t robusto 1.94 sotto 3; probabilità 0.51 sotto 0,80)",gruppo di 28 coppie
+2027-01-01 13:40,C,calcolata,-0.8452,-2.504,0.0,-0.10744,"esame intero: no (netto non positivo; anni in perdita 2016, 2017, 2018, 2020, 2021, 2023, 2024; t robusto -2.50 sotto 3; probabilità 0.00 sotto 0,80)",gruppo di 28 coppie

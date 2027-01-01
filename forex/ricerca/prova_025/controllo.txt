@@ -1,0 +1,11 @@
+rapporti tolti dopo il 2003-06-30: 181 settimane confrontate, segnali diversi 0
+rapporti tolti dopo il 2008-09-30: 456 settimane confrontate, segnali diversi 0
+rapporti tolti dopo il 2012-12-31: 677 settimane confrontate, segnali diversi 0
+primo posto calcolabile per valuta: {'EUR': '2001-12-21', 'GBP': '1998-12-15', 'JPY': '1998-12-15', 'CHF': '1998-12-15', 'CAD': '1998-12-15', 'AUD': '1998-12-15', 'NZD': '2007-07-31', 'USD': '1998-12-15'}
+rapporti precedenti al primo posto, minimo fra le valute: 155
+posto: USD, scambio 2007-11-20, rapporto 2007-11-13, a mano 0.0516, motore 0.0516, segnale +1
+acquisto: EURCHF 2011-09-27 (Tuesday), peso a mano 0.4286, prezzo uguale True, cambio del giorno prima uguale True, differenza per ordine 0.000201 (motore 0.000201), scarto per ordine 0.000040 (motore 0.000040)
+vendita: EURCAD 2000-07-11 (Tuesday), peso a mano 0.4286, prezzo uguale True, cambio del giorno prima uguale True, differenza per ordine 0.000219 (motore 0.000219), scarto per ordine 0.000040 (motore 0.000040)
+settimana di interessi: EURCHF dal 2011-09-27 al 2011-10-04, 7 notti, in dollari a mano -0.0254, motore -0.0254, tassi al primo giorno EUR 0.75 CHF 0.12
+interessi USDCHF lato -1, primo giorno 2000-03-22: a mano -0.3705, motore -0.3705
+interessi AUDUSD lato -1, primo giorno 2000-01-12: a mano -0.0174, motore -0.0174

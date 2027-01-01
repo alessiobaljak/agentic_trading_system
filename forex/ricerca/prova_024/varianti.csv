@@ -1,0 +1,5 @@
+ora_utc,commit,versione,parametri,esito,operazioni,rendimento_annuo,discesa,sharpe,t_robusto,probabilita,nota
+2027-01-01 13:38,2b3cb06d,A,"17 coppie, 3x in parti uguali, tratti europeo","esame intero: no (netto non positivo; anni in perdita 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024; t robusto -8.82 sotto 3; probabilità 0.00 sotto 0,80)",39623,-0.21027,-0.88744,-2.942,-8.817,0.0,fissata
+2027-01-01 13:38,2b3cb06d,B,"17 coppie, 3x in parti uguali, tratti europeo+altro","esame intero: no (netto non positivo; anni in perdita 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024; t robusto -16.04 sotto 3; probabilità 0.00 sotto 0,80)",78785,-0.41362,-0.99238,-5.35,-16.036,0.0,
+2027-01-01 13:38,2b3cb06d,C,"17 coppie, 3x in parti uguali, tratti altro","esame intero: no (netto non positivo; anni in perdita 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024; t robusto -15.32 sotto 3; probabilità 0.00 sotto 0,80)",39162,-0.2572,-0.93365,-5.201,-15.323,0.0,
+2027-01-01 13:38,2b3cb06d,coppie da sole,"58 serie a 1x (17 in A B C, 7 a parte in A)",passano 0,173818,,,,,,vedi per_coppia.csv

@@ -64,8 +64,9 @@ risultati delle altre, nemmeno di crypto e azioni; vede prima il **2016-2024** (
 | Prezzi a un minuto 2016-2024 | HistData, `ricerca/scarica.py`, letti con `ricerca/dati.py` | è il prezzo di **vendita**: chi compra paga `prezzo × (1 + differenza)` |
 | Prezzi di acquisto e vendita a ogni scambio | HistData, archivi tick, mese per mese (fino a 100 MB l'uno) | solo se la prova ne ha bisogno, pochi mesi |
 | Tassi ufficiali | Banca dei regolamenti internazionali, Banca centrale europea, FRED | `spese.tassi()` li sposta di un giorno: nessuno sguardo avanti |
-| Posizioni dei grandi operatori | CFTC, `publicreporting.cftc.gov` (gratis, senza chiave) | fotografia del martedì, **pubblicata il venerdì alle 15:30** di New York |
+| Posizioni dei grandi operatori | CFTC, `publicreporting.cftc.gov` (gratis, senza chiave) | fotografia del martedì, **pubblicata il venerdì alle 15:30** di New York. Il dollaro neozelandese manca quasi sempre nel 2000-2005 e l'australiano ha buchi nel 2000-2002. Nelle settimane di festa il rapporto porta la data del lunedì: si sceglie per data, non cercando il martedì. In ritardo: dicembre 2018 - 8 marzo 2019 e 31 gennaio - 21 marzo 2023 (1° gennaio 2027) |
 | Decisioni delle banche centrali 2016-2024 | `ricerca/banche_centrali.csv` (banca, data, ora locale, pagina): Stati Uniti, area euro, Inghilterra, Giappone, Australia, Svizzera, Svezia, Norvegia; 543 riunioni programmate | date controllate a campione; le ore di Australia, Svizzera, Svezia e Norvegia no. Canada e Nuova Zelanda da qui rifiutano la richiesta. Nell'ora dopo l'annuncio la valuta si muove oltre il doppio del normale in 68 casi su 100 (1° gennaio 2027) |
+| Cambi giornalieri dal 1999 | Banca centrale europea, `eurofxref-hist.zip`: un prezzo di mezzo al giorno, 14:15 di Francoforte, contro euro (le coppie si ricavano) | contro HistData nel 2013-2015 la mediana dello scarto è sotto 0,05% e 99 casi su 100 stanno sotto 0,12%. Solo per segnali lenti; spese non misurate prima del 2016. Un file intero contiene anche il 2025-2026: si taglia appena letto (1° gennaio 2027) |
 | Prezzi di adesso | Swissquote, quotazioni pubbliche con i due prezzi | per il paper |
 | Dukascopy | da qui non risponde o dice «troppe richieste» | non contarci |
 
@@ -80,6 +81,9 @@ risultati delle altre, nemmeno di crypto e azioni; vede prima il **2016-2024** (
 * Un buco può andare dal venerdì al lunedì (EURHUF, 19-22 maggio 2023): anche chi chiude in giornata può ritrovarsi con una notte da pagare (1° gennaio 2027).
 * Nel 2023 mancano spesso anche il venerdì fra le 15 e le 16 e la domenica fra le 18 e le 19 di New York (642 e 411 coppie-settimana su 2.544); in quelle ore EURHUF, EURTRY e USDTRY non hanno prezzi in molte settimane di tutti gli anni (1° gennaio 2027).
 * Nelle settimane in cui l'ora legale di New York e di Londra non coincide, le 3:00 di New York sono le 7:00 di Londra: lì la spesa va per 3 (1° gennaio 2027).
+* Nel 2023 mancano spesso, anche dal lunedì al giovedì, i prezzi fra le 16 e le 17 di New York: un'uscita fissata alle 16:40 paga la notte circa 19 volte su 100. Lo stesso alle 11:50 di Londra: il primo prezzo arriva alle 12:00, dove la spesa va per 3 (1° gennaio 2027).
+* Le 15:00 di Tokyo, con l'ora legale britannica, sono le 7:00 di Londra: dal 2020 la spesa va per 3 (1° gennaio 2027).
+* **Anni 2013-2015**: prezzi di tutte le 48 coppie già scaricati, orologio controllato (144 file su 144; dati americani alle 8:30 anche nelle settimane fra i due cambi d'ora). Le spese non sono misurate prima del 2016: servono a insegnare o a dare storia a un segnale, non a giudicare.
 * `dati.pulisci` toglie i prezzi isolati che si staccano oltre il 2% e tornano indietro; un salto vero resta.
 
 ## Le scelte fisse: se le regole di una prova non dicono altro, vale questo (1° gennaio 2027)

@@ -33,7 +33,7 @@ Guadagno atteso = guadagno se riesce × probabilità di passare l'esame. **Sono 
 | 27 | Rottura della prima mezz'ora di Londra o New York | in giornata | chi fornisce liquidità; Crabel 1990, Fisher 2002 | 5%, 0,04 | da scrivere |
 | 28 | Giornata stretta e poi rottura | in giornata | ordini accumulati; Crabel 1990 | 9%, 0,06 | prova 14 |
 | 29 | Medie mobili in giornata | in giornata | Neely, Weller 2003 non trovano guadagno dopo le spese | 0-2%, 0,02 | da scrivere |
-| 30 | Posizioni dei grandi operatori sui contratti a termine | a settimana | chi è affollato dalla stessa parte; Tornell, Yuan 2012, dato mai usato | 3-8%, 0,07 | prova 23 |
+| 30 | Posizioni dei grandi operatori sui contratti a termine | a settimana | chi è affollato dalla stessa parte; Tornell, Yuan 2012, dato mai usato | 3-8%, 0,07 | prove 23 e 25: chiusa |
 | 31 | Tendenza fra valute, ogni mese | al mese | chi reagisce lentamente; Menkhoff, Sarno, Schmeling, Schrimpf 2012 | 4%, 0,04 | da scrivere |
 | 32 | Rottura del canale di 55 candele, 1-4 ore | a settimana | chi frena il movimento e chi ha la protezione oltre; Faith 2007, Osler 2003 | 2-3%, 0,07 | prova 15 |
 | 33 | Primo ritorno in una tendenza forte, 1-4 ore | a settimana | chi vende il ritorno; Raschke, Connors 1995 | 2%, 0,07 | prova 16 |
