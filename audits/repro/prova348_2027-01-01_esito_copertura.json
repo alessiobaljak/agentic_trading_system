@@ -1,0 +1,335 @@
+{
+ "C": {
+  "entrate": 581,
+  "senza_minuto": 0,
+  "limite_senza_minuto": 0,
+  "btc_da_livello_a_riempimento": [
+   -3.879,
+   -2.011,
+   -0.932,
+   -0.423,
+   0.067
+  ],
+  "btc_da_fine_minuto_a_chiusura_5m_media_%": 0.10874274662375898,
+  "btc_minuto_dopo_a_chiusura_5m_media_%": 0.07869359152980245,
+  "moneta_sotto_il_livello_a_fine_minuto": 0.4819277108433735,
+  "moneta_sotto_il_livello_un_minuto_dopo": 0.3958691910499139,
+  "scarto_medio_moneta_dal_livello_%": {
+   "fine_minuto": 0.16221368083447318,
+   "minuto_dopo": 0.6490919322013418,
+   "chiusura_5m": 0.699524584138363
+  },
+  "come_la_prova": {
+   "annuo": 0.714,
+   "anni": {
+    "2021": 1.4946,
+    "2022": 0.3602,
+    "2023": 0.4305,
+    "2024": 0.5719
+   },
+   "composto": 14.184,
+   "sharpe": 2.818,
+   "t": 4.315,
+   "p": 1.0,
+   "passa": true,
+   "discesa": -0.099
+  },
+  "fine_del_minuto": {
+   "annuo": 0.697,
+   "anni": {
+    "2021": 1.4449,
+    "2022": 0.3495,
+    "2023": 0.484,
+    "2024": 0.5115
+   },
+   "composto": 13.383,
+   "sharpe": 2.917,
+   "t": 4.516,
+   "p": 1.0,
+   "passa": true,
+   "discesa": -0.102
+  },
+  "fine_del_minuto_dopo": {
+   "annuo": 0.704,
+   "anni": {
+    "2021": 1.4743,
+    "2022": 0.3499,
+    "2023": 0.4562,
+    "2024": 0.5366
+   },
+   "composto": 13.696,
+   "sharpe": 2.871,
+   "t": 4.394,
+   "p": 1.0,
+   "passa": true,
+   "discesa": -0.104
+  },
+  "compra_a_mercato_a_fine_minuto": {
+   "annuo": 0.676,
+   "anni": {
+    "2021": 1.4054,
+    "2022": 0.3734,
+    "2023": 0.4541,
+    "2024": 0.4717
+   },
+   "composto": 12.116,
+   "sharpe": 2.726,
+   "t": 4.347,
+   "p": 1.0,
+   "passa": true,
+   "discesa": -0.097
+  },
+  "compra_a_mercato_un_minuto_dopo": {
+   "annuo": 0.621,
+   "anni": {
+    "2021": 1.4086,
+    "2022": 0.316,
+    "2023": 0.3835,
+    "2024": 0.3776
+   },
+   "composto": 9.56,
+   "sharpe": 2.507,
+   "t": 3.994,
+   "p": 1.0,
+   "passa": true,
+   "discesa": -0.136
+  },
+  "compra_a_mercato_a_chiusura_5m": {
+   "annuo": 0.622,
+   "anni": {
+    "2021": 1.4678,
+    "2022": 0.3619,
+    "2023": 0.3588,
+    "2024": 0.2992
+   },
+   "composto": 9.65,
+   "sharpe": 2.587,
+   "t": 4.079,
+   "p": 1.0,
+   "passa": true,
+   "discesa": -0.112
+  }
+ },
+ "A": {
+  "entrate": 1368,
+  "senza_minuto": 0,
+  "limite_senza_minuto": 0,
+  "btc_da_livello_a_riempimento": [
+   -2.758,
+   -1.146,
+   -0.542,
+   -0.157,
+   0.095
+  ],
+  "btc_da_fine_minuto_a_chiusura_5m_media_%": 0.035964594531286274,
+  "btc_minuto_dopo_a_chiusura_5m_media_%": 0.025713146284215588,
+  "moneta_sotto_il_livello_a_fine_minuto": 0.4510233918128655,
+  "moneta_sotto_il_livello_un_minuto_dopo": 0.38742690058479534,
+  "scarto_medio_moneta_dal_livello_%": {
+   "fine_minuto": 0.03944874256437383,
+   "minuto_dopo": 0.38343039955099684,
+   "chiusura_5m": 0.3877660897507023
+  },
+  "come_la_prova": {
+   "annuo": 0.657,
+   "anni": {
+    "2021": 1.6359,
+    "2022": 0.4121,
+    "2023": 0.3678,
+    "2024": 0.2112
+   },
+   "composto": 10.592,
+   "sharpe": 2.287,
+   "t": 3.722,
+   "p": 1.0,
+   "passa": true,
+   "discesa": -0.23
+  },
+  "fine_del_minuto": {
+   "annuo": 0.646,
+   "anni": {
+    "2021": 1.5769,
+    "2022": 0.4078,
+    "2023": 0.4357,
+    "2024": 0.1634
+   },
+   "composto": 10.192,
+   "sharpe": 2.309,
+   "t": 3.868,
+   "p": 1.0,
+   "passa": true,
+   "discesa": -0.235
+  },
+  "fine_del_minuto_dopo": {
+   "annuo": 0.651,
+   "anni": {
+    "2021": 1.5643,
+    "2022": 0.4175,
+    "2023": 0.4332,
+    "2024": 0.1896
+   },
+   "composto": 10.449,
+   "sharpe": 2.343,
+   "t": 3.916,
+   "p": 1.0,
+   "passa": true,
+   "discesa": -0.23
+  },
+  "compra_a_mercato_a_fine_minuto": {
+   "annuo": 0.628,
+   "anni": {
+    "2021": 1.4916,
+    "2022": 0.3777,
+    "2023": 0.5115,
+    "2024": 0.1304
+   },
+   "composto": 9.325,
+   "sharpe": 2.165,
+   "t": 3.717,
+   "p": 1.0,
+   "passa": true,
+   "discesa": -0.245
+  },
+  "compra_a_mercato_un_minuto_dopo": {
+   "annuo": 0.523,
+   "anni": {
+    "2021": 1.4312,
+    "2022": 0.3194,
+    "2023": 0.3333,
+    "2024": 0.0099
+   },
+   "composto": 5.788,
+   "sharpe": 1.778,
+   "t": 3.107,
+   "p": 0.999,
+   "passa": true,
+   "discesa": -0.282
+  },
+  "compra_a_mercato_a_chiusura_5m": {
+   "annuo": 0.524,
+   "anni": {
+    "2021": 1.375,
+    "2022": 0.3295,
+    "2023": 0.3972,
+    "2024": -0.0053
+   },
+   "composto": 5.931,
+   "sharpe": 1.896,
+   "t": 3.352,
+   "p": 0.999,
+   "passa": false,
+   "discesa": -0.243
+  }
+ },
+ "B": {
+  "entrate": 4307,
+  "senza_minuto": 0,
+  "limite_senza_minuto": 0,
+  "btc_da_livello_a_riempimento": [
+   -1.984,
+   -0.721,
+   -0.293,
+   -0.082,
+   0.089
+  ],
+  "btc_da_fine_minuto_a_chiusura_5m_media_%": 0.015289579576112003,
+  "btc_minuto_dopo_a_chiusura_5m_media_%": -0.01581317039007485,
+  "moneta_sotto_il_livello_a_fine_minuto": 0.4218713721848154,
+  "moneta_sotto_il_livello_un_minuto_dopo": 0.349895518922684,
+  "scarto_medio_moneta_dal_livello_%": {
+   "fine_minuto": 0.016833199474308457,
+   "minuto_dopo": 0.22996048423478618,
+   "chiusura_5m": 0.16522088210898506
+  },
+  "come_la_prova": {
+   "annuo": 0.885,
+   "anni": {
+    "2021": 2.3231,
+    "2022": 0.3752,
+    "2023": 0.5204,
+    "2024": 0.3218
+   },
+   "composto": 24.489,
+   "sharpe": 2.375,
+   "t": 4.238,
+   "p": 1.0,
+   "passa": true,
+   "discesa": -0.262
+  },
+  "fine_del_minuto": {
+   "annuo": 0.873,
+   "anni": {
+    "2021": 2.2461,
+    "2022": 0.3715,
+    "2023": 0.5989,
+    "2024": 0.2768
+   },
+   "composto": 23.532,
+   "sharpe": 2.385,
+   "t": 4.372,
+   "p": 1.0,
+   "passa": true,
+   "discesa": -0.266
+  },
+  "fine_del_minuto_dopo": {
+   "annuo": 0.911,
+   "anni": {
+    "2021": 2.3008,
+    "2022": 0.4052,
+    "2023": 0.5897,
+    "2024": 0.3469
+   },
+   "composto": 27.149,
+   "sharpe": 2.44,
+   "t": 4.454,
+   "p": 1.0,
+   "passa": true,
+   "discesa": -0.262
+  },
+  "compra_a_mercato_a_fine_minuto": {
+   "annuo": 0.794,
+   "anni": {
+    "2021": 2.0401,
+    "2022": 0.3133,
+    "2023": 0.6229,
+    "2024": 0.1985
+   },
+   "composto": 17.249,
+   "sharpe": 2.239,
+   "t": 4.037,
+   "p": 1.0,
+   "passa": true,
+   "discesa": -0.268
+  },
+  "compra_a_mercato_un_minuto_dopo": {
+   "annuo": 0.614,
+   "anni": {
+    "2021": 1.8093,
+    "2022": 0.2367,
+    "2023": 0.4644,
+    "2024": -0.0555
+   },
+   "composto": 7.983,
+   "sharpe": 1.751,
+   "t": 3.248,
+   "p": 0.998,
+   "passa": false,
+   "discesa": -0.387
+  },
+  "compra_a_mercato_a_chiusura_5m": {
+   "annuo": 0.662,
+   "anni": {
+    "2021": 1.8817,
+    "2022": 0.2239,
+    "2023": 0.4941,
+    "2024": 0.0496
+   },
+   "composto": 9.982,
+   "sharpe": 1.914,
+   "t": 3.531,
+   "p": 0.999,
+   "passa": true,
+   "discesa": -0.3
+  }
+ }
+}

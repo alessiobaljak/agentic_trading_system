@@ -1,0 +1,386 @@
+{
+ "C | prova (i peggiori)": {
+  "annuo": 0.714,
+  "anni": {
+   "2021": 1.4946,
+   "2022": 0.3602,
+   "2023": 0.4305,
+   "2024": 0.5719
+  },
+  "composto": 14.184,
+  "sharpe": 2.818,
+  "t": 4.315,
+  "p": 1.0,
+  "passa": true,
+  "discesa": -0.099,
+  "n": 581
+ },
+ "C | prova (i peggiori) | copertura alla fine del minuto dopo": {
+  "annuo": 0.704,
+  "anni": {
+   "2021": 1.4743,
+   "2022": 0.3499,
+   "2023": 0.4562,
+   "2024": 0.5366
+  },
+  "composto": 13.696,
+  "sharpe": 2.871,
+  "t": 4.394,
+  "p": 1.0,
+  "passa": true,
+  "discesa": -0.104,
+  "n": 581
+ },
+ "C | primi per minuto, nel minuto i peggiori": {
+  "annuo": 0.756,
+  "anni": {
+   "2021": 1.5943,
+   "2022": 0.4058,
+   "2023": 0.4546,
+   "2024": 0.5699
+  },
+  "composto": 16.772,
+  "sharpe": 2.889,
+  "t": 4.454,
+  "p": 1.0,
+  "passa": true,
+  "discesa": -0.092,
+  "n": 586
+ },
+ "C | primi per minuto, nel minuto i peggiori | copertura alla fine del minuto dopo": {
+  "annuo": 0.742,
+  "anni": {
+   "2021": 1.5545,
+   "2022": 0.3967,
+   "2023": 0.4801,
+   "2024": 0.5376
+  },
+  "composto": 15.953,
+  "sharpe": 2.935,
+  "t": 4.529,
+  "p": 1.0,
+  "passa": true,
+  "discesa": -0.093,
+  "n": 586
+ },
+ "C | primi per minuto, nel minuto a caso": {
+  "annuo": 0.801,
+  "anni": {
+   "2021": 1.6661,
+   "2022": 0.3829,
+   "2023": 0.5143,
+   "2024": 0.6426
+  },
+  "composto": 20.014,
+  "sharpe": 2.928,
+  "t": 4.554,
+  "p": 1.0,
+  "passa": true,
+  "discesa": -0.082,
+  "n": 589
+ },
+ "C | primi per minuto, nel minuto a caso | copertura alla fine del minuto dopo": {
+  "annuo": 0.785,
+  "anni": {
+   "2021": 1.6246,
+   "2022": 0.3728,
+   "2023": 0.5368,
+   "2024": 0.6067
+  },
+  "composto": 18.886,
+  "sharpe": 2.974,
+  "t": 4.633,
+  "p": 1.0,
+  "passa": true,
+  "discesa": -0.083,
+  "n": 589
+ },
+ "C | primi per minuto, nel minuto i migliori": {
+  "annuo": 0.895,
+  "anni": {
+   "2021": 1.7627,
+   "2022": 0.4526,
+   "2023": 0.5712,
+   "2024": 0.7954
+  },
+  "composto": 28.874,
+  "sharpe": 3.058,
+  "t": 4.884,
+  "p": 1.0,
+  "passa": true,
+  "discesa": -0.07,
+  "n": 597
+ },
+ "C | primi per minuto, nel minuto i migliori | copertura alla fine del minuto dopo": {
+  "annuo": 0.879,
+  "anni": {
+   "2021": 1.7224,
+   "2022": 0.4447,
+   "2023": 0.5922,
+   "2024": 0.7566
+  },
+  "composto": 27.254,
+  "sharpe": 3.103,
+  "t": 4.953,
+  "p": 1.0,
+  "passa": true,
+  "discesa": -0.07,
+  "n": 597
+ },
+ "A | prova (i peggiori)": {
+  "annuo": 0.657,
+  "anni": {
+   "2021": 1.6359,
+   "2022": 0.4121,
+   "2023": 0.3678,
+   "2024": 0.2112
+  },
+  "composto": 10.592,
+  "sharpe": 2.287,
+  "t": 3.722,
+  "p": 1.0,
+  "passa": true,
+  "discesa": -0.23,
+  "n": 1368
+ },
+ "A | prova (i peggiori) | copertura alla fine del minuto dopo": {
+  "annuo": 0.651,
+  "anni": {
+   "2021": 1.5643,
+   "2022": 0.4175,
+   "2023": 0.4332,
+   "2024": 0.1896
+  },
+  "composto": 10.449,
+  "sharpe": 2.343,
+  "t": 3.916,
+  "p": 1.0,
+  "passa": true,
+  "discesa": -0.23,
+  "n": 1368
+ },
+ "A | primi per minuto, nel minuto i peggiori": {
+  "annuo": 0.666,
+  "anni": {
+   "2021": 1.6457,
+   "2022": 0.4132,
+   "2023": 0.3872,
+   "2024": 0.2178
+  },
+  "composto": 11.066,
+  "sharpe": 2.342,
+  "t": 3.757,
+  "p": 1.0,
+  "passa": true,
+  "discesa": -0.229,
+  "n": 1374
+ },
+ "A | primi per minuto, nel minuto i peggiori | copertura alla fine del minuto dopo": {
+  "annuo": 0.663,
+  "anni": {
+   "2021": 1.5797,
+   "2022": 0.4152,
+   "2023": 0.4601,
+   "2024": 0.1983
+  },
+  "composto": 11.042,
+  "sharpe": 2.401,
+  "t": 3.963,
+  "p": 1.0,
+  "passa": true,
+  "discesa": -0.228,
+  "n": 1374
+ },
+ "A | primi per minuto, nel minuto a caso": {
+  "annuo": 0.766,
+  "anni": {
+   "2021": 1.8024,
+   "2022": 0.4049,
+   "2023": 0.5226,
+   "2024": 0.3325
+  },
+  "composto": 17.207,
+  "sharpe": 2.837,
+  "t": 4.258,
+  "p": 1.0,
+  "passa": true,
+  "discesa": -0.217,
+  "n": 1380
+ },
+ "A | primi per minuto, nel minuto a caso | copertura alla fine del minuto dopo": {
+  "annuo": 0.762,
+  "anni": {
+   "2021": 1.7307,
+   "2022": 0.4094,
+   "2023": 0.5973,
+   "2024": 0.3121
+  },
+  "composto": 17.099,
+  "sharpe": 2.899,
+  "t": 4.478,
+  "p": 1.0,
+  "passa": true,
+  "discesa": -0.216,
+  "n": 1380
+ },
+ "A | primi per minuto, nel minuto i migliori": {
+  "annuo": 0.858,
+  "anni": {
+   "2021": 1.8923,
+   "2022": 0.4175,
+   "2023": 0.6042,
+   "2024": 0.5188
+  },
+  "composto": 25.153,
+  "sharpe": 3.133,
+  "t": 4.699,
+  "p": 1.0,
+  "passa": true,
+  "discesa": -0.177,
+  "n": 1398
+ },
+ "A | primi per minuto, nel minuto i migliori | copertura alla fine del minuto dopo": {
+  "annuo": 0.854,
+  "anni": {
+   "2021": 1.8267,
+   "2022": 0.4199,
+   "2023": 0.6757,
+   "2024": 0.4956
+  },
+  "composto": 24.988,
+  "sharpe": 3.22,
+  "t": 4.946,
+  "p": 1.0,
+  "passa": true,
+  "discesa": -0.176,
+  "n": 1398
+ },
+ "B | prova (i peggiori)": {
+  "annuo": 0.885,
+  "anni": {
+   "2021": 2.3231,
+   "2022": 0.3752,
+   "2023": 0.5204,
+   "2024": 0.3218
+  },
+  "composto": 24.489,
+  "sharpe": 2.375,
+  "t": 4.238,
+  "p": 1.0,
+  "passa": true,
+  "discesa": -0.262,
+  "n": 4307
+ },
+ "B | prova (i peggiori) | copertura alla fine del minuto dopo": {
+  "annuo": 0.911,
+  "anni": {
+   "2021": 2.3008,
+   "2022": 0.4052,
+   "2023": 0.5897,
+   "2024": 0.3469
+  },
+  "composto": 27.149,
+  "sharpe": 2.44,
+  "t": 4.454,
+  "p": 1.0,
+  "passa": true,
+  "discesa": -0.262,
+  "n": 4307
+ },
+ "B | primi per minuto, nel minuto i peggiori": {
+  "annuo": 0.913,
+  "anni": {
+   "2021": 2.3538,
+   "2022": 0.377,
+   "2023": 0.5875,
+   "2024": 0.334
+  },
+  "composto": 27.527,
+  "sharpe": 2.461,
+  "t": 4.345,
+  "p": 1.0,
+  "passa": true,
+  "discesa": -0.253,
+  "n": 4317
+ },
+ "B | primi per minuto, nel minuto i peggiori | copertura alla fine del minuto dopo": {
+  "annuo": 0.946,
+  "anni": {
+   "2021": 2.355,
+   "2022": 0.4084,
+   "2023": 0.6591,
+   "2024": 0.3602
+  },
+  "composto": 31.386,
+  "sharpe": 2.543,
+  "t": 4.581,
+  "p": 1.0,
+  "passa": true,
+  "discesa": -0.258,
+  "n": 4317
+ },
+ "B | primi per minuto, nel minuto a caso": {
+  "annuo": 1.032,
+  "anni": {
+   "2021": 2.3717,
+   "2022": 0.4531,
+   "2023": 0.7923,
+   "2024": 0.5129
+  },
+  "composto": 45.833,
+  "sharpe": 2.911,
+  "t": 5.031,
+  "p": 1.0,
+  "passa": true,
+  "discesa": -0.231,
+  "n": 4337
+ },
+ "B | primi per minuto, nel minuto a caso | copertura alla fine del minuto dopo": {
+  "annuo": 1.065,
+  "anni": {
+   "2021": 2.3766,
+   "2022": 0.4809,
+   "2023": 0.8657,
+   "2024": 0.5385
+  },
+  "composto": 52.22,
+  "sharpe": 2.992,
+  "t": 5.255,
+  "p": 1.0,
+  "passa": true,
+  "discesa": -0.234,
+  "n": 4337
+ },
+ "B | primi per minuto, nel minuto i migliori": {
+  "annuo": 1.166,
+  "anni": {
+   "2021": 2.4914,
+   "2022": 0.531,
+   "2023": 0.9445,
+   "2024": 0.6976
+  },
+  "composto": 78.53,
+  "sharpe": 3.323,
+  "t": 5.797,
+  "p": 1.0,
+  "passa": true,
+  "discesa": -0.26,
+  "n": 4359
+ },
+ "B | primi per minuto, nel minuto i migliori | copertura alla fine del minuto dopo": {
+  "annuo": 1.201,
+  "anni": {
+   "2021": 2.4943,
+   "2022": 0.5641,
+   "2023": 1.0177,
+   "2024": 0.7281
+  },
+  "composto": 89.913,
+  "sharpe": 3.401,
+  "t": 6.058,
+  "p": 1.0,
+  "passa": true,
+  "discesa": -0.265,
+  "n": 4359
+ }
+}

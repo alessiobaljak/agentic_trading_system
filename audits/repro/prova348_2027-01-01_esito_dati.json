@@ -1,0 +1,92 @@
+{
+ "C": {
+  "entrate": 581,
+  "rapporto_ore_contro_5m_max": 0.0,
+  "rapporto_non_verificabile": 0,
+  "ultima_ora_con_minuti_senza_scambi": 5,
+  "con_piu_di_10_minuti_fermi": 0,
+  "chiusura_ora_oltre_3_per_cento_dalla_mediana_degli_ultimi_10_minuti": 21,
+  "sopra_3": 13,
+  "media_quota_senza_questi_pct": 0.49756023575875385,
+  "media_quota_pct": 0.48733863733316723,
+  "giorni_dalla_quotazione_minimo": 35,
+  "entro_60_giorni": 44,
+  "quota_entro_60_giorni": 0.17110855590394564,
+  "usd_venduti_nel_minuto_su_ordine": [
+   500.2,
+   932.1,
+   1292.2,
+   2237.0,
+   4554.3
+  ],
+  "minuti_con_meno_di_10_volte": 0,
+  "minuti_con_meno_di_1_volta": 0,
+  "minuto_del_riempimento": {
+   "0": 55,
+   "1": 108,
+   "2": 155,
+   "3": 135,
+   "4": 128
+  }
+ },
+ "A": {
+  "entrate": 1368,
+  "rapporto_ore_contro_5m_max": 0.0,
+  "rapporto_non_verificabile": 0,
+  "ultima_ora_con_minuti_senza_scambi": 5,
+  "con_piu_di_10_minuti_fermi": 0,
+  "chiusura_ora_oltre_3_per_cento_dalla_mediana_degli_ultimi_10_minuti": 25,
+  "sopra_3": 16,
+  "media_quota_senza_questi_pct": 0.1954960471421567,
+  "media_quota_pct": 0.19054661395337566,
+  "giorni_dalla_quotazione_minimo": 32,
+  "entro_60_giorni": 102,
+  "quota_entro_60_giorni": 0.14610866425813115,
+  "usd_venduti_nel_minuto_su_ordine": [
+   234.6,
+   500.2,
+   812.5,
+   1707.9,
+   3876.8
+  ],
+  "minuti_con_meno_di_10_volte": 0,
+  "minuti_con_meno_di_1_volta": 0,
+  "minuto_del_riempimento": {
+   "0": 177,
+   "1": 274,
+   "2": 276,
+   "3": 284,
+   "4": 357
+  }
+ },
+ "B": {
+  "entrate": 4307,
+  "rapporto_ore_contro_5m_max": 0.0,
+  "rapporto_non_verificabile": 7,
+  "ultima_ora_con_minuti_senza_scambi": 8,
+  "con_piu_di_10_minuti_fermi": 1,
+  "chiusura_ora_oltre_3_per_cento_dalla_mediana_degli_ultimi_10_minuti": 46,
+  "sopra_3": 36,
+  "media_quota_senza_questi_pct": 0.0795669389078566,
+  "media_quota_pct": 0.07995269450033281,
+  "giorni_dalla_quotazione_minimo": 31,
+  "entro_60_giorni": 263,
+  "quota_entro_60_giorni": 0.09917358174139004,
+  "usd_venduti_nel_minuto_su_ordine": [
+   48.9,
+   147.8,
+   246.3,
+   599.3,
+   1569.6
+  ],
+  "minuti_con_meno_di_10_volte": 1,
+  "minuti_con_meno_di_1_volta": 0,
+  "minuto_del_riempimento": {
+   "0": 612,
+   "1": 826,
+   "2": 935,
+   "3": 982,
+   "4": 952
+  }
+ }
+}

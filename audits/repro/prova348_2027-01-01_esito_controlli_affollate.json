@@ -1,0 +1,113 @@
+{
+ "A": {
+  "candele": 61,
+  "entrate": 339,
+  "quota_del_guadagno": 0.1422849867084475,
+  "senza_quelle_candele": {
+   "annuo": 0.742,
+   "anni": {
+    "2021": 1.7399,
+    "2022": 0.3683,
+    "2023": 0.511,
+    "2024": 0.3489
+   },
+   "composto": 15.558,
+   "sharpe": 2.744,
+   "t": 4.392,
+   "p": 1.0,
+   "passa": true,
+   "discesa": -0.184,
+   "n": 1246
+  },
+  "copertura_cinque_minuti_dopo": {
+   "annuo": 0.644,
+   "anni": {
+    "2021": 1.5753,
+    "2022": 0.4482,
+    "2023": 0.4104,
+    "2024": 0.1413
+   },
+   "composto": 10.076,
+   "sharpe": 2.284,
+   "t": 3.794,
+   "p": 1.0,
+   "passa": true,
+   "discesa": -0.223
+  },
+  "entrate_con_bitcoin_sopra_100000": 11
+ },
+ "B": {
+  "candele": 117,
+  "entrate": 708,
+  "quota_del_guadagno": 0.027673301019206627,
+  "senza_quelle_candele": {
+   "annuo": 1.065,
+   "anni": {
+    "2021": 2.437,
+    "2022": 0.4495,
+    "2023": 0.9464,
+    "2024": 0.426
+   },
+   "composto": 51.927,
+   "sharpe": 2.978,
+   "t": 5.231,
+   "p": 1.0,
+   "passa": true,
+   "discesa": -0.256,
+   "n": 4058
+  },
+  "copertura_cinque_minuti_dopo": {
+   "annuo": 0.915,
+   "anni": {
+    "2021": 2.4004,
+    "2022": 0.4048,
+    "2023": 0.5686,
+    "2024": 0.2867
+   },
+   "composto": 27.626,
+   "sharpe": 2.439,
+   "t": 4.329,
+   "p": 1.0,
+   "passa": true,
+   "discesa": -0.252
+  },
+  "entrate_con_bitcoin_sopra_100000": 20
+ },
+ "C": {
+  "candele": 30,
+  "entrate": 216,
+  "quota_del_guadagno": 0.3771042839776736,
+  "senza_quelle_candele": {
+   "annuo": 0.702,
+   "anni": {
+    "2021": 1.4512,
+    "2022": 0.408,
+    "2023": 0.3913,
+    "2024": 0.5584
+   },
+   "composto": 13.685,
+   "sharpe": 2.961,
+   "t": 4.89,
+   "p": 1.0,
+   "passa": true,
+   "discesa": -0.118,
+   "n": 502
+  },
+  "copertura_cinque_minuti_dopo": {
+   "annuo": 0.738,
+   "anni": {
+    "2021": 1.5449,
+    "2022": 0.3682,
+    "2023": 0.4765,
+    "2024": 0.5615
+   },
+   "composto": 15.52,
+   "sharpe": 2.807,
+   "t": 4.329,
+   "p": 1.0,
+   "passa": true,
+   "discesa": -0.091
+  },
+  "entrate_con_bitcoin_sopra_100000": 3
+ }
+}

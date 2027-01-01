@@ -9,6 +9,8 @@ Periodo: solo 2021-2024. Regole: `TRECENTOQUARANTOTTESIMA.md` (compreso «Chiuso
 | B | +5% | 4307 | +88,5% | +2449% | -26,2% | 4,24 | 0,9999 | +18,1% | PROMETTENTE |
 | C | +12% | 581 | +71,4% | +1418% | -9,9% | 4,31 | 1,0000 | +35,0% | PROMETTENTE |
 
+**Discesa minuto per minuto** (revisore, 1° gennaio 2027): il 19 maggio 2021 la C arriva a −35,1%, la A a −37,1%, la B a −35,6%; la tabella sopra guarda solo le mezzanotti.
+
 Versione che si aprirebbe per le regole (t più alto fra quelle che passano): **C**. Non è un giudizio di validità: lo dà il revisore.
 
 ## La prova come è scritta

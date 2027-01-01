@@ -1,0 +1,65 @@
+{
+ "C 2021-05-19": {
+  "posizioni": 14,
+  "senza_mark": 0,
+  "minimo_dal_conto_di_mezzanotte": -0.28048765283061855,
+  "chiusure_dei_minuti": -0.2512046169266386,
+  "dal_massimo_del_conto_minimi": -0.2804876528306185,
+  "dal_massimo_chiusure": -0.25120461692663854,
+  "a_fine_giornata": -0.09885231462543165
+ },
+ "C 2021-04-18": {
+  "posizioni": 10,
+  "senza_mark": 0,
+  "minimo_dal_conto_di_mezzanotte": -0.1345900795064848,
+  "chiusure_dei_minuti": -0.11949470293227529,
+  "dal_massimo_del_conto_minimi": -0.13459007950648483,
+  "dal_massimo_chiusure": -0.11949470293227527,
+  "a_fine_giornata": 0.06668458030149593
+ },
+ "C 2021-09-07": {
+  "posizioni": 13,
+  "senza_mark": 0,
+  "minimo_dal_conto_di_mezzanotte": -0.14434224650178892,
+  "chiusure_dei_minuti": -0.10942424236313317,
+  "dal_massimo_del_conto_minimi": -0.14434224650178895,
+  "dal_massimo_chiusure": -0.10942424236313308,
+  "a_fine_giornata": 0.010313398427052478
+ },
+ "C 2024-01-03": {
+  "posizioni": 10,
+  "senza_mark": 0,
+  "minimo_dal_conto_di_mezzanotte": -0.1631437894637272,
+  "chiusure_dei_minuti": -0.11890438448320124,
+  "dal_massimo_del_conto_minimi": -0.1631437894637272,
+  "dal_massimo_chiusure": -0.11890438448320118,
+  "a_fine_giornata": -0.016418566701597914
+ },
+ "C 2023-06-10": {
+  "posizioni": 10,
+  "senza_mark": 0,
+  "minimo_dal_conto_di_mezzanotte": -0.151933293350901,
+  "chiusure_dei_minuti": -0.14052417284944604,
+  "dal_massimo_del_conto_minimi": -0.151933293350901,
+  "dal_massimo_chiusure": -0.14052417284944596,
+  "a_fine_giornata": 0.005232599958460149
+ },
+ "A 2021-05-19": {
+  "posizioni": 12,
+  "senza_mark": 0,
+  "minimo_dal_conto_di_mezzanotte": -0.3108231258913497,
+  "chiusure_dei_minuti": -0.2814281657264679,
+  "dal_massimo_del_conto_minimi": -0.31082312589134975,
+  "dal_massimo_chiusure": -0.2814281657264678,
+  "a_fine_giornata": -0.17313447903370915
+ },
+ "A 2021-04-18": {
+  "posizioni": 12,
+  "senza_mark": 0,
+  "minimo_dal_conto_di_mezzanotte": -0.1413994714682233,
+  "chiusure_dei_minuti": -0.12802275438439448,
+  "dal_massimo_del_conto_minimi": -0.15721063716524797,
+  "dal_massimo_chiusure": -0.14408025290240667,
+  "a_fine_giornata": 0.04169632802079071
+ }
+}

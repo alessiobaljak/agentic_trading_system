@@ -1,0 +1,54 @@
+{
+ "A": {
+  "100 USDT": {
+   "una_volta": 1.0,
+   "dieci_volte": 1.0
+  },
+  "1000 USDT": {
+   "una_volta": 1.0,
+   "dieci_volte": 0.9830508474576272
+  },
+  "3000 USDT": {
+   "una_volta": 1.0,
+   "dieci_volte": 0.9491525423728814
+  },
+  "5000 USDT": {
+   "una_volta": 1.0,
+   "dieci_volte": 0.9152542372881356
+  },
+  "10000 USDT": {
+   "una_volta": 0.9830508474576272,
+   "dieci_volte": 0.8135593220338984
+  },
+  "30000 USDT": {
+   "una_volta": 0.9491525423728814,
+   "dieci_volte": 0.7288135593220338
+  }
+ },
+ "C": {
+  "100 USDT": {
+   "una_volta": 1.0,
+   "dieci_volte": 1.0
+  },
+  "1000 USDT": {
+   "una_volta": 1.0,
+   "dieci_volte": 0.9833333333333333
+  },
+  "3000 USDT": {
+   "una_volta": 1.0,
+   "dieci_volte": 0.9166666666666666
+  },
+  "5000 USDT": {
+   "una_volta": 0.9833333333333333,
+   "dieci_volte": 0.9
+  },
+  "10000 USDT": {
+   "una_volta": 0.9833333333333333,
+   "dieci_volte": 0.8166666666666667
+  },
+  "30000 USDT": {
+   "una_volta": 0.9166666666666666,
+   "dieci_volte": 0.7166666666666667
+  }
+ }
+}
