@@ -371,6 +371,7 @@ proprietario del 21 dicembre: rendere più della borsa senza scendere di più, i
 | 351 | Comprare la sera chi crolla senza notizie della società e vendere al mattino | in corso | in calcolo | non aperto |
 | 352 | Vendere la società quando il suo socio chiude l'accordo | no | F (57 casi in nove anni, ne servivano 60) | non aperto |
 | 353 | Comprare le azioni dove le macchine cancellano poche proposte | no | B (−9,8% contro 14,8% l'anno) | non aperto |
+| 354 | Vendere le azioni appena nate quando le banche smettono di sostenerle | in corso | in calcolo | non aperto |
 
 
 ## I numeri della versione migliore di ogni prova (2016-2024)
