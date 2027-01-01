@@ -18,7 +18,7 @@ from pathlib import Path
 
 CARTELLA = Path(__file__).resolve().parents[1] / "domande"
 FILE = CARTELLA / "risposte.json"
-AREE = ("crypto", "azioni")
+AREE = ("crypto", "azioni", "forex")
 PEZZI = 4                     # una risposta scritta a mano può occupare fino a quattro voci: <id>, <id>--2, <id>--3, <id>--4 (dashboard/app/lib/domande.ts)
 _SEGRETO = re.compile(r"[\w.+-]+@[\w-]+\.[\w.]+|(?=[A-Za-z0-9_+/=-]*\d)(?=[A-Za-z0-9_+/=-]*[A-Za-z])[A-Za-z0-9_+/=-]{24,}")
 
@@ -68,6 +68,8 @@ def nuove(cartella: Path = CARTELLA) -> list[str]:
         return []
     righe = []
     for area in AREE:
+        if not (cartella / f"{area}.json").exists():        # un'area appena nata non ha ancora domande
+            continue
         d = json.loads((cartella / f"{area}.json").read_text(encoding="utf-8"))
         aperte = d.get("domande", [])
         for x in aperte:

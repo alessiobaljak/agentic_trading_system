@@ -105,34 +105,34 @@ Il proprietario: «serve creare un altro agente separato sia per crypto che per 
 Il proprietario, 31 dicembre 2026: «le due sessioni crypto e stock devono seguire stessi processi, protocollo, agenti e modi di lavorare; quello che cambia possono essere solo gli agenti scout e ricercatore, che pensano e cercano, per essere specifici del settore in cui operano».
 * **Un agente esegue e basta**: `installer`, l'installatore (31 dicembre 2026). Porta sulla macchina la versione che la sessione principale ha ordinato; non decide, non toglie, non riavvia (sezione 5c).
 * **Sei agenti sono uno solo per tutti**, stesso file: backtest-auditor (giudica), strategy-improver (ogni giorno un passo su una strategia in corso), strategy-combiner (il regista, sezione 4b), live-path-reviewer (codice degli ordini), gate2-reconciler (ogni lunedì: paper e demo contro la ricerca), portfolio-allocator (ogni lunedì: quale strategia e quanto capitale).
-* **Due agenti hanno un file per settore**: chi cerca e chi calcola. Crypto: `strategy-scout` e `strategy-researcher`. Azioni: `strategy-scout-azioni` e `strategy-researcher-azioni`. La parte fra i segni «UGUALE PER TUTTE LE AREE» è identica parola per parola nei due file (`tests/test_agenti_uguali.py`): cambia solo quello che riguarda il mercato.
+* **Due agenti hanno un file per settore**: chi cerca e chi calcola. Crypto: `strategy-scout` e `strategy-researcher`. Azioni: `strategy-scout-azioni` e `strategy-researcher-azioni`. Forex: `strategy-scout-forex` e `strategy-researcher-forex`. La parte fra i segni «UGUALE PER TUTTE LE AREE» è identica parola per parola in tutti i file (`tests/test_agenti_uguali.py`): cambia solo quello che riguarda il mercato.
 * **Il percorso è uno**: scout → regole salvate prima → verifica → ricercatore → esame → revisore → secondo periodo una volta sola → paper → regista → confronto e capitale del lunedì → demo e soldi veri con l'ok del proprietario. Gli incarichi a chi cerca e a chi calcola sono fissi e senza risultati di altre prove (`research/INCARICHI.md`, `stock/INCARICHI.md`).
 * Ogni sessione è la sessione principale della sua area: dirige, implementa, salva. Un agente lavora per l'area che lo chiama e scrive solo nella sua memoria (sezione 5b).
 * Un'area non cambia da sola un passo, un agente o l'esame: lo propone al proprietario. Se una trova un modo migliore, il custode lo porta anche all'altra. Il controllo è `python3 -m scripts.parita_aree`, ogni lunedì (`docs/parita_aree.md`).
 * Una sessione già aperta può non vedere gli agenti nuovi (l'elenco si legge all'avvio): si chiama un agente generico con l'incarico di leggere e seguire il file dell'agente.
 
 ## 5b. La scheda di ogni area (quello che cambia fra un mercato e l'altro, e basta)
-| | Crypto | Azioni |
-|---|---|---|
-| Mercato e conti | perpetui in USDT di Binance; due demo, conti paper, conto vero spento | azioni e fondi americani, Alpaca; due demo, paper a tavolino |
-| Strategie in corso | `docs/state.md`, `docs/SESSION_STATE.md` | `stock/STATO.md`, `stock/paper/STATO_PAPER.md` |
-| Periodo di sviluppo, poi periodo chiuso | 2021-2024, poi 2025-2026 (`research/VAULT.md`) | 2016-2024, poi 2025-2026 (`stock/VAULT.md`) |
-| Registro delle prove | `research/REGISTRO.md`; varianti in `research/trials/` | `stock/REGISTRO.md`; varianti in ogni `stock/ricerca/prova_NNN/` |
-| Metodo e costi | `research/programma7/METODO_PROVE.md` | `stock/README.md` |
-| Esame | netto positivo, ogni anno positivo, t robusto da 3, probabilità da 0,80 (`research/programma6/asticella.py`) | più dello SPY con discesa non peggiore, nessun anno in perdita (oltre gli interessi sui contanti), t robusto da 3, probabilità da 0,80 (`stock/ricerca/giudizio.py`) |
-| Prova che le regole vengono prima del risultato | `git log` sul file delle regole | `python3 -m scripts.parita_aree` (la storia di git delle azioni resta chiusa) |
-| Anno | 365 giorni | 252 sedute |
-| Capitale | 1.000 USDT sul demo e sui conti nuovi, 10.000 sui paper di sempre | 10.000 $ |
-| Costo di tenere le posizioni | funding | interessi sul debito, prestito dei corti, dividendi |
-| Piano del miglioratore | `research/programma7/MIGLIORARE_G1.md`, `MIGLIORARE_F5.md`; diario `research/miglioramenti/LOG.md` | `stock/miglioramenti/PIANO.md` e `LOG.md` |
-| Memoria del revisore | `audits/` | `stock/revisioni/` |
-| Memoria del revisore degli ordini | `reviews/` | `stock/revisioni/` |
-| Memoria del confronto settimanale | `gate2/` | `stock/revisioni/` |
-| Memoria di chi sceglie il capitale | `allocazione/` | `stock/revisioni/` |
-| Memoria del regista | `research/insieme/` | `stock/insieme/` |
-| Codice che manda ordini | `bot/` | `stock/servizio/`, `stock/demo2/`, `stock/demo_notte/` |
-| Numeri veri di conto e paper | `ops/results/`, `docs/state.md` | `ops/aree/stock/results/`, `stock/paper/` |
-| Domande per il proprietario | `domande/crypto.json` | `domande/azioni.json` |
+| | Crypto | Azioni | Forex |
+|---|---|---|---|
+| Mercato e conti | perpetui in USDT di Binance; due demo, conti paper, conto vero spento | azioni e fondi americani, Alpaca; due demo, paper a tavolino | tutte le coppie di valute (principali, incroci, scandinave, emergenti); conti paper con i prezzi veri in tempo reale, nessun conto demo |
+| Strategie in corso | `docs/state.md`, `docs/SESSION_STATE.md` | `stock/STATO.md`, `stock/paper/STATO_PAPER.md` | cartella forex, file STATO e cartella paper |
+| Periodo di sviluppo, poi periodo chiuso | 2021-2024, poi 2025-2026 (`research/VAULT.md`) | 2016-2024, poi 2025-2026 (`stock/VAULT.md`) | 2016-2024, poi 2025-2026 (VAULT nella cartella forex) |
+| Registro delle prove | `research/REGISTRO.md`; varianti in `research/trials/` | `stock/REGISTRO.md`; varianti in ogni `stock/ricerca/prova_NNN/` | REGISTRO nella cartella forex; varianti nella cartella di ogni prova |
+| Metodo e costi | `research/programma7/METODO_PROVE.md` | `stock/README.md` | README nella cartella forex |
+| Esame | netto positivo, ogni anno positivo, t robusto da 3, probabilità da 0,80 (`research/programma6/asticella.py`) | più dello SPY con discesa non peggiore, nessun anno in perdita (oltre gli interessi sui contanti), t robusto da 3, probabilità da 0,80 (`stock/ricerca/giudizio.py`) | netto positivo dopo differenza fra i prezzi e interessi della notte, nessun anno in perdita, t robusto da 3, probabilità da 0,80; la regola si giudica sul gruppo di coppie deciso prima |
+| Prova che le regole vengono prima del risultato | `git log` sul file delle regole | `python3 -m scripts.parita_aree` (la storia di git delle azioni resta chiusa) | `git log` sul file delle regole |
+| Anno | 365 giorni | 252 sedute | 260 giorni di scambi |
+| Capitale | 1.000 USDT sul demo e sui conti nuovi, 10.000 sui paper di sempre | 10.000 $ | 10.000 $ per strategia, leva scritta prima, al massimo 5 volte |
+| Costo di tenere le posizioni | funding | interessi sul debito, prestito dei corti, dividendi | interessi della notte nei due versi, con il margine dell'intermediario |
+| Piano del miglioratore | `research/programma7/MIGLIORARE_G1.md`, `MIGLIORARE_F5.md`; diario `research/miglioramenti/LOG.md` | `stock/miglioramenti/PIANO.md` e `LOG.md` | cartella miglioramenti nella cartella forex |
+| Memoria del revisore | `audits/` | `stock/revisioni/` | cartella revisioni nella cartella forex |
+| Memoria del revisore degli ordini | `reviews/` | `stock/revisioni/` | cartella revisioni nella cartella forex |
+| Memoria del confronto settimanale | `gate2/` | `stock/revisioni/` | cartella revisioni nella cartella forex |
+| Memoria di chi sceglie il capitale | `allocazione/` | `stock/revisioni/` | cartella revisioni nella cartella forex |
+| Memoria del regista | `research/insieme/` | `stock/insieme/` | cartella insieme nella cartella forex |
+| Codice che manda ordini | `bot/` | `stock/servizio/`, `stock/demo2/`, `stock/demo_notte/` | nessuno: solo conti finti; il servizio sulla macchina nella cartella forex, rivisto lo stesso |
+| Numeri veri di conto e paper | `ops/results/`, `docs/state.md` | `ops/aree/stock/results/`, `stock/paper/` | cartella paper nella cartella forex |
+| Domande per il proprietario | `domande/crypto.json` | `domande/azioni.json` | file forex in `domande/` |
 
 
 ## 5c. Le installazioni sulla macchina (31 dicembre 2026)
@@ -233,3 +233,4 @@ Solo il proprietario, in modo esplicito. Il cambio lo scrive la sessione custode
 * **31 dicembre 2026**: sezione 5 riscritta e sezione 5b nuova, dal proprietario: «le due sessioni crypto e stock devono seguire stessi processi, protocollo, agenti e modi di lavorare [...] quello che cambia possono essere solo gli agenti scout e ricercatore». Sei agenti uguali per tutti, due divisi per settore, un controllo ogni lunedì.
 * **31 dicembre 2026, più tardi**: «Sì correggi» (il controllo delle aree fermava per errore i comandi delle azioni: riscritta la lettura dei comandi, nessun permesso in più) e «per quanto riguarda gli anni metti per ora nessuno in perdita» (sezione 4, punto 4, tutte le aree, dalle prove nuove).
 * **31 dicembre 2026, tarda mattina**: sezione 4, punto 6, tutte le aree: fuori dal paper e dalla dashboard chi ha un anno in perdita, una scheda per strategia, i demo solo come prova degli ordini (il proprietario: «deve seguire le regole che gli abbiamo dato»). Controllo nuovo in `scripts/parita_aree.py`.
+* **1° gennaio 2027**: terza area, il forex, dal proprietario: «una nuova sessione questa volta dedicata a fare trading su forex (GBP/JPY, etc) provando tutte le valute [...] seguendo esattamente lo stesso processo tuo e delle stock, quello che cambia sarà ricercatore e scout». Agenti di settore, colonna in 5b, `docs/avvio_sessioni/forex.md`.

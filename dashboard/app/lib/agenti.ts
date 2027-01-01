@@ -81,7 +81,7 @@ export interface Evento {
   implicito?: boolean;
 }
 
-export const areaDi = (titolo: string): AreaAgenti => (/^azioni\b/i.test(titolo) ? 'azioni' : 'crypto');
+export const areaDi = (titolo: string): AreaAgenti | 'forex' => (/^azioni\b/i.test(titolo) ? 'azioni' : /^forex\b/i.test(titolo) ? 'forex' : 'crypto');
 
 /** I pezzi di un titolo, divisi dai «;» fuori dalle parentesi. */
 export function pezzi(titolo: string): string[] {
