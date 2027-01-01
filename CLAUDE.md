@@ -171,6 +171,7 @@ lei. E' gia' successo per settimane.
 
 ## L'obiettivo finale, detto dal proprietario il 23 set 2026
 
+**Il metro, detto dal proprietario il 1° gennaio 2027**: in guadagno **ogni mese quando si può, ogni anno sempre** («non ho mai detto ogni gg ma ogni mese sì o almeno ogni anno questo sempre»).
 Fare in modo che questo sistema **massimizzi vincite e profitti giorno dopo giorno**,
 come farebbe un esperto di trading crypto — ma **tutto con criterio, logica e
 precisione**: un numero va con la sua fonte, una modifica passa dal gate, il paper
