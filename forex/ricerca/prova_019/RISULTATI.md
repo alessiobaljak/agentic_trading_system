@@ -137,3 +137,6 @@ Il controllo comune dei dati (vedi sopra); la notte tripla a mano; le ore delle 
 
 ## Letture delle regole
 Tutte in `AMBIGUITA.md`.
+
+## Nota della sessione principale (1° gennaio 2027)
+Nella tabella delle coppie da sole i numeri sono il guadagno **di tutti i nove anni**, non di un anno: i rendimenti annui sono nella colonna `rendimento_annuo` di `per_coppia.csv` (il più alto con 4 ore è USDCAD, +0,71% l'anno; il più basso con 1 ora ZARJPY). Gli esiti non cambiano.
