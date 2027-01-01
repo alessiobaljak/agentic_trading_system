@@ -1,0 +1,10 @@
+{
+ "passano": 0,
+ "giri": 200,
+ "annuo_mediano": -0.033058425998330865,
+ "annuo_95": -0.0037843052821427826,
+ "vera_annuo_barre": -0.007574008534534604,
+ "quota_giri_sopra_la_vera": 0.08,
+ "sharpe_mediano": -0.4493536210637363,
+ "vera_sharpe": -0.0674518245948629
+}

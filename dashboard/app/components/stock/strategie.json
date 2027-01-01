@@ -16793,9 +16793,22 @@
   {
    "numero": 345,
    "nome": "Comprare le società i cui dirigenti parlano più sereno di prima, vendere quelle più cupe",
-   "esito": "in corso",
-   "perche": "in calcolo",
-   "motivi": [],
+   "esito": "no",
+   "perche": "A, B, E (−0,8% contro 14,4% l'anno: nelle società grandi il tono non dice quasi niente)",
+   "motivi": [
+    {
+     "lettera": "A",
+     "frase": "Il guadagno c'è ma i costi se lo mangiano"
+    },
+    {
+     "lettera": "B",
+     "frase": "Non c'è proprio un vantaggio"
+    },
+    {
+     "lettera": "E",
+     "frase": "Perde soldi in qualche anno"
+    }
+   ],
    "con_numeri": false,
    "riga_tabella": null,
    "versione": null,
