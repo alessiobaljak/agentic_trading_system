@@ -1480,8 +1480,13 @@ Dalla ricerca dei dati mai usati. Le liquidazioni di Gate si possono rileggere s
 e il guadagno stimato delle opzioni è circa 1 USDT l'anno su 1.000: non si fa subito. Da decidere entro marzo 2027 (le liquidazioni di Gate di ottobre 2026 scadono ad aprile).
 
 ### P82 — I dati pieni anche per le strategie in corso (1° gennaio 2027)
-Fatto per le prove nuove: `research/src/lettori.py` ha i tassi veri di ICP, TLM e BNX (995 giorni-moneta che nel pannello comune sono una media), la fine vera di BNX (119,93 l'11 febbraio 2023 e non 85,59 il 31 gennaio), i cinque giorni del 2022 e 1.414 giorni-moneta a 1 ora. Il pannello comune (`seconda.pannello`), che calcola F5, G1 e le altre in corso, non è stato toccato.
-Da decidere con la misura dell'effetto (in corso il 1° gennaio): se cambia qualcosa che conta, si propone il pannello pieno anche per loro, con i numeri di prima accanto.
+Le prove nuove usano già i dati pieni (`research/src/lettori.py`). Il pannello comune, che calcola F5, G1 e le altre in corso, ha ancora tre difetti del 2021-2023: il funding di ICP, TLM e BNX è **zero** in 995 giorni (più gennaio 2023 di BNX, non segnato), BNX finisce undici giorni prima, cinque giorni del 2022 mancano a 48 monete.
+Effetto misurato due volte, da zero (al 300%, con lo stop): F5 da 96.057 a 99.546 (+3,6%), F5 con la tendenza e il tetto da 1.884.142 a 1.862.533 (−1,1%), G1 da 73.295 a 70.352 (−4,0%), G11 da 135.135 a 143.509 (+6,2%). Nessun anno negativo, cadute e giorni degli stop identici, nessuna decisione diversa nel 2025-2026. Il 2023 di G1 e G11 scende a +4,9%; il voto di G1 sul 2021-2024 va da 2,78 a 2,73 (era già sotto 3).
+Da fare con calma: il pannello pieno anche per loro, con i numeri di prima accanto (lo storico in dashboard non si tocca senza il sì del proprietario). I due difetti di BNX si correggono insieme.
+
+### P85 — Due cose piccole nel bot, dalla stessa misura (1° gennaio 2027)
+* `bot/portafoglio/f5.py`, `funding_7`: se mancasse un giorno di tassi in mezzo ai sette, varrebbe zero senza avviso. Oggi non succede; va trattato come «non letto». Nel prossimo gruppo di modifiche al percorso degli ordini, con il revisore.
+* Una moneta che Binance chiude fra un lunedì e l'altro, con l'avviso arrivato dopo il lunedì, nel paper di F5 resta valutata al prezzo di riferimento anche dopo la chiusura. Sul demo e sul conto vero la chiude Binance. Oggi nessun perpetuo ha una chiusura fissata.
 
 ### P83 — Le cose rimandate dalla revisione degli agenti (1° gennaio 2027)
 Rapporto `audits/reports/2027-01-01-REVISIONE_AGENTI.md`. Rimandate apposta (un progetto grande alla volta):
