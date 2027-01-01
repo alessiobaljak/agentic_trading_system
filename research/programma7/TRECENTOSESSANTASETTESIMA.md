@@ -8,6 +8,13 @@ La 362 A guadagna in tutti e quattro gli anni ma il 7 giugno 2022 una sola monet
 
 ## Fonte e perché, dati, universo, segnale, ordini del lunedì, spese, funding, abbinamento
 Come la 362, versione A: finestre 7 e 60 giorni, dati di Coinbase già in casa, stesso programma del segnale.
+Ricopiato qui per non dover aprire altri file:
+* **Perché**: il denaro americano al dettaglio entra quasi solo dalle borse regolate, prima fra tutte Coinbase. Se la parte di volume fatta lì cresce rispetto a Binance, arriva un compratore diverso, a ondate e lentamente (sfondo: Makarov e Schoar 2020; l'uso come segnale è un'idea nostra).
+* **Dati**: candele giornaliere di Coinbase e pannello di Binance, lette con le funzioni di `research/programma7/trecentosessantaduesima.py`; il conto di partenza è `trecentosessantaduesima_conto.py`. Il codice si legge e si importa; non si modifica.
+* **Universo**: ogni lunedì le 100 monete con la mediana del volume in USDT più alta nei 30 giorni fino alla domenica compresa; entrano nel segnale quelle con i dati di Coinbase; servono tutti i 67 giorni con volume sopra zero sulle due borse; con meno di 25 monete con il segnale si resta in contanti.
+* **Segnale**: q = volume di Coinbase in dollari (volume in monete × chiusura del giorno), sommato su 7 giorni, diviso (lo stesso + volume in USDT del perpetuo di Binance sui 7 giorni); q di prima = lo stesso sui 60 giorni precedenti ai 7; segnale = ln(q) − ln(q di prima).
+* **Ordini**: lunedì all'apertura, a mercato, spese e funding veri; si scambia la sola differenza. Compro il quinto più alto (per difetto), 50% del conto a pesi uguali; vendo il quinto più basso, 50% a pesi uguali.
+* **Abbinamento**: mediana del rapporto dei prezzi nei primi 7 giorni comuni fra 0,9 e 1,1, colonna per colonna. Una moneta in posizione che il lunedì non ha più il segnale si chiude. IOTX resta.
 
 ## La protezione
 * **Livello**: 1,5 volte il prezzo d'apertura del lunedì in cui la posizione è stata aperta o riportata al suo peso; ogni lunedì il livello riparte dal prezzo di quel lunedì.
