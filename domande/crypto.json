@@ -1,6 +1,6 @@
 {
  "nota": "Le domande della sessione crypto per il proprietario, mostrate in dashboard («Domande per te»). Regole in domande/README.md.",
- "aggiornato": "2027-01-01T20:50:00Z",
+ "aggiornato": "2027-01-01T21:25:00Z",
  "domande": [
   {
    "id": "leva-conto-vero",
@@ -65,21 +65,21 @@
    "quandoVuoi": true
   },
   {
-   "id": "ordine-tre-mesi",
-   "titolo": "Lasciamo da parte l'ordine in attesa sul contratto a tre mesi?",
+   "id": "tre-idee-quasi",
+   "titolo": "Lasciamo da parte queste tre idee a cui mancano uno o due criteri?",
    "del": "2027-01-01",
-   "testo": "Compra con un ordine fermo l'1% sotto il prezzo sul contratto a tre mesi di Bitcoin ed Ether, si copre e aspetta la scadenza. Guadagna in tutti e quattro gli anni, ma pochissimo, e le manca uno dei quattro criteri dell'esame.",
+   "testo": "Sul 2021-2024 guadagnano, ma non passano l'esame. Per regola te lo chiedo prima di metterle da parte.",
    "punti": [
-    "2021-2024: +7,2% in tutto, circa 1,8% l'anno senza leva.",
-    "Solo 32 casi in quattro anni: il voto è 2 invece di 3, può essere fortuna.",
-    "Senza le cinque operazioni migliori resta l'1,1% in quattro anni.",
-    "Il guadagno viene tutto dal funding incassato, non dallo sconto sul prezzo."
+    "Ordine fermo sul contratto a tre mesi: in guadagno tutti gli anni, ma solo 1,8% l'anno con 32 casi.",
+    "Monete che entrano ed escono dai portafogli di Binance: +79% in quattro anni, ma perde il 3,9% nel 2024. Accanto a F5 non aiuta.",
+    "Ordine d'acquisto sotto il numero tondo: +508% in quattro anni, ma nel 2022 perde il 53% e comprare a un prezzo qualunque rende lo stesso."
    ],
-   "consiglio": "Sì, lasciarla da parte: rende troppo poco per occupare il capitale.",
-   "seNo": "Resta da parte e il 2025-2026 resta chiuso.",
+   "consiglio": "Sì, tutte e tre: la prima rende troppo poco, le altre due perdono in un anno e la regola è nessun anno in perdita.",
+   "seNo": "Restano da parte e il 2025-2026 resta chiuso.",
    "opzioni": [
-    "Sì, lasciala da parte",
-    "No, aprila sul 2025-2026"
+    "Sì, lasciale da parte",
+    "Apri il 2025-2026 per la prima",
+    "Apri il 2025-2026 per la seconda"
    ],
    "quandoVuoi": true
   }
