@@ -146,10 +146,10 @@ Se una moneta o un file non c'è la funzione lo dice (`DatoMancante`): si conta 
 24. **Quanto pesa** un mese di una moneta: 1 minuto 1,7 MB; 5 minuti 0,4 MB; 1 ora 0,03 MB; scambi singoli da 45 MB (moneta piccola, raggruppati) a oltre 1 GB (Bitcoin, uno per uno). Un giorno di interesse aperto 12 KB, di libro 0,5 MB.
 25. Con 8-16 richieste insieme: circa 2.000 file piccoli in 4 minuti. Un mese esce nei primi giorni del mese dopo, un giorno il giorno dopo, una moneta alla volta.
 26. Il prezzo di riferimento a 1 minuto manca in alcuni file giornalieri del 2021 (febbraio; per Bitcoin anche a giugno); i mensili li hanno.
-27. **Abbinare pronti e contratto**, o due borse: prima la stessa sigla, poi senza `1000`, `1000000` o `1M` davanti (prezzo diviso il multiplo). Se serve un controllo del prezzo vale la mediana del rapporto nei primi 7 giorni con scambi su tutti e due, colonna per colonna, fra 0,9 e 1,1.
+27. **Abbinare pronti e contratto**, o due borse: prima la stessa sigla, poi senza `1000`, `1000000` o `1M` davanti (prezzo diviso il multiplo).
+    Si accetta se nei primi 7 giorni con scambi su tutti e due la mediana del rapporto dei prezzi sta fra 0,9 e 1,1.
 28. **Coinbase**, candele giornaliere in dollari (`https://api.exchange.coinbase.com/products/<SIGLA>-USD/candles?granularity=86400`): senza chiave, al massimo 300 giorni a richiesta; 207 delle 390 sigle hanno la coppia, 183 con dati fra luglio 2020 e dicembre 2024. XRP manca per 904 giorni (2021-2023). IOTX dal 2021 può distare molto dal prezzo di Binance. Controllato il 1° gennaio 2027.
 29. **Coppie a pronti in Bitcoin** (`https://data-api.binance.vision/api/v3/klines?symbol=<SIGLA>BTC&interval=1d`): 1.000 giorni a richiesta, 245 coppie con dati nel 2020-2024. Controllato il 1° gennaio 2027.
-    Si accetta se nei primi 7 giorni comuni il rapporto dei prezzi sta fra 0,9 e 1,1.
 
 ## 4. Le fonti gratuite, provate da questa macchina
 **Rispondono**
