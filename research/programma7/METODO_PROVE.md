@@ -72,7 +72,7 @@ Chi calcola legge anche `research/programma7/CHI_CALCOLA.md` (errori di programm
 31. Le regole dicono sempre il tipo di ogni ordine; l'ordine limite è ammesso per entrate e obiettivi. Se tacciono: **a mercato**, all'apertura, con commissione e scarto.
 32. **Ordine limite**: riempito solo se il prezzo passa oltre il livello, non se lo tocca; al prezzo del livello, anche se la candela apre più favorevole.
     Se il prezzo è già oltre il livello quando l'ordine parte: eseguito al livello, con le spese a mercato.
-33. **Stop**: basta che il prezzo lo tocchi. Nella candela d'entrata si esce al livello dello stop (l'apertura è prima dell'entrata); dalla candela dopo, al peggiore fra livello e apertura. Sempre con spese a mercato.
+33. **Stop**: basta che il prezzo lo tocchi. Nella candela d'entrata si esce al livello dello stop (l'apertura è prima dell'entrata); dalla candela dopo, al peggiore fra livello e apertura. Sempre con spese a mercato. Con candele giornaliere l'ora dello stop si cerca in quelle a 1 ora (ci sono tutte), e il funding si conta fino a quell'ora.
 34. Stop e obiettivo nella stessa candela: vale lo stop, a meno che le candele a 1 minuto dicano quale è venuto prima. Nella candela d'entrata l'obiettivo non vale.
 35. **Uscita a tempo**: all'apertura della candela prevista; se manca, la prima dopo con scambi; se non ce n'è più, l'ultima chiusura. N ore o N giorni si contano dall'apertura della candela d'entrata: entrata nella candela delle 07:00 e 24 ore, si esce all'apertura delle 07:00 del giorno dopo. L'attesa dopo un'uscita si conta uguale, dalla candela d'uscita.
 36. **Prove a eventi**: se la moneta è già in posizione nessun ordine nuovo; si può rientrare dalla candela dopo l'uscita. Chi esce alle 00:00 e ha un segnale nuovo alle 00:00 vale come ancora in posizione: esce, e rientra solo con il segnale dopo. Dove si rifanno i pesi non c'è uscita: si scambia la differenza.
@@ -103,7 +103,7 @@ Chi calcola legge anche `research/programma7/CHI_CALCOLA.md` (errori di programm
 54. **Lati**: un quinto, un decimo e simili si arrotondano per difetto; servono almeno 5 monete per lato, altrimenti si chiude tutto e si resta in contanti fino alla decisione dopo.
 55. **Pesi**: fra due decisioni le quantità non cambiano; alla decisione si torna al peso voluto e le spese si pagano sulla sola differenza.
 56. **Copertura in Bitcoin, quando**: insieme alle posizioni se sono a mercato, un ordine solo per tutte. **Con ordini limite** l'ordine si mette lo stesso; dopo ogni riempimento, all'apertura della candela dopo, il Bitcoin si porta alla somma delle posizioni riempite, in giù al passo di 0,001. Quello che manca resta scoperto e si scrive quanto.
-57. **Un'ora che manca**: nessun segnale e nessuna entrata; le posizioni restano, valutate all'ultima chiusura.
+57. **Un dato che manca**: un'ora senza candela non dà segnali né entrate, e le posizioni restano, valutate all'ultima chiusura. Se alla decisione il segnale di una moneta fissa non si può calcolare si tiene la posizione di prima; all'inizio si resta in contanti. Si conta.
 58. **«Fa meglio» del riferimento**: conto composto più alto **e** Sharpe settimanale più alto, sugli stessi giorni; il pari non basta.
 59. **«Senza i giorni migliori»**: cinque, se le regole non dicono quanti. Nella serie giornaliera quei giorni valgono zero e il conto si rifà.
 60. **Conto severo**: scarto 0,10% per lato su ogni ordine a mercato, in entrata e in uscita; gli ordini limite si riempiono solo se il prezzo passa il livello di almeno 0,10%. Il funding resta quello vero.

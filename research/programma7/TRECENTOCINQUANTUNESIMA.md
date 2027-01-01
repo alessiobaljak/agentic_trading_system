@@ -56,5 +56,13 @@ La differenza alta dura mesi mentre il prezzo continua a salire; dopo il 2021 l'
 
 ## Adottata dalla sessione principale (1° gennaio 2027, prima di ogni calcolo)
 Regole com'erano, nessun cambio. 
-## Chiuso prima del calcolo
-Lo riempie la sessione principale dopo la verifica.
+## Chiuso prima del calcolo (sessione principale, 1° gennaio 2027, dopo la verifica di strategy-researcher; nessun rendimento calcolato)
+1. **Domenica senza segnale** (3 settembre 2023, per il buco del 28-31 agosto): si tiene la posizione della settimana prima; all'inizio, senza un segnale precedente, in contanti. La settimana si conta.
+2. **Percentili**: valori di M dei 90 giorni di calendario da d−89 a d, almeno 60 validi, interpolazione lineare, 12 decimali. Alta se strettamente sopra l'80°, bassa se strettamente sotto il 20°.
+3. **Giorno non valido**: se manca la candela che apre alle 23:00 del contratto scelto o del perpetuo; non si passa a un altro contratto. M(d) usa d−6…d e vale con almeno 5 validi, anche se manca d. Contratti diversi si mescolano nella media e nel percentile.
+4. **Primo ordine**: lunedì 4 gennaio 2021; dall'1 al 3 in contanti.
+5. **200 estrazioni**: gli stati delle domeniche spostati in cerchio di un numero intero di settimane, lo stesso per Bitcoin ed Ether, 200 valori diversi fra 1 e N−1 (seme 351), per ogni versione; si riporta quante fanno almeno altrettanto, per conto composto e per Sharpe.
+6. **Comprato sempre** (confronto con C): 50% e 50% dal 4 gennaio 2021, pesi rifatti ogni lunedì, stesse spese e funding.
+7. **Bitcoin ed Ether da soli**: ognuno con il suo 50%, il resto in contanti.
+8. **Entrata un'ora più tardi**: un'ora dopo entrate, uscite e ritocchi; il segnale non cambia.
+9. 2018-2020: non si fa (candele a 1 ora di contratti che partono da metà 2020).

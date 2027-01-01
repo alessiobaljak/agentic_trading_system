@@ -1,0 +1,56 @@
+{
+ "A": {
+  "probabilita": 0.9093259998942057,
+  "t": 1.34179773863194,
+  "settimane_efficaci": 204,
+  "settimane_usate": "efficaci (Newey e West, 4 settimane di ritardo)",
+  "rapporto": 0.9821305178864228,
+  "ritardi": 4,
+  "t_semplice": 1.3539494573757933,
+  "altre_prove": "non contano (29 dicembre 2026)",
+  "per_anno": {
+   "2021": 0.1107857574617318,
+   "2022": 0.36605169895396594,
+   "2023": 0.2694678598844914,
+   "2024": -0.017433656255847807
+  },
+  "ogni_anno_positivo": false,
+  "esito": "NON PROMETTENTE: anni non positivi 2024; t robusto 1.34 sotto 3"
+ },
+ "B": {
+  "probabilita": 0.2777372095219209,
+  "t": -0.5856648481177934,
+  "settimane_efficaci": 267,
+  "settimane_usate": "efficaci (Newey e West, 4 settimane di ritardo)",
+  "rapporto": 1.2859192352191915,
+  "ritardi": 4,
+  "t_semplice": -0.516466684494384,
+  "altre_prove": "non contano (29 dicembre 2026)",
+  "per_anno": {
+   "2021": 0.13280046842613458,
+   "2022": -0.07913307538341974,
+   "2023": -0.2058661191109602,
+   "2024": -0.16625496670448725
+  },
+  "ogni_anno_positivo": false,
+  "esito": "NON PROMETTENTE: netto non positivo; anni non positivi 2022,2023,2024; t robusto -0.59 sotto 3; probabilita' che non sia fortuna 0.28 sotto 0,80"
+ },
+ "C": {
+  "probabilita": 0.33444034756493957,
+  "t": -0.4245699034451234,
+  "settimane_efficaci": 181,
+  "settimane_usate": "efficaci (Newey e West, 4 settimane di ritardo)",
+  "rapporto": 0.8693847909794663,
+  "ritardi": 4,
+  "t_semplice": -0.4553477404433259,
+  "altre_prove": "non contano (29 dicembre 2026)",
+  "per_anno": {
+   "2021": -1.1522188064574714,
+   "2022": 0.38067490785142233,
+   "2023": 0.1776057900595246,
+   "2024": 0.2534791030729844
+  },
+  "ogni_anno_positivo": false,
+  "esito": "NON PROMETTENTE: netto non positivo; anni non positivi 2021; t robusto -0.42 sotto 3; probabilita' che non sia fortuna 0.33 sotto 0,80"
+ }
+}

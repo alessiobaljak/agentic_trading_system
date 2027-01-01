@@ -45,5 +45,13 @@ Il tasso si muove per i premi in gettoni dei protocolli e non per la leva; è al
 
 ## Adottata dalla sessione principale (1° gennaio 2027, prima di ogni calcolo)
 Regole com'erano, nessun cambio. 
-## Chiuso prima del calcolo
-Lo riempie la sessione principale dopo la verifica.
+## Chiuso prima del calcolo (sessione principale, 1° gennaio 2027, dopo la verifica di strategy-researcher; nessun rendimento calcolato)
+1. **Colonne**: le sei che finiscono in USDC o USDT, Aave versione 3 compresa (dal 2023), senza DAI; mediana di quelle presenti quel giorno.
+2. **Media e percentili**: media solo con tutti e 7 i giorni (d−6…d); percentili sui valori della media da d−89 a d, almeno 60, interpolazione lineare; «sopra» e «sotto» in senso stretto.
+3. **Ogni lunedì** vale lo stato di quel giorno (alto, basso, nessuno dei due) e decide la posizione; se esce da «alto», A va in contanti. A parità di stato si riporta il peso al 50% per moneta.
+4. **Segnale non calcolabile**: in contanti anche in C (nel 2021-2024 non dovrebbe succedere).
+5. **Primo e ultimo lunedì**: prima decisione il 4 gennaio 2021 alle 01:00, prima in contanti; tutto chiuso il 30 dicembre 2024 alle 01:00, senza nuove aperture.
+6. 2018-2020: non si fa (entrata alle 01:00, tassi da luglio 2019).
+7. **Comprato sempre** (confronto con C): 50% e 50%, pesi rifatti ogni lunedì alle 01:00, stesse spese, funding e date.
+8. **200 estrazioni**: per ogni versione gli stati dei lunedì ruotati di un numero di settimane a caso diverso da zero, uguale per le due monete, seme 353; si confrontano netto composto e t.
+9. **Solo USDC**: stesso calcolo con le tre colonne USDC, per le tre versioni; è un controllo, non una versione del registro.

@@ -131,6 +131,7 @@ def test_una_prova_aperta_legge_lo_stesso_2021_2024_e_poi_il_resto():
     f, o = le.funding("BTCUSDT"), le.ore("ETHUSDT")
     assert f["ts"].max() > le.MS_FINE and f[f["ts"] < le.MS_FINE].reset_index(drop=True).equals(btc)
     assert o.index.max() > vault.ORA_FINE and o[o.index < vault.ORA_FINE].equals(eth)
+    assert set(le.contratti_trimestrali()) >= {"BTCUSDT_250328"} and le.trimestrali("BTCUSDT_250328")["ts"].max() > le.MS_FINE
     le.chiudi()
     assert le.giornaliere()["close"].shape[0] == T
 
