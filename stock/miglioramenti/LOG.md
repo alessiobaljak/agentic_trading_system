@@ -11,3 +11,4 @@
 | 2026-12-31 | 6 (verifica della 176) | scarico e conto con le società mancanti (`verifica_notte_prezzi_completi/RISULTATI.md`) | dentro il caso: 30,17% contro 30,41% l'anno, discesa −8,58% contro −8,64%; la 176 resta com'è |
 | 2027-01-01 | piano + voce A (prova 344) | piano rifatto sulle quattro accese; scritte le regole della regola sul VIX con la quota decisa dalla variabilità, 3 versioni, fissata il tetto 1,5 | in attesa di salvataggio e riga nel registro; nessun calcolo |
 | 2027-01-01 | voce A (prova 344) | calcolo fatto (`../ricerca/prova_344/RISULTATI.md`), originale ritrovato prima | non passa: 13,0% l'anno contro 17,3% dell'originale e 14,4% dello SPY; l'originale resta; voce C tolta, prossima la B |
+| 2027-01-01 | voce D (prova 348) | doppioni controllati per nome e scritte le regole della notte con lo SPY al posto dei venduti, 3 versioni; la B resta dopo | in attesa di salvataggio e riga nel registro; nessun calcolo |
