@@ -1,10 +1,10 @@
 {
  "meta": {
   "versione_schema": 1,
-  "generato_at": 1798700298.7794483,
+  "generato_at": 1798787660.3216999,
   "fonte": "research/programma6/paper/paper.json"
  },
- "dati_fino_al": "2026-12-29",
+ "dati_fino_al": "2026-12-30",
  "funding_stimato_dal": null,
  "inizio_misura": {
   "giorni": "2026-10-20",
@@ -195,61 +195,61 @@
   {
    "nome": "HLI (informazione, dal 2 novembre)",
    "descrizione": "",
-   "periodi": 57,
+   "periodi": 58,
    "unita": "giorni",
-   "totale": -0.02137803870615218,
-   "sharpe": -0.5807114085073707,
+   "totale": -0.02711073341064618,
+   "sharpe": -0.7568411557406675,
    "ultimo": {
-    "data": "2026-12-28",
-    "netto": -0.009967
+    "data": "2026-12-29",
+    "netto": -0.005858
    }
   },
   {
    "nome": "G1 sulle stesse monete di HLI (informazione, dal 2 novembre)",
    "descrizione": "",
-   "periodi": 57,
+   "periodi": 58,
    "unita": "giorni",
-   "totale": 0.1392738411229819,
-   "sharpe": 2.8920167170308844,
+   "totale": 0.14492370502502805,
+   "sharpe": 2.970091185884224,
    "ultimo": {
-    "data": "2026-12-28",
-    "netto": -0.007576
+    "data": "2026-12-29",
+    "netto": 0.004959
    }
   },
   {
    "nome": "DXI (informazione, dal 2 novembre)",
    "descrizione": "",
-   "periodi": 57,
+   "periodi": 58,
    "unita": "giorni",
-   "totale": 0.1286817980287398,
-   "sharpe": 2.875799308354685,
+   "totale": 0.13709315192576366,
+   "sharpe": 3.0150096075749278,
    "ultimo": {
-    "data": "2026-12-28",
-    "netto": 0.002597
+    "data": "2026-12-29",
+    "netto": 0.007452
    }
   },
   {
    "nome": "G1 sulle stesse monete di DXI (informazione, dal 2 novembre)",
    "descrizione": "",
-   "periodi": 57,
+   "periodi": 58,
    "unita": "giorni",
-   "totale": 0.14786436133839165,
-   "sharpe": 2.9812124160134092,
+   "totale": 0.1576655386771315,
+   "sharpe": 3.125631937903067,
    "ultimo": {
-    "data": "2026-12-28",
-    "netto": -0.004529
+    "data": "2026-12-29",
+    "netto": 0.008539
    }
   },
   {
    "nome": "A1",
    "descrizione": "tendenza pubblicata (9 canali di Donchian)",
-   "periodi": 71,
+   "periodi": 72,
    "unita": "giorni",
-   "totale": -0.022108881481395892,
-   "sharpe": -3.6643633908484716,
+   "totale": -0.02030099888035586,
+   "sharpe": -3.2966050611321402,
    "ultimo": {
-    "data": "2026-12-29",
-    "netto": -0.001508
+    "data": "2026-12-30",
+    "netto": 0.001848
    }
   }
  ],
@@ -1077,7 +1077,7 @@
    "simbolo": "牛逼_USDT",
    "ingresso": "2026-11-16",
    "stato": "chiuso",
-   "r": -0.19891676768143488,
+   "r": -0.19889946768143488,
    "fermata": true
   },
   {
@@ -1092,6 +1092,22 @@
    "mercato": "Gate.io",
    "simbolo": "DCTY_USDT",
    "ingresso": "2026-11-26",
+   "stato": "chiuso",
+   "r": -0.318314428166623,
+   "fermata": true
+  },
+  {
+   "mercato": "Gate.io",
+   "simbolo": "RITUAL_USDT",
+   "ingresso": "2026-12-09",
+   "stato": "in corso",
+   "r": null,
+   "fermata": null
+  },
+  {
+   "mercato": "Gate.io",
+   "simbolo": "STRN_USDT",
+   "ingresso": "2026-12-16",
    "stato": "in corso",
    "r": null,
    "fermata": null
@@ -1107,8 +1123,8 @@
  "settimana_in_corso": {
   "F5": {
    "lunedi": "2026-12-28",
-   "fino_al": "2026-12-29",
-   "netto_senza_costi": 0.02720240348724959
+   "fino_al": "2026-12-30",
+   "netto_senza_costi": 0.04279905820218306
   }
  },
  "passato": {
