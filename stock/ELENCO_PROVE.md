@@ -357,7 +357,7 @@ proprietario del 21 dicembre: rendere più della borsa senza scendere di più, i
 | 337 | Scommettere di notte contro la spinta che i fondi a leva danno ai settori in chiusura | no | B, E (−11,5% contro 14,4% l'anno: di notte il movimento continua invece di tornare indietro) | non aperto |
 | 338 | Scegliere le società americane di elettronica dai ricavi mensili dei fornitori di Taiwan | in corso | in coda (scarico dei dati) | non aperto |
 | 339 | Comprare le società che qualcuno ha proposto di comprare, prima del contratto | no | F (solo 41 casi in nove anni: troppo pochi per giudicare) | non aperto |
-| 340 | Comprare dopo l'annuncio di una cedola straordinaria | in corso | in calcolo | non aperto |
+| 340 | Comprare dopo l'annuncio di una cedola straordinaria | no | F (328 casi in nove anni, ne servivano 500) | non aperto |
 | 341 | Seguire le notizie ufficiali uscite a borsa aperta, fino alla chiusura | no | F (solo 25 casi in nove anni: le notizie ufficiali a borsa aperta quasi non muovono i titoli) | non aperto |
 | 342 | Vendere le società da cui un consigliere se ne va di colpo | no | A, E (0,05% contro 14,4% l'anno: l'effetto c'è ma il prestito costa tre volte tanto) | non aperto |
 | 343 | Seguire il petrolio nell'ultima mezz'ora dei giorni in cui escono le scorte | in corso | in calcolo | non aperto |

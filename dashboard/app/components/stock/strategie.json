@@ -16557,9 +16557,14 @@
   {
    "numero": 340,
    "nome": "Comprare dopo l'annuncio di una cedola straordinaria",
-   "esito": "in corso",
-   "perche": "in calcolo",
-   "motivi": [],
+   "esito": "no",
+   "perche": "F (328 casi in nove anni, ne servivano 500)",
+   "motivi": [
+    {
+     "lettera": "F",
+     "frase": "Non misurabile"
+    }
+   ],
    "con_numeri": false,
    "riga_tabella": null,
    "versione": null,
