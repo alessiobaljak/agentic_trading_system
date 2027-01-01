@@ -1,6 +1,6 @@
 {
  "nota": "Le domande della sessione crypto per il proprietario, mostrate in dashboard («Domande per te»). Regole in domande/README.md.",
- "aggiornato": "2027-01-01T16:27:00Z",
+ "aggiornato": "2027-01-01T20:50:00Z",
  "domande": [
   {
    "id": "leva-conto-vero",
@@ -61,6 +61,25 @@
    "seNo": "il conto vero non parte finché non sono decise.",
    "opzioni": [
     "Ok a tutte e nove le regole del conto vero"
+   ],
+   "quandoVuoi": true
+  },
+  {
+   "id": "ordine-tre-mesi",
+   "titolo": "Lasciamo da parte l'ordine in attesa sul contratto a tre mesi?",
+   "del": "2027-01-01",
+   "testo": "Compra con un ordine fermo l'1% sotto il prezzo sul contratto a tre mesi di Bitcoin ed Ether, si copre e aspetta la scadenza. Guadagna in tutti e quattro gli anni, ma pochissimo, e le manca uno dei quattro criteri dell'esame.",
+   "punti": [
+    "2021-2024: +7,2% in tutto, circa 1,8% l'anno senza leva.",
+    "Solo 32 casi in quattro anni: il voto è 2 invece di 3, può essere fortuna.",
+    "Senza le cinque operazioni migliori resta l'1,1% in quattro anni.",
+    "Il guadagno viene tutto dal funding incassato, non dallo sconto sul prezzo."
+   ],
+   "consiglio": "Sì, lasciarla da parte: rende troppo poco per occupare il capitale.",
+   "seNo": "Resta da parte e il 2025-2026 resta chiuso.",
+   "opzioni": [
+    "Sì, lasciala da parte",
+    "No, aprila sul 2025-2026"
    ],
    "quandoVuoi": true
   }

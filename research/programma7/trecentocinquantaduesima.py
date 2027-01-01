@@ -157,9 +157,7 @@ def operazione(D: dict, s: str, c: dict, t: int, V00: float, ver: dict, prezzo: 
     fee_out = Q * (cx + px) * (TAKER + sc)
     # regolamenti con istante dopo l'entrata della copertura e fino all'uscita compresa
     chiusura = e + 1 if tipo != "convergenza" else e
-    sel = (M["fi"] > h) & (M["fi"] <= chiusura) & (M["fi"] < N + (0 if tipo == "scadenza" else 0))
-    if tipo == "fine periodo":
-        sel &= M["fi"] < N
+    sel = (M["fi"] > h) & (M["fi"] <= chiusura) & (M["fi"] < N)              # il regolamento che chiude l'ultimo giorno è fuori
     ist, tassi = M["fi"][sel], M["fr"][sel]
     pz = M["po"][np.minimum(ist, N - 1)]
     pz = np.where(np.isfinite(pz), pz, M["pm"][ist - 1])
