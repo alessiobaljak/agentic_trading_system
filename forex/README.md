@@ -1,6 +1,6 @@
 # Forex: la scheda del mercato
 
-Area «forex», sessione «trading forex», aperta il 1° gennaio 2027. Regole: `REGOLE_COMUNI.md` (valgono tutte), `AREE.md` (qui si scrive solo in `forex/`, `dashboard/app/components/forex/`, `ops/aree/forex/`). Questa pagina non contiene risultati di strategie: la leggono anche chi scrive e chi calcola.
+Area «forex», sessione «trading forex», aperta il 1° gennaio 2027. Regole: `REGOLE_COMUNI.md` (valgono tutte), `AREE.md` (qui si scrive solo in `forex/`, `dashboard/app/components/forex/`, `ops/aree/forex/`). **Questa è la scheda dei fatti dell'area** (`REGOLE_COMUNI.md`, sezione 4): la leggono sempre chi scrive e chi calcola. Ogni riga deve superare una domanda: «sarebbe vero anche se non avessimo mai provato nessuna strategia?». Mai rendimenti, mai il nome o il numero di una prova. Chi calcola propone al massimo tre righe a fine lavoro; le scrive la sessione principale, con la data.
 
 **La regola di pietra** (il proprietario, 29 dicembre 2026; testo intero in `REGOLE_COMUNI.md`, sezione 4): **OGNI STRATEGIA È INDIPENDENTE**. Per il forex: una strategia nuova si scrive e si prova senza vedere né gli anni né i
 risultati delle altre, nemmeno di crypto e azioni; vede prima il **2016-2024** (calcolo, esame, revisore); solo se passa vede il **2025-2026**, una volta sola, con lo stesso codice e il criterio scritto prima; solo se passa anche quello va nel **paper**. L'ordine non si salta.
@@ -45,7 +45,7 @@ risultati delle altre, nemmeno di crypto e azioni; vede prima il **2016-2024** (
 * **Lira turca**: dal 2018 il tasso fuori dalla Turchia è stato spesso molto più alto di quello ufficiale (in certi giorni del 2019 oltre il 100%). Con il tasso ufficiale, chi è **venduto** in lire paga troppo poco. Una regola che vende lire (compra USDTRY o EURTRY) riporta anche il conto con l'interesse pagato più alto di 20 punti; se cambia l'esito, si scrive in cima.
 * Singapore non ha un tasso ufficiale: stima (tasso americano meno 0,75 punti).
 * Gli interessi sui contanti fermi del conto non si contano, né a favore né contro.
-* **Ordini in attesa**: un ordine a limite è eseguito quando il prezzo del lato giusto (d'acquisto per chi compra, di vendita per chi vende) supera il livello di almeno lo scarto, e si paga il livello (dalla prova 12; prima si chiedeva una differenza intera, troppo severo); un ordine a stop si riempie al livello più lo scarto, o all'apertura del minuto se il prezzo ha saltato. Se nello stesso minuto si toccano stop e obiettivo, vale lo stop.
+* **Ordini in attesa**: un ordine a limite è eseguito quando il prezzo del lato giusto (d'acquisto per chi compra, di vendita per chi vende) supera il livello di almeno lo scarto, e si paga il livello; un ordine a stop si riempie al livello più lo scarto, o all'apertura del minuto se il prezzo ha saltato. Se nello stesso minuto si toccano stop e obiettivo, vale lo stop.
 
 ### Quanto è grande una candela rispetto alla spesa
 `ricerca/candele_spese.csv` (rifatto con `ricerca/candele_spese.py`): ampiezza mediana, dal minimo al massimo, di una candela fra le 8 e le 17 di Londra, divisa per la spesa di un giro intero. Serve per il conto a mente di chi scambia in giornata; non dice niente su chi guadagna.
@@ -77,6 +77,23 @@ risultati delle altre, nemmeno di crypto e azioni; vede prima il **2016-2024** (
 * Mancano un'ora la domenica di fine marzo e, nel 2024, una di fine ottobre. Le feste hanno pochi minuti: `giorni()` scarta i giorni con meno di 60 minuti e ha la colonna `minuti`.
 * `dati.pulisci` toglie i prezzi isolati che si staccano oltre il 2% e tornano indietro; un salto vero resta.
 
+## Le scelte fisse: se le regole di una prova non dicono altro, vale questo (1° gennaio 2027)
+* **Differenza**: una volta sola per giro, dentro i prezzi. Chi compra a mercato paga `prezzo × (1 + differenza)`, chi vende riceve `prezzo`. Un livello di chi compra è un prezzo d'acquisto; in prezzo di vendita vale `livello / (1 + differenza)`.
+* **Protezione e obiettivo**: di chi ha comprato si guardano sul prezzo di vendita, di chi ha venduto sul prezzo d'acquisto. Nel minuto dell'entrata vale la protezione, non l'obiettivo. Se il minuto apre già oltre la protezione si esce all'apertura.
+* **Ore in cui la spesa va per 3**, ogni giorno, per 5 minuti (non abbiamo un calendario dei dati): 8:30, 10:00 e 14:00 di New York; 7:00 (dal 2020), 9:30 (prima) e 12:00 di Londra; 13:45 (fino a giugno 2022) o 14:15 di Francoforte.
+* **Prezzo mancante**: si entra solo se c'è entro 5 minuti (30 per le candele di ore); si esce al primo prezzo dopo, e se nel frattempo passano le 17:00 di New York si conta la notte.
+* **Candele di ore**: cominciano dalle 17:00 di New York; valgono con almeno 15 minuti presenti per ogni ora.
+* **Guadagno in dollari** con il cambio del giorno prima. Posizioni aperte valutate ogni giorno alle 17:00 di New York.
+* **Coppia da sola**: posizione pari a 1 volta il conto; `sharpe_versioni` = gli Sharpe di tutte le coppie provate.
+* **Controllo a mano** prima del calcolo intero: almeno un acquisto, una vendita, una protezione e una notte di interessi, quando ci sono.
+* **Nei file salvati niente prezzi** (il repository è pubblico); operazioni sempre compresse (`.csv.gz`).
+
+## Errori di programma da non rifare (1° gennaio 2027)
+* Una coppia senza operazioni fa fermare i programmi che non la prevedono: la sua serie è tutta zeri.
+* L'ultimo prezzo «prima delle 17:00» o «delle 16:00» può essere vecchio di ore nei giorni con buchi: controllare quanti minuti ha.
+* Sulle coppie poco scambiate la differenza può essere più larga della distanza di una protezione stretta: l'operazione si chiude nel minuto in cui nasce.
+* Il segno degli interessi cambia con il lato e con quale valuta sta davanti: controllarlo a mano su una coppia con il dollaro davanti e una con il dollaro dietro.
+
 ## Gli strumenti comuni (`ricerca/`)
 * `dati.minuti / candele / giorni / in_dollari / calendario / guadagno`: una candela si conosce solo **alla sua fine**; si entra al prezzo dopo.
 * `spese.differenza / scarto / notte`; `vault.taglia / controlla_serie`; `esame.esame(serie, sharpe_versioni)`.
@@ -84,5 +101,5 @@ risultati delle altre, nemmeno di crypto e azioni; vede prima il **2016-2024** (
 * Dati nuovi di una prova: `ricerca/dati/pNNN/`, mai nel repository.
 
 ## L'esame
-Guadagno netto positivo dopo tutte le spese; **nessun anno del 2016-2024 in perdita**; t robusto da 3; probabilità che non sia fortuna da 0,80, contando solo le versioni di questa prova. Il calcolo copre tutto il 2016-2024. Lo fa `ricerca/esame.py`, che scrive «esame intero: passa» oppure «esame intero: no» con il motivo.
-Accanto, senza decidere: i giorni peggiori (15 gennaio 2015 franco, 7 ottobre 2016 sterlina, 3 gennaio 2019 e 5 agosto 2024 yen), la quota di guadagno che viene da una sola valuta, lo stesso conto con la differenza fra i prezzi doppia.
+Guadagno netto positivo dopo tutte le spese; **nessun anno del 2016-2024 in perdita**; t robusto da 3; probabilità che non sia fortuna da 0,80, contando solo le versioni di questa prova (la dispersione si misura sulle versioni con il t fra −3 e +3, come crypto e azioni). Il calcolo copre tutto il 2016-2024. Lo fa `ricerca/esame.py`, che scrive «esame intero: passa» oppure «esame intero: no» con il motivo.
+Accanto, senza decidere: **quanti mesi su 100 sono in guadagno** (`mesi_in_guadagno`; l'obiettivo del conto intero è ogni mese quando si può, ogni anno sempre: il proprietario, 1° gennaio 2027); i giorni peggiori (15 gennaio 2015 franco, 7 ottobre 2016 sterlina, 3 gennaio 2019 e 5 agosto 2024 yen), la quota di guadagno che viene da una sola valuta, lo stesso conto con la differenza fra i prezzi doppia.

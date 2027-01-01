@@ -11,4 +11,6 @@ risultati delle altre, nemmeno di crypto e azioni; vede prima il **2016-2024** (
 4. Nel registro si scrive «2025-2026: passa» oppure «2025-2026: non passa». Solo con il primo `vault.puo_entrare_nel_paper` dice sì.
 5. Un ritocco dopo l'apertura è una prova nuova, e per quell'idea il 2025-2026 non vale più: si giudica solo in avanti.
 
+6. **Fino al PASS del revisore sugli strumenti comuni nessuna prova si apre** (1° gennaio 2027): il codice controlla `revisioni/2027-01-01-strumenti-comuni.md`.
+
 Una cosa non si cancella: chi scrive sa a grandi linee com'è andato il mondo nel 2016-2026. La conferma più pulita resta il paper, sui giorni che nessuno ha visto.

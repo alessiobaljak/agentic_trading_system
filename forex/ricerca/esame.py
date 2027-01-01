@@ -25,12 +25,22 @@ def giorni_efficaci(v: np.ndarray, ritardi: int = RITARDI) -> int:
     return n if lunga <= 0 or base <= 0 else max(3, min(n, int(round(n * base / lunga))))
 
 
-def soglia_versioni(sharpe_versioni: list) -> float:
-    """Lo Sharpe annuo che la migliore di N versioni senza nessun valore avrebbe per caso (0 con una versione sola)."""
+def soglia_versioni(sharpe_versioni: list, giorni: int = 2340) -> float:
+    """Lo Sharpe annuo che la migliore di N versioni senza nessun valore avrebbe per caso (0 con una versione sola).
+    Come crypto e azioni, la dispersione si misura sulle versioni con il t fra -3 e +3: le perdite sicure (per esempio le coppie con le spese più
+    alte) non sono caso. Se ne restano meno di due vale la dispersione del puro caso, radice di 260/giorni. N conta sempre tutte le versioni."""
     n = len(sharpe_versioni)
     if n < 2: return 0.0
+    dentro = [v for v in sharpe_versioni if abs(v) * math.sqrt(giorni / GIORNI) <= SOGLIA_T]
+    sd = float(np.std(dentro, ddof=1)) if len(dentro) >= 2 else math.sqrt(GIORNI / giorni)
     g, q = 0.5772156649, stats.norm.ppf
-    return float(np.std(sharpe_versioni, ddof=1) * ((1 - g) * q(1 - 1 / n) + g * q(1 - 1 / (n * math.e))))
+    return sd * float((1 - g) * q(1 - 1 / n) + g * q(1 - 1 / (n * math.e)))
+
+
+def mesi_in_guadagno(x: pd.Series) -> float:
+    """Quanti mesi su cento chiudono in guadagno (conto composto). Informa: l'obiettivo del conto intero è ogni mese quando si può, ogni anno sempre."""
+    m = (1 + x).groupby([x.index.year, x.index.month]).prod() - 1
+    return float((m > 0).mean() * 100)
 
 
 def esame(x: pd.Series, sharpe_versioni: list, periodo_di_sviluppo: bool = True) -> dict:
@@ -43,7 +53,7 @@ def esame(x: pd.Series, sharpe_versioni: list, periodo_di_sviluppo: bool = True)
             motivi.append(f"la serie copre {x.index[0].date()}-{x.index[-1].date()}, non tutto il 2016-2024")
     v = x.to_numpy(float); sh, conto = sharpe(v), np.cumprod(1 + v)
     n = giorni_efficaci(v); t = sh * math.sqrt(n / GIORNI)
-    r, r0 = sh / math.sqrt(GIORNI), soglia_versioni(sharpe_versioni) / math.sqrt(GIORNI)
+    r, r0 = sh / math.sqrt(GIORNI), soglia_versioni(sharpe_versioni, len(v)) / math.sqrt(GIORNI)
     den = math.sqrt(max(1e-12, 1 - float(stats.skew(v)) * r + (float(stats.kurtosis(v)) + 2) / 4 * r * r))
     p = float(stats.norm.cdf((r - r0) * math.sqrt(n - 1) / den))
     somma = x.groupby(x.index.year).sum(); comp = (1 + x).groupby(x.index.year).prod() - 1
@@ -55,4 +65,5 @@ def esame(x: pd.Series, sharpe_versioni: list, periodo_di_sviluppo: bool = True)
     return {"passa": not motivi, "motivi": motivi, "scritta": "esame intero: passa" if not motivi else "esame intero: no (" + "; ".join(motivi) + ")",
             "sharpe": sh, "t_robusto": t, "probabilita": p, "versioni": len(sharpe_versioni), "giorni": len(v), "giorni_efficaci": n,
             "rendimento_annuo": float(conto[-1] ** (GIORNI / len(v)) - 1) if conto[-1] > 0 else -1.0,
-            "discesa_max": float((conto / np.maximum(1, np.maximum.accumulate(conto)) - 1).min()), "per_anno": {int(a): float(c) for a, c in comp.items()}, "anni_in_perdita": neg}
+            "discesa_max": float((conto / np.maximum(1, np.maximum.accumulate(conto)) - 1).min()), "per_anno": {int(a): float(c) for a, c in comp.items()}, "anni_in_perdita": neg,
+            "mesi_in_guadagno": mesi_in_guadagno(x)}
