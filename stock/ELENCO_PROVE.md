@@ -362,6 +362,7 @@ proprietario del 21 dicembre: rendere più della borsa senza scendere di più, i
 | 342 | Vendere le società da cui un consigliere se ne va di colpo | no | A, E (0,05% contro 14,4% l'anno: l'effetto c'è ma il prestito costa tre volte tanto) | non aperto |
 | 343 | Seguire il petrolio nell'ultima mezz'ora dei giorni in cui escono le scorte | in corso | in calcolo | non aperto |
 | 344 | La regola sul VIX con più borsa nei giorni calmi e meno in quelli agitati | no | C, E (13,0% contro 14,4% l'anno: la dose toglie più guadagno che rischio; l'originale fa 17,3%) | non aperto |
+| 345 | Comprare le società i cui dirigenti parlano più sereno di prima, vendere quelle più cupe | in corso | in calcolo | non aperto |
 
 
 ## I numeri della versione migliore di ogni prova (2016-2024)
