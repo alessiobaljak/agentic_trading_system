@@ -1,2 +1,18 @@
 versione,coppie,periodo,operazioni,sharpe,esito,ora
 nessuna,gruppo 9,2000-2012,0,,fermata prima dei rendimenti al controllo dell'orologio,2027-01-01 14:35
+A,gruppo 9,2000-2012,709,0.4909,confermata,2027-01-01 14:39
+"A, altri giorni (confronto)",gruppo 9,2000-2012,21376,,informa,2027-01-01 14:39
+"A, spese triple",gruppo 9,2000-2012,709,0.3903,informa,2027-01-01 14:39
+"A, triple di quelle raddoppiate",gruppo 9,2000-2012,709,0.0825,informa,2027-01-01 14:39
+B,gruppo 9,2000-2012,457,0.5513,informa,2027-01-01 14:39
+"B, altri giorni (confronto)",gruppo 9,2000-2012,13922,,informa,2027-01-01 14:39
+"A, sole coppie-anno alla lettera (confronto)",gruppo 9,2000-2012,484,0.5595,informa,2027-01-01 14:39
+"A, coppia da sola",EURUSD,2000-2012,100,0.5314,informa,2027-01-01 14:39
+"A, coppia da sola",GBPUSD,2000-2012,101,0.4382,informa,2027-01-01 14:39
+"A, coppia da sola",USDJPY,2000-2012,101,-0.2376,informa,2027-01-01 14:39
+"A, coppia da sola",USDCHF,2000-2012,100,0.3097,informa,2027-01-01 14:39
+"A, coppia da sola",USDCAD,2000-2012,93,0.6859,informa,2027-01-01 14:39
+"A, coppia da sola",AUDUSD,2000-2012,87,0.4999,informa,2027-01-01 14:39
+"A, coppia da sola",NZDUSD,2000-2012,58,0.5787,informa,2027-01-01 14:39
+"A, coppia da sola",USDSEK,2000-2012,34,0.1709,informa,2027-01-01 14:39
+"A, coppia da sola",USDNOK,2000-2012,35,0.3525,informa,2027-01-01 14:39

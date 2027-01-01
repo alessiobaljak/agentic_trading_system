@@ -22,5 +22,12 @@ Ora di Greenwich, 1° gennaio 2027. Scritte alle 14:32, prima di aprire un prezz
 ## Fermata alle 14:35 (chiusa dalla sessione principale: vedi l’aggiunta in fondo a `REGOLE.md`)
 Il controllo dell'orologio, preso alla lettera (lettura 3), toglie gran parte del 2000-2005 per motivi che non sono un orologio sbagliato. La scelta cambia gli anni giudicati: nessun rendimento calcolato. Dettagli in `RISULTATI.md`.
 
-## Dove sta ogni spesa (il motore non è ancora scritto)
+## Dopo l'aggiunta alle regole (scritte dopo il controllo a mano di tre operazioni, prima del calcolo intero)
+La fermata è chiusa dall'aggiunta in fondo a `REGOLE.md`: la lettura 3 non decide più (resta per il confronto accanto sulle 62 coppie-anno).
+17. Riunioni senza prezzi (2000): contano zero, anche nella media per evento (lettura alla parola, la più prudente). Per simmetria contano zero anche gli altri giorni senza prezzi. Accanto, le medie sui soli giorni con prezzi.
+18. Confronto sulle 62 coppie-anno: le riunioni senza nessuna coppia non entrano nelle medie; un anno senza operazioni si scrive a parte e non conta fra quelli in perdita.
+19. Prima e dopo l'annuncio: si divide al primo prezzo dall'ora dell'annuncio; le due parti sommate danno il guadagno prima delle spese.
+20. Ore per tre: valgono anche i 5 minuti attorno agli annunci del calendario (tocca solo ordini in ritardo).
+
+## Dove sta ogni spesa
 Differenza, scarto, ore per tre, chiusura: `motore.operazione`. Interessi: `motore.notte`. Margine 0,75%: `spese.MARGINE_BASE`. Ricarico: dentro `spese.differenza`.
