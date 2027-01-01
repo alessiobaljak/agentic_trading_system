@@ -4,12 +4,12 @@ Valgono per ogni sessione e ogni mercato: crypto, azioni, e quelli che verranno 
 il mercato; struttura, agenti, esame, sicurezza, macchina, dashboard e modo di rispondere sono gli stessi. Decisione del proprietario
 dell'11 dicembre 2026. Le regole proprie di un mercato (dati, spese, orari, conto demo) stanno nella cartella della sua area.
 
-## 0. Lo scopo: profitto, ogni giorno
-* **L'obiettivo di ogni area è guadagnare ogni giorno, anche poco**, e sommare i giorni: «massimizzare vincite e profitti giorno dopo
-  giorno, come farebbe un esperto, ma con criterio, logica e precisione» (il proprietario, 23 settembre e 11 dicembre 2026).
+## 0. Lo scopo: profitto, ogni mese se si può, ogni anno sempre
+* **L'obiettivo di ogni area è chiudere in guadagno ogni mese quando si può, e ogni anno sempre** (il proprietario, 1° gennaio 2027: «non ho mai detto ogni gg ma ogni mese sì o almeno ogni anno questo sempre»), «come farebbe un esperto, ma con criterio, logica e
+  precisione» (23 settembre 2026). Accanto a ogni strategia e a ogni conto si scrive quanti mesi su cento sono in guadagno; un anno in perdita è un no.
 * **Si prova tutto insieme, non in fila**: strategie di ogni giorno, in giornata, a settimana, a eventi, su nuove quotazioni; nessun tipo
   aspetta che un altro sia finito e nessuno si dimentica (il proprietario, 23 ottobre e 11 dicembre 2026: «non è sequenziale, dovete provare
-  anche quelle»). Il guadagno di ogni giorno è l'obiettivo del conto, non un filtro sulle idee. Accanto, si migliorano le strategie che già
+  anche quelle»). I mesi in guadagno sono l'obiettivo del conto intero (più strategie diverse insieme), non un filtro sulle idee. Accanto, si migliorano le strategie che già
   guadagnano e si portano presto sul conto vero (con l'ok del proprietario). Le idee si ordinano per guadagno atteso, non per novità.
 * Detto onestamente: nessuna strategia vince tutti i giorni (G1 ha perso 996 giorni su 2.156 sul passato); si cercano giorni piccoli che,
   sommati, fanno un guadagno che regge.
@@ -234,3 +234,4 @@ Solo il proprietario, in modo esplicito. Il cambio lo scrive la sessione custode
 * **31 dicembre 2026, più tardi**: «Sì correggi» (il controllo delle aree fermava per errore i comandi delle azioni: riscritta la lettura dei comandi, nessun permesso in più) e «per quanto riguarda gli anni metti per ora nessuno in perdita» (sezione 4, punto 4, tutte le aree, dalle prove nuove).
 * **31 dicembre 2026, tarda mattina**: sezione 4, punto 6, tutte le aree: fuori dal paper e dalla dashboard chi ha un anno in perdita, una scheda per strategia, i demo solo come prova degli ordini (il proprietario: «deve seguire le regole che gli abbiamo dato»). Controllo nuovo in `scripts/parita_aree.py`.
 * **1° gennaio 2027**: terza area, il forex, dal proprietario: «una nuova sessione questa volta dedicata a fare trading su forex (GBP/JPY, etc) provando tutte le valute [...] seguendo esattamente lo stesso processo tuo e delle stock, quello che cambia sarà ricercatore e scout». Agenti di settore, colonna in 5b, `docs/avvio_sessioni/forex.md`.
+* **1° gennaio 2027, più tardi**: sezione 0, l'obiettivo è ogni mese quando si può e ogni anno sempre, non ogni giorno (parole del proprietario nella sezione). «Fai tutte e 5»: le cinque aggiunte della revisione degli agenti (`audits/reports/2027-01-01-REVISIONE_AGENTI.md`): scheda dei fatti, blocco dei risultati anche per chi calcola, dati mai usati, revisione degli strumenti del forex, soglie per i soldi veri.
