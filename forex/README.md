@@ -28,7 +28,9 @@ risultati delle altre, nemmeno di crypto e azioni; vede prima il **2016-2024** (
 | Notte tripla | mercoledì alle 17:00; **giovedì** per USDCAD e USDTRY (si regolano in un giorno) |
 | Piazze più attive | Tokyo 9-15, Londra 8-16, New York 8-17; Londra e New York insieme è l'ora che costa meno |
 | Cambi di riferimento | Tokyo 9:55, Banca centrale europea 14:15 di Francoforte, Londra 16:00 |
-| Dati americani | quasi tutti alle 8:30 di New York |
+| Dati americani | quasi tutti alle 8:30 di New York, altri alle 10:00; l'occupazione privata (un mercoledì al mese) alle 8:15 |
+| Dati britannici | dal 2020 alle 7:00 di Londra, prima alle 9:30 (da controllare sul calendario quando una regola scambia a quell'ora) |
+| Banca centrale europea | decisione alle 13:45 di Francoforte fino a giugno 2022, alle 14:15 da luglio 2022 |
 
 ## Le spese vere (per le prove): `ricerca/spese.py`, sempre accese
 | Voce | Valore | Fonte |

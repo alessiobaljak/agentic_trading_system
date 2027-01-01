@@ -1,0 +1,5 @@
+ora_utc,versione,tipo,operazioni,rendimento_annuo,discesa_max,sharpe,t_robusto,probabilita,anni_in_perdita,esito
+2027-01-01T10:50:40+00:00,A,versione,9216,-0.16684,-0.85470,-0.998,-2.990,0.000,8,"esame intero: no (netto non positivo; anni in perdita 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024; t robusto -2.99 sotto 3; probabilità 0.00 sotto 0,80)"
+2027-01-01T10:50:40+00:00,B,versione,32231,-0.25525,-0.94165,-2.013,-6.035,0.000,9,"esame intero: no (netto non positivo; anni in perdita 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024; t robusto -6.04 sotto 3; probabilità 0.00 sotto 0,80)"
+2027-01-01T10:50:41+00:00,C,versione,18427,-0.45013,-0.99617,-3.022,-8.667,0.000,9,"esame intero: no (netto non positivo; anni in perdita 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024; t robusto -8.67 sotto 3; probabilità 0.00 sotto 0,80)"
+2027-01-01T10:51:12+00:00,A-controllo-spesa,controllo di spesa (non versione),9216,-0.20820,,-1.300,-3.890,,8,"non decide: tripla spesa alle 07:00 di Londra dal 2020"
