@@ -70,3 +70,13 @@ Si riporta anche il conto con giorni efficaci mai sopra i veri e gli anni compos
 ## Cosa la farebbe fallire
 L'effetto esiste solo in pochi casi molto tirati (e le mancate consegne li scelgono male); i fondi prestatori oggi richiamano meno; gli altri comprano prima e il balzo è già avvenuto a X-5; i titoli
 tirati scendono in media più dell'IWM e mangiano il balzo.
+
+## Nota della sessione (1° gennaio 2027, prima di ogni rendimento)
+Il ricercatore si è fermato al primo controllo senza calcolare nessun rendimento. Scelte fatte guardando solo i dati disponibili e il numero dei casi:
+1. **Data di registrazione**: Alpaca non la dà prima del 2019-2020 e nessun conto di questa prova la usa. Si usa la data di stacco, sia per il controllo sia per contare le «3 cedole nei 400 giorni precedenti».
+2. **2016**: le cedole di Alpaca cominciano il 4 gennaio 2016, quindi la regola delle 3 cedole si può applicare solo più avanti nell'anno. Le regole restano com'erano: niente cedole prese da altre fonti. Il conto, l'esame e lo SPY di confronto partono
+   dal giorno della **prima operazione possibile** del 2016, e quel pezzo di 2016 conta come gli altri anni, anche per «nessun anno in perdita». Il minimo di 100 casi vale dal 2017.
+3. **V2**: a X-10 lo stacco può non essere ancora noto. Si calcola lo stesso e conta fra le tre versioni, ma **non può passare**: è solo un'informazione.
+4. **Frazionamenti**: se fra il periodo del file delle mancate consegne e il giorno della decisione il titolo ha avuto un frazionamento (il rapporto fra prezzo corretto e non corretto cambia di oltre il 10%), il caso si salta.
+5. **Società di credito alle imprese**: basta l'elenco SEC del 2024 già usato, più i nomi che si riconoscono da soli; quello che può restare dentro si scrive fra le cose non verificate.
+6. Prima dei rendimenti si controllano a mano 30 legami fra mancate consegne e titolo (prezzo del file contro chiusura non corretta): se più di 3 sono sbagliati ci si ferma.
