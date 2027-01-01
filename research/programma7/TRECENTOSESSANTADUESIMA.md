@@ -57,5 +57,11 @@ Volume di Coinbase che segue il prezzo già salito; Binance che cambia il propri
 ## Adottata dalla sessione principale (1° gennaio 2027, prima di ogni calcolo)
 Regole com'erano, nessun cambio.
 
-## Chiuso prima del calcolo
-Lo riempie la sessione principale dopo la verifica.
+## Chiuso prima del calcolo (sessione principale, 1° gennaio 2027, dopo la verifica di strategy-researcher; nessun rendimento calcolato)
+1. **Abbinamento**: vale la mediana del rapporto nei primi 7 giorni comuni (volume sopra zero su tutte e due le borse), colonna per colonna; nessun controllo dopo.
+2. **Universo delle 100**: con i giorni fino alla domenica compresa (decisione settimanale).
+3. **B con il Bitcoin fra le comprate**: una posizione sola sul Bitcoin, quota comprata meno la copertura di tutte le monete comprate; spese e minimi sulla differenza netta, passo 0,001.
+4. Una moneta in posizione che il lunedì non ha più il segnale si chiude.
+5. **Controllo a caso in B**: si estrae solo il lato comprato, la copertura resta. I «due lati» di B sono le monete comprate e il Bitcoin venduto.
+6. **IOTX**: il suo prezzo su Coinbase si stacca da Binance per 528 giorni (fino a 2,9 volte). Resta, come dice la regola; si aggiunge un controllo che informa: le tre versioni senza IOTX.
+7. Conteggi rifatti con i dati veri: 183 sigle con dati, 178 colonne; monete con il segnale e settimane come nelle regole.
