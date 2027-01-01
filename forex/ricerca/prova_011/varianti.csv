@@ -1,0 +1,14 @@
+ora_utc,versione,gruppo,stato,operazioni,rendimento_annuo,discesa_max,sharpe,t_robusto,probabilita,esito
+2027-01-01 12:12:08,A,28,avviata,,,,,,,
+2027-01-01 12:12:11,B,28,avviata,,,,,,,
+2027-01-01 12:12:15,C,28,avviata,,,,,,,
+2027-01-01 12:12:27,A_doppia,28 (accanto),avviata,,,,,,,
+2027-01-01 12:12:29,A20,altre 20,avviata,,,,,,,
+2027-01-01 12:12:30,A,28,completata,22324,-0.428263,-0.993471,-12.8751,-24.727,0.0,"esame intero: no (netto non positivo; anni in perdita 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024; t robusto -24.73 sotto 3; probabilità 0.00 sotto 0,80)"
+2027-01-01 12:12:30,B,28,completata,37938,-0.612054,-0.999801,-16.2588,-32.329,0.0,"esame intero: no (netto non positivo; anni in perdita 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024; t robusto -32.33 sotto 3; probabilità 0.00 sotto 0,80)"
+2027-01-01 12:12:30,C,28,completata,21904,-0.312987,-0.965758,-11.8672,-24.398,0.0,"esame intero: no (netto non positivo; anni in perdita 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024; t robusto -24.40 sotto 3; probabilità 0.00 sotto 0,80)"
+2027-01-01 12:12:30,A_doppia,28 (accanto),completata,19335,-0.572741,-0.99952,-17.2956,-26.73,0.0,"esame intero: no (netto non positivo; anni in perdita 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024; t robusto -26.73 sotto 3; probabilità 0.00 sotto 0,80)"
+2027-01-01 12:12:30,A20,altre 20,completata,20732,-0.638763,-0.999894,-18.5862,-30.212,0.0,"esame intero: no (netto non positivo; anni in perdita 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024; t robusto -30.21 sotto 3; probabilità 0.00 sotto 0,80)"
+2027-01-01 12:12:30,A,ogni coppia da sola (48),avviata,,,,,,,
+2027-01-01 12:12:35,A,ogni coppia da sola (48),completata,43065,,,,,,coppie che passano: 0 su 48
+2027-01-01 12:13:13,A,controllo a mano (3 coppie; eseguito alle 12:09 circa; prima del calcolo intero),controllo,,,,,,,registrato dopo
