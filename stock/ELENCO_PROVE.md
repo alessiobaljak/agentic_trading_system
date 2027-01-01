@@ -354,6 +354,8 @@ proprietario del 21 dicembre: rendere più della borsa senza scendere di più, i
 | 334 | Scommettere sul rimbalzo dei movimenti dei tre giorni prima dei conti | in corso | in calcolo | non aperto |
 | 335 | Comprare i titoli di moda prima dei conti e venderli allo scoperto dopo | in corso | in calcolo | non aperto |
 | 336 | Scommettere contro la reazione che la società aveva avuto ai conti precedenti | in corso | in calcolo | non aperto |
+| 337 | Scommettere di notte contro la spinta che i fondi a leva danno ai settori in chiusura | in corso | in coda | non aperto |
+| 338 | Scegliere le società americane di elettronica dai ricavi mensili dei fornitori di Taiwan | in corso | in coda (scarico dei dati) | non aperto |
 
 
 ## I numeri della versione migliore di ogni prova (2016-2024)
