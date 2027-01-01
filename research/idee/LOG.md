@@ -40,3 +40,4 @@ file delle prove; la riga nel registro la scrive la sessione principale.
 | 31 dic 2026, giro delle 08:17 | idee 390-396; regole delle prove 341 (contratto gemello sottile) e 342 (contratto garantito in moneta). Rapporto: research/scout/idee_2026-12-31_mattina.md |
 | 31 dic 2026, giro delle 20:17 | idee 397-401; regole delle prove 343 (ordine sotto il minimo di 20 giorni) e 344 (teoria del prospetto su un anno; sorella della 250). Rapporto: research/scout/idee_2026-12-31_sera.md |
 | 1 gen 2027, 06:55 | idee 392 e 393, già in coda: regole delle prove 345 (pronti delle monete piccole) e 346 (coppie in Bitcoin o Ether) |
+| 1 gen 2027, giro delle 08:17 | idee 402-410; regole delle prove 347 (contanti contro leva) e 348 (ordine lontano che segue il Bitcoin). Rapporto: research/scout/idee_2027-01-01_mattina.md |
