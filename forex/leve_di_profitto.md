@@ -57,3 +57,13 @@ Guadagno atteso = guadagno se riesce × probabilità di passare l'esame. **Sono 
 | 51 | Dollaro contro tutte secondo la differenza media dei tassi | al mese | chi teme il ciclo del dollaro; Lustig, Roussanov, Verdelhan 2014 | 2-3%, 0,03 | da scrivere |
 | 52 | Valore: le valute troppo basse risalgono | al mese | chi ha paura; Asness, Moskowitz, Pedersen 2013 | dentro i tre stili: 3-4%, 0,04 | prova 27 |
 | 53 | Un programma che impara dalle candele, con ora e giorno moltiplicati per i movimenti | in giornata | chi scambia per necessità a ore fisse; idea nostra, dalla prova 22 | poca, 0,03 | da scrivere |
+| 54 | Fine mese: la valuta contro la borsa del suo paese prima delle 16:00 di Londra | a eventi | fondi coperti; Melvin e Prins 2015 | 3,7%, 0,05 | prova 30 |
+| 55 | Il giorno dopo un distacco fra due borse si compra la valuta rimasta indietro | in giornata | fondi che riportano i pesi al posto; Hau e Rey 2006, Camanho, Hau e Rey 2022 | 3,7%, 0,04 | prova 31 |
+| 56 | Acquisti di valuta annunciati dalla banca centrale norvegese a fine mese | a eventi | chi non li prevede; riassunto 2015-2026 non verificato | 1-2%, 0,03 | da scrivere |
+| 57 | Ultima mezz'ora nella direzione del giorno | in giornata | chi copre opzioni; Baltussen e altri 2021 | sotto zero con le spese, 0,01 | da scrivere, in fondo |
+| 58 | Contro la media di 4-12 ore fra le 10 e le 15 di New York | in giornata | chi ha fretta; LeBaron e Zhao 2008 | poca, 0,02 | vicina alla prova 19, da scrivere |
+| 59 | Bordi dei cambi legati (Hong Kong, Danimarca) | a settimana | la banca centrale; idea nostra | 0-2%, 0,02 | da scrivere |
+| 60 | Seguire gli interventi sullo yen | a eventi | chi resta contro il governo; idea nostra | pochi casi (2022 e 2024), 0,02 | da scrivere |
+| 61 | Dollaro a fine trimestre | a eventi | banche con limiti di bilancio; Du, Tepper, Verdelhan 2018 | 1%, 0,03 | da scrivere |
+| 62 | Due ordini in attesa prima dei dati economici | a eventi | chi copre in fretta; forum e video | sotto zero con spesa tripla, 0,01 | da scrivere, in fondo |
+| 63 | Interessi tripli del mercoledì sulla lira | a settimana | nessuno: il prezzo si aggiusta alla chiusura; idea nostra | probabile guadagno finto, 0,01 | da scrivere, in fondo |

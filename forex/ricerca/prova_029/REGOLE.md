@@ -31,3 +31,9 @@ Ogni anno, per A e B; per evento prima e dopo le spese; le due metà 2000-2006 e
 
 ## Cosa la fa fallire
 Una riunione d'emergenza contata per sbaglio; l'orologio sbagliato di un anno; il guadagno tutto da cinque eventi o da una valuta.
+
+## Aggiunta del 1° gennaio 2027, prima di ogni rendimento: come si legge il controllo dell'orologio
+Chi calcola si è fermato perché il controllo, preso alla lettera, toglieva 34 coppie-anno su 96 senza che l'ora fosse sbagliata (la fonte nel 2000-2002 apre la domenica alle 19:00, nel 2004-2005 ha prezzi sparsi di sabato). Nessun rendimento era stato calcolato. La sessione principale ha misurato l'ora in un modo indipendente, `forex/ricerca/orologio_bce.py`: il prezzo contro il cambio ufficiale della Banca centrale europea delle 14:15 di Francoforte. In tutti gli anni 2000-2012 e in tutte le nove coppie lo spostamento migliore è fra 0 e 10 minuti, d'estate e d'inverno (`orologio_bce.csv`).
+* **Decide questo controllo**: entrano tutti i tredici anni e tutte le coppie-anno che hanno prezzi. I prezzi isolati a mercato chiuso li toglie `dati.pulisci`. Le tre condizioni restano quelle scritte sopra, parola per parola.
+* Il 2000 comincia quando comincia la fonte (30 maggio): le riunioni senza prezzi contano zero, l'anno conta come anno.
+* **Accanto, senza decidere**: le stesse tre condizioni sulle sole 62 coppie-anno della lettura alla lettera (`orologio.csv`, colonna `dentro`).

@@ -1,0 +1,118 @@
+coppia,anno,file,controlla_ora,minuti,primo,domenica,riunioni,a_segno,mediana,un_ora_prima,un_ora_dopo,dentro
+EURUSD,2000,True,"orologio della fonte cambiato: 0 giorni con prezzi a mercato chiuso, la domenica apre di solito alle 19",143150.0,2000-05-30,19.0,5.0,2.0,8.0,0.0,0.0,False
+EURUSD,2001,True,"orologio della fonte cambiato: 0 giorni con prezzi a mercato chiuso, la domenica apre di solito alle 19",230765.0,2001-01-02,19.0,8.0,6.0,3.0,0.0,0.0,False
+EURUSD,2002,True,"orologio della fonte cambiato: 0 giorni con prezzi a mercato chiuso, la domenica apre di solito alle 19",213000.0,2002-01-02,19.0,8.0,4.0,2.5,0.0,1.0,False
+EURUSD,2003,True,bene,316348.0,2003-01-02,17.0,7.0,4.0,0.0,1.0,0.0,True
+EURUSD,2004,True,"orologio della fonte cambiato: 4 giorni con prezzi a mercato chiuso, la domenica apre di solito alle 17",328233.0,2004-01-02,17.0,8.0,7.0,2.0,0.0,0.0,False
+EURUSD,2005,True,"orologio della fonte cambiato: 15 giorni con prezzi a mercato chiuso, la domenica apre di solito alle 17",315096.0,2005-01-03,17.0,8.0,6.0,3.0,0.0,0.0,False
+EURUSD,2006,True,bene,307173.0,2006-01-03,17.0,8.0,8.0,1.0,0.0,0.0,True
+EURUSD,2007,True,bene,299782.0,2007-01-02,17.0,8.0,8.0,1.0,0.0,0.0,True
+EURUSD,2008,True,bene,347354.0,2008-01-02,17.0,8.0,8.0,-0.5,0.0,0.0,True
+EURUSD,2009,True,bene,355879.0,2009-01-01,17.0,8.0,8.0,2.5,0.0,0.0,True
+EURUSD,2010,True,bene,352309.0,2010-01-03,17.0,8.0,7.0,0.5,0.0,0.0,True
+EURUSD,2011,True,bene,358365.0,2011-01-02,17.0,8.0,5.0,4.0,0.0,0.0,True
+EURUSD,2012,True,bene,372161.0,2012-01-02,17.0,8.0,8.0,0.0,0.0,0.0,True
+GBPUSD,2000,True,"orologio della fonte cambiato: 0 giorni con prezzi a mercato chiuso, la domenica apre di solito alle 19",132261.0,2000-05-30,19.0,5.0,3.0,3.0,0.0,0.0,False
+GBPUSD,2001,True,"orologio della fonte cambiato: 0 giorni con prezzi a mercato chiuso, la domenica apre di solito alle 19",203038.0,2001-01-02,19.0,8.0,3.0,24.5,0.0,0.0,False
+GBPUSD,2002,True,"orologio della fonte cambiato: 0 giorni con prezzi a mercato chiuso, la domenica apre di solito alle 19",194701.0,2002-01-02,19.0,8.0,3.0,-46.0,0.0,0.0,False
+GBPUSD,2003,True,bene,296417.0,2003-01-02,17.0,8.0,4.0,7.0,1.0,0.0,True
+GBPUSD,2004,True,"orologio della fonte cambiato: 4 giorni con prezzi a mercato chiuso, la domenica apre di solito alle 17",314400.0,2004-01-02,17.0,8.0,5.0,3.0,0.0,0.0,False
+GBPUSD,2005,True,"orologio della fonte cambiato: 16 giorni con prezzi a mercato chiuso, la domenica apre di solito alle 17",310741.0,2005-01-03,17.0,8.0,5.0,2.0,0.0,0.0,False
+GBPUSD,2006,True,bene,308906.0,2006-01-03,17.0,8.0,8.0,1.5,0.0,0.0,True
+GBPUSD,2007,True,bene,306750.0,2007-01-02,17.0,8.0,8.0,1.0,0.0,0.0,True
+GBPUSD,2008,True,bene,332166.0,2008-01-02,17.0,8.0,7.0,-0.5,0.0,0.0,True
+GBPUSD,2009,True,bene,354177.0,2009-01-01,17.0,8.0,5.0,4.5,0.0,0.0,True
+GBPUSD,2010,True,bene,348653.0,2010-01-03,17.0,8.0,7.0,0.5,0.0,0.0,True
+GBPUSD,2011,True,bene,349322.0,2011-01-02,17.0,8.0,7.0,4.0,0.0,0.0,True
+GBPUSD,2012,True,bene,371796.0,2012-01-02,17.0,8.0,6.0,0.5,0.0,0.0,True
+USDJPY,2000,True,"orologio della fonte cambiato: 0 giorni con prezzi a mercato chiuso, la domenica apre di solito alle 19",131222.0,2000-05-30,19.0,5.0,0.0,-50.0,2.0,0.0,False
+USDJPY,2001,True,"orologio della fonte cambiato: 0 giorni con prezzi a mercato chiuso, la domenica apre di solito alle 19",244199.0,2001-01-02,19.0,8.0,4.0,8.0,0.0,0.0,False
+USDJPY,2002,True,"orologio della fonte cambiato: 0 giorni con prezzi a mercato chiuso, la domenica apre di solito alle 19",238609.0,2002-01-02,19.0,8.0,4.0,4.0,0.0,0.0,False
+USDJPY,2003,True,bene,330524.0,2003-01-01,17.0,8.0,1.0,-19.0,1.0,0.0,False
+USDJPY,2004,True,"orologio della fonte cambiato: 4 giorni con prezzi a mercato chiuso, la domenica apre di solito alle 17",321757.0,2004-01-02,17.0,8.0,6.0,2.5,0.0,0.0,False
+USDJPY,2005,True,"orologio della fonte cambiato: 16 giorni con prezzi a mercato chiuso, la domenica apre di solito alle 17",312425.0,2005-01-03,17.0,8.0,6.0,5.0,0.0,0.0,False
+USDJPY,2006,True,bene,315947.0,2006-01-03,17.0,8.0,8.0,0.5,0.0,0.0,True
+USDJPY,2007,True,bene,322788.0,2007-01-02,17.0,8.0,7.0,2.5,0.0,0.0,True
+USDJPY,2008,True,bene,348225.0,2008-01-02,17.0,8.0,8.0,0.0,0.0,0.0,True
+USDJPY,2009,True,bene,343454.0,2009-01-01,17.0,8.0,8.0,2.5,0.0,0.0,True
+USDJPY,2010,True,bene,328824.0,2010-01-03,17.0,8.0,7.0,0.0,0.0,0.0,True
+USDJPY,2011,True,bene,300281.0,2011-01-02,17.0,8.0,6.0,0.0,0.0,0.0,True
+USDJPY,2012,True,bene,365686.0,2012-01-02,17.0,8.0,7.0,1.0,0.0,0.0,True
+USDCHF,2000,True,"orologio della fonte cambiato: 0 giorni con prezzi a mercato chiuso, la domenica apre di solito alle 19",151346.0,2000-05-30,19.0,5.0,3.0,3.0,0.0,0.0,False
+USDCHF,2001,True,"orologio della fonte cambiato: 0 giorni con prezzi a mercato chiuso, la domenica apre di solito alle 19",252064.0,2001-01-02,19.0,8.0,5.0,6.5,0.0,0.0,False
+USDCHF,2002,True,"orologio della fonte cambiato: 0 giorni con prezzi a mercato chiuso, la domenica apre di solito alle 19",234792.0,2002-01-02,19.0,8.0,2.0,2.5,0.0,1.0,False
+USDCHF,2003,True,bene,330301.0,2003-01-02,17.0,8.0,5.0,0.5,1.0,0.0,True
+USDCHF,2004,True,"orologio della fonte cambiato: 4 giorni con prezzi a mercato chiuso, la domenica apre di solito alle 17",317324.0,2004-01-02,17.0,7.0,5.0,2.0,0.0,0.0,False
+USDCHF,2005,True,"orologio della fonte cambiato: 15 giorni con prezzi a mercato chiuso, la domenica apre di solito alle 17",314486.0,2005-01-03,17.0,8.0,4.0,11.5,0.0,0.0,False
+USDCHF,2006,True,bene,308130.0,2006-01-03,17.0,8.0,8.0,0.5,0.0,0.0,True
+USDCHF,2007,True,bene,296611.0,2007-01-02,17.0,8.0,8.0,1.0,0.0,0.0,True
+USDCHF,2008,True,bene,330894.0,2008-01-02,17.0,8.0,6.0,0.5,0.0,0.0,True
+USDCHF,2009,True,bene,350851.0,2009-01-01,17.0,8.0,6.0,2.5,0.0,0.0,True
+USDCHF,2010,True,bene,345918.0,2010-01-03,17.0,8.0,7.0,0.5,0.0,0.0,True
+USDCHF,2011,True,bene,333892.0,2011-01-02,17.0,8.0,5.0,2.5,0.0,0.0,True
+USDCHF,2012,True,bene,371726.0,2012-01-02,17.0,8.0,8.0,0.0,0.0,0.0,True
+USDCAD,2000,True,"orologio della fonte cambiato: 0 giorni con prezzi a mercato chiuso, la domenica apre di solito alle nan",3.0,2000-06-12,,0.0,0.0,,0.0,0.0,False
+USDCAD,2001,True,"orologio della fonte cambiato: 0 giorni con prezzi a mercato chiuso, la domenica apre di solito alle 19",99435.0,2001-01-02,19.0,8.0,2.0,10.5,1.0,0.0,False
+USDCAD,2002,True,"orologio della fonte cambiato: 0 giorni con prezzi a mercato chiuso, la domenica apre di solito alle 19",127353.0,2002-01-02,19.0,8.0,1.0,-21.0,0.0,0.0,False
+USDCAD,2003,True,bene,248002.0,2003-01-02,17.0,8.0,4.0,2.0,0.0,0.0,True
+USDCAD,2004,True,"orologio della fonte cambiato: 4 giorni con prezzi a mercato chiuso, la domenica apre di solito alle 17",244565.0,2004-01-02,17.0,8.0,5.0,3.0,0.0,0.0,False
+USDCAD,2005,True,"orologio della fonte cambiato: 14 giorni con prezzi a mercato chiuso, la domenica apre di solito alle 17",239612.0,2005-01-03,17.0,8.0,3.0,12.0,0.0,1.0,False
+USDCAD,2006,True,bene,235205.0,2006-01-03,17.0,8.0,7.0,1.5,0.0,0.0,True
+USDCAD,2007,True,bene,246689.0,2007-01-02,17.0,8.0,6.0,1.5,0.0,0.0,True
+USDCAD,2008,True,bene,276952.0,2008-01-02,17.0,8.0,5.0,0.0,0.0,0.0,True
+USDCAD,2009,True,bene,313683.0,2009-01-01,17.0,8.0,7.0,3.0,0.0,0.0,True
+USDCAD,2010,True,bene,325757.0,2010-01-03,17.0,8.0,8.0,1.5,0.0,0.0,True
+USDCAD,2011,True,bene,321830.0,2011-01-02,17.0,8.0,5.0,8.5,0.0,0.0,True
+USDCAD,2012,True,bene,367869.0,2012-01-02,17.0,8.0,7.0,1.5,0.0,0.0,True
+AUDUSD,2000,True,"orologio della fonte cambiato: 1 giorni con prezzi a mercato chiuso, la domenica apre di solito alle 18",66.0,2000-06-08,18.0,0.0,0.0,,0.0,0.0,False
+AUDUSD,2001,True,"orologio della fonte cambiato: 1 giorni con prezzi a mercato chiuso, la domenica apre di solito alle 19",62815.0,2001-03-16,19.0,5.0,0.0,-8.0,0.0,0.0,False
+AUDUSD,2002,True,"orologio della fonte cambiato: 0 giorni con prezzi a mercato chiuso, la domenica apre di solito alle 19",128939.0,2002-01-02,19.0,8.0,1.0,-7.0,1.0,0.0,False
+AUDUSD,2003,True,bene,254956.0,2003-01-02,17.0,8.0,3.0,1.5,0.0,0.0,False
+AUDUSD,2004,True,"orologio della fonte cambiato: 4 giorni con prezzi a mercato chiuso, la domenica apre di solito alle 17",285515.0,2004-01-02,17.0,8.0,6.0,4.5,0.0,0.0,False
+AUDUSD,2005,True,"orologio della fonte cambiato: 15 giorni con prezzi a mercato chiuso, la domenica apre di solito alle 17",278491.0,2005-01-03,17.0,8.0,5.0,6.0,0.0,0.0,False
+AUDUSD,2006,True,bene,264132.0,2006-01-03,17.0,8.0,7.0,0.5,0.0,0.0,True
+AUDUSD,2007,True,bene,280411.0,2007-01-02,17.0,8.0,8.0,1.0,0.0,0.0,True
+AUDUSD,2008,True,bene,330754.0,2008-01-02,17.0,8.0,6.0,0.5,0.0,0.0,True
+AUDUSD,2009,True,bene,351071.0,2009-01-01,17.0,8.0,6.0,4.0,0.0,0.0,True
+AUDUSD,2010,True,bene,351493.0,2010-01-03,17.0,8.0,7.0,0.5,0.0,0.0,True
+AUDUSD,2011,True,bene,355475.0,2011-01-02,17.0,8.0,5.0,9.0,0.0,0.0,True
+AUDUSD,2012,True,bene,370878.0,2012-01-02,17.0,8.0,6.0,0.0,0.0,0.0,True
+NZDUSD,2000,False,,,,,,,,,,False
+NZDUSD,2001,False,,,,,,,,,,False
+NZDUSD,2002,False,,,,,,,,,,False
+NZDUSD,2003,False,,,,,,,,,,False
+NZDUSD,2004,False,,,,,,,,,,False
+NZDUSD,2005,True,bene,89125.0,2005-08-15,17.0,3.0,3.0,4.0,0.0,0.0,True
+NZDUSD,2006,True,bene,243840.0,2006-01-03,17.0,8.0,4.0,13.5,0.0,1.0,True
+NZDUSD,2007,True,bene,265516.0,2007-01-02,17.0,8.0,7.0,2.5,0.0,0.0,True
+NZDUSD,2008,True,bene,293745.0,2008-01-02,17.0,8.0,6.0,1.0,0.0,0.0,True
+NZDUSD,2009,True,bene,314089.0,2009-01-01,17.0,8.0,7.0,5.0,0.0,0.0,True
+NZDUSD,2010,True,bene,314939.0,2010-01-03,17.0,8.0,7.0,0.5,0.0,0.0,True
+NZDUSD,2011,True,bene,325760.0,2011-01-02,17.0,8.0,4.0,14.5,0.0,0.0,True
+NZDUSD,2012,True,bene,370928.0,2012-01-02,17.0,8.0,6.0,2.0,0.0,0.0,True
+USDSEK,2000,False,,,,,,,,,,False
+USDSEK,2001,False,,,,,,,,,,False
+USDSEK,2002,False,,,,,,,,,,False
+USDSEK,2003,False,,,,,,,,,,False
+USDSEK,2004,False,,,,,,,,,,False
+USDSEK,2005,False,,,,,,,,,,False
+USDSEK,2006,False,,,,,,,,,,False
+USDSEK,2007,False,,,,,,,,,,False
+USDSEK,2008,True,bene,107060.0,2008-08-31,17.0,3.0,1.0,-104.0,0.0,0.0,False
+USDSEK,2009,True,bene,361295.0,2009-01-01,17.0,8.0,6.0,4.0,0.0,0.0,True
+USDSEK,2010,True,bene,365257.0,2010-01-03,17.0,8.0,6.0,5.0,0.0,0.0,True
+USDSEK,2011,True,bene,361724.0,2011-01-02,17.0,8.0,3.0,2.5,0.0,0.0,False
+USDSEK,2012,True,bene,371195.0,2012-01-02,17.0,8.0,5.0,4.5,0.0,0.0,True
+USDNOK,2000,False,,,,,,,,,,False
+USDNOK,2001,False,,,,,,,,,,False
+USDNOK,2002,False,,,,,,,,,,False
+USDNOK,2003,False,,,,,,,,,,False
+USDNOK,2004,False,,,,,,,,,,False
+USDNOK,2005,False,,,,,,,,,,False
+USDNOK,2006,False,,,,,,,,,,False
+USDNOK,2007,False,,,,,,,,,,False
+USDNOK,2008,True,bene,104574.0,2008-08-31,17.0,3.0,2.0,3.0,0.0,0.0,True
+USDNOK,2009,True,bene,361283.0,2009-01-01,17.0,8.0,8.0,2.5,0.0,0.0,True
+USDNOK,2010,True,bene,363972.0,2010-01-03,17.0,8.0,5.0,1.0,0.0,0.0,True
+USDNOK,2011,True,bene,366001.0,2011-01-02,17.0,8.0,4.0,8.0,0.0,0.0,True
+USDNOK,2012,True,bene,371358.0,2012-01-02,17.0,8.0,8.0,0.0,0.0,0.0,True

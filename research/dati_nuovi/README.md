@@ -10,3 +10,6 @@ Richiesta del proprietario («Fai tutte e 5»): dati mai usati, scaricati quando
 | `trimestrali.py` | contratti a tre mesi di Binance e Deribit | 258 MB | pochi minuti |
 
 Programmi che riprendono da dove erano; il 2025-2026 sta in cartelle a parte («chiuso») e non si apre. `controllo.py` rifà i conteggi in `copertura/` (giorni per moneta e per anno, mai un prezzo). I file stanno in `research/data/nuovi/`, fuori da git: se spariscono si rilanciano da questa cartella (`cd research/dati_nuovi && python3 annunci.py`).
+
+## I buchi riempiti
+`riempimenti.py` (`python3 -W ignore -m research.dati_nuovi.riempimenti`) completa i dati già in casa con quelli veri di Binance, solo fino al 2024: 21 giornaliere (BNX e LIT), 1.424 giorni-moneta a 1 ora, 3.204 regolamenti del funding (ICP, TLM, BNX, QTUM). I tre file stanno qui, in git; li unisce `lettori.py` e il pannello comune non cambia.

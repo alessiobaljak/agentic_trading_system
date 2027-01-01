@@ -7,6 +7,14 @@ from research.src import lettori as le
 from research.src import vault
 
 CI_SONO = le.NUOVI.exists()
+
+
+@pytest.fixture(autouse=True)
+def sempre_chiuso():
+    yield
+    le.chiudi()
+
+
 con_i_dati = pytest.mark.skipif(not CI_SONO, reason="i dati della ricerca non sono su questa macchina")
 
 
@@ -17,6 +25,9 @@ def test_il_periodo_chiuso_si_rifiuta():
     for f in (le.premio_orario, le.volume_a_pronti, le.posizioni):
         with pytest.raises(vault.PeriodoChiuso):
             f(lungo)
+    with pytest.raises(vault.PeriodoChiuso):
+        le.apri(999_999)                                                                   # nessuna apertura scritta: resta tutto chiuso
+    assert le._aperta is None
 
 
 @con_i_dati
@@ -41,10 +52,11 @@ def test_ogni_colonna_ha_solo_i_suoi_giorni():
         for f, scala in ((lambda n: le.ore(n).index, 24), (lambda n: le.funding(n)["ts"], 86_400_000)):
             assert f(base).min() >= g(rilancio) * scala and f(vecchia).max() < g(rilancio) * scala
     v, k = le.volume_a_pronti(pan), {n: j for j, n in enumerate(pan["simboli"])}
-    assert np.isfinite(v[:, k["LITUSDT_prima_del_2025-12-23"]]).sum() > 1_000 and "LITUSDT" not in k
+    assert np.isfinite(v[:, k["LITUSDT"]]).sum() > 1_000 and not [n for n in k if "2025" in n or "2026" in n]
     assert set(pan["rilanci"]) == {"BNXUSDT", "TLMUSDT"} and not [x for x in pan["non_monete"].values() if str(x) >= "2025"]
     assert len(pan["simboli"]) == pan["close"].shape[1] == 392
-    assert le.minuti("LITUSDT_prima_del_2025-12-23", "2022-06") is not None
+    assert le.minuti("LITUSDT", "2022-06") is not None
+    assert le.ore("LITUSDT").equals(le.ore("LITUSDT_prima_del_2025-12-23"))
 
 
 @con_i_dati
@@ -54,7 +66,20 @@ def test_i_buchi_sono_riempiti_con_i_dati_veri():
     bnx = pan["close"][:, k["BNXUSDT_prima_del_2023-02-22"]]
     fine = np.flatnonzero(np.isfinite(bnx))[-1]
     assert bnx[fine] == pytest.approx(119.93) and fine + t0 == 19399                       # 11 febbraio 2023, non 31 gennaio a 85,59
-    assert pan["funding_stimato"].sum() <= 5
+    vivi, conta = pan["quote_volume"] > 0, 0
+    for n, j in k.items():                                                                 # nessun giorno con scambi ha funding zero senza che si veda
+        g = np.flatnonzero(vivi[:, j])
+        try:
+            d = le.funding(n)
+        except le.DatoMancante:
+            d = pd.DataFrame({"ts": []})
+        senza = g[1:-1][~np.isin(g[1:-1] + t0, np.unique((d["ts"].to_numpy(np.int64) // 60_000 - 1) // 1440))]
+        conta += len(senza)
+        assert pan["funding_stimato"][senza, j].all(), n
+        vuoti = np.flatnonzero(~np.isfinite(pan["close"][g[0]:g[-1], j]))
+        assert not len(vuoti) or n == "ICPUSDT", n                                         # ferma davvero dall'11 giugno al 26 settembre 2022
+    assert conta <= 5
+    assert pan["funding"][19358 - t0, k["BNXUSDT_prima_del_2023-02-22"]] != 0              # gennaio 2023: era zero e non segnato
     for n in ("BSVUSDT", "ETHUSDT", "ANCUSDT", "BNXUSDT_prima_del_2023-02-22"):             # le ore coprono ogni giornaliera, con la stessa chiusura
         o, j = le.ore(n)["close"].dropna(), k[n]
         giorni = np.flatnonzero(np.isfinite(pan["close"][:, j]) & (pan["quote_volume"][:, j] > 0))[1:-1]
@@ -74,6 +99,40 @@ def test_il_funding_del_pannello_e_la_somma_dei_regolamenti_senza_il_primo_genna
         for g in (somma.index[5], somma.index[len(somma) // 2], vault.GIORNO_FINE):
             assert mio[g - pan["t0"]] == pytest.approx(somma[g], abs=1e-12), (n, g)
     assert pan["funding"][-1, pan["simboli"].index("BTCUSDT")] == pytest.approx(0.0002, abs=5e-5)
+    morti = ~(pan["quote_volume"][-1] > 0)
+    assert np.nansum(np.abs(pan["funding"][-1, morti])) == 0
+
+
+@con_i_dati
+def test_nessuno_paga_il_funding_dopo_la_fine_del_contratto():
+    pan = le.giornaliere()
+    for n in ("BNXUSDT_prima_del_2023-02-22", "XEMUSDT", "FTTUSDT", "SRMUSDT"):
+        o, d = le.ore(n), le.funding(n)
+        viva = o.index[(o["high"] > o["low"]).to_numpy()][-1]
+        assert d["ts"].max() <= (viva + 1) * 3_600_000 + 60_000, n
+        j = pan["simboli"].index(n)
+        ultimo = np.flatnonzero(pan["quote_volume"][:, j] > 0)[-1]
+        somma = d.loc[(d["ts"] // 60_000 - 1) // 1440 == ultimo + pan["t0"], "tasso"].sum()
+        assert pan["funding"][ultimo, j] == pytest.approx(somma, abs=1e-12), n
+
+
+@con_i_dati
+def test_una_prova_aperta_legge_lo_stesso_2021_2024_e_poi_il_resto():
+    """Lo stesso programma, con una riga sola in più: `le.apri(numero)`."""
+    prima, btc, eth = le.giornaliere(), le.funding("BTCUSDT"), le.ore("ETHUSDT")
+    le.apri(348)                                                                           # aperta il 1° gennaio 2027
+    dopo = le.giornaliere()
+    T = prima["close"].shape[0]
+    assert dopo["close"].shape[0] > T + 600 and dopo["t0"] == prima["t0"]
+    for n in ("BTCUSDT", "SOLUSDT", "BNXUSDT_prima_del_2023-02-22"):
+        a, b = prima["simboli"].index(n), dopo["simboli"].index(n)
+        assert np.array_equal(prima["close"][:, a], dopo["close"][:T, b], equal_nan=True)
+        assert np.allclose(prima["funding"][:-1, a], dopo["funding"][:T - 1, b], equal_nan=True)
+    f, o = le.funding("BTCUSDT"), le.ore("ETHUSDT")
+    assert f["ts"].max() > le.MS_FINE and f[f["ts"] < le.MS_FINE].reset_index(drop=True).equals(btc)
+    assert o.index.max() > vault.ORA_FINE and o[o.index < vault.ORA_FINE].equals(eth)
+    le.chiudi()
+    assert le.giornaliere()["close"].shape[0] == T
 
 
 @con_i_dati

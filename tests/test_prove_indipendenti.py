@@ -257,7 +257,7 @@ def test_non_si_cerca_com_e_andata(capsys):
 def test_i_file_che_arrivano_da_soli_non_dicono_quale_strategia_ha_vinto():
     """CLAUDE.md arriva anche a chi cerca e a chi calcola: 25 frasi dicevano un esito. Le decisioni intere stanno in docs/decisioni_del_proprietario.md."""
     for f in ("CLAUDE.md", "REGOLE_COMUNI.md", "research/INCARICHI.md", ".claude/agents/strategy-scout.md", ".claude/agents/strategy-researcher.md", "research/programma7/METODO_PROVE.md", "research/programma7/CHI_CALCOLA.md", "research/VAULT.md"):
-        trovate = [r[:160] for r in (RADICE / f).read_text(encoding="utf-8").splitlines() if re.search(r"\b(F5T?|G1[NT]?|G11)\b", r)]
+        trovate = [r[:160] for r in (RADICE / f).read_text(encoding="utf-8").splitlines() if re.search(r"(?<![a-z0-9])(f5t?|g1[nt]?|g11)(?![a-z0-9])", r.lower().replace("_", " "))]
         assert not trovate, (f, trovate)
 
 

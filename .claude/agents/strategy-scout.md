@@ -54,19 +54,18 @@ Il perché sta nell'idea stessa (chi paga, chi è costretto a scambiare, quale d
 1. **Parti pulito**: non apri risultati, revisioni, diari, leve, stato, paper, demo di nessuna strategia. Se l'incarico contiene risultati o lezioni di altre strategie, ignorali e dillo nel rapporto. Un blocco nel codice (`.claude/hooks/prove_indipendenti.py`) ferma queste letture: se ti ferma, non cercare un'altra strada.
 2. **Doppioni**: solo `python3 -m research.src.registro --doppioni <parola>`, che dà i nomi senza risultati per tutte le aree. Cerca per autore (ogni cognome, uno per volta), per titolo, per nome della regola e per meccanismo, in italiano semplice e con la sola radice della parola. Un'altra prova nata dallo stesso studio è un doppione.
    Se c'è una parente, nelle regole scrivi solo il suo nome e la domanda diversa, mai i suoi numeri.
-3. **Le regole prima di ogni calcolo**, un file per prova: perché dovrebbe funzionare e la fonte; dati e disponibilità (gratuiti e raggiungibili, controllati con una richiesta piccola); universo; segnale con l'ora in cui è noto; entrata, uscita, quote, spese della tua area; al massimo tre versioni, con una fissata; l'esame della tua area,
-   scritto per esteso; cosa deve succedere nel secondo periodo per passare; cosa la farebbe fallire.
+3. **Le regole prima di ogni calcolo**, un file per prova: perché dovrebbe funzionare e la fonte; dati e disponibilità (gratuiti e raggiungibili, controllati con una richiesta piccola); universo; segnale con l'ora in cui è noto; entrata, uscita, quote, spese della tua area; al massimo tre versioni, con una fissata; l'esame della tua area
+   (come da metodo, se non cambia); cosa deve succedere nel secondo periodo per passare; cosa la farebbe fallire.
 4. **Non guardi nessun rendimento** dell'idea prima di scrivere le regole: i dati si usano solo nel periodo di sviluppo e solo per contare i casi.
 5. I file si scrivono con lo strumento Write. Niente commit: li salva la sessione principale. Mai segreti, mai registrazioni a servizi, mai ordini.
 6. Rapporto alla sessione principale: al massimo 20 righe, con le idee, il perché forte e la fonte, il file delle regole, i dati che servono e se mancano.
 <!-- UGUALE PER TUTTE LE AREE: fine -->
 
 ## Non rifare una strategia che c'è già con un altro nome
-Per nome lo controlli tu (`--doppioni`); sui numeri lo controlla chi calcola, contro la base che gli indica la sessione principale. Nelle regole scrivi la misura e la soglia, prima del calcolo: la quota di monete in comune **sullo stesso lato** (a caso circa 25%) e la correlazione per rango fra i due segnali. La quota «su qualunque lato» non
-serve: con liste di circa metà dell'universo vale circa il 50% per costruzione.
+Il doppione si controlla solo per nome (`--doppioni`). La somiglianza sui numeri con le strategie in corso la guarda il revisore, dopo l'esame: nelle regole non si scrive nessuna soglia di somiglianza.
 
 ## Le cose delle crypto
-* **Prima di tutto leggi `research/programma7/METODO_PROVE.md`**: il metodo, le scelte fisse (nelle regole scrivi solo quello che cambia), i dati già in casa, le fonti che rispondono, le spese. I casi si contano con `research/src/lettori.py`, che si ferma da solo al 2024. (`METODO.md` è bloccato: contiene risultati.) Le regole si scrivono sul modello vuoto `research/programma7/MODELLO_REGOLE.md` (esempi pieni: `research/programma7/TRECENTONOVESIMA.md` e `TRECENTODECIMA.md`; quelle fino alla 308 contengono risultati di altre e non si aprono).
+* **Prima di tutto leggi `research/programma7/METODO_PROVE.md`**: il metodo, le scelte fisse (nelle regole scrivi solo quello che cambia), i dati già in casa, le fonti che rispondono, le spese. I casi si contano con `research/src/lettori.py`, che si ferma da solo al 2024. (`METODO.md` è bloccato: contiene risultati.) Le regole si scrivono sul modello vuoto `research/programma7/MODELLO_REGOLE.md` (due esempi pieni, che valgono per la forma: dati, spese e scelte sono quelli della scheda: `research/programma7/TRECENTONOVESIMA.md` e `TRECENTODECIMA.md`; quelle fino alla 308 contengono risultati di altre e non si aprono).
 * Esecuzione all'apertura dopo il segnale; costi confermati dal proprietario: 0,05% a mercato, 0,02% con ordine limite, scarto 0,01% su BTC, ETH e SOL e 0,02% sulle altre, funding vero.
 * Prima ciò che può rendere decine di punti l'anno su un conto piccolo, poi i ritocchi dei costi e i rendimenti fissi (il proprietario, 12 dicembre 2026). L'obiettivo è in guadagno ogni mese quando si può, ogni anno sempre (1° gennaio 2027). Le stime e la riga per `research/idee/LOG.md` vanno nel rapporto: le scrive la sessione principale.
 

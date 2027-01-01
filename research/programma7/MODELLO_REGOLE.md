@@ -20,14 +20,14 @@ Quali, da quando, con quale funzione di `research/src/lettori.py`; se vanno scar
 ## Casi contati (solo conteggi, 2021-2024)
 Per anno e per versione. Sotto 30 l'anno si scrive «pochi casi» accanto al verdetto.
 
+## Se è una compagna (altrimenti si toglie)
+La base e il percorso della sua serie; le quote e ogni quanto si rifanno; la funzione che la giudica; con quante basi deve passare; quale versione si apre se ne passa più d'una.
+
 ## Esame
 Come da metodo.
 
 ## Controlli scritti prima (informano, non bloccano)
 ## Il periodo chiuso: che cosa deve succedere per passare
 ## Che cosa la farebbe fallire
-## Stima
-Quanto può rendere se riesce, con che probabilità, perché.
-
 ## Chiuso prima del calcolo
 Lo riempie la sessione principale dopo la verifica.

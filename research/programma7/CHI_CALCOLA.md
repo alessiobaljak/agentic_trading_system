@@ -9,7 +9,7 @@ Si legge dopo `METODO_PROVE.md` (metodo, scelte fisse, dati, spese), con le stes
 3. ...l'uscita «prima» di un evento a ora nota parta davvero prima, non alla chiusura della candela che finisce con l'evento.
 4. ...la data di fine delle regole sia anche nel codice: una settimana in più cambia i numeri.
 5. ...i pesi di un lunedì, rifatti con il pannello tagliato alla domenica, siano identici a quelli del conto intero. È la prova contro lo sguardo nel futuro.
-6. ...le date siano parametri, senza `assert` su 208 settimane né elenchi di monete fissi: lo stesso codice deve poter girare su altri anni senza modifiche.
+6. ...le date siano parametri, senza `assert` su 208 settimane né elenchi di monete fissi: se la prova passa, lo stesso programma gira sul 2025-2026 aggiungendo solo `lettori.apri(numero)` e le date nuove. Prima rifà il 2021-2024 e controlla che le operazioni siano le stesse.
 
 **Dati**
 7. ...la fine di un contratto si legga dai volumi: il prezzo di riferimento si muove ancora per settimane dopo l'ultimo scambio.
@@ -44,14 +44,14 @@ Si legge dopo `METODO_PROVE.md` (metodo, scelte fisse, dati, spese), con le stes
    Il background **si ferma quando l'agente consegna**: prima si aspetta la fine. Un programma lungo salva dopo ogni versione e riparte da dove era.
 2. 4 processori, 15 GB di memoria, divisi con altre sessioni: al massimo 3 processi insieme.
 3. **Spazio**: 12 GB liberi oggi. Si guarda con `df -h /` prima di scaricare; al massimo 4 GB a prova, un file compresso alla volta, cancellato appena ridotto.
-4. Chi calcola scarica solo se l'incarico lo dice, nella cartella della sua prova, con l'impronta di ogni file e niente dal 2025 in poi.
+4. Chi calcola scarica solo se l'incarico lo dice, in `research/data/pNNN/` (fuori da git) e solo con un programma, con l'impronta di ogni file in `risultati_<nome>/` e niente dal 2025 in poi.
 5. Mai una ricerca larga di testo su `research/`: attraversa `research/data` (17 GB) e non finisce.
 6. Il `main` di un programma altrui di solito scrive o scarica: si importano le sue funzioni.
    `buchi_archivio` lanciato, anche con `--help`, scarica e scrive: si usa la sua funzione `giorni_mancanti(simbolo, dal)`.
 7. **Registro delle versioni**: `registra(...)` di `research/src/prove.py`, file `research/trials/<id_prova>.csv`.
    Una riga per ogni versione, anche interrotta, solo in aggiunta. Il nome ha solo lettere, cifre, `-` e `_`.
 8. `asticella.esame` con `base=({}, [])` non legge le serie di altri; ma con **una serie sola** si ferma con un errore poco chiaro.
-   Si passano insieme tutte le versioni: il voto di ognuna non cambia.
-9. `asticella` tiene solo le settimane dal 4 gennaio 2021 e toglie gli zeri iniziali: una serie del 2018-2020 lì dentro si svuota.
+   Si passano insieme tutte le versioni: il voto di ognuna non cambia. Con una versione sola si passa la stessa serie con due nomi.
+9. `asticella` tiene solo le settimane dal 4 gennaio 2021 e toglie gli zeri iniziali: una serie del 2018-2020 lì dentro si svuota. Per quegli anni si passa in `base`: `esame(None, nomi, base=(serie, []))`; è un controllo, non un voto.
 10. Si stampano al massimo 20 righe; il resto va su file. Prima di consegnare: `python3 -m pytest tests/test_vault.py tests/test_prove_indipendenti.py -q`.
 11. Chi calcola chiude il rapporto con «Fatti per la scheda»: al massimo tre righe, senza esiti. Le aggiunge la sessione principale.
