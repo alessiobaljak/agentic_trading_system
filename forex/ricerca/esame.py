@@ -1,0 +1,58 @@
+"""L'esame del forex (REGOLE_COMUNI.md sezioni 4 e 5b): netto positivo dopo tutte le spese, nessun anno in perdita, t robusto da 3,
+probabilità che non sia fortuna da 0,80 contando solo le versioni di questa prova.
+
+esame(x, sharpe_versioni) con x = rendimenti netti giornalieri del conto su TUTTI i giorni di scambio (0 nei giorni fermi), indice di date.
+Metodo di crypto e azioni: t di Newey e West (20 giorni di ritardo), Sharpe corretto di Bailey e López de Prado. Anno = 260 giorni.
+Un anno è in perdita se lo è la somma dei giorni oppure il conto composto. I giorni efficaci non superano mai quelli veri."""
+from __future__ import annotations
+import math
+import numpy as np
+import pandas as pd
+from scipy import stats
+from forex.ricerca.vault import FINE_SVILUPPO, INIZIO, controlla_serie
+
+GIORNI, RITARDI, SOGLIA_P, SOGLIA_T = 260, 20, 0.80, 3.0
+
+
+def sharpe(x) -> float:
+    v = np.asarray(x, float); s = v.std(ddof=1) if len(v) > 2 else 0.0
+    return float(v.mean() / s * math.sqrt(GIORNI)) if s > 0 else 0.0
+
+
+def giorni_efficaci(v: np.ndarray, ritardi: int = RITARDI) -> int:
+    n, u = len(v), v - v.mean(); lunga = base = float(u @ u) / n
+    for k in range(1, min(ritardi, n - 1) + 1): lunga += 2 * (1 - k / (ritardi + 1)) * float(u[k:] @ u[:-k]) / n
+    return n if lunga <= 0 or base <= 0 else max(3, min(n, int(round(n * base / lunga))))
+
+
+def soglia_versioni(sharpe_versioni: list) -> float:
+    """Lo Sharpe annuo che la migliore di N versioni senza nessun valore avrebbe per caso (0 con una versione sola)."""
+    n = len(sharpe_versioni)
+    if n < 2: return 0.0
+    g, q = 0.5772156649, stats.norm.ppf
+    return float(np.std(sharpe_versioni, ddof=1) * ((1 - g) * q(1 - 1 / n) + g * q(1 - 1 / (n * math.e))))
+
+
+def esame(x: pd.Series, sharpe_versioni: list, periodo_di_sviluppo: bool = True) -> dict:
+    """sharpe_versioni = gli Sharpe di tutte le versioni provate, questa compresa."""
+    if x.isna().any() or not x.index.is_unique: raise ValueError("serie con buchi o date doppie: mettere 0 nei giorni fermi")
+    x = x.sort_index(); motivi = []
+    if periodo_di_sviluppo:
+        controlla_serie(x)
+        if x.index[0] > INIZIO + pd.Timedelta(days=10) or x.index[-1] < FINE_SVILUPPO - pd.Timedelta(days=10):
+            motivi.append(f"la serie copre {x.index[0].date()}-{x.index[-1].date()}, non tutto il 2016-2024")
+    v = x.to_numpy(float); sh, conto = sharpe(v), np.cumprod(1 + v)
+    n = giorni_efficaci(v); t = sh * math.sqrt(n / GIORNI)
+    r, r0 = sh / math.sqrt(GIORNI), soglia_versioni(sharpe_versioni) / math.sqrt(GIORNI)
+    den = math.sqrt(max(1e-12, 1 - float(stats.skew(v)) * r + (float(stats.kurtosis(v)) + 2) / 4 * r * r))
+    p = float(stats.norm.cdf((r - r0) * math.sqrt(n - 1) / den))
+    somma = x.groupby(x.index.year).sum(); comp = (1 + x).groupby(x.index.year).prod() - 1
+    neg = [int(a) for a in somma.index if not (somma[a] > 0 and comp[a] > 0)]
+    if not (v.sum() > 0 and conto[-1] > 1): motivi.append("netto non positivo")
+    if neg: motivi.append("anni in perdita " + ", ".join(map(str, neg)))
+    if t < SOGLIA_T: motivi.append(f"t robusto {t:.2f} sotto 3")
+    if p < SOGLIA_P: motivi.append(f"probabilità {p:.2f} sotto 0,80")
+    return {"passa": not motivi, "motivi": motivi, "scritta": "esame intero: passa" if not motivi else "esame intero: no (" + "; ".join(motivi) + ")",
+            "sharpe": sh, "t_robusto": t, "probabilita": p, "versioni": len(sharpe_versioni), "giorni": len(v), "giorni_efficaci": n,
+            "rendimento_annuo": float(conto[-1] ** (GIORNI / len(v)) - 1) if conto[-1] > 0 else -1.0,
+            "discesa_max": float((conto / np.maximum(1, np.maximum.accumulate(conto)) - 1).min()), "per_anno": {int(a): float(c) for a, c in comp.items()}, "anni_in_perdita": neg}

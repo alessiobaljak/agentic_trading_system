@@ -1,0 +1,71 @@
+# Forex: la scheda del mercato
+
+Area «forex», sessione «trading forex», aperta il 1° gennaio 2027. Regole: `REGOLE_COMUNI.md` (valgono tutte), `AREE.md` (qui si scrive solo in `forex/`, `dashboard/app/components/forex/`, `ops/aree/forex/`). Questa pagina non contiene risultati di strategie: la leggono anche chi scrive e chi calcola.
+
+**La regola di pietra** (il proprietario, 29 dicembre 2026; testo intero in `REGOLE_COMUNI.md`, sezione 4): **OGNI STRATEGIA È INDIPENDENTE**. Per il forex: una strategia nuova si scrive e si prova senza vedere né gli anni né i
+risultati delle altre, nemmeno di crypto e azioni; vede prima il **2016-2024** (calcolo, esame, revisore); solo se passa vede il **2025-2026**, una volta sola, con lo stesso codice e il criterio scritto prima; solo se passa anche quello va nel **paper**. L'ordine non si salta.
+
+## I file dell'area
+| File | Cosa tiene |
+|---|---|
+| `STATO.md` | il progetto in corso e i prossimi passi |
+| `REGISTRO.md` | tutte le prove, numerate da 1; non si tronca mai |
+| `VAULT.md`, `INCARICHI.md` | i due periodi; gli incarichi fissi agli agenti |
+| `leve_di_profitto.md`, `da_fare_proprietario.md`, `backlog.md` | le idee in ordine di guadagno atteso; cosa serve da lui; difetti e cose da fare |
+| `ricerca/` | strumenti comuni, tabelle delle spese, una cartella `prova_NNN/` per prova |
+| `paper/`, `insieme/`, `miglioramenti/`, `revisioni/` | i conti finti; il regista; il miglioratore; i rapporti dei revisori |
+
+## Il mercato
+* **48 coppie** (`ricerca/coppie.py`): 7 principali, 21 incroci fra le valute più scambiate, 6 scandinave, 11 emergenti (lira turca, rand, peso messicano, fiorino, zloty, corona ceca), 2 con Singapore, Hong Kong. Tre hanno il cambio fisso o quasi (`LEGATE`).
+* **Il gruppo di coppie si decide prima** e la regola si giudica su tutto il gruppo. Mai scegliere la coppia migliore dopo.
+* Conto: **10.000 $ per strategia**; leva scritta nelle regole, al massimo 5 volte (somma dei valori in dollari di tutte le posizioni aperte, divisa per il conto). Anno = 260 giorni di scambi.
+
+## Gli orari (ora del posto; cambiano con l'ora legale di ciascuno, che non scatta lo stesso giorno)
+| Cosa | Quando |
+|---|---|
+| Settimana | da domenica 17:00 a venerdì 17:00 di New York |
+| Giorno di scambio | dalle 17:00 alle 17:00 di New York: lì si contano gli interessi della notte |
+| Notte tripla | mercoledì alle 17:00; **giovedì** per USDCAD e USDTRY (si regolano in un giorno) |
+| Piazze più attive | Tokyo 9-15, Londra 8-16, New York 8-17; Londra e New York insieme è l'ora che costa meno |
+| Cambi di riferimento | Tokyo 9:55, Banca centrale europea 14:15 di Francoforte, Londra 16:00 |
+| Dati americani | quasi tutti alle 8:30 di New York |
+
+## Le spese vere (per le prove): `ricerca/spese.py`, sempre accese
+| Voce | Valore | Fonte |
+|---|---|---|
+| Differenza fra acquisto e vendita | tabella per coppia, anno, giorno della settimana e ora di New York (`ricerca/differenze.csv`): `differenza(coppia, istanti)`. Ogni giro di andata e ritorno ne paga una intera (metà al valore dell'entrata e metà a quello dell'uscita se le ore sono diverse) | **misurata** sugli archivi tick di HistData, che hanno tutti e due i prezzi: un mese a campione per ogni anno; mai sotto la mediana degli anni. Sono prezzi **all'ingrosso**: la funzione aggiunge già il ricarico qui sotto |
+| Scarto di ogni ordine a mercato o a stop | 0,002% fra valute principali, 0,01% se c'è un'emergente: `scarto(coppia)` | stima prudente, da confermare nel paper |
+| Notizie forti e salti | entro 5 minuti da un dato forte o da una riunione di banca centrale: differenza e scarto **per 3** | stima prudente |
+| Interessi della notte | `notte(coppia, giorni, lato)`: differenza fra i due tassi ufficiali, meno il margine dell'intermediario in **tutti e due** i versi: 0,75% l'anno; 2% corona ceca, fiorino, rand, peso e zloty; 4% lira turca | tassi: Banca dei regolamenti internazionali e Banca centrale europea (`ricerca/tassi.csv`); margini: OANDA, «Financing fees», letta il 1° gennaio 2027 con una ricerca (peso e zloty a 2% per prudenza nostra) |
+| Ricarico dell'intermediario | 0,01% per ogni giro di andata e ritorno, **già dentro** `differenza` | quotazioni pubbliche di Swissquote del 31 dicembre 2026, profilo «prime» contro «elite»: da 0,006% a 0,01% su euro-dollaro, sterlina-yen e dollaro-rand; nessun'altra commissione |
+
+* **Lira turca**: dal 2018 il tasso fuori dalla Turchia è stato spesso molto più alto di quello ufficiale (in certi giorni del 2019 oltre il 100%). Con il tasso ufficiale, chi è **venduto** in lire paga troppo poco. Una regola che vende lire (compra USDTRY o EURTRY) riporta anche il conto con l'interesse pagato più alto di 20 punti; se cambia l'esito, si scrive in cima.
+* Singapore non ha un tasso ufficiale: stima (tasso americano meno 0,75 punti).
+* Gli interessi sui contanti fermi del conto non si contano, né a favore né contro.
+* **Ordini in attesa**: un ordine a limite è eseguito solo se il prezzo passa oltre il livello di almeno una differenza; un ordine a stop si riempie al livello più lo scarto, o all'apertura del minuto se il prezzo ha saltato. Se nello stesso minuto si toccano stop e obiettivo, vale lo stop.
+
+## I dati
+| Dato | Da dove | Note |
+|---|---|---|
+| Prezzi a un minuto 2016-2024 | HistData, `ricerca/scarica.py`, letti con `ricerca/dati.py` | è il prezzo di **vendita**: chi compra paga `prezzo × (1 + differenza)` |
+| Prezzi di acquisto e vendita a ogni scambio | HistData, archivi tick, mese per mese (fino a 100 MB l'uno) | solo se la prova ne ha bisogno, pochi mesi |
+| Tassi ufficiali | Banca dei regolamenti internazionali, Banca centrale europea, FRED | `spese.tassi()` li sposta di un giorno: nessuno sguardo avanti |
+| Posizioni dei grandi operatori | CFTC, `publicreporting.cftc.gov` (gratis, senza chiave) | fotografia del martedì, **pubblicata il venerdì alle 15:30** di New York |
+| Prezzi di adesso | Swissquote, quotazioni pubbliche con i due prezzi | per il paper |
+| Dukascopy | da qui non risponde o dice «troppe richieste» | non contarci |
+
+**Difetti noti dei prezzi** (`ricerca/controllo_dati.py`, tabella `ricerca/controllo_dati.csv`):
+* **L'ora**: la fonte dichiara «New York senza ora legale», ma non è vero. Misurato con l'apertura della domenica, la chiusura del venerdì e i dati delle 8:30: fino al 2018 segue l'ora legale di New York, dal 2019 quella di Londra meno 5 ore. `scarica.ora_vera` la corregge; i file salvati e `dati.py` sono in **ora di Greenwich**. Chi scarica altro da HistData usa la stessa funzione.
+* **Buchi del 2023**: da febbraio a luglio mancano ore intere, soprattutto fra le 6 e le 20 di New York (circa il 13% dei minuti dell'anno), su tutte le coppie. Un'ora che manca non si riempie: se manca il prezzo del segnale o dell'entrata, quel giorno non si entra; se manca quello dell'uscita, si esce al primo prezzo dopo. Il numero dei giorni saltati si scrive nei risultati.
+* Mancano un'ora la domenica di fine marzo e, nel 2024, una di fine ottobre. Le feste hanno pochi minuti: `giorni()` scarta i giorni con meno di 60 minuti e ha la colonna `minuti`.
+* `dati.pulisci` toglie i prezzi isolati che si staccano oltre il 2% e tornano indietro; un salto vero resta.
+
+## Gli strumenti comuni (`ricerca/`)
+* `dati.minuti / candele / giorni / in_dollari / calendario / guadagno`: una candela si conosce solo **alla sua fine**; si entra al prezzo dopo.
+* `spese.differenza / scarto / notte`; `vault.taglia / controlla_serie`; `esame.esame(serie, sharpe_versioni)`.
+* La serie dell'esame è il guadagno netto del conto in frazione, un numero per ogni giorno di `calendario()`, 0 nei giorni fermi, posizioni aperte valutate ogni giorno.
+* Dati nuovi di una prova: `ricerca/dati/pNNN/`, mai nel repository.
+
+## L'esame
+Guadagno netto positivo dopo tutte le spese; **nessun anno del 2016-2024 in perdita**; t robusto da 3; probabilità che non sia fortuna da 0,80, contando solo le versioni di questa prova. Il calcolo copre tutto il 2016-2024. Lo fa `ricerca/esame.py`, che scrive «esame intero: passa» oppure «esame intero: no» con il motivo.
+Accanto, senza decidere: i giorni peggiori (15 gennaio 2015 franco, 7 ottobre 2016 sterlina, 3 gennaio 2019 e 5 agosto 2024 yen), la quota di guadagno che viene da una sola valuta, lo stesso conto con la differenza fra i prezzi doppia.
