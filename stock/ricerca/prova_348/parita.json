@@ -6,19 +6,25 @@
  },
  "spy": {
   "notti": 1760,
-  "nspy_mancanti": 0,
-  "mediana_differenza_assoluta": 1.6114245692699924e-05,
-  "massima_differenza": 0.02965293996010976,
-  "notti_oltre_0,10%": 20,
-  "di_cui_di_stacco": 1,
-  "somma_con_segno_oltre_soglia": 0.03769289343711868,
-  "somma_con_segno_tutte": 0.036706386707234584,
+  "notti_senza_asta": 0,
+  "yahoo": {
+   "oltre_0,10%": 10,
+   "oltre_1%": 0,
+   "massima_differenza": 0.003794640787547987,
+   "somma_con_segno": -0.023178141854637513
+  },
+  "nspy": {
+   "oltre_0,10%": 29,
+   "oltre_1%": 2,
+   "massima_differenza": 0.030660574917635852,
+   "somma_con_segno": -0.0598845285618721
+  },
+  "notti_oltre_1%_da_yahoo": {},
   "stacchi_trovati": 28,
-  "differenza_media_notti_di_stacco": 0.0001498547681911663,
   "notti_SEC201": [
    "2020-03-16",
    "2020-03-17"
   ],
-  "passa": false
+  "passa": true
  }
 }

@@ -16915,9 +16915,18 @@
   {
    "numero": 348,
    "nome": "La notte con il modello coperta con la borsa al posto dei titoli venduti",
-   "esito": "in corso",
-   "perche": "in calcolo",
-   "motivi": [],
+   "esito": "no",
+   "perche": "C, E (16,2% l'anno contro 23,2% dell'originale: i titoli venduti valgono più della loro commissione)",
+   "motivi": [
+    {
+     "lettera": "C",
+     "frase": "Protegge nei crolli ma alla fine rende meno della borsa"
+    },
+    {
+     "lettera": "E",
+     "frase": "Perde soldi in qualche anno"
+    }
+   ],
    "con_numeri": false,
    "riga_tabella": null,
    "versione": null,

@@ -15,3 +15,4 @@
 13. **Condizione 7**: decide `giudizio.py` come è scritto, più il conto composto (punto 8); i numeri con i giorni limitati ai veri si riportano accanto.
 14. **Condizione 6**: punteggi a caso su tutta la tavola, poi `pulita` (il prezzo peggiore segue il lato scelto a caso), come la 258; si confronta il guadagno annuo composto senza scarto in più.
 15. **Commissioni l'anno**: media per seduta × 252, in dollari (commissione d'asta più FINRA).
+16. **Dopo la Nota della sessione** (scritto prima di ogni rendimento delle versioni): notte e valore aperto dello SPY dalle aste di `dati/aste1500`; il numero di quote resta diviso per la chiusura del giorno prima di `SPY.csv` e la regola SEC 201 resta sul minimo di `SPY.csv` (punti della sezione 3 non cambiati). La sensibilità di V2 usa la notte d'asta. I punti 1 e 2 sul confronto con `nspy` sono superati.

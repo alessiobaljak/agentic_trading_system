@@ -1,0 +1,61 @@
+{
+ "1": {
+  "passa": true,
+  "V0": 0.1621220388669804,
+  "SPY": 0.13636996171296434,
+  "discesa_V0": -0.12861534648674977,
+  "discesa_SPY": -0.3371725559557689
+ },
+ "2": {
+  "passa": false,
+  "V0": 0.1621220388669804,
+  "originale": 0.23210990743444193,
+  "discesa_V0": -0.12861534648674977,
+  "discesa_originale": -0.09005548518964313
+ },
+ "3": {
+  "passa": false,
+  "prob_sharpe_sopra": 0.1699404297867263,
+  "prob_sharpe_sopra_giorni_veri": 0.1699404297867263,
+  "prob_differenza_con_sconto": 0.0026386892175113722,
+  "prob_differenza_senza_sconto": 0.001379739359821054,
+  "giorni_efficaci": 757,
+  "giorni_efficaci_differenza": 2076,
+  "sharpe": 1.5144227387119737,
+  "sharpe_confronto": 2.0334590262052408,
+  "sharpe_differenza": -1.072819512884552,
+  "t_differenza": -3.079215386689027
+ },
+ "4": {
+  "passa": false,
+  "prob_sharpe_sopra": 0.9472236033096796,
+  "prob_sharpe_sopra_giorni_veri": 0.9472236033096796,
+  "prob_differenza_con_sconto": 0.41776544968636703,
+  "prob_differenza_senza_sconto": 0.5359028988041985,
+  "giorni_efficaci": 757,
+  "giorni_efficaci_differenza": 1593,
+  "sharpe": 1.5144227387119737,
+  "sharpe_confronto": 0.6342208587401313,
+  "sharpe_differenza": 0.03579798702208341,
+  "t_differenza": 0.09000491451770161
+ },
+ "5": {
+  "passa": false,
+  "V0": 0.0326409854430707,
+  "originale": 0.09186769240899118
+ },
+ "7": {
+  "passa": false,
+  "scritta": "esame intero: no (t robusto 2.62 sotto 3; 3 anni in perdita (2018, 2019, 2022), al massimo 0)",
+  "anni_composto": [
+   2018,
+   2019,
+   2022
+  ],
+  "t": 2.624791380422544,
+  "t_giorni_veri": 2.624791380422544,
+  "probabilita_con_sconto": 0.9894450322635164,
+  "giorni_efficaci": 757,
+  "giorni": 1760
+ }
+}
