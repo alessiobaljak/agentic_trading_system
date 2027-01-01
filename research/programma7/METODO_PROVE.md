@@ -6,7 +6,8 @@ Chi calcola legge anche `research/programma7/CHI_CALCOLA.md` (errori di programm
 
 ## 1. Le regole del metodo
 1. **Ogni strategia è indipendente** (`research/VAULT.md`). Vede prima il 2021-2024; solo se passa esame e revisione il 2025-2026, una volta sola, con lo stesso codice.
-2. **Regole scritte e salvate prima del calcolo**, un file per prova, al massimo tre versioni fisse, tutte riportate.
+2. **Regole scritte e salvate prima del calcolo**, un file per prova (modello: `research/programma7/MODELLO_REGOLE.md`), al massimo tre versioni fisse, una indicata come principale, tutte riportate.
+   Ogni versione fa l'esame da sola. Se ne passa più d'una si apre il periodo chiuso con quella che ha il t più alto, e con una soltanto.
 3. I numeri delle regole si scelgono con un perché, mai guardando i rendimenti. Contare i casi si può.
 4. **Esame**: `asticella.esame(nuove, candidate)["candidate"][nome]["in_vigore"]` di `research/programma6/asticella.py`, sulla sola serie della strategia.
 5. Passa se: netto positivo, ogni anno solare positivo, t robusto da 3 (Newey e West, 4 settimane di ritardo), probabilità che non sia fortuna da 0,80.
@@ -18,7 +19,7 @@ Chi calcola legge anche `research/programma7/CHI_CALCOLA.md` (errori di programm
 9. **Gli anni 2018-2020**: se l'idea usa solo prezzo e volume, le regole prevedono dall'inizio lo stesso conto sulle coppie a pronti in Bitcoin. Informa, non blocca.
 10. **Verifica prima del calcolo**: chi calcola controlla che le regole si eseguano senza interpretare. I dubbi si chiudono in fondo al file («Chiuso prima del calcolo») e si risalva.
 11. Una prova promettente passa da un **revisore separato** prima di aprire il periodo chiuso.
-12. Se le regole non dicono che cosa deve succedere nel periodo chiuso: netto positivo, Sharpe almeno la metà di quello del 2021-2024, discesa non oltre 1,5 volte.
+12. Se le regole non dicono che cosa deve succedere nel periodo chiuso: conto composto positivo, Sharpe settimanale almeno la metà di quello del 2021-2024, discesa del conto composto non oltre 1,5 volte, misurata nello stesso modo.
 
 ## 2. Scelte fisse: se le regole della prova non dicono altro, vale questo
 ### Universo e monete
@@ -46,6 +47,7 @@ Chi calcola legge anche `research/programma7/CHI_CALCOLA.md` (errori di programm
 ### I tempi
 16. Tutto in UTC. Il giorno va da mezzanotte a mezzanotte, la **settimana** dal lunedì 00:00 al lunedì 00:00. Gli orari americani seguono l'ora legale di New York.
 17. Il segnale usa solo candele già chiuse; si esegue all'apertura della candela dopo.
+    **Dati di altre fonti** (un valore al giorno): se l'ora di pubblicazione non è certa, il valore del giorno d si usa dalle 00:00 del giorno d+2. I saldi letti da Ethereum alle 00:00 si usano dall'ora dopo.
 18. Un rendimento si calcola solo fra due candele di fila: un buco non deve sembrare un salto.
 19. **Volatilità**: 30 rendimenti giornalieri chiusi, scarto tipo campionario. Se ne manca uno, la moneta si salta e si conta.
 20. **Primo giorno**: posizioni dal 1° gennaio 2021; il 2020 serve solo a preparare i segnali.
@@ -94,7 +96,7 @@ Chi calcola legge anche `research/programma7/CHI_CALCOLA.md` (errori di programm
 ### Posti, pesi e confronti
 51. **Conteggi scritti nelle regole**: rifatti con gli stessi dati del calcolo; tornano se la differenza è al massimo un caso o l'1%. Se non tornano si scrive il numero giusto e si va avanti: non ferma il calcolo.
 52. **Più ordini che posti**: entra prima il segnale più forte, poi il volume più alto, poi il nome. Finiti i posti gli ordini in attesa si tolgono; tornano dalla candela dopo che un posto si è liberato.
-53. **Esposizione**: se le regole tacciono, la somma delle posizioni (comprate più vendute) è al massimo il 100% del conto.
+53. **Esposizione**: se le regole tacciono, la somma delle posizioni (comprate più vendute) è al massimo il 100% del conto. La prova si scrive e si giudica così; quanta leva usare si decide dopo, e non fa passare un esame.
 54. **Lati**: un quinto, un decimo e simili si arrotondano per difetto; servono almeno 5 monete per lato, altrimenti quel periodo si resta fermi su tutti e due i lati.
 55. **Pesi**: fra due decisioni le quantità non cambiano; alla decisione si torna al peso voluto e le spese si pagano sulla sola differenza.
 56. **Copertura in Bitcoin**: all'apertura della candela dopo, a mercato, un ordine solo per tutte le posizioni. Il passo è 0,001 Bitcoin, circa 100 USDT quando vale 100.000: con un conto da 1.000 USDT una copertura piccola non viene precisa, e si dice di quanto.

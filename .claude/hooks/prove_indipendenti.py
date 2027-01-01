@@ -20,7 +20,7 @@ CALCOLA = {"strategy-researcher", "strategy-researcher-azioni", "strategy-resear
 MEMORIA = Path(tempfile.gettempdir()) / "prova_di_chi_calcola"      # un file per agente: la sua prova
 PRIMA_PULITA = 309      # le regole scritte dalla 309 in poi non citano risultati (tests/test_prove_indipendenti.py); quelle di prima sì
 _DOCUMENTI = ("research/programma5", "research/programma6", "research/programma7")
-_PULITI = {"METODO_PROVE.md", "CHI_CALCOLA.md", "TRECENTONOVESIMA.md", "TRECENTODECIMA.md"}      # il metodo senza risultati e i due esempi di regole
+_PULITI = {"METODO_PROVE.md", "CHI_CALCOLA.md", "MODELLO_REGOLE.md", "TRECENTONOVESIMA.md", "TRECENTODECIMA.md"}      # il metodo senza risultati e i due esempi di regole
 _VIETATI = [
     r"RISULTATI_", r"risultati_", r"vault_", r"VAULT_", r"aperture\.json", r"decisioni_del_proprietario", r"\baudits\b", r"\bgate2\b", r"\ballocazione\b", r"research/trials", r"REGISTRO\.md", r"research/INDEX",
     r"--(prova|riepilogo|cerca)\b", r"storico_mesi", r"MISURA", r"andremo_live", r"leve_di_profitto", r"state\.md", r"SESSION_STATE", r"CONFRONTO", r"ops/results",

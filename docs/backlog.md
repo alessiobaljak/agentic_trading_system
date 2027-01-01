@@ -1475,6 +1475,23 @@ l'approvazione della versione con il suo identificativo, come già previsto per 
 ### P80 — La prova 348 prima del demo o dei soldi veri (1° gennaio 2027)
 Da `audits/reports/2027-01-01-PROVA_348.md`. (1) La quota per posizione: al 10% il 10 ottobre 2025 costa il 54-57% dentro la giornata, al 5% circa il 29%. (2) Lo stop del conto a −35% dal massimo (`bot/portafoglio/demo_binance.py`) scatterebbe quasi sul fondo: con quello stop il 2025 fa −14% e la prova non passa; serve uno stop diverso o la quota più piccola. (3) Togliere 40 ordini entro 53 secondi dalla decima esecuzione, partendo dagli avvisi della borsa e non da un giro a minuti: da misurare sul demo. (4) Le fasce di margine del 10 ottobre 2025 non sono pubblicate: il conto usa quelle di oggi.
 
+### P81 — Dati che spariscono se non si salvano (1° gennaio 2027)
+Dalla ricerca dei dati mai usati. Le liquidazioni di Gate si possono rileggere solo per 180 giorni, le cautele di Upbit (`api.upbit.com/v1/market/all?is_details=true`) solo nel giorno, gli scambi di opzioni di Deribit prima del 21 novembre 2024 sono già spariti. Nessuna idea pronta li chiede oggi
+e il guadagno stimato delle opzioni è circa 1 USDT l'anno su 1.000: non si fa subito. Da decidere entro marzo 2027 (le liquidazioni di Gate di ottobre 2026 scadono ad aprile).
+
+### P82 — Il funding vero al posto della media per ICP, TLM e BNX (1° gennaio 2027)
+995 giorni-moneta del 2021-2022 nel pannello sono una media (`funding_stimato`); il dato vero risponde su `www.binance.com/fapi/v1/fundingRate` (provato con tre richieste). Va messo in `pannello_pieno.py` come le candele dei cinque giorni, con il controllo che le prove già fatte non cambiano di esito.
+Nello stesso passo: le ore vuote dei cinque giorni del 2022, che nei file giornalieri di Binance ci sono.
+
+### P83 — Le cose rimandate dalla revisione degli agenti (1° gennaio 2027)
+Rapporto `audits/reports/2027-01-01-REVISIONE_AGENTI.md`. Rimandate apposta (un progetto grande alla volta):
+* **quando si sposta il periodo chiuso**: il 2026 è finito e il 2025-2026 è stato aperto 18 volte; che cosa succede con il 2027 va deciso con il proprietario prima che servano altri anni mai visti;
+* **che cosa si fa se Binance si ferma o blocca il conto** con le posizioni aperte (una riga è nella pagina delle soglie, manca la procedura);
+* una spia che avvisi se il vantaggio di una strategia sta finendo: guardando solo il guadagno servono 70-80 settimane;
+* un solo modo di contare i giorni nell'esame delle tre aree: prima si conta quante prove cambierebbero esito;
+* quanto consumano gli agenti delle tre sessioni: un conto il lunedì, prima di aumentare i giri dello scout;
+* la prova della fuga una volta al mese: la prima (1° gennaio) dice che le pagine dei fatti sono pulite, ma una sessione già aperta passa ai suoi agenti la versione di `CLAUDE.md` che aveva in memoria: dopo ogni riassunto si ricontrolla.
+
 ### P79 — L'installatore: quello che resta (31 dicembre 2026)
 **Primo uso vero il 31 dicembre, 14:31 UTC: riuscito** (versione 0536da50, 59 secondi, prova a posto, `ops/results/0914`); il blocco dell'agente provato in una sessione vera.
 Da `reviews/reports/2026-12-31-installatore.md`. (1) **Il primo demo delle azioni si installa ancora a mano** (C526): la sua `--prova` non carica strategia né librerie, e `installa.sh` aggiorna le librerie del servizio acceso. Prima di aprirlo: una prova che carica davvero tutto, e il ritorno anche delle librerie. (2) Mentre installa (al massimo 15 minuti) `ops_agent` non fa altro: si fermano la guardia del bot e i
