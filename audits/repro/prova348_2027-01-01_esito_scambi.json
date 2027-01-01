@@ -1,0 +1,628 @@
+{
+ "A caso": {
+  "entrate": 60,
+  "lette": 59,
+  "passate_sotto": 59,
+  "passate_con_venditori": 59,
+  "secondi_sotto": [
+   0.096,
+   1.591,
+   24.135,
+   70.599,
+   141.583
+  ],
+  "usd_venduti_sotto": [
+   65418.221,
+   208569.216,
+   909996.922,
+   2439517.884,
+   3885934.51
+  ],
+  "ordine": [
+   175.354,
+   408.513,
+   727.641,
+   983.71,
+   1313.561
+  ],
+  "rapporto_usd_ordine": [
+   129.4,
+   326.1,
+   1770.5,
+   4155.9,
+   6521.9
+  ],
+  "piene_in_coda_ultimi": 59,
+  "piene_con_10_volte": 59,
+  "entro_1s": 0,
+  "entro_3s": 0,
+  "entro_10s": 1,
+  "secondo_del_riempimento": [
+   69.035,
+   129.901,
+   186.459,
+   236.447,
+   271.168
+  ],
+  "ritorno_sopra_dopo_s": [
+   0.001,
+   0.001,
+   0.015,
+   0.077,
+   0.209
+  ],
+  "moneta_dopo": {
+   "1": 0.273,
+   "10": 0.303,
+   "60": 0.582
+  },
+  "btc_al_riempimento_contro_livello": [
+   -1.973,
+   -1.411,
+   -0.575,
+   -0.185,
+   -0.007
+  ],
+  "copertura_contro_prova": {
+   "1": {
+    "media": -0.06,
+    "mediana": -0.02,
+    "peggiore": -1.56
+   },
+   "10": {
+    "media": -0.036,
+    "mediana": -0.014,
+    "peggiore": -0.97
+   },
+   "60": {
+    "media": 0.014,
+    "mediana": 0.003,
+    "peggiore": -0.78
+   }
+  },
+  "uscite": {
+   "lette": 30,
+   "passate": 30,
+   "piene_in_coda_ultimi": 29,
+   "piene_con_10_volte": 26,
+   "usd_sopra_su_ordine": [
+    9.6,
+    59.6,
+    430.8,
+    2256.7
+   ],
+   "candela_subito_dopo": 0,
+   "ricopertura_contro_prova": {
+    "1": -0.041,
+    "10": -0.026,
+    "60": -0.063
+   }
+  },
+  "media_sul_conto_%_tutte": {
+   "prova": -0.014,
+   "copertura_1s": -0.017,
+   "copertura_10s": -0.016,
+   "copertura_60s": -0.009,
+   "n": 59
+  },
+  "media_sul_conto_%_piene_in_coda_ultimi": {
+   "prova": -0.014,
+   "copertura_1s": -0.017,
+   "copertura_10s": -0.016,
+   "copertura_60s": -0.009,
+   "n": 59
+  },
+  "media_sul_conto_%_piene_con_10_volte": {
+   "prova": -0.014,
+   "copertura_1s": -0.017,
+   "copertura_10s": -0.016,
+   "copertura_60s": -0.009,
+   "n": 59
+  }
+ },
+ "A migliori": {
+  "entrate": 10,
+  "lette": 10,
+  "passate_sotto": 10,
+  "passate_con_venditori": 10,
+  "secondi_sotto": [
+   4.431,
+   33.886,
+   52.745,
+   64.361,
+   78.984
+  ],
+  "usd_venduti_sotto": [
+   86747.695,
+   175702.081,
+   1132404.465,
+   2818914.231,
+   6528251.874
+  ],
+  "ordine": [
+   118.945,
+   122.26,
+   184.034,
+   877.879,
+   964.941
+  ],
+  "rapporto_usd_ordine": [
+   715.7,
+   1116.6,
+   3192.9,
+   3376.4,
+   17160.8
+  ],
+  "piene_in_coda_ultimi": 10,
+  "piene_con_10_volte": 9,
+  "entro_1s": 0,
+  "entro_3s": 0,
+  "entro_10s": 0,
+  "secondo_del_riempimento": [
+   52.493,
+   111.632,
+   163.798,
+   202.282,
+   218.984
+  ],
+  "ritorno_sopra_dopo_s": [
+   0.001,
+   0.001,
+   0.01,
+   0.412,
+   0.782
+  ],
+  "moneta_dopo": {
+   "1": -0.009,
+   "10": -0.441,
+   "60": -0.332
+  },
+  "btc_al_riempimento_contro_livello": [
+   -0.046,
+   -0.003,
+   0.213,
+   1.469,
+   1.871
+  ],
+  "copertura_contro_prova": {
+   "1": {
+    "media": -0.65,
+    "mediana": -0.168,
+    "peggiore": -2.61
+   },
+   "10": {
+    "media": -0.534,
+    "mediana": -0.161,
+    "peggiore": -1.99
+   },
+   "60": {
+    "media": -0.441,
+    "mediana": -0.132,
+    "peggiore": -2.2
+   }
+  },
+  "uscite": {
+   "lette": 10,
+   "passate": 10,
+   "piene_in_coda_ultimi": 10,
+   "piene_con_10_volte": 10,
+   "usd_sopra_su_ordine": [
+    80.9,
+    791.3,
+    1954.0,
+    5537.8
+   ],
+   "candela_subito_dopo": 0,
+   "ricopertura_contro_prova": {
+    "1": 0.049,
+    "10": -0.01,
+    "60": 0.004
+   }
+  },
+  "media_sul_conto_%_tutte": {
+   "prova": 1.09,
+   "copertura_1s": 1.021,
+   "copertura_10s": 1.038,
+   "copertura_60s": 1.046,
+   "n": 10
+  },
+  "media_sul_conto_%_piene_in_coda_ultimi": {
+   "prova": 1.09,
+   "copertura_1s": 1.021,
+   "copertura_10s": 1.038,
+   "copertura_60s": 1.046,
+   "n": 10
+  },
+  "media_sul_conto_%_piene_con_10_volte": {
+   "prova": 1.086,
+   "copertura_1s": 1.03,
+   "copertura_10s": 1.041,
+   "copertura_60s": 1.043,
+   "n": 9
+  },
+  "media_sul_conto_%_non_piene_con_10_volte": {
+   "prova": 1.126,
+   "copertura_1s": 0.936,
+   "copertura_10s": 1.011,
+   "copertura_60s": 1.07,
+   "n": 1
+  }
+ },
+ "B migliori": {
+  "entrate": 10,
+  "lette": 10,
+  "passate_sotto": 10,
+  "passate_con_venditori": 10,
+  "secondi_sotto": [
+   0.038,
+   1.431,
+   10.174,
+   36.386,
+   95.241
+  ],
+  "usd_venduti_sotto": [
+   26581.77,
+   62983.496,
+   207830.705,
+   468102.368,
+   1106057.948
+  ],
+  "ordine": [
+   96.913,
+   144.402,
+   954.478,
+   1383.179,
+   1443.363
+  ],
+  "rapporto_usd_ordine": [
+   91.2,
+   160.7,
+   439.6,
+   1693.6,
+   2147.7
+  ],
+  "piene_in_coda_ultimi": 10,
+  "piene_con_10_volte": 9,
+  "entro_1s": 1,
+  "entro_3s": 1,
+  "entro_10s": 1,
+  "secondo_del_riempimento": [
+   18.046,
+   46.56,
+   110.901,
+   246.923,
+   286.373
+  ],
+  "ritorno_sopra_dopo_s": [
+   0.001,
+   0.003,
+   0.013,
+   0.1,
+   0.286
+  ],
+  "moneta_dopo": {
+   "1": 0.639,
+   "10": 0.538,
+   "60": 1.418
+  },
+  "btc_al_riempimento_contro_livello": [
+   -1.438,
+   -0.576,
+   0.017,
+   0.109,
+   1.476
+  ],
+  "copertura_contro_prova": {
+   "1": {
+    "media": -0.782,
+    "mediana": -0.097,
+    "peggiore": -3.47
+   },
+   "10": {
+    "media": -0.848,
+    "mediana": -0.083,
+    "peggiore": -3.57
+   },
+   "60": {
+    "media": -0.589,
+    "mediana": -0.089,
+    "peggiore": -3.3
+   }
+  },
+  "uscite": {
+   "lette": 10,
+   "passate": 10,
+   "piene_in_coda_ultimi": 10,
+   "piene_con_10_volte": 9,
+   "usd_sopra_su_ordine": [
+    800.6,
+    1045.6,
+    2086.3,
+    4200.8
+   ],
+   "candela_subito_dopo": 2,
+   "ricopertura_contro_prova": {
+    "1": 0.023,
+    "10": 0.034,
+    "60": 0.074
+   }
+  },
+  "media_sul_conto_%_tutte": {
+   "prova": 0.798,
+   "copertura_1s": 0.717,
+   "copertura_10s": 0.71,
+   "copertura_60s": 0.732,
+   "n": 10
+  },
+  "media_sul_conto_%_piene_in_coda_ultimi": {
+   "prova": 0.798,
+   "copertura_1s": 0.717,
+   "copertura_10s": 0.71,
+   "copertura_60s": 0.732,
+   "n": 10
+  },
+  "media_sul_conto_%_piene_con_10_volte": {
+   "prova": 0.803,
+   "copertura_1s": 0.713,
+   "copertura_10s": 0.705,
+   "copertura_60s": 0.729,
+   "n": 9
+  },
+  "media_sul_conto_%_non_piene_con_10_volte": {
+   "prova": 0.751,
+   "copertura_1s": 0.754,
+   "copertura_10s": 0.754,
+   "copertura_60s": 0.754,
+   "n": 1
+  }
+ },
+ "C caso": {
+  "entrate": 60,
+  "lette": 60,
+  "passate_sotto": 60,
+  "passate_con_venditori": 60,
+  "secondi_sotto": [
+   0.032,
+   1.166,
+   23.255,
+   72.184,
+   123.789
+  ],
+  "usd_venduti_sotto": [
+   63484.071,
+   286834.22,
+   748412.888,
+   2573359.447,
+   4724188.957
+  ],
+  "ordine": [
+   175.608,
+   390.548,
+   609.257,
+   836.637,
+   1276.786
+  ],
+  "rapporto_usd_ordine": [
+   82.3,
+   519.2,
+   1744.1,
+   3839.9,
+   7869.5
+  ],
+  "piene_in_coda_ultimi": 60,
+  "piene_con_10_volte": 59,
+  "entro_1s": 0,
+  "entro_3s": 0,
+  "entro_10s": 0,
+  "secondo_del_riempimento": [
+   54.797,
+   106.917,
+   165.08,
+   219.448,
+   258.482
+  ],
+  "ritorno_sopra_dopo_s": [
+   0.001,
+   0.001,
+   0.012,
+   0.028,
+   0.072
+  ],
+  "moneta_dopo": {
+   "1": 1.103,
+   "10": 0.903,
+   "60": 1.223
+  },
+  "btc_al_riempimento_contro_livello": [
+   -2.835,
+   -1.53,
+   -0.735,
+   -0.215,
+   0.001
+  ],
+  "copertura_contro_prova": {
+   "1": {
+    "media": 0.138,
+    "mediana": -0.013,
+    "peggiore": -2.23
+   },
+   "10": {
+    "media": 0.128,
+    "mediana": -0.01,
+    "peggiore": -1.9
+   },
+   "60": {
+    "media": 0.074,
+    "mediana": -0.005,
+    "peggiore": -3.6
+   }
+  },
+  "uscite": {
+   "lette": 22,
+   "passate": 22,
+   "piene_in_coda_ultimi": 21,
+   "piene_con_10_volte": 18,
+   "usd_sopra_su_ordine": [
+    6.4,
+    121.6,
+    856.8,
+    1858.1
+   ],
+   "candela_subito_dopo": 1,
+   "ricopertura_contro_prova": {
+    "1": 0.006,
+    "10": 0.034,
+    "60": -0.103
+   }
+  },
+  "media_sul_conto_%_tutte": {
+   "prova": 0.409,
+   "copertura_1s": 0.423,
+   "copertura_10s": 0.421,
+   "copertura_60s": 0.42,
+   "n": 60
+  },
+  "media_sul_conto_%_piene_in_coda_ultimi": {
+   "prova": 0.409,
+   "copertura_1s": 0.423,
+   "copertura_10s": 0.421,
+   "copertura_60s": 0.42,
+   "n": 60
+  },
+  "media_sul_conto_%_piene_con_10_volte": {
+   "prova": 0.396,
+   "copertura_1s": 0.411,
+   "copertura_10s": 0.408,
+   "copertura_60s": 0.407,
+   "n": 59
+  },
+  "media_sul_conto_%_non_piene_con_10_volte": {
+   "prova": 1.18,
+   "copertura_1s": 1.114,
+   "copertura_10s": 1.173,
+   "copertura_60s": 1.191,
+   "n": 1
+  }
+ },
+ "C migliori": {
+  "entrate": 10,
+  "lette": 10,
+  "passate_sotto": 10,
+  "passate_con_venditori": 10,
+  "secondi_sotto": [
+   0.449,
+   21.194,
+   84.711,
+   167.706,
+   255.939
+  ],
+  "usd_venduti_sotto": [
+   92827.738,
+   1291445.341,
+   4164781.983,
+   5203617.123,
+   15280924.53
+  ],
+  "ordine": [
+   115.288,
+   281.579,
+   910.463,
+   1066.162,
+   1114.648
+  ],
+  "rapporto_usd_ordine": [
+   120.6,
+   2860.9,
+   4864.8,
+   19277.8,
+   42143.0
+  ],
+  "piene_in_coda_ultimi": 10,
+  "piene_con_10_volte": 10,
+  "entro_1s": 0,
+  "entro_3s": 0,
+  "entro_10s": 1,
+  "secondo_del_riempimento": [
+   10.639,
+   17.545,
+   78.535,
+   150.07,
+   241.227
+  ],
+  "ritorno_sopra_dopo_s": [
+   0.001,
+   0.004,
+   0.01,
+   0.037,
+   0.714
+  ],
+  "moneta_dopo": {
+   "1": 1.623,
+   "10": 1.259,
+   "60": -0.24
+  },
+  "btc_al_riempimento_contro_livello": [
+   -2.036,
+   -0.687,
+   -0.156,
+   -0.017,
+   0.021
+  ],
+  "copertura_contro_prova": {
+   "1": {
+    "media": -0.69,
+    "mediana": -0.43,
+    "peggiore": -2.17
+   },
+   "10": {
+    "media": -0.64,
+    "mediana": -0.544,
+    "peggiore": -1.76
+   },
+   "60": {
+    "media": -1.074,
+    "mediana": -0.485,
+    "peggiore": -3.09
+   }
+  },
+  "uscite": {
+   "lette": 10,
+   "passate": 10,
+   "piene_in_coda_ultimi": 10,
+   "piene_con_10_volte": 9,
+   "usd_sopra_su_ordine": [
+    9.9,
+    119.3,
+    537.0,
+    3280.8
+   ],
+   "candela_subito_dopo": 1,
+   "ricopertura_contro_prova": {
+    "1": 0.225,
+    "10": 0.209,
+    "60": 0.101
+   }
+  },
+  "media_sul_conto_%_tutte": {
+   "prova": 1.531,
+   "copertura_1s": 1.44,
+   "copertura_10s": 1.446,
+   "copertura_60s": 1.414,
+   "n": 10
+  },
+  "media_sul_conto_%_piene_in_coda_ultimi": {
+   "prova": 1.531,
+   "copertura_1s": 1.44,
+   "copertura_10s": 1.446,
+   "copertura_60s": 1.414,
+   "n": 10
+  },
+  "media_sul_conto_%_piene_con_10_volte": {
+   "prova": 1.531,
+   "copertura_1s": 1.44,
+   "copertura_10s": 1.446,
+   "copertura_60s": 1.414,
+   "n": 10
+  }
+ }
+}

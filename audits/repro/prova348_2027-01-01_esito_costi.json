@@ -1,0 +1,812 @@
+{
+ "A base": {
+  "annuo": 0.657,
+  "anni": {
+   "2021": 1.6359,
+   "2022": 0.4121,
+   "2023": 0.3678,
+   "2024": 0.2112
+  },
+  "composto": 10.592,
+  "sharpe": 2.287,
+  "t": 3.722,
+  "p": 1.0,
+  "passa": true,
+  "discesa": -0.23,
+  "n": 1368,
+  "finale": 11796,
+  "ordine_max": 1530
+ },
+ "A limite 0,05%": {
+  "annuo": 0.64,
+  "anni": {
+   "2021": 1.599,
+   "2022": 0.4034,
+   "2023": 0.3552,
+   "2024": 0.2022
+  },
+  "composto": 9.876,
+  "sharpe": 2.249,
+  "t": 3.676,
+  "p": 1.0,
+  "passa": true,
+  "discesa": -0.228,
+  "n": 1368,
+  "finale": 11061,
+  "ordine_max": 1430
+ },
+ "A entrata 0,05%": {
+  "annuo": 0.646,
+  "anni": {
+   "2021": 1.6129,
+   "2022": 0.409,
+   "2023": 0.358,
+   "2024": 0.2051
+  },
+  "composto": 10.136,
+  "sharpe": 2.261,
+  "t": 3.69,
+  "p": 1.0,
+  "passa": true,
+  "discesa": -0.229,
+  "n": 1368,
+  "finale": 11328,
+  "ordine_max": 1466
+ },
+ "A copertura scarto 0.05%": {
+  "annuo": 0.628,
+  "anni": {
+   "2021": 1.58,
+   "2022": 0.3951,
+   "2023": 0.3455,
+   "2024": 0.1897
+  },
+  "composto": 9.358,
+  "sharpe": 2.208,
+  "t": 3.62,
+  "p": 1.0,
+  "passa": true,
+  "discesa": -0.231,
+  "n": 1368,
+  "finale": 10531,
+  "ordine_max": 1366
+ },
+ "A copertura scarto 0.10%": {
+  "annuo": 0.598,
+  "anni": {
+   "2021": 1.5395,
+   "2022": 0.3726,
+   "2023": 0.3169,
+   "2024": 0.1617
+  },
+  "composto": 8.213,
+  "sharpe": 2.114,
+  "t": 3.487,
+  "p": 0.999,
+  "passa": true,
+  "discesa": -0.231,
+  "n": 1368,
+  "finale": 9355,
+  "ordine_max": 1215
+ },
+ "A copertura scarto 0.20%": {
+  "annuo": 0.534,
+  "anni": {
+   "2021": 1.4481,
+   "2022": 0.3278,
+   "2023": 0.26,
+   "2024": 0.1002
+  },
+  "composto": 6.178,
+  "sharpe": 1.909,
+  "t": 3.197,
+  "p": 0.998,
+  "passa": true,
+  "discesa": -0.239,
+  "n": 1368,
+  "finale": 7272,
+  "ordine_max": 954
+ },
+ "A limite 0,05% e copertura 0,10%": {
+  "annuo": 0.582,
+  "anni": {
+   "2021": 1.5138,
+   "2022": 0.3635,
+   "2023": 0.3042,
+   "2024": 0.1479
+  },
+  "composto": 7.677,
+  "sharpe": 2.067,
+  "t": 3.421,
+  "p": 0.999,
+  "passa": true,
+  "discesa": -0.234,
+  "n": 1368,
+  "finale": 8806,
+  "ordine_max": 1147
+ },
+ "A severa della prova": {
+  "annuo": 0.417,
+  "anni": {
+   "2021": 1.1631,
+   "2022": 0.2907,
+   "2023": 0.2254,
+   "2024": -0.0123
+  },
+  "composto": 3.58,
+  "sharpe": 1.578,
+  "t": 2.703,
+  "p": 0.994,
+  "passa": false,
+  "discesa": -0.279,
+  "n": 1180,
+  "finale": 4640,
+  "ordine_max": 641
+ },
+ "A solo riempimento severo": {
+  "annuo": 0.467,
+  "anni": {
+   "2021": 1.2384,
+   "2022": 0.3243,
+   "2023": 0.2699,
+   "2024": 0.0367
+  },
+  "composto": 4.583,
+  "sharpe": 1.746,
+  "t": 2.962,
+  "p": 0.997,
+  "passa": false,
+  "discesa": -0.255,
+  "n": 1180,
+  "finale": 5663,
+  "ordine_max": 757
+ },
+ "A fissa 100 USDT": {
+  "annuo": 0.672,
+  "anni": {
+   "2021": 1.5463,
+   "2022": 0.4157,
+   "2023": 0.3734,
+   "2024": 0.3533
+  },
+  "composto": 11.503,
+  "sharpe": 2.452,
+  "t": 4.091,
+  "p": 1.0,
+  "passa": true,
+  "discesa": -0.085,
+  "n": 1363,
+  "finale": 3707,
+  "ordine_max": 100
+ },
+ "A fissa 100 USDT, severa": {
+  "annuo": 0.449,
+  "anni": {
+   "2021": 1.1249,
+   "2022": 0.2882,
+   "2023": 0.2335,
+   "2024": 0.1506
+  },
+  "composto": 4.257,
+  "sharpe": 1.751,
+  "t": 3.116,
+  "p": 0.998,
+  "passa": true,
+  "discesa": -0.1,
+  "n": 1174,
+  "finale": 2811,
+  "ordine_max": 100
+ },
+ "A fissa 100 USDT, limite 0,05% e copertura 0,10%": {
+  "annuo": 0.61,
+  "anni": {
+   "2021": 1.4542,
+   "2022": 0.3689,
+   "2023": 0.3171,
+   "2024": 0.3006
+  },
+  "composto": 8.817,
+  "sharpe": 2.258,
+  "t": 3.824,
+  "p": 1.0,
+  "passa": true,
+  "discesa": -0.09,
+  "n": 1363,
+  "finale": 3456,
+  "ordine_max": 100
+ },
+ "A composta con tetto 100 USDT a posizione": {
+  "annuo": 0.333,
+  "anni": {
+   "2021": 0.9576,
+   "2022": 0.1524,
+   "2023": 0.1198,
+   "2024": 0.104
+  },
+  "composto": 2.642,
+  "sharpe": 2.396,
+  "t": 3.507,
+  "p": 1.0,
+  "passa": true,
+  "discesa": -0.085,
+  "n": 1363,
+  "finale": 3706,
+  "ordine_max": 100
+ },
+ "A composta con tetto 250 USDT a posizione": {
+  "annuo": 0.491,
+  "anni": {
+   "2021": 1.484,
+   "2022": 0.2277,
+   "2023": 0.1661,
+   "2024": 0.0865
+  },
+  "composto": 5.524,
+  "sharpe": 2.395,
+  "t": 3.406,
+  "p": 1.0,
+  "passa": true,
+  "discesa": -0.145,
+  "n": 1368,
+  "finale": 6639,
+  "ordine_max": 250
+ },
+ "A composta con tetto 500 USDT a posizione": {
+  "annuo": 0.593,
+  "anni": {
+   "2021": 1.6359,
+   "2022": 0.3709,
+   "2023": 0.2446,
+   "2024": 0.1212
+  },
+  "composto": 8.494,
+  "sharpe": 2.492,
+  "t": 3.824,
+  "p": 1.0,
+  "passa": true,
+  "discesa": -0.183,
+  "n": 1368,
+  "finale": 9661,
+  "ordine_max": 500
+ },
+ "B base": {
+  "annuo": 0.885,
+  "anni": {
+   "2021": 2.3231,
+   "2022": 0.3752,
+   "2023": 0.5204,
+   "2024": 0.3218
+  },
+  "composto": 24.489,
+  "sharpe": 2.375,
+  "t": 4.238,
+  "p": 1.0,
+  "passa": true,
+  "discesa": -0.262,
+  "n": 4307,
+  "finale": 24874,
+  "ordine_max": 3140
+ },
+ "B limite 0,05%": {
+  "annuo": 0.831,
+  "anni": {
+   "2021": 2.2234,
+   "2022": 0.3384,
+   "2023": 0.4831,
+   "2024": 0.2779
+  },
+  "composto": 19.641,
+  "sharpe": 2.25,
+  "t": 4.078,
+  "p": 1.0,
+  "passa": true,
+  "discesa": -0.263,
+  "n": 4307,
+  "finale": 20116,
+  "ordine_max": 2545
+ },
+ "B entrata 0,05%": {
+  "annuo": 0.848,
+  "anni": {
+   "2021": 2.2549,
+   "2022": 0.3461,
+   "2023": 0.4941,
+   "2024": 0.2955
+  },
+  "composto": 20.998,
+  "sharpe": 2.282,
+  "t": 4.124,
+  "p": 1.0,
+  "passa": true,
+  "discesa": -0.263,
+  "n": 4307,
+  "finale": 21449,
+  "ordine_max": 2714
+ },
+ "B copertura scarto 0.05%": {
+  "annuo": 0.801,
+  "anni": {
+   "2021": 2.1932,
+   "2022": 0.3131,
+   "2023": 0.4528,
+   "2024": 0.2457
+  },
+  "composto": 17.395,
+  "sharpe": 2.176,
+  "t": 3.95,
+  "p": 1.0,
+  "passa": true,
+  "discesa": -0.266,
+  "n": 4307,
+  "finale": 17917,
+  "ordine_max": 2278
+ },
+ "B copertura scarto 0.10%": {
+  "annuo": 0.692,
+  "anni": {
+   "2021": 2.0095,
+   "2022": 0.23,
+   "2023": 0.3688,
+   "2024": 0.1609
+  },
+  "composto": 11.011,
+  "sharpe": 1.901,
+  "t": 3.553,
+  "p": 0.999,
+  "passa": true,
+  "discesa": -0.304,
+  "n": 4307,
+  "finale": 11669,
+  "ordine_max": 1567
+ },
+ "B copertura scarto 0.20%": {
+  "annuo": 0.499,
+  "anni": {
+   "2021": 1.7326,
+   "2022": 0.0709,
+   "2023": 0.2055,
+   "2024": -0.0135
+  },
+  "composto": 4.596,
+  "sharpe": 1.386,
+  "t": 2.69,
+  "p": 0.992,
+  "passa": false,
+  "discesa": -0.384,
+  "n": 4307,
+  "finale": 5410,
+  "ordine_max": 823
+ },
+ "B limite 0,05% e copertura 0,10%": {
+  "annuo": 0.64,
+  "anni": {
+   "2021": 1.9096,
+   "2022": 0.1977,
+   "2023": 0.3315,
+   "2024": 0.1215
+  },
+  "composto": 8.829,
+  "sharpe": 1.781,
+  "t": 3.365,
+  "p": 0.998,
+  "passa": true,
+  "discesa": -0.321,
+  "n": 4307,
+  "finale": 9536,
+  "ordine_max": 1314
+ },
+ "B severa della prova": {
+  "annuo": 0.271,
+  "anni": {
+   "2021": 1.2646,
+   "2022": -0.038,
+   "2023": 0.0169,
+   "2024": -0.1585
+  },
+  "composto": 1.289,
+  "sharpe": 0.779,
+  "t": 1.537,
+  "p": 0.921,
+  "passa": false,
+  "discesa": -0.457,
+  "n": 3413,
+  "finale": 2135,
+  "ordine_max": 382
+ },
+ "B solo riempimento severo": {
+  "annuo": 0.399,
+  "anni": {
+   "2021": 1.4558,
+   "2022": 0.0707,
+   "2023": 0.1408,
+   "2024": -0.0702
+  },
+  "composto": 2.798,
+  "sharpe": 1.134,
+  "t": 2.16,
+  "p": 0.973,
+  "passa": false,
+  "discesa": -0.427,
+  "n": 3413,
+  "finale": 3554,
+  "ordine_max": 601
+ },
+ "B fissa 100 USDT": {
+  "annuo": 0.913,
+  "anni": {
+   "2021": 2.1455,
+   "2022": 0.4055,
+   "2023": 0.5442,
+   "2024": 0.558
+  },
+  "composto": 27.564,
+  "sharpe": 2.478,
+  "t": 4.702,
+  "p": 1.0,
+  "passa": true,
+  "discesa": -0.12,
+  "n": 4296,
+  "finale": 4629,
+  "ordine_max": 100
+ },
+ "B fissa 100 USDT, severa": {
+  "annuo": 0.312,
+  "anni": {
+   "2021": 1.1541,
+   "2022": 0.0247,
+   "2023": 0.0474,
+   "2024": 0.0227
+  },
+  "composto": 1.681,
+  "sharpe": 0.895,
+  "t": 1.9,
+  "p": 0.953,
+  "passa": false,
+  "discesa": -0.186,
+  "n": 3406,
+  "finale": 2181,
+  "ordine_max": 100
+ },
+ "B fissa 100 USDT, limite 0,05% e copertura 0,10%": {
+  "annuo": 0.711,
+  "anni": {
+   "2021": 1.8403,
+   "2022": 0.2393,
+   "2023": 0.3756,
+   "2024": 0.3887
+  },
+  "composto": 11.926,
+  "sharpe": 1.962,
+  "t": 3.913,
+  "p": 0.999,
+  "passa": true,
+  "discesa": -0.136,
+  "n": 4296,
+  "finale": 3813,
+  "ordine_max": 100
+ },
+ "B composta con tetto 100 USDT a posizione": {
+  "annuo": 0.406,
+  "anni": {
+   "2021": 1.2179,
+   "2022": 0.1255,
+   "2023": 0.1465,
+   "2024": 0.1329
+  },
+  "composto": 3.757,
+  "sharpe": 2.352,
+  "t": 3.653,
+  "p": 1.0,
+  "passa": true,
+  "discesa": -0.12,
+  "n": 4296,
+  "finale": 4618,
+  "ordine_max": 100
+ },
+ "B composta con tetto 250 USDT a posizione": {
+  "annuo": 0.585,
+  "anni": {
+   "2021": 1.8745,
+   "2022": 0.1595,
+   "2023": 0.1842,
+   "2024": 0.123
+  },
+  "composto": 8.129,
+  "sharpe": 2.367,
+  "t": 3.595,
+  "p": 1.0,
+  "passa": true,
+  "discesa": -0.188,
+  "n": 4307,
+  "finale": 8867,
+  "ordine_max": 250
+ },
+ "B composta con tetto 500 USDT a posizione": {
+  "annuo": 0.711,
+  "anni": {
+   "2021": 2.2183,
+   "2022": 0.2388,
+   "2023": 0.2469,
+   "2024": 0.1387
+  },
+  "composto": 13.237,
+  "sharpe": 2.417,
+  "t": 3.984,
+  "p": 1.0,
+  "passa": true,
+  "discesa": -0.251,
+  "n": 4307,
+  "finale": 13836,
+  "ordine_max": 500
+ },
+ "C base": {
+  "annuo": 0.714,
+  "anni": {
+   "2021": 1.4946,
+   "2022": 0.3602,
+   "2023": 0.4305,
+   "2024": 0.5719
+  },
+  "composto": 14.184,
+  "sharpe": 2.818,
+  "t": 4.315,
+  "p": 1.0,
+  "passa": true,
+  "discesa": -0.099,
+  "n": 581,
+  "finale": 15312,
+  "ordine_max": 1623
+ },
+ "C limite 0,05%": {
+  "annuo": 0.709,
+  "anni": {
+   "2021": 1.4826,
+   "2022": 0.3561,
+   "2023": 0.4254,
+   "2024": 0.5711
+  },
+  "composto": 13.868,
+  "sharpe": 2.806,
+  "t": 4.301,
+  "p": 1.0,
+  "passa": true,
+  "discesa": -0.099,
+  "n": 581,
+  "finale": 14992,
+  "ordine_max": 1589
+ },
+ "C entrata 0,05%": {
+  "annuo": 0.71,
+  "anni": {
+   "2021": 1.486,
+   "2022": 0.3587,
+   "2023": 0.4269,
+   "2024": 0.5671
+  },
+  "composto": 13.925,
+  "sharpe": 2.813,
+  "t": 4.31,
+  "p": 1.0,
+  "passa": true,
+  "discesa": -0.099,
+  "n": 581,
+  "finale": 15049,
+  "ordine_max": 1595
+ },
+ "C copertura scarto 0.05%": {
+  "annuo": 0.704,
+  "anni": {
+   "2021": 1.4767,
+   "2022": 0.3537,
+   "2023": 0.4222,
+   "2024": 0.564
+  },
+  "composto": 13.609,
+  "sharpe": 2.795,
+  "t": 4.285,
+  "p": 1.0,
+  "passa": true,
+  "discesa": -0.1,
+  "n": 581,
+  "finale": 14729,
+  "ordine_max": 1563
+ },
+ "C copertura scarto 0.10%": {
+  "annuo": 0.688,
+  "anni": {
+   "2021": 1.4526,
+   "2022": 0.3456,
+   "2023": 0.4108,
+   "2024": 0.5448
+  },
+  "composto": 12.769,
+  "sharpe": 2.77,
+  "t": 4.249,
+  "p": 1.0,
+  "passa": true,
+  "discesa": -0.1,
+  "n": 581,
+  "finale": 13880,
+  "ordine_max": 1475
+ },
+ "C copertura scarto 0.20%": {
+  "annuo": 0.663,
+  "anni": {
+   "2021": 1.4155,
+   "2022": 0.3303,
+   "2023": 0.3874,
+   "2024": 0.5205
+  },
+  "composto": 11.505,
+  "sharpe": 2.7,
+  "t": 4.143,
+  "p": 1.0,
+  "passa": true,
+  "discesa": -0.101,
+  "n": 581,
+  "finale": 12601,
+  "ordine_max": 1343
+ },
+ "C limite 0,05% e copertura 0,10%": {
+  "annuo": 0.686,
+  "anni": {
+   "2021": 1.4513,
+   "2022": 0.342,
+   "2023": 0.406,
+   "2024": 0.5437
+  },
+  "composto": 12.612,
+  "sharpe": 2.748,
+  "t": 4.211,
+  "p": 1.0,
+  "passa": true,
+  "discesa": -0.101,
+  "n": 581,
+  "finale": 13720,
+  "ordine_max": 1458
+ },
+ "C severa della prova": {
+  "annuo": 0.604,
+  "anni": {
+   "2021": 1.3241,
+   "2022": 0.2927,
+   "2023": 0.3306,
+   "2024": 0.4684
+  },
+  "composto": 8.907,
+  "sharpe": 2.481,
+  "t": 3.861,
+  "p": 1.0,
+  "passa": true,
+  "discesa": -0.095,
+  "n": 540,
+  "finale": 10017,
+  "ordine_max": 1057
+ },
+ "C solo riempimento severo": {
+  "annuo": 0.626,
+  "anni": {
+   "2021": 1.3511,
+   "2022": 0.3083,
+   "2023": 0.3492,
+   "2024": 0.4974
+  },
+  "composto": 9.793,
+  "sharpe": 2.53,
+  "t": 3.938,
+  "p": 1.0,
+  "passa": true,
+  "discesa": -0.094,
+  "n": 540,
+  "finale": 10915,
+  "ordine_max": 1149
+ },
+ "C fissa 100 USDT": {
+  "annuo": 0.721,
+  "anni": {
+   "2021": 1.4729,
+   "2022": 0.3477,
+   "2023": 0.4261,
+   "2024": 0.6386
+  },
+  "composto": 14.645,
+  "sharpe": 2.87,
+  "t": 4.42,
+  "p": 1.0,
+  "passa": true,
+  "discesa": -0.047,
+  "n": 578,
+  "finale": 3894,
+  "ordine_max": 100
+ },
+ "C fissa 100 USDT, severa": {
+  "annuo": 0.619,
+  "anni": {
+   "2021": 1.3145,
+   "2022": 0.2895,
+   "2023": 0.3311,
+   "2024": 0.5418
+  },
+  "composto": 9.536,
+  "sharpe": 2.554,
+  "t": 3.998,
+  "p": 1.0,
+  "passa": true,
+  "discesa": -0.049,
+  "n": 538,
+  "finale": 3488,
+  "ordine_max": 100
+ },
+ "C fissa 100 USDT, limite 0,05% e copertura 0,10%": {
+  "annuo": 0.695,
+  "anni": {
+   "2021": 1.4299,
+   "2022": 0.3316,
+   "2023": 0.4045,
+   "2024": 0.6142
+  },
+  "composto": 13.159,
+  "sharpe": 2.817,
+  "t": 4.345,
+  "p": 1.0,
+  "passa": true,
+  "discesa": -0.049,
+  "n": 578,
+  "finale": 3788,
+  "ordine_max": 100
+ },
+ "C composta con tetto 100 USDT a posizione": {
+  "annuo": 0.347,
+  "anni": {
+   "2021": 0.9309,
+   "2022": 0.1327,
+   "2023": 0.1417,
+   "2024": 0.1832
+  },
+  "composto": 2.861,
+  "sharpe": 2.626,
+  "t": 3.563,
+  "p": 1.0,
+  "passa": true,
+  "discesa": -0.047,
+  "n": 578,
+  "finale": 3894,
+  "ordine_max": 100
+ },
+ "C composta con tetto 250 USDT a posizione": {
+  "annuo": 0.511,
+  "anni": {
+   "2021": 1.4015,
+   "2022": 0.2091,
+   "2023": 0.2078,
+   "2024": 0.2273
+  },
+  "composto": 6.157,
+  "sharpe": 2.673,
+  "t": 3.655,
+  "p": 1.0,
+  "passa": true,
+  "discesa": -0.095,
+  "n": 581,
+  "finale": 7218,
+  "ordine_max": 250
+ },
+ "C composta con tetto 500 USDT a posizione": {
+  "annuo": 0.619,
+  "anni": {
+   "2021": 1.4946,
+   "2022": 0.3465,
+   "2023": 0.3191,
+   "2024": 0.314
+  },
+  "composto": 9.735,
+  "sharpe": 2.864,
+  "t": 4.111,
+  "p": 1.0,
+  "passa": true,
+  "discesa": -0.099,
+  "n": 581,
+  "finale": 10826,
+  "ordine_max": 500
+ }
+}

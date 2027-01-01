@@ -1,0 +1,143 @@
+{
+ "A": {
+  "operazioni": 1368,
+  "della_prova": 1368,
+  "solo_in_una": 0,
+  "uscite_diverse": 0,
+  "massima_diff_netto": 1.1368683772161603e-13,
+  "diff_settimane": 9.71445146547012e-17,
+  "saltate": {
+   "posti": 2648,
+   "riposo": 2435,
+   "minimi": 0
+  },
+  "annuo": 0.657,
+  "anni": {
+   "2021": 1.6359,
+   "2022": 0.4121,
+   "2023": 0.3678,
+   "2024": 0.2112
+  },
+  "composto": 10.592,
+  "sharpe": 2.287,
+  "t": 3.722,
+  "p": 1.0,
+  "passa": true,
+  "discesa": -0.23,
+  "esame_funzione": {
+   "t": 3.7223861063189934,
+   "probabilita": 0.9997899272198607,
+   "settimane_efficaci": 138,
+   "esito": "PROMETTENTE"
+  },
+  "regola_fino_al_29_dicembre": {
+   "probabilita": 0.8202609315372926,
+   "t": 3.7223861063189934,
+   "settimane": 138,
+   "esito": "PROMETTENTE",
+   "passerebbe": true
+  },
+  "controllo_13_ritardi": {
+   "ritardi": 13,
+   "rapporto": 0.4689990240047769,
+   "settimane_efficaci": 98,
+   "t": 3.132887158625238,
+   "probabilita": 0.779666160912553,
+   "passerebbe": false
+  }
+ },
+ "B": {
+  "operazioni": 4307,
+  "della_prova": 4307,
+  "solo_in_una": 0,
+  "uscite_diverse": 0,
+  "massima_diff_netto": 5.684341886080802e-14,
+  "diff_settimane": 2.7755575615628914e-16,
+  "saltate": {
+   "posti": 7166,
+   "riposo": 12073,
+   "minimi": 0
+  },
+  "annuo": 0.885,
+  "anni": {
+   "2021": 2.3231,
+   "2022": 0.3752,
+   "2023": 0.5204,
+   "2024": 0.3218
+  },
+  "composto": 24.489,
+  "sharpe": 2.375,
+  "t": 4.238,
+  "p": 1.0,
+  "passa": true,
+  "discesa": -0.262,
+  "esame_funzione": {
+   "t": 4.237836483765155,
+   "probabilita": 0.9999098278899823,
+   "settimane_efficaci": 166,
+   "esito": "PROMETTENTE"
+  },
+  "regola_fino_al_29_dicembre": {
+   "probabilita": 0.8586592880668964,
+   "t": 4.237836483765155,
+   "settimane": 166,
+   "esito": "PROMETTENTE",
+   "passerebbe": true
+  },
+  "controllo_13_ritardi": {
+   "ritardi": 13,
+   "rapporto": 0.543943732190335,
+   "settimane_efficaci": 113,
+   "t": 3.503220759829686,
+   "probabilita": 0.8119521831487484,
+   "passerebbe": true
+  }
+ },
+ "C": {
+  "operazioni": 581,
+  "della_prova": 581,
+  "solo_in_una": 0,
+  "uscite_diverse": 0,
+  "massima_diff_netto": 2.842170943040401e-14,
+  "diff_settimane": 9.71445146547012e-17,
+  "saltate": {
+   "posti": 1111,
+   "riposo": 662,
+   "minimi": 0
+  },
+  "annuo": 0.714,
+  "anni": {
+   "2021": 1.4946,
+   "2022": 0.3602,
+   "2023": 0.4305,
+   "2024": 0.5719
+  },
+  "composto": 14.184,
+  "sharpe": 2.818,
+  "t": 4.315,
+  "p": 1.0,
+  "passa": true,
+  "discesa": -0.099,
+  "esame_funzione": {
+   "t": 4.314665250928301,
+   "probabilita": 0.9999999999998849,
+   "settimane_efficaci": 122,
+   "esito": "PROMETTENTE"
+  },
+  "regola_fino_al_29_dicembre": {
+   "probabilita": 0.9982757990498343,
+   "t": 4.314665250928301,
+   "settimane": 122,
+   "esito": "PROMETTENTE",
+   "passerebbe": true
+  },
+  "controllo_13_ritardi": {
+   "ritardi": 13,
+   "rapporto": 0.4846758376619881,
+   "settimane_efficaci": 101,
+   "t": 3.9238799636684094,
+   "probabilita": 0.996078742465818,
+   "passerebbe": true
+  }
+ }
+}

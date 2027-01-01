@@ -1,0 +1,416 @@
+{
+ "C": {
+  "candele_da_5_minuti_con_piu_di_5": 47,
+  "candele_con_piu_di_10": 30,
+  "massimo_in_una_candela": 46,
+  "minuti_con_piu_di_5": 52,
+  "minuti_con_piu_di_10": 28,
+  "massimo_in_un_minuto": 32,
+  "posti fissi a 10": {
+   "annuo": 0.704,
+   "anni": {
+    "2021": 1.4743,
+    "2022": 0.3499,
+    "2023": 0.4562,
+    "2024": 0.5366
+   },
+   "composto": 13.696,
+   "sharpe": 2.871,
+   "t": 4.394,
+   "p": 1.0,
+   "passa": true,
+   "discesa": -0.104,
+   "n": 581,
+   "posizioni_massime": 10,
+   "candele_sopra_10": 0,
+   "peggior_momento_nel_giorno_%": -35.11,
+   "peggior_momento_alle_chiusure_dei_minuti_%": -29.03,
+   "leva_lorda_massima": 2.16,
+   "mantenimento_su_conto_massimo_%": 6.2,
+   "cinque_giorni_peggiori": [
+    [
+     "2021-05-19",
+     -0.351,
+     -0.29,
+     2.051,
+     0.057,
+     14
+    ],
+    [
+     "2021-04-18",
+     -0.28,
+     -0.158,
+     1.949,
+     0.059,
+     10
+    ],
+    [
+     "2021-09-07",
+     -0.205,
+     -0.146,
+     1.955,
+     0.057,
+     13
+    ],
+    [
+     "2024-01-03",
+     -0.204,
+     -0.128,
+     2.042,
+     0.058,
+     10
+    ],
+    [
+     "2023-06-10",
+     -0.172,
+     -0.151,
+     2.149,
+     0.057,
+     10
+    ]
+   ],
+   "discesa_al_minuto_%": -35.11
+  },
+  "ordini tolti alla fine del minuto": {
+   "annuo": 1.044,
+   "anni": {
+    "2021": 1.5971,
+    "2022": 0.3851,
+    "2023": 0.7744,
+    "2024": 1.4196
+   },
+   "composto": 44.16,
+   "sharpe": 2.387,
+   "t": 4.053,
+   "p": 1.0,
+   "passa": true,
+   "discesa": -0.353,
+   "n": 801,
+   "posizioni_massime": 35,
+   "candele_sopra_10": 4841,
+   "peggior_momento_nel_giorno_%": -91.11,
+   "peggior_momento_alle_chiusure_dei_minuti_%": -73.74,
+   "leva_lorda_massima": 15.11,
+   "mantenimento_su_conto_massimo_%": 112.7,
+   "cinque_giorni_peggiori": [
+    [
+     "2021-05-19",
+     -0.911,
+     -0.737,
+     15.106,
+     1.127,
+     29
+    ],
+    [
+     "2021-09-07",
+     -0.426,
+     -0.271,
+     5.745,
+     0.19,
+     27
+    ],
+    [
+     "2021-04-18",
+     -0.389,
+     -0.205,
+     3.245,
+     0.117,
+     16
+    ],
+    [
+     "2024-01-03",
+     -0.388,
+     -0.261,
+     5.556,
+     0.172,
+     22
+    ],
+    [
+     "2021-05-20",
+     -0.266,
+     -0.195,
+     7.6,
+     0.207,
+     24
+    ]
+   ],
+   "discesa_al_minuto_%": -91.11
+  }
+ },
+ "A": {
+  "candele_da_5_minuti_con_piu_di_5": 93,
+  "candele_con_piu_di_10": 61,
+  "massimo_in_una_candela": 48,
+  "minuti_con_piu_di_5": 110,
+  "minuti_con_piu_di_10": 50,
+  "massimo_in_un_minuto": 40,
+  "posti fissi a 10": {
+   "annuo": 0.651,
+   "anni": {
+    "2021": 1.5643,
+    "2022": 0.4175,
+    "2023": 0.4332,
+    "2024": 0.1896
+   },
+   "composto": 10.449,
+   "sharpe": 2.343,
+   "t": 3.916,
+   "p": 1.0,
+   "passa": true,
+   "discesa": -0.23,
+   "n": 1368,
+   "posizioni_massime": 10,
+   "candele_sopra_10": 0,
+   "peggior_momento_nel_giorno_%": -37.06,
+   "peggior_momento_alle_chiusure_dei_minuti_%": -30.7,
+   "leva_lorda_massima": 2.2,
+   "mantenimento_su_conto_massimo_%": 6.2,
+   "cinque_giorni_peggiori": [
+    [
+     "2021-05-19",
+     -0.371,
+     -0.307,
+     2.178,
+     0.056,
+     12
+    ],
+    [
+     "2021-04-18",
+     -0.255,
+     -0.162,
+     1.829,
+     0.054,
+     12
+    ],
+    [
+     "2021-12-04",
+     -0.23,
+     -0.182,
+     2.035,
+     0.057,
+     11
+    ],
+    [
+     "2021-09-07",
+     -0.223,
+     -0.168,
+     1.983,
+     0.056,
+     19
+    ],
+    [
+     "2024-04-13",
+     -0.222,
+     -0.166,
+     2.147,
+     0.062,
+     21
+    ]
+   ],
+   "discesa_al_minuto_%": -37.06
+  },
+  "ordini tolti alla fine del minuto": {
+   "annuo": 1.071,
+   "anni": {
+    "2021": 1.9576,
+    "2022": 0.5455,
+    "2023": 1.1913,
+    "2024": 0.5907
+   },
+   "composto": 46.631,
+   "sharpe": 2.347,
+   "t": 3.986,
+   "p": 1.0,
+   "passa": true,
+   "discesa": -0.366,
+   "n": 1779,
+   "posizioni_massime": 43,
+   "candele_sopra_10": 8255,
+   "peggior_momento_nel_giorno_%": -46.59,
+   "peggior_momento_alle_chiusure_dei_minuti_%": -39.82,
+   "leva_lorda_massima": 10.25,
+   "mantenimento_su_conto_massimo_%": 36.9,
+   "cinque_giorni_peggiori": [
+    [
+     "2024-04-12",
+     -0.466,
+     -0.398,
+     7.346,
+     0.208,
+     25
+    ],
+    [
+     "2024-12-09",
+     -0.408,
+     -0.331,
+     5.629,
+     0.166,
+     21
+    ],
+    [
+     "2023-11-09",
+     -0.387,
+     -0.185,
+     10.25,
+     0.369,
+     43
+    ],
+    [
+     "2021-05-19",
+     -0.378,
+     -0.324,
+     2.412,
+     0.066,
+     14
+    ],
+    [
+     "2021-04-18",
+     -0.333,
+     -0.156,
+     3.015,
+     0.103,
+     19
+    ]
+   ],
+   "discesa_al_minuto_%": -47.88
+  }
+ },
+ "B": {
+  "candele_da_5_minuti_con_piu_di_5": 220,
+  "candele_con_piu_di_10": 117,
+  "massimo_in_una_candela": 48,
+  "minuti_con_piu_di_5": 196,
+  "minuti_con_piu_di_10": 96,
+  "massimo_in_un_minuto": 44,
+  "posti fissi a 10": {
+   "annuo": 0.911,
+   "anni": {
+    "2021": 2.3008,
+    "2022": 0.4052,
+    "2023": 0.5897,
+    "2024": 0.3469
+   },
+   "composto": 27.149,
+   "sharpe": 2.44,
+   "t": 4.454,
+   "p": 1.0,
+   "passa": true,
+   "discesa": -0.262,
+   "n": 4307,
+   "posizioni_massime": 10,
+   "candele_sopra_10": 0,
+   "peggior_momento_nel_giorno_%": -34.86,
+   "peggior_momento_alle_chiusure_dei_minuti_%": -30.02,
+   "leva_lorda_massima": 2.24,
+   "mantenimento_su_conto_massimo_%": 6.1,
+   "cinque_giorni_peggiori": [
+    [
+     "2021-05-19",
+     -0.349,
+     -0.3,
+     2.168,
+     0.055,
+     15
+    ],
+    [
+     "2021-04-18",
+     -0.269,
+     -0.16,
+     1.885,
+     0.053,
+     18
+    ],
+    [
+     "2023-06-10",
+     -0.246,
+     -0.225,
+     2.239,
+     0.056,
+     10
+    ],
+    [
+     "2024-04-13",
+     -0.241,
+     -0.198,
+     2.2,
+     0.061,
+     21
+    ],
+    [
+     "2021-09-07",
+     -0.236,
+     -0.18,
+     2.03,
+     0.056,
+     20
+    ]
+   ],
+   "discesa_al_minuto_%": -35.58
+  },
+  "ordini tolti alla fine del minuto": {
+   "annuo": 1.255,
+   "anni": {
+    "2021": 2.6529,
+    "2022": 0.6675,
+    "2023": 1.2096,
+    "2024": 0.4912
+   },
+   "composto": 72.369,
+   "sharpe": 2.244,
+   "t": 4.213,
+   "p": 0.999,
+   "passa": true,
+   "discesa": -0.484,
+   "n": 5325,
+   "posizioni_massime": 45,
+   "candele_sopra_10": 15070,
+   "peggior_momento_nel_giorno_%": -76.18,
+   "peggior_momento_alle_chiusure_dei_minuti_%": -64.97,
+   "leva_lorda_massima": 20.73,
+   "mantenimento_su_conto_massimo_%": 80.9,
+   "cinque_giorni_peggiori": [
+    [
+     "2024-04-12",
+     -0.762,
+     -0.65,
+     20.729,
+     0.76,
+     43
+    ],
+    [
+     "2024-01-03",
+     -0.748,
+     -0.582,
+     19.255,
+     0.809,
+     45
+    ],
+    [
+     "2023-06-10",
+     -0.602,
+     -0.524,
+     13.414,
+     0.404,
+     35
+    ],
+    [
+     "2024-12-09",
+     -0.514,
+     -0.425,
+     8.073,
+     0.246,
+     29
+    ],
+    [
+     "2023-08-17",
+     -0.496,
+     -0.296,
+     10.431,
+     0.379,
+     42
+    ]
+   ],
+   "discesa_al_minuto_%": -76.93
+  }
+ }
+}

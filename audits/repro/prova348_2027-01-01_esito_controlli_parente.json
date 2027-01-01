@@ -1,0 +1,44 @@
+{
+ "A con 314 B": {
+  "entrate": 1368,
+  "in_comune_entro_30_minuti": 302,
+  "quota_del_guadagno_in_comune": -0.08793453860494828,
+  "correlazione_settimane": 0.2108087303013793,
+  "settimane": 208
+ },
+ "A con 314 C": {
+  "entrate": 1368,
+  "in_comune_entro_30_minuti": 521,
+  "quota_del_guadagno_in_comune": 0.16058669842020598,
+  "correlazione_settimane": 0.3057855390272093,
+  "settimane": 208
+ },
+ "B con 314 B": {
+  "entrate": 4307,
+  "in_comune_entro_30_minuti": 210,
+  "quota_del_guadagno_in_comune": -0.2293338615294516,
+  "correlazione_settimane": 0.05699643013980806,
+  "settimane": 208
+ },
+ "B con 314 C": {
+  "entrate": 4307,
+  "in_comune_entro_30_minuti": 363,
+  "quota_del_guadagno_in_comune": -0.25428947748937897,
+  "correlazione_settimane": 0.13354954859759924,
+  "settimane": 208
+ },
+ "C con 314 B": {
+  "entrate": 581,
+  "in_comune_entro_30_minuti": 336,
+  "quota_del_guadagno_in_comune": 0.4506570048743248,
+  "correlazione_settimane": 0.42327386455975735,
+  "settimane": 208
+ },
+ "C con 314 C": {
+  "entrate": 581,
+  "in_comune_entro_30_minuti": 490,
+  "quota_del_guadagno_in_comune": 0.8336919467768925,
+  "correlazione_settimane": 0.37473045181470044,
+  "settimane": 208
+ }
+}

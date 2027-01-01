@@ -1,0 +1,1439 @@
+{
+ "C": {
+  "candele": [
+   {
+    "candela": "2021-04-18 03:20",
+    "riempimenti": 30,
+    "dal_primo_al_decimo_s": 52.22,
+    "entro_0.05s": 10,
+    "entro_0.1s": 10,
+    "entro_0.25s": 10,
+    "entro_0.5s": 10,
+    "entro_1s": 11,
+    "entro_2s": 13,
+    "entro_5s": 13,
+    "entro_10s": 13,
+    "entro_30s": 17,
+    "entro_60s": 19
+   },
+   {
+    "candela": "2021-05-19 11:30",
+    "riempimenti": 32,
+    "dal_primo_al_decimo_s": 14.73,
+    "entro_0.05s": 10,
+    "entro_0.1s": 10,
+    "entro_0.25s": 10,
+    "entro_0.5s": 10,
+    "entro_1s": 10,
+    "entro_2s": 10,
+    "entro_5s": 12,
+    "entro_10s": 15,
+    "entro_30s": 23,
+    "entro_60s": 30
+   },
+   {
+    "candela": "2021-09-07 14:45",
+    "riempimenti": 30,
+    "dal_primo_al_decimo_s": 56.76,
+    "entro_0.05s": 10,
+    "entro_0.1s": 10,
+    "entro_0.25s": 10,
+    "entro_0.5s": 10,
+    "entro_1s": 10,
+    "entro_2s": 11,
+    "entro_5s": 12,
+    "entro_10s": 13,
+    "entro_30s": 17,
+    "entro_60s": 27
+   },
+   {
+    "candela": "2023-06-10 04:20",
+    "riempimenti": 36,
+    "dal_primo_al_decimo_s": 56.36,
+    "entro_0.05s": 10,
+    "entro_0.1s": 10,
+    "entro_0.25s": 10,
+    "entro_0.5s": 10,
+    "entro_1s": 10,
+    "entro_2s": 15,
+    "entro_5s": 16,
+    "entro_10s": 21,
+    "entro_30s": 25,
+    "entro_60s": 27
+   },
+   {
+    "candela": "2023-08-17 21:40",
+    "riempimenti": 46,
+    "dal_primo_al_decimo_s": 52.59,
+    "entro_0.05s": 10,
+    "entro_0.1s": 11,
+    "entro_0.25s": 11,
+    "entro_0.5s": 11,
+    "entro_1s": 11,
+    "entro_2s": 11,
+    "entro_5s": 13,
+    "entro_10s": 15,
+    "entro_30s": 23,
+    "entro_60s": 37
+   },
+   {
+    "candela": "2023-11-09 16:10",
+    "riempimenti": 37,
+    "dal_primo_al_decimo_s": 48.72,
+    "entro_0.05s": 10,
+    "entro_0.1s": 10,
+    "entro_0.25s": 10,
+    "entro_0.5s": 10,
+    "entro_1s": 10,
+    "entro_2s": 10,
+    "entro_5s": 12,
+    "entro_10s": 17,
+    "entro_30s": 32,
+    "entro_60s": 37
+   },
+   {
+    "candela": "2023-12-11 02:10",
+    "riempimenti": 32,
+    "dal_primo_al_decimo_s": 21.11,
+    "entro_0.05s": 10,
+    "entro_0.1s": 10,
+    "entro_0.25s": 11,
+    "entro_0.5s": 12,
+    "entro_1s": 14,
+    "entro_2s": 15,
+    "entro_5s": 15,
+    "entro_10s": 17,
+    "entro_30s": 32,
+    "entro_60s": 32
+   },
+   {
+    "candela": "2024-01-03 12:05",
+    "riempimenti": 37,
+    "dal_primo_al_decimo_s": 10.01,
+    "entro_0.05s": 10,
+    "entro_0.1s": 11,
+    "entro_0.25s": 11,
+    "entro_0.5s": 11,
+    "entro_1s": 11,
+    "entro_2s": 11,
+    "entro_5s": 13,
+    "entro_10s": 14,
+    "entro_30s": 17,
+    "entro_60s": 35
+   },
+   {
+    "candela": "2024-02-28 17:30",
+    "riempimenti": 31,
+    "dal_primo_al_decimo_s": 25.28,
+    "entro_0.05s": 11,
+    "entro_0.1s": 11,
+    "entro_0.25s": 11,
+    "entro_0.5s": 13,
+    "entro_1s": 13,
+    "entro_2s": 16,
+    "entro_5s": 20,
+    "entro_10s": 26,
+    "entro_30s": 28,
+    "entro_60s": 31
+   },
+   {
+    "candela": "2024-03-05 19:55",
+    "riempimenti": 40,
+    "dal_primo_al_decimo_s": 67.11,
+    "entro_0.05s": 10,
+    "entro_0.1s": 10,
+    "entro_0.25s": 10,
+    "entro_0.5s": 10,
+    "entro_1s": 10,
+    "entro_2s": 12,
+    "entro_5s": 15,
+    "entro_10s": 18,
+    "entro_30s": 23,
+    "entro_60s": 40
+   },
+   {
+    "candela": "2024-12-09 21:00",
+    "riempimenti": 37,
+    "dal_primo_al_decimo_s": 29.38,
+    "entro_0.05s": 10,
+    "entro_0.1s": 10,
+    "entro_0.25s": 10,
+    "entro_0.5s": 11,
+    "entro_1s": 11,
+    "entro_2s": 12,
+    "entro_5s": 14,
+    "entro_10s": 15,
+    "entro_30s": 17,
+    "entro_60s": 31
+   }
+  ],
+  "letti": 388,
+  "ritardo 0 s": {
+   "annuo": 0.771,
+   "anni": {
+    "2021": 1.5774,
+    "2022": 0.3738,
+    "2023": 0.5356,
+    "2024": 0.5983
+   },
+   "composto": 17.961,
+   "sharpe": 3.013,
+   "t": 4.677,
+   "p": 1.0,
+   "passa": true,
+   "discesa": -0.081,
+   "n": 589,
+   "posizioni_massime": 10,
+   "peggior_momento": -0.341,
+   "mantenimento_massimo": 0.062,
+   "leva_massima": 2.3,
+   "giorni_peggiori": [
+    [
+     "2021-05-19",
+     -0.341,
+     0.057,
+     2.32,
+     17
+    ],
+    [
+     "2021-04-18",
+     -0.264,
+     0.06,
+     2.258,
+     12
+    ],
+    [
+     "2024-01-03",
+     -0.194,
+     0.058,
+     2.232,
+     11
+    ]
+   ]
+  },
+  "ritardo 0.1 s": {
+   "annuo": 0.774,
+   "anni": {
+    "2021": 1.5774,
+    "2022": 0.3738,
+    "2023": 0.5264,
+    "2024": 0.619
+   },
+   "composto": 18.156,
+   "sharpe": 3.007,
+   "t": 4.667,
+   "p": 1.0,
+   "passa": true,
+   "discesa": -0.08,
+   "n": 591,
+   "posizioni_massime": 11,
+   "peggior_momento": -0.341,
+   "mantenimento_massimo": 0.068,
+   "leva_massima": 2.5,
+   "giorni_peggiori": [
+    [
+     "2021-05-19",
+     -0.341,
+     0.057,
+     2.32,
+     17
+    ],
+    [
+     "2021-04-18",
+     -0.264,
+     0.06,
+     2.258,
+     12
+    ],
+    [
+     "2024-01-03",
+     -0.194,
+     0.058,
+     2.234,
+     11
+    ]
+   ]
+  },
+  "ritardo 0.25 s": {
+   "annuo": 0.775,
+   "anni": {
+    "2021": 1.5774,
+    "2022": 0.3738,
+    "2023": 0.5287,
+    "2024": 0.6194
+   },
+   "composto": 18.203,
+   "sharpe": 3.008,
+   "t": 4.669,
+   "p": 1.0,
+   "passa": true,
+   "discesa": -0.08,
+   "n": 592,
+   "posizioni_massime": 11,
+   "peggior_momento": -0.341,
+   "mantenimento_massimo": 0.068,
+   "leva_massima": 2.5,
+   "giorni_peggiori": [
+    [
+     "2021-05-19",
+     -0.341,
+     0.057,
+     2.32,
+     17
+    ],
+    [
+     "2021-04-18",
+     -0.264,
+     0.06,
+     2.258,
+     12
+    ],
+    [
+     "2024-01-03",
+     -0.194,
+     0.058,
+     2.231,
+     11
+    ]
+   ]
+  },
+  "ritardo 0.5 s": {
+   "annuo": 0.782,
+   "anni": {
+    "2021": 1.5774,
+    "2022": 0.3738,
+    "2023": 0.5357,
+    "2024": 0.6401
+   },
+   "composto": 18.668,
+   "sharpe": 2.989,
+   "t": 4.646,
+   "p": 1.0,
+   "passa": true,
+   "discesa": -0.08,
+   "n": 595,
+   "posizioni_massime": 13,
+   "peggior_momento": -0.341,
+   "mantenimento_massimo": 0.077,
+   "leva_massima": 2.8,
+   "giorni_peggiori": [
+    [
+     "2021-05-19",
+     -0.341,
+     0.057,
+     2.32,
+     17
+    ],
+    [
+     "2021-04-18",
+     -0.264,
+     0.06,
+     2.258,
+     12
+    ],
+    [
+     "2024-01-03",
+     -0.194,
+     0.058,
+     2.232,
+     11
+    ]
+   ]
+  },
+  "ritardo 1 s": {
+   "annuo": 0.763,
+   "anni": {
+    "2021": 1.4479,
+    "2022": 0.3855,
+    "2023": 0.5475,
+    "2024": 0.6726
+   },
+   "composto": 17.259,
+   "sharpe": 2.894,
+   "t": 4.605,
+   "p": 1.0,
+   "passa": true,
+   "discesa": -0.132,
+   "n": 596,
+   "posizioni_massime": 14,
+   "peggior_momento": -0.385,
+   "mantenimento_massimo": 0.082,
+   "leva_massima": 3.0,
+   "giorni_peggiori": [
+    [
+     "2021-05-19",
+     -0.385,
+     0.065,
+     2.662,
+     13
+    ],
+    [
+     "2021-04-18",
+     -0.286,
+     0.068,
+     2.569,
+     12
+    ],
+    [
+     "2024-01-03",
+     -0.194,
+     0.058,
+     2.236,
+     11
+    ]
+   ]
+  },
+  "ritardo 2 s": {
+   "annuo": 0.786,
+   "anni": {
+    "2021": 1.459,
+    "2022": 0.3606,
+    "2023": 0.5736,
+    "2024": 0.7507
+   },
+   "composto": 18.749,
+   "sharpe": 2.847,
+   "t": 4.508,
+   "p": 1.0,
+   "passa": true,
+   "discesa": -0.132,
+   "n": 611,
+   "posizioni_massime": 16,
+   "peggior_momento": -0.385,
+   "mantenimento_massimo": 0.096,
+   "leva_massima": 3.6,
+   "giorni_peggiori": [
+    [
+     "2021-05-19",
+     -0.385,
+     0.065,
+     2.724,
+     13
+    ],
+    [
+     "2021-04-18",
+     -0.329,
+     0.086,
+     3.231,
+     13
+    ],
+    [
+     "2023-06-10",
+     -0.232,
+     0.092,
+     3.598,
+     15
+    ]
+   ]
+  },
+  "ritardo 5 s": {
+   "annuo": 0.824,
+   "anni": {
+    "2021": 1.4797,
+    "2022": 0.367,
+    "2023": 0.5851,
+    "2024": 0.8653
+   },
+   "composto": 21.624,
+   "sharpe": 2.816,
+   "t": 4.483,
+   "p": 1.0,
+   "passa": true,
+   "discesa": -0.132,
+   "n": 642,
+   "posizioni_massime": 20,
+   "peggior_momento": -0.385,
+   "mantenimento_massimo": 0.123,
+   "leva_massima": 4.5,
+   "giorni_peggiori": [
+    [
+     "2021-05-19",
+     -0.385,
+     0.065,
+     2.711,
+     13
+    ],
+    [
+     "2021-04-18",
+     -0.328,
+     0.086,
+     3.209,
+     13
+    ],
+    [
+     "2024-01-03",
+     -0.309,
+     0.109,
+     4.267,
+     16
+    ]
+   ]
+  },
+  "ritardo 60 s": {
+   "annuo": 1.237,
+   "anni": {
+    "2021": 1.9021,
+    "2022": 0.4254,
+    "2023": 0.9163,
+    "2024": 1.7029
+   },
+   "composto": 85.446,
+   "sharpe": 2.433,
+   "t": 4.086,
+   "p": 1.0,
+   "passa": true,
+   "discesa": -0.369,
+   "n": 945,
+   "posizioni_massime": 40,
+   "peggior_momento": -1.002,
+   "mantenimento_massimo": 423007672725.052,
+   "leva_massima": 17631051076101.0,
+   "giorni_peggiori": [
+    [
+     "2021-05-19",
+     -1.002,
+     423007672725.052,
+     17631051076101.023,
+     34
+    ],
+    [
+     "2024-01-03",
+     -0.55,
+     0.413,
+     15.903,
+     38
+    ],
+    [
+     "2021-04-18",
+     -0.474,
+     0.162,
+     6.107,
+     19
+    ]
+   ]
+  }
+ },
+ "A": {
+  "candele": [
+   {
+    "candela": "2021-04-18 03:20",
+    "riempimenti": 20,
+    "dal_primo_al_decimo_s": 36.53,
+    "entro_0.05s": 10,
+    "entro_0.1s": 10,
+    "entro_0.25s": 10,
+    "entro_0.5s": 10,
+    "entro_1s": 10,
+    "entro_2s": 11,
+    "entro_5s": 11,
+    "entro_10s": 12,
+    "entro_30s": 17,
+    "entro_60s": 20
+   },
+   {
+    "candela": "2021-09-07 14:45",
+    "riempimenti": 19,
+    "dal_primo_al_decimo_s": 34.87,
+    "entro_0.05s": 10,
+    "entro_0.1s": 10,
+    "entro_0.25s": 10,
+    "entro_0.5s": 10,
+    "entro_1s": 10,
+    "entro_2s": 11,
+    "entro_5s": 11,
+    "entro_10s": 12,
+    "entro_30s": 15,
+    "entro_60s": 17
+   },
+   {
+    "candela": "2023-06-10 04:20",
+    "riempimenti": 35,
+    "dal_primo_al_decimo_s": 32.33,
+    "entro_0.05s": 10,
+    "entro_0.1s": 10,
+    "entro_0.25s": 10,
+    "entro_0.5s": 10,
+    "entro_1s": 11,
+    "entro_2s": 11,
+    "entro_5s": 13,
+    "entro_10s": 16,
+    "entro_30s": 16,
+    "entro_60s": 31
+   },
+   {
+    "candela": "2023-08-17 21:40",
+    "riempimenti": 46,
+    "dal_primo_al_decimo_s": 16.62,
+    "entro_0.05s": 10,
+    "entro_0.1s": 10,
+    "entro_0.25s": 10,
+    "entro_0.5s": 10,
+    "entro_1s": 11,
+    "entro_2s": 12,
+    "entro_5s": 13,
+    "entro_10s": 18,
+    "entro_30s": 28,
+    "entro_60s": 44
+   },
+   {
+    "candela": "2023-11-09 16:10",
+    "riempimenti": 34,
+    "dal_primo_al_decimo_s": 67.92,
+    "entro_0.05s": 10,
+    "entro_0.1s": 10,
+    "entro_0.25s": 10,
+    "entro_0.5s": 10,
+    "entro_1s": 10,
+    "entro_2s": 12,
+    "entro_5s": 16,
+    "entro_10s": 19,
+    "entro_30s": 32,
+    "entro_60s": 34
+   },
+   {
+    "candela": "2023-12-11 02:10",
+    "riempimenti": 32,
+    "dal_primo_al_decimo_s": 16.79,
+    "entro_0.05s": 10,
+    "entro_0.1s": 10,
+    "entro_0.25s": 11,
+    "entro_0.5s": 11,
+    "entro_1s": 11,
+    "entro_2s": 12,
+    "entro_5s": 18,
+    "entro_10s": 23,
+    "entro_30s": 32,
+    "entro_60s": 32
+   },
+   {
+    "candela": "2024-01-03 12:05",
+    "riempimenti": 25,
+    "dal_primo_al_decimo_s": 8.13,
+    "entro_0.05s": 11,
+    "entro_0.1s": 11,
+    "entro_0.25s": 11,
+    "entro_0.5s": 11,
+    "entro_1s": 11,
+    "entro_2s": 11,
+    "entro_5s": 13,
+    "entro_10s": 18,
+    "entro_30s": 21,
+    "entro_60s": 25
+   },
+   {
+    "candela": "2024-02-28 17:30",
+    "riempimenti": 29,
+    "dal_primo_al_decimo_s": 22.15,
+    "entro_0.05s": 11,
+    "entro_0.1s": 11,
+    "entro_0.25s": 12,
+    "entro_0.5s": 12,
+    "entro_1s": 12,
+    "entro_2s": 16,
+    "entro_5s": 19,
+    "entro_10s": 25,
+    "entro_30s": 29,
+    "entro_60s": 29
+   },
+   {
+    "candela": "2024-03-05 19:55",
+    "riempimenti": 27,
+    "dal_primo_al_decimo_s": 13.96,
+    "entro_0.05s": 10,
+    "entro_0.1s": 10,
+    "entro_0.25s": 10,
+    "entro_0.5s": 10,
+    "entro_1s": 10,
+    "entro_2s": 10,
+    "entro_5s": 11,
+    "entro_10s": 11,
+    "entro_30s": 12,
+    "entro_60s": 25
+   },
+   {
+    "candela": "2024-12-09 21:00",
+    "riempimenti": 18,
+    "dal_primo_al_decimo_s": 26.99,
+    "entro_0.05s": 10,
+    "entro_0.1s": 10,
+    "entro_0.25s": 10,
+    "entro_0.5s": 11,
+    "entro_1s": 13,
+    "entro_2s": 13,
+    "entro_5s": 14,
+    "entro_10s": 17,
+    "entro_30s": 18,
+    "entro_60s": 18
+   }
+  ],
+  "letti": 381,
+  "ritardo 0 s": {
+   "annuo": 0.762,
+   "anni": {
+    "2021": 1.7494,
+    "2022": 0.4072,
+    "2023": 0.5724,
+    "2024": 0.3209
+   },
+   "composto": 17.072,
+   "sharpe": 2.88,
+   "t": 4.454,
+   "p": 1.0,
+   "passa": true,
+   "discesa": -0.216,
+   "n": 1381,
+   "posizioni_massime": 10,
+   "peggior_momento": -0.358,
+   "mantenimento_massimo": 0.059,
+   "leva_massima": 2.3,
+   "giorni_peggiori": [
+    [
+     "2021-05-19",
+     -0.358,
+     0.057,
+     2.309,
+     19
+    ],
+    [
+     "2021-04-18",
+     -0.268,
+     0.057,
+     2.053,
+     13
+    ],
+    [
+     "2024-12-09",
+     -0.212,
+     0.059,
+     2.322,
+     10
+    ]
+   ]
+  },
+  "ritardo 0.1 s": {
+   "annuo": 0.763,
+   "anni": {
+    "2021": 1.7494,
+    "2022": 0.4072,
+    "2023": 0.5741,
+    "2024": 0.32
+   },
+   "composto": 17.088,
+   "sharpe": 2.881,
+   "t": 4.455,
+   "p": 1.0,
+   "passa": true,
+   "discesa": -0.216,
+   "n": 1382,
+   "posizioni_massime": 11,
+   "peggior_momento": -0.358,
+   "mantenimento_massimo": 0.062,
+   "leva_massima": 2.3,
+   "giorni_peggiori": [
+    [
+     "2021-05-19",
+     -0.358,
+     0.057,
+     2.309,
+     19
+    ],
+    [
+     "2021-04-18",
+     -0.268,
+     0.057,
+     2.053,
+     13
+    ],
+    [
+     "2024-12-09",
+     -0.212,
+     0.059,
+     2.321,
+     10
+    ]
+   ]
+  },
+  "ritardo 0.25 s": {
+   "annuo": 0.767,
+   "anni": {
+    "2021": 1.7608,
+    "2022": 0.411,
+    "2023": 0.5745,
+    "2024": 0.3203
+   },
+   "composto": 17.376,
+   "sharpe": 2.898,
+   "t": 4.462,
+   "p": 1.0,
+   "passa": true,
+   "discesa": -0.217,
+   "n": 1383,
+   "posizioni_massime": 11,
+   "peggior_momento": -0.358,
+   "mantenimento_massimo": 0.062,
+   "leva_massima": 2.4,
+   "giorni_peggiori": [
+    [
+     "2021-05-19",
+     -0.358,
+     0.06,
+     2.426,
+     20
+    ],
+    [
+     "2021-04-18",
+     -0.268,
+     0.057,
+     2.053,
+     13
+    ],
+    [
+     "2024-12-09",
+     -0.213,
+     0.059,
+     2.306,
+     10
+    ]
+   ]
+  },
+  "ritardo 0.5 s": {
+   "annuo": 0.77,
+   "anni": {
+    "2021": 1.7608,
+    "2022": 0.411,
+    "2023": 0.5706,
+    "2024": 0.3365
+   },
+   "composto": 17.599,
+   "sharpe": 2.906,
+   "t": 4.471,
+   "p": 1.0,
+   "passa": true,
+   "discesa": -0.218,
+   "n": 1386,
+   "posizioni_massime": 12,
+   "peggior_momento": -0.358,
+   "mantenimento_massimo": 0.068,
+   "leva_massima": 2.5,
+   "giorni_peggiori": [
+    [
+     "2021-05-19",
+     -0.358,
+     0.06,
+     2.426,
+     20
+    ],
+    [
+     "2021-04-18",
+     -0.268,
+     0.057,
+     2.053,
+     13
+    ],
+    [
+     "2024-12-09",
+     -0.213,
+     0.059,
+     2.291,
+     10
+    ]
+   ]
+  },
+  "ritardo 1 s": {
+   "annuo": 0.772,
+   "anni": {
+    "2021": 1.7507,
+    "2022": 0.4072,
+    "2023": 0.5658,
+    "2024": 0.3658
+   },
+   "composto": 17.768,
+   "sharpe": 2.899,
+   "t": 4.464,
+   "p": 1.0,
+   "passa": true,
+   "discesa": -0.216,
+   "n": 1394,
+   "posizioni_massime": 13,
+   "peggior_momento": -0.358,
+   "mantenimento_massimo": 0.074,
+   "leva_massima": 2.7,
+   "giorni_peggiori": [
+    [
+     "2021-05-19",
+     -0.358,
+     0.06,
+     2.43,
+     20
+    ],
+    [
+     "2021-04-18",
+     -0.269,
+     0.057,
+     2.059,
+     13
+    ],
+    [
+     "2023-06-10",
+     -0.215,
+     0.063,
+     2.505,
+     11
+    ]
+   ]
+  },
+  "ritardo 2 s": {
+   "annuo": 0.785,
+   "anni": {
+    "2021": 1.7527,
+    "2022": 0.4064,
+    "2023": 0.5866,
+    "2024": 0.3947
+   },
+   "composto": 18.688,
+   "sharpe": 2.92,
+   "t": 4.52,
+   "p": 1.0,
+   "passa": true,
+   "discesa": -0.216,
+   "n": 1407,
+   "posizioni_massime": 14,
+   "peggior_momento": -0.358,
+   "mantenimento_massimo": 0.08,
+   "leva_massima": 2.9,
+   "giorni_peggiori": [
+    [
+     "2021-05-19",
+     -0.358,
+     0.06,
+     2.435,
+     20
+    ],
+    [
+     "2021-04-18",
+     -0.269,
+     0.057,
+     2.063,
+     13
+    ],
+    [
+     "2021-12-04",
+     -0.257,
+     0.07,
+     2.607,
+     13
+    ]
+   ]
+  },
+  "ritardo 5 s": {
+   "annuo": 0.804,
+   "anni": {
+    "2021": 1.7865,
+    "2022": 0.4335,
+    "2023": 0.6148,
+    "2024": 0.3832
+   },
+   "composto": 19.983,
+   "sharpe": 2.865,
+   "t": 4.459,
+   "p": 1.0,
+   "passa": true,
+   "discesa": -0.246,
+   "n": 1435,
+   "posizioni_massime": 15,
+   "peggior_momento": -0.358,
+   "mantenimento_massimo": 0.086,
+   "leva_massima": 3.4,
+   "giorni_peggiori": [
+    [
+     "2021-05-19",
+     -0.358,
+     0.06,
+     2.42,
+     20
+    ],
+    [
+     "2021-12-04",
+     -0.276,
+     0.076,
+     2.873,
+     14
+    ],
+    [
+     "2021-04-18",
+     -0.268,
+     0.057,
+     2.049,
+     13
+    ]
+   ]
+  },
+  "ritardo 60 s": {
+   "annuo": 1.113,
+   "anni": {
+    "2021": 2.0368,
+    "2022": 0.6289,
+    "2023": 1.0552,
+    "2024": 0.7309
+   },
+   "composto": 53.059,
+   "sharpe": 2.324,
+   "t": 3.951,
+   "p": 1.0,
+   "passa": true,
+   "discesa": -0.365,
+   "n": 1915,
+   "posizioni_massime": 45,
+   "peggior_momento": -0.576,
+   "mantenimento_massimo": 0.511,
+   "leva_massima": 19.6,
+   "giorni_peggiori": [
+    [
+     "2023-08-17",
+     -0.576,
+     0.511,
+     19.558,
+     44
+    ],
+    [
+     "2023-06-10",
+     -0.503,
+     0.3,
+     11.842,
+     32
+    ],
+    [
+     "2021-09-07",
+     -0.472,
+     0.192,
+     7.269,
+     35
+    ]
+   ]
+  }
+ },
+ "B": {
+  "candele": [
+   {
+    "candela": "2023-06-10 04:20",
+    "riempimenti": 30,
+    "dal_primo_al_decimo_s": 12.36,
+    "entro_0.05s": 10,
+    "entro_0.1s": 10,
+    "entro_0.25s": 10,
+    "entro_0.5s": 10,
+    "entro_1s": 12,
+    "entro_2s": 12,
+    "entro_5s": 16,
+    "entro_10s": 16,
+    "entro_30s": 27,
+    "entro_60s": 29
+   },
+   {
+    "candela": "2023-08-17 21:40",
+    "riempimenti": 44,
+    "dal_primo_al_decimo_s": 15.05,
+    "entro_0.05s": 10,
+    "entro_0.1s": 10,
+    "entro_0.25s": 10,
+    "entro_0.5s": 10,
+    "entro_1s": 13,
+    "entro_2s": 14,
+    "entro_5s": 20,
+    "entro_10s": 23,
+    "entro_30s": 40,
+    "entro_60s": 44
+   },
+   {
+    "candela": "2023-11-09 16:10",
+    "riempimenti": 31,
+    "dal_primo_al_decimo_s": 39.2,
+    "entro_0.05s": 10,
+    "entro_0.1s": 10,
+    "entro_0.25s": 10,
+    "entro_0.5s": 10,
+    "entro_1s": 10,
+    "entro_2s": 11,
+    "entro_5s": 14,
+    "entro_10s": 16,
+    "entro_30s": 28,
+    "entro_60s": 31
+   },
+   {
+    "candela": "2023-12-11 02:10",
+    "riempimenti": 29,
+    "dal_primo_al_decimo_s": 17.77,
+    "entro_0.05s": 10,
+    "entro_0.1s": 10,
+    "entro_0.25s": 10,
+    "entro_0.5s": 10,
+    "entro_1s": 11,
+    "entro_2s": 15,
+    "entro_5s": 18,
+    "entro_10s": 21,
+    "entro_30s": 28,
+    "entro_60s": 29
+   },
+   {
+    "candela": "2024-02-28 17:30",
+    "riempimenti": 16,
+    "dal_primo_al_decimo_s": 11.65,
+    "entro_0.05s": 10,
+    "entro_0.1s": 10,
+    "entro_0.25s": 10,
+    "entro_0.5s": 10,
+    "entro_1s": 10,
+    "entro_2s": 10,
+    "entro_5s": 10,
+    "entro_10s": 12,
+    "entro_30s": 16,
+    "entro_60s": 16
+   }
+  ],
+  "letti": 322,
+  "ritardo 0 s": {
+   "annuo": 1.065,
+   "anni": {
+    "2021": 2.3766,
+    "2022": 0.4809,
+    "2023": 0.8657,
+    "2024": 0.5382
+   },
+   "composto": 52.227,
+   "sharpe": 2.994,
+   "t": 5.269,
+   "p": 1.0,
+   "passa": true,
+   "discesa": -0.234,
+   "n": 4339,
+   "posizioni_massime": 10,
+   "peggior_momento": -0.354,
+   "mantenimento_massimo": 0.061,
+   "leva_massima": 2.3,
+   "giorni_peggiori": [
+    [
+     "2021-05-19",
+     -0.354,
+     0.055,
+     2.17,
+     15
+    ],
+    [
+     "2021-04-18",
+     -0.267,
+     0.052,
+     2.025,
+     18
+    ],
+    [
+     "2024-04-13",
+     -0.248,
+     0.061,
+     2.343,
+     21
+    ]
+   ]
+  },
+  "ritardo 0.1 s": {
+   "annuo": 1.067,
+   "anni": {
+    "2021": 2.3835,
+    "2022": 0.4817,
+    "2023": 0.8634,
+    "2024": 0.5383
+   },
+   "composto": 52.495,
+   "sharpe": 2.995,
+   "t": 5.269,
+   "p": 1.0,
+   "passa": true,
+   "discesa": -0.234,
+   "n": 4341,
+   "posizioni_massime": 11,
+   "peggior_momento": -0.354,
+   "mantenimento_massimo": 0.062,
+   "leva_massima": 2.5,
+   "giorni_peggiori": [
+    [
+     "2021-05-19",
+     -0.354,
+     0.055,
+     2.17,
+     15
+    ],
+    [
+     "2021-04-18",
+     -0.267,
+     0.052,
+     2.025,
+     18
+    ],
+    [
+     "2024-04-13",
+     -0.248,
+     0.061,
+     2.339,
+     21
+    ]
+   ]
+  },
+  "ritardo 0.25 s": {
+   "annuo": 1.069,
+   "anni": {
+    "2021": 2.3981,
+    "2022": 0.488,
+    "2023": 0.8626,
+    "2024": 0.527
+   },
+   "composto": 52.72,
+   "sharpe": 2.978,
+   "t": 5.237,
+   "p": 1.0,
+   "passa": true,
+   "discesa": -0.234,
+   "n": 4344,
+   "posizioni_massime": 11,
+   "peggior_momento": -0.354,
+   "mantenimento_massimo": 0.065,
+   "leva_massima": 2.6,
+   "giorni_peggiori": [
+    [
+     "2021-05-19",
+     -0.354,
+     0.055,
+     2.17,
+     15
+    ],
+    [
+     "2021-04-18",
+     -0.267,
+     0.052,
+     2.025,
+     18
+    ],
+    [
+     "2024-04-13",
+     -0.255,
+     0.062,
+     2.423,
+     22
+    ]
+   ]
+  },
+  "ritardo 0.5 s": {
+   "annuo": 1.072,
+   "anni": {
+    "2021": 2.4153,
+    "2022": 0.4855,
+    "2023": 0.8582,
+    "2024": 0.5277
+   },
+   "composto": 53.178,
+   "sharpe": 2.971,
+   "t": 5.206,
+   "p": 1.0,
+   "passa": true,
+   "discesa": -0.234,
+   "n": 4349,
+   "posizioni_massime": 12,
+   "peggior_momento": -0.349,
+   "mantenimento_massimo": 0.069,
+   "leva_massima": 2.6,
+   "giorni_peggiori": [
+    [
+     "2021-05-19",
+     -0.349,
+     0.055,
+     2.223,
+     15
+    ],
+    [
+     "2021-04-18",
+     -0.267,
+     0.052,
+     2.025,
+     18
+    ],
+    [
+     "2024-04-13",
+     -0.255,
+     0.062,
+     2.414,
+     22
+    ]
+   ]
+  },
+  "ritardo 1 s": {
+   "annuo": 1.079,
+   "anni": {
+    "2021": 2.419,
+    "2022": 0.4894,
+    "2023": 0.8629,
+    "2024": 0.5447
+   },
+   "composto": 54.723,
+   "sharpe": 2.987,
+   "t": 5.237,
+   "p": 1.0,
+   "passa": true,
+   "discesa": -0.234,
+   "n": 4363,
+   "posizioni_massime": 12,
+   "peggior_momento": -0.349,
+   "mantenimento_massimo": 0.069,
+   "leva_massima": 2.7,
+   "giorni_peggiori": [
+    [
+     "2021-05-19",
+     -0.349,
+     0.055,
+     2.224,
+     15
+    ],
+    [
+     "2021-04-18",
+     -0.267,
+     0.052,
+     2.026,
+     18
+    ],
+    [
+     "2024-04-13",
+     -0.255,
+     0.062,
+     2.41,
+     22
+    ]
+   ]
+  },
+  "ritardo 2 s": {
+   "annuo": 1.089,
+   "anni": {
+    "2021": 2.4111,
+    "2022": 0.4898,
+    "2023": 0.9039,
+    "2024": 0.5494
+   },
+   "composto": 56.321,
+   "sharpe": 2.964,
+   "t": 5.248,
+   "p": 1.0,
+   "passa": true,
+   "discesa": -0.237,
+   "n": 4399,
+   "posizioni_massime": 14,
+   "peggior_momento": -0.349,
+   "mantenimento_massimo": 0.084,
+   "leva_massima": 3.2,
+   "giorni_peggiori": [
+    [
+     "2021-05-19",
+     -0.349,
+     0.055,
+     2.225,
+     15
+    ],
+    [
+     "2021-04-18",
+     -0.267,
+     0.052,
+     2.026,
+     18
+    ],
+    [
+     "2024-04-13",
+     -0.266,
+     0.075,
+     2.954,
+     24
+    ]
+   ]
+  },
+  "ritardo 5 s": {
+   "annuo": 1.096,
+   "anni": {
+    "2021": 2.4314,
+    "2022": 0.504,
+    "2023": 0.8653,
+    "2024": 0.5838
+   },
+   "composto": 56.368,
+   "sharpe": 2.846,
+   "t": 5.148,
+   "p": 1.0,
+   "passa": true,
+   "discesa": -0.269,
+   "n": 4468,
+   "posizioni_massime": 18,
+   "peggior_momento": -0.354,
+   "mantenimento_massimo": 0.116,
+   "leva_massima": 4.5,
+   "giorni_peggiori": [
+    [
+     "2021-05-19",
+     -0.354,
+     0.055,
+     2.175,
+     15
+    ],
+    [
+     "2024-04-12",
+     -0.337,
+     0.116,
+     4.545,
+     18
+    ],
+    [
+     "2024-04-13",
+     -0.291,
+     0.099,
+     3.82,
+     29
+    ]
+   ]
+  },
+  "ritardo 60 s": {
+   "annuo": 1.315,
+   "anni": {
+    "2021": 2.7117,
+    "2022": 0.7096,
+    "2023": 1.2898,
+    "2024": 0.5488
+   },
+   "composto": 89.223,
+   "sharpe": 2.297,
+   "t": 4.258,
+   "p": 0.999,
+   "passa": true,
+   "discesa": -0.484,
+   "n": 5513,
+   "posizioni_massime": 45,
+   "peggior_momento": -0.762,
+   "mantenimento_massimo": 0.81,
+   "leva_massima": 31.9,
+   "giorni_peggiori": [
+    [
+     "2024-04-12",
+     -0.762,
+     0.761,
+     30.469,
+     43
+    ],
+    [
+     "2024-01-03",
+     -0.748,
+     0.81,
+     31.929,
+     45
+    ],
+    [
+     "2023-06-10",
+     -0.68,
+     0.592,
+     23.486,
+     41
+    ]
+   ]
+  }
+ }
+}
