@@ -1,0 +1,4 @@
+versione,tenuta_sedute,copertura,stato,casi_disponibili,minimo,rendimento,data
+A,60,IWM,non eseguita (meno di 60 casi: non giudicabile),57,60,non calcolato,2027-01-01
+B,20,IWM,non eseguita (meno di 60 casi: non giudicabile),57,60,non calcolato,2027-01-01
+C,120,IWM,non eseguita (meno di 60 casi: non giudicabile),57,60,non calcolato,2027-01-01

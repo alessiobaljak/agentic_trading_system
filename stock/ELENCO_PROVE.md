@@ -369,8 +369,8 @@ proprietario del 21 dicembre: rendere più della borsa senza scendere di più, i
 | 349 | Comprare i titoli da 25 dollari appena nati prima che li debbano comprare i fondi | no | A (0,2% contro 14,4% l'anno: il piccolo guadagno se lo mangiano le spese) | non aperto |
 | 350 | La notte con il modello con più soldi quando la borsa è agitata | no | E (34,1% contro 13,6% l'anno, ma perde nel 2018 e il vantaggio sulla semplice leva viene dal 2020-2021) | non aperto |
 | 351 | Comprare la sera chi crolla senza notizie della società e vendere al mattino | in corso | in calcolo | non aperto |
-| 352 | Vendere la società quando il suo socio chiude l'accordo | in corso | in calcolo | non aperto |
-| 353 | Comprare le azioni dove le macchine cancellano poche proposte | in corso | in calcolo | non aperto |
+| 352 | Vendere la società quando il suo socio chiude l'accordo | no | F (57 casi in nove anni, ne servivano 60) | non aperto |
+| 353 | Comprare le azioni dove le macchine cancellano poche proposte | no | B (−9,8% contro 14,8% l'anno) | non aperto |
 
 
 ## I numeri della versione migliore di ogni prova (2016-2024)
