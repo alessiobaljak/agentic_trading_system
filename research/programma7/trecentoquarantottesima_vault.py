@@ -6,6 +6,7 @@ Uso (dalla radice del repo):
   python3 -W ignore -m research.programma7.trecentoquarantottesima_vault parita      # 2021-2024: 581 operazioni, poi con i buchi riempiti
   python3 -W ignore -m research.programma7.trecentoquarantottesima_vault impronte    # impronte dei dati in casa, senza leggerne i valori
   python3 -W ignore -m research.programma7.trecentoquarantottesima_vault apri        # UNA VOLTA; solo con l'apertura della 348 scritta
+  python3 -W ignore -m research.programma7.trecentoquarantottesima_vault accanto     # riprende i soli controlli interrotti
 """
 from __future__ import annotations
 
@@ -33,7 +34,7 @@ from research.programma6 import seconda as sc, tipi_contratto as tc
 from research.programma7 import trecentoquarantottesima as p
 from research.src import prove, vault
 
-PROVA, VAR, M5 = 348, "C", 288
+PROVA, VAR, M5, CAPITALE = 348, "C", 288, 1000.0
 QUI = Path(__file__).resolve().parent
 OUT = QUI / f"vault_{p.ID}"
 DATIV = p.RADICE / "research" / "data" / "p348v"
@@ -359,43 +360,119 @@ def minuti(tipo, simbolo, giorno):
         i = (d[0].to_numpy() // 60_000 - giorno * 1440).astype(int)
         k = (i >= 0) & (i < 1440)
         a[:, i[k]] = d.loc[k, [2, 3, 4]].to_numpy().T
-    return pd.DataFrame(a.T).ffill().bfill().to_numpy().T
+    return a                                                # NaN dove manca: si riempie in `momento_peggiore`
+
+
+def ultimo_noto(chiusure):
+    w = np.flatnonzero(np.isfinite(chiusure))
+    return float(chiusure[w[-1]]) if len(w) else np.nan
+
+
+def riempi_prezzi(a, prima):
+    """(massimo, minimo, chiusura): dove manca vale l'ultima chiusura nota (`prima` = quella che si ha all'inizio). Rende anche i buchi."""
+    manca = ~np.isfinite(a).all(0)
+    c = pd.Series(a[2]).ffill().fillna(prima).to_numpy()
+    return np.vstack([np.where(manca, c, a[0]), np.where(manca, c, a[1]), np.where(manca, c, a[2])]), manca
 
 
 def momento_peggiore(E, d, giorni, g0, rilanci, tipo, leggi_minuti=minuti):
-    """Per ogni giorno: moneta al minimo del minuto, Bitcoin al massimo; rispetto alla mezzanotte e al massimo delle mezzanotti."""
+    """Per ogni giorno: moneta al minimo del minuto, Bitcoin al massimo; rispetto alla mezzanotte e al massimo delle mezzanotti. Un
+    prezzo che manca non toglie niente alle altre: vale l'ultimo noto (del giorno, di ieri o, se non c'è, quello d'entrata) e si conta."""
     picco = np.maximum.accumulate(E)
     righe = []
     for g in sorted(giorni):
         k = g - g0
         su = d[(d.t // M5 <= k) & (d.u // M5 >= k)]
-        tot = np.zeros(1440)
-        bt = leggi_minuti(tipo, p.BTC, g)
-        prima_b = leggi_minuti(tipo, p.BTC, g - 1)[2, -1] if (su.t // M5 < k).any() else np.nan
+        tot, senza, minuti_senza = np.zeros(1440), set(), 0
+
+        def giorno_di_(simbolo, entrata):
+            a = leggi_minuti(tipo, simbolo, g)
+            ieri = ultimo_noto(leggi_minuti(tipo, simbolo, g - 1)[2]) if not np.isfinite(a[2, 0]) or entrata[1] else np.nan
+            if not np.isfinite(ieri):
+                ieri = entrata[0]
+            return a, riempi_prezzi(a, ieri), ieri
+
         for o in su.itertuples():
             base = sc.simbolo_base(o.s, rilanci)[0]
-            a = leggi_minuti(tipo, base, g)
-            parte = 0.0
-            if o.t // M5 < k:
-                parte = o.q * (leggi_minuti(tipo, base, g - 1)[2, -1] - o.L) - o.qb * (prima_b - o.b0)
+            vecchia = o.t // M5 < k                                            # aperta prima di oggi: serve la chiusura di ieri
+            grezzo, (a, manca), ieri = giorno_di_(base, (o.L, vecchia))
+            _, (bt, manca_b), ieri_b = giorno_di_(p.BTC, (o.b0, vecchia))
+            parte = o.q * (ieri - o.L) - o.qb * (ieri_b - o.b0) if vecchia else 0.0
             da = max((o.t - k * M5) * 5, 0)
-            if o.t // M5 == k:                                               # primo minuto della candela sotto il livello
-                w = np.flatnonzero(a[1, da:da + 5] < o.L)
+            if not vecchia:                                                     # primo minuto della candela sotto il livello
+                w = np.flatnonzero(grezzo[1, da:da + 5] < o.L)
                 da += int(w[0]) if len(w) else 0
             al = min((o.u - k * M5) * 5 + 4, 1439)
             s = slice(da, al + 1)
             tot[s] += o.q * (np.fmin(a[1, s], a[2, s]) - o.L) - o.qb * (bt[0, s] - o.b0) - parte
             if al < 1439:
                 tot[al + 1:] += o.netto - parte
-        v = E[k] + np.nan_to_num(tot, nan=0.0)
+            buchi = int((manca[s] | manca_b[s]).sum())
+            if buchi:
+                senza.add(o.s)
+                minuti_senza += buchi
+        v = E[k] + tot
         righe.append(dict(giorno=sc.data(int(g)), dalla_mezzanotte=float(v.min() / E[k] - 1), dal_massimo=float(v.min() / picco[k] - 1),
-                          posizioni=len(su), senza_prezzo=int(np.isnan(tot).sum())))
+                          posizioni=len(su), senza_prezzo=len(senza), minuti_senza_prezzo=minuti_senza))
     return righe
 
 
-def giorni_da_guardare(gg, d, g0):
-    """I dieci giorni peggiori alle mezzanotti e i dieci con più entrate."""
-    return sorted(set(gg.nsmallest(10).index.astype(int)) | set(d.giorno.value_counts().index[:10].astype(int) if len(d) else []))
+def giorni_da_guardare(gg, d, g0, cartelle=None, rilanci=None):
+    """I dieci giorni con il minimo più basso del conto a 5 minuti (moneta al minimo, Bitcoin al massimo della candela), contato dalla
+    mezzanotte, più i dieci contati dal massimo delle mezzanotti. Le candele sono quelle già scaricate."""
+    if not len(d):
+        return []
+    n, cache = len(gg) * M5, {}
+    cartelle = cartelle or [DATIV]
+
+    def cinque(simbolo):
+        if simbolo not in cache:
+            a = np.full((4, n), np.nan)
+            for c in cartelle:
+                for f in sorted((c / simbolo).glob("????-??.npz")):
+                    z = np.load(f)
+                    i = z["t"] - g0 * M5
+                    k = (i >= 0) & (i < n)
+                    a[:, i[k]] = z["ohlc"][:, k]
+            cache[simbolo] = (a[1], a[2], pd.Series(a[3]).ffill().to_numpy())
+        return cache[simbolo]
+
+    E = np.r_[1.0, np.cumprod(1 + gg.to_numpy())] * CAPITALE
+    picco = np.maximum.accumulate(E)
+    tot = np.zeros((len(gg), M5))
+    usati = np.zeros(len(gg), bool)
+    hb = cinque(p.BTC)
+    for o in d.itertuples():
+        a = cinque(sc.simbolo_base(o.s, rilanci)[0])
+        for k in range(o.t // M5, o.u // M5 + 1):
+            usati[k] = True
+            parte = 0.0
+            if o.t // M5 < k:
+                ieri = a[2][k * M5 - 1] if np.isfinite(a[2][k * M5 - 1]) else o.L
+                ieri_b = hb[2][k * M5 - 1] if np.isfinite(hb[2][k * M5 - 1]) else o.b0
+                parte = o.q * (ieri - o.L) - o.qb * (ieri_b - o.b0)
+            da, al = max(o.t - k * M5, 0), min(o.u - k * M5, M5 - 1)
+            s = slice(k * M5 + da, k * M5 + al + 1)
+            chius, chius_b = np.where(np.isfinite(a[2][s]), a[2][s], o.L), np.where(np.isfinite(hb[2][s]), hb[2][s], o.b0)
+            basso = np.where(np.isfinite(a[1][s]), a[1][s], chius)
+            alto = np.where(np.isfinite(hb[0][s]), hb[0][s], chius_b)
+            tot[k, da:al + 1] += o.q * (basso - o.L) - o.qb * (alto - o.b0) - parte
+            if al < M5 - 1:
+                tot[k, al + 1:] += o.netto - parte
+    minimo = E[:-1] + tot.min(1)
+    scelti = set()
+    for rif in (E[:-1], picco[:-1]):
+        x = pd.Series(np.where(usati, minimo / rif - 1, np.nan)).dropna()
+        scelti |= {int(k) + g0 for k in x.nsmallest(10).index}
+    return sorted(scelti)
+
+
+def posizioni_massime(d):
+    k = np.zeros(int(d.u.max()) + 2) if len(d) else np.zeros(1)
+    for t, u in zip(d.t if len(d) else [], d.u if len(d) else []):
+        k[t] += 1
+        k[u + 1] -= 1
+    return int(np.cumsum(k).max())
 
 
 # ---------------------------------------------------------------- parità
@@ -545,10 +622,8 @@ def _apri():
     scarica_tutti(lavori, fine, DATIV, "vault_scarico.jsonl")
     print("scaricati", len(lavori), "file del mese,", round(BYTE[0] / 1e9, 2), "GB, fine", sc.data(fine), flush=True)
     reg, _ = funding_chiuso(mesi)
-    leggi_ore = lambda col: vault.ore_aperte(PROVA, col)
     F = filtri()
-    extra = {}
-    with motore(g0, g1, [DATIV], leggi_ore, reg, True):
+    with motore(g0, g1, [DATIV], lambda col: vault.ore_aperte(PROVA, col), reg, True):
         racc = {}
         E, ops, sal = p.calcola(VAR, False, pan, u, F, raccolta=racc, solo_copertura=True)
         w, gg, d, m = riassunto(E, ops, sal, g0, g1)
@@ -562,42 +637,88 @@ def _apri():
         prove.registra(p.ID, "C_chiuso", {"variante": VAR, "X": p.VERSIONI[VAR], "dal": sc.data(g0), "al": sc.data(fine)}, "5m",
                        m["entrate"], {k: m[k] for k in ("composto", "per_anno", "sharpe_settimane", "discesa")},
                        "PASSA" if esito["passa"] else "NON PASSA", note="periodo chiuso", seme=p.SEME)
-        cand, fnd = racc["cand"], racc["funding"]
-
-        def accanto(nome, fa_):                              # un controllo che non decide: se si rompe si scrive e si va avanti
-            try:
-                extra[nome] = fa_()
-            except Exception as e:
-                extra[nome] = f"non calcolato: {e!r}"[:300]
-            tutto.update(accanto=extra, byte_scaricati=BYTE[0])
-            scrivi(tutto)
-
-        def conto_con(**opz):
-            Ex, ox, sx = p.portafoglio(cand, fnd, F, p.N, solo_copertura=True, **opz)
-            x = riassunto(Ex, ox, sx, g0, g1)[3]
-            if "fisso" in opz:
-                giorni_ = pd.to_datetime(np.arange(g0, g1) * 86400, unit="s")
-                x["per_anno_somma_su_1000"] = {int(a): float(v) for a, v in pd.Series(np.diff(Ex) / 1000, index=giorni_).groupby(giorni_.year).sum().items()}
-            return x
-
-        accanto("fisso_100", lambda: conto_con(fisso=100.0))
-        accanto("copertura_senza_passo", lambda: conto_con(esatta=True))
-        accanto("severa", lambda: riassunto(*p.calcola(VAR, True, pan, u, F, solo_copertura=True), g0, g1)[3])
-        giorni = giorni_da_guardare(gg, d, g0)
-        for nome, tipo in (("scambi", "klines"), ("prezzo_di_riferimento", "markPriceKlines")):
-            accanto(f"momento_peggiore_{nome}", lambda: momento_peggiore(E, d, giorni, g0, pan.get("rilanci"), tipo))
-        tempi = {}                                           # per ultimo: è lo scarico grosso (scambi singoli)
-        for s_ in (5, 60):
-            def dopo(s_=s_):
-                Ex, ox, sx, senza = tolti_dopo(cand, fnd, F, p.N, s_, tempi, g0, pan.get("rilanci"))
-                return dict(riassunto(Ex, ox, sx, g0, g1)[3], riempimenti_senza_scambi=senza, candele_guardate=len({t for _, t in tempi}))
-            accanto(f"tolti_dopo_{s_}_s", dopo)
+        controlli(tutto, racc, pan, u, F, E, gg, d, g0, g1)
     print("criterio", esito, m["per_anno"], round(m["sharpe_settimane"], 2), flush=True)
+
+
+def controlli(tutto, racc, pan, u, F, E, gg, d, g0, g1):
+    """I controlli che non decidono (dentro il blocco `motore`). Quelli già in `tutto["accanto"]` non si rifanno."""
+    cand, fnd, rilanci = racc["cand"], racc["funding"], pan.get("rilanci")
+    extra = {k: v for k, v in tutto.get("accanto", {}).items() if not isinstance(v, str)}
+
+    def uno_(nome, fa_):                                     # se uno si rompe si scrive e si va avanti
+        if nome in extra:
+            return
+        try:
+            extra[nome] = fa_()
+        except Exception as e:
+            extra[nome] = f"non calcolato: {e!r}"[:300]
+        tutto.update(accanto=extra, byte_scaricati=BYTE[0])
+        scrivi(tutto)
+        print("accanto:", nome, "fatto" if not isinstance(extra[nome], str) else extra[nome], flush=True)
+
+    def conto_con(**opz):
+        Ex, ox, sx = p.portafoglio(cand, fnd, F, p.N, solo_copertura=True, **opz)
+        x = riassunto(Ex, ox, sx, g0, g1)[3]
+        if "fisso" in opz:
+            giorni_ = pd.to_datetime(np.arange(g0, g1) * 86400, unit="s")
+            x["per_anno_somma_su_1000"] = {int(a): float(v) for a, v in pd.Series(np.diff(Ex) / 1000, index=giorni_).groupby(giorni_.year).sum().items()}
+        return x
+
+    uno_("fisso_100", lambda: conto_con(fisso=100.0))
+    uno_("copertura_senza_passo", lambda: conto_con(esatta=True))
+    uno_("severa", lambda: riassunto(*p.calcola(VAR, True, pan, u, F, solo_copertura=True), g0, g1)[3])
+    scelti = []
+
+    def peggiori(tipo):
+        if not scelti:
+            scelti.extend(giorni_da_guardare(gg, d, g0, rilanci=rilanci))
+        return momento_peggiore(E, d, scelti, g0, rilanci, tipo)
+
+    for nome, tipo in (("scambi", "klines"), ("prezzo_di_riferimento", "markPriceKlines")):
+        uno_(f"momento_peggiore_{nome}", lambda: peggiori(tipo))
+    tempi = {}                                               # per ultimo: è lo scarico grosso (scambi singoli)
+    for s_ in (5, 60):
+        def dopo(s_=s_):
+            Ex, ox, sx, senza = tolti_dopo(cand, fnd, F, p.N, s_, tempi, g0, rilanci)
+            _, gx, dx, x = riassunto(Ex, ox, sx, g0, g1)
+            righe = momento_peggiore(Ex, dx, giorni_da_guardare(gx, dx, g0, rilanci=rilanci), g0, rilanci, "klines")
+            return dict(x, riempimenti_senza_scambi=senza, candele_guardate=len({t for _, t in tempi}), posizioni_massime=posizioni_massime(dx),
+                        momento_peggiore=min(righe, key=lambda r: r["dal_massimo"]) if righe else None, liquidazione="non calcolata")
+        uno_(f"tolti_dopo_{s_}_s", dopo)
+
+
+def riprendi():
+    """Il comando `accanto`: rifà solo i controlli mancanti. Il risultato salvato non si tocca."""
+    if str(PROVA) not in vault.aperture():
+        raise vault.PeriodoChiuso("la prova 348 non è in research/vault/aperture.json")
+    if not (OUT / "misure.json").exists():
+        raise SystemExit("FERMO: il risultato non c'è ancora: si usa `apri`")
+    tutto = json.loads((OUT / "misure.json").read_text())
+    for k in ("per_anno",):
+        tutto["C"][k] = {int(a): v for a, v in tutto["C"][k].items()}
+    fine = giorno_di(json.loads((OUT / "fine.json").read_text())["ultimo_giorno"])
+    g0, g1 = INIZIO, fine + 1
+    mesi = [str(m) for m in pd.period_range("2025-01", sc.data(fine)[:7], freq="M")]
+    pan = vault._taglia(vault.pannello_aperto(PROVA), fine)
+    u = json.loads((OUT / "universo.json").read_text())
+    reg, _ = funding_chiuso(mesi)
+    F = filtri()
+    with motore(g0, g1, [DATIV], lambda col: vault.ore_aperte(PROVA, col), reg, True):
+        racc = {}
+        E, ops, sal = p.calcola(VAR, False, pan, u, F, raccolta=racc, solo_copertura=True)
+        _, gg, d, m = riassunto(E, ops, sal, g0, g1)
+        if abs(m["composto"] - tutto["C"]["composto"]) > 1e-9 or m["entrate"] != tutto["C"]["entrate"]:
+            raise SystemExit("FERMO: il conto rifatto non è quello salvato")
+        controlli(tutto, racc, pan, u, F, E, gg, d, g0, g1)
+    print("controlli accanto completati", flush=True)
 
 
 def scrivi(t):
     """misure.json e il rapporto, con quello che c'è."""
-    (OUT / "misure.json").write_text(json.dumps(t, indent=1, ensure_ascii=False, default=float) + "\n")
+    tmp = OUT / "misure.tmp"
+    tmp.write_text(json.dumps(t, indent=1, ensure_ascii=False, default=float) + "\n")
+    tmp.replace(OUT / "misure.json")
     pc = lambda x: f"{x * 100:+.1f}%".replace(".", ",")
     m, e, A = t["C"], t["criterio"], t.get("accanto", {})
     righe = ["# Prova 348: periodo chiuso (versione C)", "",
@@ -612,10 +733,15 @@ def scrivi(t):
     for nome, x in [("C", m)] + [(k, v) for k, v in A.items() if isinstance(v, dict)]:
         righe.append(f"| {nome} | {pc(x['per_anno'].get(2025, 0))} | {pc(x['per_anno'].get(2026, 0))} | {pc(x['composto'])} | "
                      f"{pc(x['discesa'])} | {x['entrate']} |")
+    for k, x in A.items():
+        if k.startswith("tolti_dopo") and isinstance(x, dict) and x.get("momento_peggiore"):
+            r = x["momento_peggiore"]
+            righe += ["", f"{k}: momento peggiore {pc(r['dal_massimo'])} dal massimo e {pc(r['dalla_mezzanotte'])} dalla mezzanotte ({r['giorno']}); "
+                      f"posizioni aperte insieme al massimo {x['posizioni_massime']}. La liquidazione non è calcolata: il conto vero potrebbe essere chiuso dalla borsa."]
     for k in ("momento_peggiore_scambi", "momento_peggiore_prezzo_di_riferimento"):
         if isinstance(A.get(k), list):
-            righe += ["", f"## {k.replace('_', ' ').capitalize()}", "", "| giorno | dalla mezzanotte | dal massimo | posizioni |", "|---|---|---|---|"]
-            righe += [f"| {r['giorno']} | {pc(r['dalla_mezzanotte'])} | {pc(r['dal_massimo'])} | {r['posizioni']} |"
+            righe += ["", f"## {k.replace('_', ' ').capitalize()}", "", "| giorno | dalla mezzanotte | dal massimo | posizioni | monete senza un prezzo (minuti) |", "|---|---|---|---|---|"]
+            righe += [f"| {r['giorno']} | {pc(r['dalla_mezzanotte'])} | {pc(r['dal_massimo'])} | {r['posizioni']} | {r['senza_prezzo']} ({r['minuti_senza_prezzo']}) |"
                       for r in sorted(A[k], key=lambda r: r["dal_massimo"])]
     righe += ["", "## Mese per mese", "", "| mese | netto | mancanti fra le 50 | monete |", "|---|---|---|---|"]
     righe += [f"| {k} | {pc(v)} | {t['monete_mancanti'].get(k, {}).get('che_sarebbero_fra_le_50', 0)} | "
@@ -705,13 +831,26 @@ def sintetico():
     w, gg, d, m = riassunto(E, o, s, 20089, 20092)
     piatto = lambda tipo, s_, g_: np.tile(np.array([[40000.0], [40000.0], [40000.0]]) if s_ == p.BTC else np.array([[100.0], [80.0], [90.0]]), 1440)
     r = momento_peggiore(E, d, [20089], 20089, None, "klines", piatto)[0]
-    assert abs(r["dalla_mezzanotte"] - o[0]["q"] * (80 - 88) / 1000) < 1e-9
+    assert abs(r["dalla_mezzanotte"] - o[0]["q"] * (80 - 88) / 1000) < 1e-9 and r["senza_prezzo"] == 0
+    due = pd.concat([d, d.assign(s="YUSDT")])                           # una senza prezzo non cancella la perdita dell'altra
+    buco = lambda tipo, s_, g_: np.full((3, 1440), np.nan) if s_ == "YUSDT" else piatto(tipo, s_, g_)
+    r2 = momento_peggiore(E, due, [20089], 20089, None, "klines", buco)[0]
+    assert abs(r2["dalla_mezzanotte"] - r["dalla_mezzanotte"]) < 1e-9 and r2["senza_prezzo"] == 1 and r2["minuti_senza_prezzo"] > 0
+    with tempfile.TemporaryDirectory() as tmp:                          # il giorno si sceglie dal minimo a 5 minuti, non dalla mezzanotte
+        t0_ = 20089 * M5
+        for nome, basso in (("X", 80.0), (p.BTC, 40000.0)):
+            (Path(tmp) / nome).mkdir()
+            ohlc = np.tile(np.array([[basso], [basso], [basso], [basso]]), 3 * M5)
+            np.savez(Path(tmp) / nome / "2025-01.npz", t=np.arange(3 * M5) + t0_, ohlc=ohlc)
+        assert 20089 in giorni_da_guardare(gg, d, 20089, [Path(tmp)])
+    assert posizioni_massime(due) == 2
     assert criterio({"per_anno": {2025: 0.1, 2026: 0.1}, "sharpe_settimane": 0.5})["passa"]
     assert not criterio({"per_anno": {2025: 0.1, 2026: -0.1}, "sharpe_settimane": 2})["passa"]
     with tempfile.TemporaryDirectory() as tmp:
         OUT = Path(tmp)
         try:
-            scrivi({"criterio": criterio(m), "C": m, "fine": "x", "monete_mancanti": {}, "accanto": {"severa": m, "momento_peggiore_scambi": [r]}})
+            scrivi({"criterio": criterio(m), "C": m, "fine": "x", "monete_mancanti": {}, "accanto": {"severa": m, "momento_peggiore_scambi": [r], "fisso_100": "non calcolato: x",
+                                                                                   "tolti_dopo_5_s": dict(m, momento_peggiore=r, posizioni_massime=2)}})
         finally:
             OUT = vero_out
     # 8) senza apertura scritta `apri` rifiuta
@@ -736,4 +875,4 @@ def ultimo_giorno_di_prova(g, finti):
 
 
 if __name__ == "__main__":
-    {"sintetico": sintetico, "parita": parita, "impronte": impronte, "apri": apri}[sys.argv[1]]()
+    {"sintetico": sintetico, "parita": parita, "impronte": impronte, "apri": apri, "accanto": riprendi}[sys.argv[1]]()

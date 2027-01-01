@@ -66,5 +66,9 @@
  "331": {
   "aperto": "2026-12-30 21:54 UTC",
   "motivo": "Decisione del proprietario del 30 dicembre 2026 («se una strategia passa 2021-2024 apri in auto, non chiudere»): versione C (sorelle e marea) con base F5, criterio di sei punti scritto prima in TRECENTOTRENTUNESIMA.md, programma 4d12ae9 rivisto (PASS). Dati: pannello ea7a98a96866dc84, candele a 1 ora d7ed4db40a0e13eb."
+ },
+ "348": {
+  "aperto": "2027-01-01 11:02 UTC",
+  "motivo": "la versione C ha passato l'esame sul 2021-2024 (t robusto 4,31, ogni anno positivo) e la revisione (PASS, audits/reports/2027-01-01-PROVA_348.md); criterio scritto prima in TRECENTOQUARANTOTTESIMA.md; programma rivisto (PASS) e salvato in dd908e5e; 1 gennaio 2025 - ultimo giorno intero del 2026, versione C sola; decisione del proprietario del 30 dicembre 2026 («se una strategia passa 2021-2024 apri in auto, non chiudere»)"
  }
 }
