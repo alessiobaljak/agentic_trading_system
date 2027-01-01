@@ -63,5 +63,17 @@ La salita che riparte dopo un giorno di pausa e prende lo stop; il funding negat
 ## Adottata dalla sessione principale (1° gennaio 2027, prima di ogni calcolo)
 Regole com'erano, nessun cambio.
 
-## Chiuso prima del calcolo
-Lo riempie la sessione principale dopo la verifica.
+## Chiuso prima del calcolo (sessione principale, 1° gennaio 2027, dopo la verifica di strategy-researcher; nessun rendimento calcolato)
+1. **Condizione 1**: tre salite di fila (d−3 sopra d−4, d−2 sopra d−3, d−1 sopra d−2). I conteggi tornano così.
+2. **H**: il massimo più alto dal primo giorno che chiude sopra il giorno prima fino a d compreso, mai oltre d−14.
+3. **Stop dentro il giorno**: l'ora non si conosce; la parte di Bitcoin di quella posizione si chiude all'apertura del giorno dopo.
+4. **Funding del giorno dello stop**: tutti i regolamenti del giorno, esclusa la mezzanotte che apre il giorno dopo.
+5. **Bitcoin**: ogni posizione porta il 10% del conto al suo ingresso; la somma si arrotonda in giù a 0,001 e cambia solo quando una posizione apre o chiude.
+6. **Sotto i minimi**: se la somma resta sotto 0,001 la posizione nuova si salta e si conta. Un aumento della copertura sotto i 50 USDT non si esegue: la posizione si apre e lo scoperto si scrive. Riduzioni e chiusure sempre.
+7. **Somma oltre il 100%**: si riduce la posizione nuova, copertura compresa, allo spazio rimasto; sotto il minimo si salta e si conta.
+8. **Obiettivo**: vale anche la chiusura del giorno d'entrata, con uscita all'apertura di d+2; la media vuole tutte le 10 chiusure; uscita a mercato; lo stop toccato nello stesso giorno viene prima.
+9. **Più ordini che posti**: prima la salita più grande (chiusura(d−1) / chiusura(d−4)); a parità il volume mediano, poi il nome.
+10. **Ritardo di un giorno**: stesse operazioni, entrata all'apertura di d+2, H invariato, uscita a tempo all'apertura di d+12; si salta se l'apertura è da H in su.
+11. **Controllo a caso**: per ognuna delle tre versioni, con la sua copertura; giorni e numero di entrate come quelle davvero aperte; monete estratte dall'universo di quel giorno (15 giorni di scambi, senza Bitcoin, non già in posizione, apertura sotto H); H = massimo da d−3 a d.
+12. **Controllo senza attesa**: condizioni 1 e 2 fino a d−1, entrata all'apertura di d, H fino a d−1, uscita a tempo dieci giorni dopo; il resto uguale; sulle tre versioni.
+

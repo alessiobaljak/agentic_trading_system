@@ -1,0 +1,119 @@
+{
+ "primo_lunedi": "2018-07-02",
+ "settimane": 130,
+ "minimo_ammesse": 22,
+ "A": {
+  "misure": {
+   "netto_composto": 0.13894584216846462,
+   "netto_somma_sett": 0.1959363355379904,
+   "sharpe_sett": 0.3415665131213787,
+   "sharpe_365": 0.3515645282000964,
+   "discesa": 0.18018255070312306,
+   "discesa_prezzi_peggiori": 0.18018255070312306,
+   "lordo_somma": 0.2883587571397914,
+   "spese_somma": 0.1013871099277049,
+   "funding_somma": 0.0
+  },
+  "per_anno": {
+   "2018": {
+    "netto_composto": -0.09413564602537006,
+    "netto_somma": -0.09111796865401889,
+    "lordo": -0.06580496086779195,
+    "spese": 0.025313007786226933,
+    "funding": 0.0
+   },
+   "2019": {
+    "netto_composto": 0.22394351955979608,
+    "netto_somma": 0.22542843841056448,
+    "lordo": 0.26330262433874835,
+    "spese": 0.037874185928183854,
+    "funding": 0.0
+   },
+   "2020": {
+    "netto_composto": 0.02725562002025117,
+    "netto_somma": 0.052661177455540886,
+    "lordo": 0.090861093668835,
+    "spese": 0.03819991621329411,
+    "funding": 0.0
+   }
+  },
+  "operazioni": 485,
+  "saltati_minimo": 919
+ },
+ "B": {
+  "misure": {
+   "netto_composto": 0.3775428858063401,
+   "netto_somma_sett": 0.39721493947477715,
+   "sharpe_sett": 0.6404455580923024,
+   "sharpe_365": 0.6317856186449976,
+   "discesa": 0.21517057249054072,
+   "discesa_prezzi_peggiori": 0.21517057249054072,
+   "lordo_somma": 0.46637761477361045,
+   "spese_somma": 0.06446457140216502,
+   "funding_somma": 0.0
+  },
+  "per_anno": {
+   "2018": {
+    "netto_composto": 0.0056353757667682025,
+    "netto_somma": 0.031261161173687046,
+    "lordo": 0.04628107689076055,
+    "spese": 0.015019915717073515,
+    "funding": 0.0
+   },
+   "2019": {
+    "netto_composto": 0.27976953789541215,
+    "netto_somma": 0.27235741973551486,
+    "lordo": 0.29569324060938784,
+    "spese": 0.023335820873872933,
+    "funding": 0.0
+   },
+   "2020": {
+    "netto_composto": 0.07036726188611753,
+    "netto_somma": 0.09829446246224349,
+    "lordo": 0.12440329727346208,
+    "spese": 0.026108834811218576,
+    "funding": 0.0
+   }
+  },
+  "operazioni": 266,
+  "saltati_minimo": 952
+ },
+ "C": {
+  "misure": {
+   "netto_composto": -0.33103263829097085,
+   "netto_somma_sett": -0.32116166083515574,
+   "sharpe_sett": -0.5038510034054212,
+   "sharpe_365": -0.4646913233155536,
+   "discesa": 0.416833956922286,
+   "discesa_prezzi_peggiori": 0.416833956922286,
+   "lordo_somma": -0.2606467503451067,
+   "spese_somma": 0.051096923233813776,
+   "funding_somma": 0.0
+  },
+  "per_anno": {
+   "2018": {
+    "netto_composto": -0.1909399904928486,
+    "netto_somma": -0.19728484391442347,
+    "lordo": -0.18410118766011127,
+    "spese": 0.013183656254312214,
+    "funding": 0.0
+   },
+   "2019": {
+    "netto_composto": -0.1710929368011267,
+    "netto_somma": -0.15191968203818762,
+    "lordo": -0.13446610169107026,
+    "spese": 0.017453580347117418,
+    "funding": 0.0
+   },
+   "2020": {
+    "netto_composto": -0.002487483264488999,
+    "netto_somma": 0.03746085237369057,
+    "lordo": 0.05792053900607472,
+    "spese": 0.02045968663238415,
+    "funding": 0.0
+   }
+  },
+  "operazioni": 234,
+  "saltati_minimo": 501
+ }
+}
