@@ -1,19 +1,19 @@
 {
- "dati_fino_a": "BTCUSDT-1m-2026-12-29.zip",
+ "dati_fino_a": "BTCUSDT-1m-2026-12-30.zip",
  "procedure": {
   "N-001": {
-   "trade": 330,
+   "trade": 333,
    "netto": {
-    "n": 330,
-    "giorni": 69,
-    "media": -0.012562318602007214,
-    "basso": -0.02727782821169947,
-    "alto": 0.004210972415936147,
-    "p": 0.9332066793320668
+    "n": 333,
+    "giorni": 70,
+    "media": -0.012372925982458984,
+    "basso": -0.02665306742428392,
+    "alto": 0.004489310322959568,
+    "p": 0.9324067593240676
    },
-   "netto_doppio": -0.014353833753522364,
-   "caso_netto": -0.004053881862712559,
-   "senza_migliore": -0.016011955918477358,
+   "netto_doppio": -0.014164517574050574,
+   "caso_netto": -0.0038782004370603966,
+   "senza_migliore": -0.01578605852075745,
    "per_moneta": {
     "1000BONKUSDT": {
      "trade": 1,
@@ -140,8 +140,8 @@
      "netto": 0.015034268868111558
     },
     "GRASSUSDT": {
-     "trade": 1,
-     "netto": -0.06212338308457708
+     "trade": 2,
+     "netto": -0.02357845800935441
     },
     "GUSDT": {
      "trade": 6,
@@ -224,8 +224,8 @@
      "netto": -0.020569096464425927
     },
     "PENGUUSDT": {
-     "trade": 3,
-     "netto": -0.03264978739231641
+     "trade": 4,
+     "netto": -0.017168357841217625
     },
     "PHAUSDT": {
      "trade": 6,
@@ -256,8 +256,8 @@
      "netto": 0.0004248437304805576
     },
     "SAGAUSDT": {
-     "trade": 7,
-     "netto": 0.016831640154942363
+     "trade": 8,
+     "netto": 0.012369983713773623
     },
     "SEIUSDT": {
      "trade": 2,
@@ -360,7 +360,7 @@
      "netto": -0.029840057224606562
     }
    },
-   "esito": "in corso (330 trade chiusi su 400; per passare prima serve p entro 0.0113)"
+   "esito": "in corso (333 trade chiusi su 400; per passare prima serve p entro 0.0116)"
   },
   "N-002": {
    "trade": 320,
@@ -373,7 +373,7 @@
     "p": 0.7974202579742026
    },
    "netto_doppio": -0.006299836717853079,
-   "caso_netto": -0.0017435933006099392,
+   "caso_netto": -0.0016243003063889864,
    "senza_migliore": -0.0074116800090350985,
    "per_moneta": {
     "1000BONKUSDT": {
@@ -766,7 +766,7 @@
     "p": 0.5114488551144886
    },
    "netto_doppio": -0.002132238759570283,
-   "caso_netto": 0.00675694835387328,
+   "caso_netto": 0.005700719743475367,
    "senza_migliore": -0.019981839651121883,
    "per_moneta": {
     "1000BONKUSDT": {
