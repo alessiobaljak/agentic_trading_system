@@ -11,7 +11,7 @@ Guadagno atteso = guadagno se riesce × probabilità di passare l'esame. **Sono 
 | 5 | Fine mese: coperture dei fondi prima delle 16:00 di Londra | a eventi | i fondi azionari che si riequilibrano; Melvin, Prins 2015 | 1-3%, 0,05 | da scrivere |
 | 6 | Dollaro venduto nei giorni della banca centrale americana | a eventi | chi teme la decisione; Mueller, Tahbaz-Salehi, Vedolin 2017 | 1-4%, 0,03 | da scrivere |
 | 7 | Dollaro intorno ai cambi di riferimento | ogni giorno | chi scambia al riferimento; Krohn, Mueller, Whelan 2024; Breedon, Ranaldo 2013 | 15% a 3 volte il conto, 0,06 | prova 3 |
-| 8 | Salto della domenica che si richiude | a settimana | chi reagisce a mercato sottile; forum | 0-3%, 0,02 | da scrivere |
+| 8 | Salto della domenica che si richiude | a settimana | chi reagisce a mercato sottile; Dao, McGroarty, Urquhart 2016 | 2%, 0,05 | prova 20 |
 | 9 | Rientro nella notte con ordini in attesa | ordini in attesa | chi ha fretta a mercato vuoto; forum e video | 4-5%, 0,08 | prova 6 |
 | 10 | Ordini in attesa nelle ore sottili dopo New York | ordini in attesa | chi scambia con pochi in giro; forum e video | 5%, 0,03 | dentro la prova 6 |
 | 11 | Bordi della banda del dollaro di Hong Kong | a eventi | la banca centrale è obbligata a scambiare; autorità monetaria di Hong Kong 2018 | 1-2%, 0,03 | da scrivere |
@@ -40,9 +40,13 @@ Guadagno atteso = guadagno se riesce × probabilità di passare l'esame. **Sono 
 | 34 | Candela di rifiuto sull'estremo della settimana prima, 1-4 ore | in giornata | chi ha comprato la rottura; Nison 1991, Osler 2000 | 4%, 0,08 | prova 17 |
 | 35 | Valuta più forte contro più debole a Londra | in giornata | chi resiste troppo presto; Evans, Lyons 2002 | 2%, 0,05 | prova 18 |
 | 36 | Tre schermi: tendenza del giorno, ritorno a ore | a settimana | chi vende il ritorno; Elder 1993 | 2%, 0,07 | da scrivere |
-| 37 | Ritorno dentro le bande quando la tendenza è debole, 1-4 ore | in giornata | chi ha fretta; Bollinger 2001, forum | 1-2%, 0,06 | da scrivere |
+| 37 | Ritorno dentro le bande quando la tendenza è debole, 1-4 ore | in giornata | chi ha fretta; Bollinger 2001, LeBaron | 15% se l'ipotesi è vera, 0,03 | prova 19 |
 | 38 | Indicatore di forza a 2 candele nel verso della tendenza | a settimana | chi vende il ritorno; Connors, Alvarez 2009 | 2%, 0,06 | da scrivere |
 | 39 | Incrocio di medie sulle 4 ore | a settimana | chi frena la tendenza; Schulmeister 2008 | 0-2%, 0,04 | da scrivere |
 | 40 | Rottura della prima candela di 4 ore di New York | in giornata | chi è dal lato sbagliato; video | 1%, 0,04 | da scrivere |
 | 41 | Candela che ingloba la precedente, su un livello e con la tendenza | a settimana | chi è intrappolato; Nison 1991 | 1%, 0,04 | da scrivere |
 | 42 | Candela interna rotta nel verso della tendenza | a settimana | ordini di protezione; forum e video | 1%, 0,04 | da scrivere |
+| 43 | Dopo la decisione di una banca centrale la valuta continua | a eventi | chi deve aspettare comitati e limiti; International Journal of Central Banking, vol. 14 | 6%, 0,07 | prova 21 |
+| 44 | Interessi fra valute solo di giorno, senza la notte | in giornata | chi si copre di giorno; Krohn, Mueller, Whelan 2018 | 3%, 0,05 | da scrivere, controllare se è un doppione della prova 3 |
+| 45 | Petrolio e oro che guidano corona norvegese, dollaro canadese e australiano | ogni giorno | chi reagisce tardi; Ferraro, Rogoff, Rossi 2015 | 1%, 0,02 | da scrivere |
+| 46 | Inversione oraria nelle ore di New York | in giornata | chi ha fretta; LeBaron | circa 0, 0,02 | da scrivere |

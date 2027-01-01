@@ -5,3 +5,4 @@
 * **Il blocco delle prove indipendenti ferma lo scout anche quando non deve** (1° gennaio 2027: 4 comandi, fra cui la lettura della tabella delle spese). Proposta per il custode: permettere `forex/ricerca/differenze.csv` e `tassi.csv`, che non contengono risultati.
 * **Libreria dei prezzi**: `pyarrow` non si installa da sola all'avvio della sessione. Proposta per il custode: aggiungerla a `requirements-ricerca.txt`.
 * ~~Lo sconto per le 48 coppie era troppo duro quando le coppie hanno spese molto diverse~~: corretto in `ricerca/esame.py` il 1° gennaio 2027, come crypto e azioni. Nessun esito cambia: nessuna coppia ha tutti gli anni in guadagno né il t sopra 3. La prova 18 era già partita: la sua probabilità può venire dal conto di prima.
+* **Il blocco delle prove indipendenti** (1° gennaio 2027, secondo caso): ferma lo scout anche quando filtra l'elenco dei doppioni con un altro comando dietro. Già detto sopra al custode; non blocca il lavoro.
