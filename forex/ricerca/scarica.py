@@ -21,7 +21,7 @@ ANNI = range(2016, 2025)
 # solo per marzo e aprile (revisione del 1° gennaio 2027). Quelli del 2025-2026 sono scritti adesso, prima di ogni apertura.
 CAMPIONI = {(2016, 2): range(1, 13), (2017, 5): range(1, 13), (2018, 8): range(1, 13), (2019, 11): range(1, 13), (2020, 3): (3, 4), (2020, 8): (1, 2, *range(5, 13)),
             (2021, 6): range(1, 13), (2022, 9): range(1, 13), (2023, 4): range(1, 13), (2024, 10): range(1, 13)}
-CAMPIONI_CHIUSI = {(2025, 2): (1, 2, 3), (2025, 4): (4, 5), (2025, 8): range(6, 13), (2026, 5): range(1, 8), (2026, 10): range(8, 13)}
+CAMPIONI_CHIUSI = {(2025, 2): (1, 2, 3), (2025, 4): (4, 5), (2025, 8): range(6, 13), (2026, 5): range(1, 8), (2026, 10): range(8, 11)}
 MESE_PER_MESE = ("USDTRY", "EURTRY")      # la lira: la differenza cambia fino a sette volte da un mese all'altro, si misurano tutti i mesi
 PAUSA = 1.0
 
@@ -116,25 +116,42 @@ def mesi_da_misurare(chiusi: bool) -> list:
 
 
 def controlla_ora(d: pd.DataFrame) -> None:
-    """Si ferma se le domeniche non aprono alle 17 di New York o i venerdì non chiudono prima delle 17: la fonte ha già cambiato orologio una volta."""
-    ny = pd.Series(d.index.tz_localize("UTC").tz_convert("America/New_York")); giorno, ora = ny.dt.dayofweek, ny.dt.hour
-    dom = ora[giorno == 6].groupby(ny[giorno == 6].dt.date).min(); ven = ora[giorno == 4].groupby(ny[giorno == 4].dt.date).max()
-    if (dom == 17).mean() < 0.9 or (ven == 16).mean() < 0.9: raise ValueError(f"orologio della fonte cambiato: domeniche alle 17 {(dom == 17).mean():.0%}, venerdì fino alle 16 {(ven == 16).mean():.0%}")
+    """Si ferma se la fonte ha cambiato orologio (è già successo fra il 2018 e il 2019). d = i minuti di un anno com'escono da `minuti`, non ripuliti.
+    Un prezzo di domenica prima delle 17:00 di New York o di venerdì dalle 17:00 in poi non può esistere: nelle settimane fra i due cambi d'ora un
+    orologio sbagliato li crea. I buchi invece fanno solo aprire più tardi o chiudere prima, e non fermano niente."""
+    ny = d.index.tz_localize("UTC").tz_convert("America/New_York"); g, h = ny.dayofweek, ny.hour
+    fuori = pd.Index(ny[((g == 6) & (h < 17)) | ((g == 4) & (h >= 17)) | (g == 5)].date).value_counts()
+    dom = pd.Series(h[g == 6], index=ny[g == 6].date).groupby(level=0).min()
+    if (fuori >= 10).sum() >= 2 or dom.median() != 17: raise ValueError(f"orologio della fonte cambiato: {(fuori >= 10).sum()} giorni con prezzi a mercato chiuso, la domenica apre di solito alle {dom.median():.0f}")
+
+
+def controlla_completo() -> None:
+    """Si ferma se a una coppia manca un pezzo del periodo chiuso."""
+    from forex.ricerca.dati import pulisci
+    from forex.ricerca.vault import FINE_CHIUSO
+    def giorni_di(c):
+        f = sorted((DATI / "chiuso").glob(f"{c}_*.parquet")); d = pulisci(pd.concat([pd.read_parquet(x) for x in f])) if f else pd.DataFrame(index=pd.DatetimeIndex([]))
+        g = (d.index + pd.Timedelta(hours=2)).normalize(); g = g[(g <= FINE_CHIUSO) & (g >= pd.Timestamp("2025-01-01"))]
+        return pd.Series(1, index=g).groupby(level=0).size()
+    attesi = pd.bdate_range("2025-01-01", FINE_CHIUSO); male = {}
+    for c in TUTTE:
+        n = giorni_di(c).reindex(attesi).fillna(0); vuoti = int((n < 60).sum())
+        if vuoti > 15 or (n.iloc[-10:] < 60).all(): male[c] = vuoti
+    if male: raise ValueError(f"periodo chiuso incompleto, giorni vuoti per coppia: {male}")
 
 
 def chiuso(prova: int) -> None:
-    """Prezzi, tassi e differenze del 2025-2026 per una prova aperta, e il controllo dell'ora."""
+    """Prezzi, tassi e differenze del 2025-2026 per una prova aperta, poi i controlli: orologio della fonte e niente pezzi mancanti."""
     from forex.ricerca import prepara_tabelle
     _permesso(2025, prova)
-    lavori = [(minuti, c, 2025, None, prova) for c in TUTTE]
     def anno_2026(c):
         minuti(c, 2026, None, prova)
         if not (DATI / "chiuso" / f"{c}_2026.parquet").exists():                 # finché l'anno non è intero la fonte dà un file al mese
-            for m in range(1, 13): minuti(c, 2026, m, prova)
+            for m in range(1, 11): minuti(c, 2026, m, prova)
     with ThreadPoolExecutor(2) as ex:
-        list(ex.map(lambda l: l[0](*l[1:]), lavori)); list(ex.map(anno_2026, TUTTE)); list(ex.map(lambda l: differenze(*l, prova), mesi_da_misurare(True)))
+        list(ex.map(lambda c: minuti(c, 2025, None, prova), TUTTE)); list(ex.map(anno_2026, TUTTE)); list(ex.map(lambda l: differenze(*l, prova), mesi_da_misurare(True)))
     for a in (2025, 2026): controlla_ora(pd.concat([pd.read_parquet(f) for f in sorted((DATI / "chiuso").glob(f"EURUSD_{a}*.parquet"))]))
-    prepara_tabelle.tassi(prova); prepara_tabelle.differenze(prova)
+    controlla_completo(); prepara_tabelle.tassi(prova); prepara_tabelle.differenze(prova)
 
 
 def main(a: list) -> None:

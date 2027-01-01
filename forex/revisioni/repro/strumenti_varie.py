@@ -29,8 +29,9 @@ print("== periodo chiuso con una prova aperta (aperture finte): cosa succede a i
 with tempfile.TemporaryDirectory() as d:
     vp = vault.APERTURE; vault.APERTURE = Path(d) / "a.json"; vault.APERTURE.write_text(json.dumps({"999": {}}))
     try:
-        for g in ("2024-12-30", "2025-06-10", "2026-09-08"): print("   ", g, "tassi usati USD/JPY", *(round(float(spese.tassi().reindex([pd.Timestamp(g)], method="ffill")[x].iloc[0]) * 100, 3) for x in ("USD", "JPY")), "notte comprata", round(float(spese.notte("USDJPY", [g], 1)[0]) * 1e4, 4), "nessun avviso")
-        x = dati.in_dollari("USD", prova=999); print("    in_dollari('USD') di una prova aperta finisce il", x.index[-1].date(), "; calendario() finisce il", dati.calendario()[-1].date())
+        for g in ("2024-12-30", "2025-06-10", "2026-09-08"):
+            try: print("   ", g, "notte comprata", round(float(spese.notte("USDJPY", [g], 1)[0]) * 1e4, 4))
+            except ValueError as e: print("   ", g, "si ferma:", e)
     finally: vault.APERTURE = vp
 print("== buchi del 2023: minuti mancanti su 100 per ora di New York, febbraio-luglio, e quanto sono uguali fra le coppie")
 M = {}

@@ -65,9 +65,36 @@ def test_dopo_una_apertura_valgono_le_tabelle_nuove(tmp_path, monkeypatch):
     finally: monkeypatch.undo(); S.tassi.cache_clear(); S._tabella.cache_clear()
 
 
+def _anno_finto(regola: str) -> pd.DataFrame:
+    """I minuti del 2022 come li scriverebbe HistData con l'orologio di Londra (giusto dal 2019) o di New York, letti da `ora_vera`."""
+    u = pd.date_range("2022-01-02", "2022-12-30", freq="min"); ny = u.tz_localize("UTC").tz_convert("America/New_York"); g, h = ny.dayofweek, ny.hour
+    u = u[~((g == 5) | ((g == 4) & (h >= 17)) | ((g == 6) & (h < 17)))]; l = u.tz_localize("UTC")
+    fonte = l.tz_convert("America/New_York").tz_localize(None) if regola == "new york" else l.tz_convert("Europe/London").tz_localize(None) - pd.Timedelta(hours=5)
+    t = SC.ora_vera(fonte); return pd.DataFrame({"c": 1.0}, index=t[t.notna()])
+
+
 def test_orologio_della_fonte():
-    i = pd.date_range("2023-06-01", "2023-08-01", freq="min"); d = dati.pulisci(pd.DataFrame({k: 1.1 for k in "ohlc"}, index=i)); SC.controlla_ora(d)
-    with pytest.raises(ValueError): SC.controlla_ora(d.set_axis(d.index + pd.Timedelta(hours=1)))
+    giusto = _anno_finto("londra"); SC.controlla_ora(giusto)
+    ny = giusto.index.tz_localize("UTC").tz_convert("America/New_York"); SC.controlla_ora(giusto[~((ny.dayofweek == 6) & (ny.hour == 17) & (ny.month % 3 == 0))])       # i buchi non fermano
+    for sbagliato in (_anno_finto("new york"), giusto.set_axis(giusto.index + pd.Timedelta(hours=1)), giusto.set_axis(giusto.index - pd.Timedelta(hours=1))):
+        with pytest.raises(ValueError): SC.controlla_ora(sbagliato)
+
+
+def test_periodo_chiuso_incompleto(tmp_path, monkeypatch):
+    pytest.importorskip("pyarrow")
+    monkeypatch.setattr(SC, "DATI", tmp_path); monkeypatch.setattr(SC, "TUTTE", ["EURUSD", "USDJPY"]); (tmp_path / "chiuso").mkdir()
+    i = pd.date_range("2025-01-01", "2026-10-31", freq="5min"); d = pd.DataFrame({k: 1.1 for k in "ohlc"}, index=i)
+    for c in ("EURUSD", "USDJPY"): d.to_parquet(tmp_path / f"chiuso/{c}_2025.parquet")
+    SC.controlla_completo(); d[d.index.year == 2026].to_parquet(tmp_path / "chiuso/USDJPY_2025.parquet")
+    with pytest.raises(ValueError, match="USDJPY"): SC.controlla_completo()
+
+
+def test_esame_del_periodo_chiuso(tmp_path, monkeypatch):
+    ap = tmp_path / "a.json"; ap.write_text('{"7": {}}'); monkeypatch.setattr(V, "APERTURE", ap)
+    c = dati.calendario(prova=7); c = c[c > V.FINE_SVILUPPO]; assert c[-1] == V.FINE_CHIUSO and dati.calendario(prova=8)[-1] == V.FINE_SVILUPPO
+    x = pd.Series(np.random.default_rng(3).normal(.0005, .004, len(c)), index=c); E.esame(x, [1.0], periodo_di_sviluppo=False, prova=7)
+    with pytest.raises(ValueError): E.esame(x.drop(x.index[50:60]), [1.0], periodo_di_sviluppo=False, prova=7)
+    with pytest.raises(V.PeriodoChiuso): E.esame(x, [1.0], periodo_di_sviluppo=False, prova=8)
 
 
 def test_le_aperture_vere_hanno_le_carte():

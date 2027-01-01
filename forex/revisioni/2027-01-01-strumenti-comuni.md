@@ -1,9 +1,40 @@
 # Revisione degli strumenti comuni del forex
 
+## Secondo passaggio (1° gennaio 2027, commit `ad5619c9`)
+Verdetto: PASS
+
+Nessun Bloccante e nessun Alto rimasto. Ogni correzione è stata provata di nuovo sui dati; l'apertura del 2025-2026 è stata provata per intero con **dati finti**, rete sostituita e cartella temporanea: niente di vero è stato scaricato. Programmi: `repro/secondo_tabelle.py`, `repro/secondo_apertura.py` e quelli del primo passaggio.
+
+### Cosa regge
+| Punto | Prima | Adesso |
+|---|---|---|
+| **B1** interessi e differenze oltre le tabelle | valori di dicembre 2024 senza avviso | errore; con l'apertura finta valgono i tassi nuovi dal giorno dopo, le differenze dei mesi scritti, `calendario` e `in_dollari` seguono la prova aperta; un'altra prova resta fuori |
+| **A4** blocco | `scarica.minuti(…, 2025)` scaricava; «non PASS» valeva sì | otto strade provate, otto fermate, zero richieste alla rete; le righe scritte al contrario valgono no |
+| **A1** differenze 2020 (10 mesi veri) | 2,0 volte il vero di giorno, 2,4 di notte | 1,00 e 1,08 |
+| **A2** lira (7 mesi veri) | 0,47 di giorno; 25 acquisti a limite finti su 100 | 1,00; 13 finti su 100, e il guadagno medio non è più gonfiato (−29,1 contro −27,5 vero) |
+| **A3** acquisti in attesa 16:55-18:00 | finti da 21 a 40 su 100 | regola scritta; senza la regola sarebbero ancora 20-35: va applicata |
+| **M1** 16:55-16:59 (vero meno tabella) | +1,0 e +5,4 punti base | +0,0 e +0,3 |
+| **M3**, elenco vuoto, conto azzerato, yen 2016 | non visti | l'esame si ferma nei primi due casi e lo scrive nel terzo; yen −0,10% dal 16 febbraio 2016 |
+
+* **Niente di rotto.** Le 51.131 celle vecchie di `differenze.csv` sono tutte uguali, 28.291 nuove, nessuna doppia. Cinque mesi nuovi rifatti dagli scambi: uguali entro lo 0,04%. Nessun valore vuoto fra il 2016 e il 2024 su 48 coppie. Gli altri giorni dei tassi sono identici. `candele_spese.csv` rifatta su tre coppie: uguale; tabella di `README.md` giusta. Test 23 su 23.
+* **Segnale a caso e segnale che conosce il futuro**: in giornata +0,25 lordo e −4,02 netto (spesa attesa 4,27); futuro +23,0 netto. Tre notti −1,73 e −9,47 (7,69); futuro +70,7. Punti base.
+* **Le 18 prove restano «no».** Fuori dalla lira, di giorno, le spese cambiano solo nel 2020 (−0,75 punti base a giro sulle 28 coppie, −3,0 sulle altre); gli altri otto anni sono uguali, salvo i cinque minuti prima delle 17:00 che ora costano di più, e ogni versione ha almeno uno di quegli anni in perdita. Le prove non sono state ricalcolate.
+
+### Problemi rimasti
+Nessuno cambia un numero del 2016-2024. I Medi riguardano la prima apertura e vanno chiusi **prima** di farla; chi rivede quella prova controlli che sia stato fatto.
+* **Medio 1. Il controllo dell'orologio non vede il cambio più probabile.** Se la fonte tornasse all'ora legale di New York, com'era fino al 2018, `controlla_ora` passa lo stesso in 5 anni su 6: sbaglia solo nelle 3-4 settimane fra i due cambi, cioè 5,8-7,7% dei minuti spostati di un'ora, sotto la soglia del 10%. Con buchi come quelli del 2023 invece si ferma per errore (domeniche alle 17: 77%). Correzione: guardare solo le domeniche fra i due cambi d'ora e chiedere che aprano tutte alle 17.
+* **Medio 2. Un file che manca non si nota.** Tolto dollaro-yen 2025, `chiuso` finisce senza avviso e la coppia ha zero giorni nel 2025. Correzione: alla fine contare i file e fermarsi se ne manca uno.
+* **Medio 3. La serie del 2025-2026 non è controllata.** Con `periodo_di_sviluppo=False` 400 giorni su 520 passano. Correzione: confronto con `calendario(prova=N)`.
+* **Medio 4. Fine del periodo e lira.** La lira non ha campioni per novembre e dicembre 2026, e i tassi finiscono all'ultimo giorno pubblicato: negli ultimi giorni il calcolo si ferma con un errore (visibile, non un numero falso). Serve scrivere adesso in `VAULT.md` l'ultimo giorno del periodo chiuso.
+* **Basso.** Se la fonte ferma una sola valuta, il suo ultimo tasso va avanti senza avviso (`prepara_tabelle.py`, `ffill`). `dati.minuti` e `candele` con una prova aperta ma senza anni si fermano al 2024, `giorni` no. `revisione_passata` non vede un no scritto in un elenco o in una tabella. I programmi di controllo delle prove 1-17 leggono `differenze.csv` senza il mese: non copiarli. Le prove 1-18 si rifanno uguali solo con le tabelle di `27a4f15d`.
+* **Non verificabile**, come prima: scarto degli ordini, margine e ricarico dell'intermediario, tassi veri della lira.
+
+---
+
 1° gennaio 2027, backtest-auditor. Commit degli strumenti `27a4f15d` (non cambiati durante la revisione). Programmi dei controlli: `forex/revisioni/repro/strumenti_*.py`.
 
-## Riepilogo
-**Verdetto: FAIL**
+## Primo passaggio: riepilogo
+**Primo passaggio: non passa** (superato dal secondo, qui sopra)
 
 Il motivo è uno solo e riguarda l'**apertura del 2025-2026**: gli interessi della notte restano fermi a dicembre 2024 senza avvisare, e questo file con un sì sbloccherebbe proprio quell'apertura, che si fa una volta sola. **Non riguarda i calcoli sul 2016-2024**: ora, prezzi, interessi, guadagno in dollari ed esame sono giusti, e **nessuna delle 18 prove calcolate è da rifare**. Le prove 19, 20 e 21 si possono calcolare sul 2016-2024 (meglio dopo aver corretto la tabella del 2020).
 

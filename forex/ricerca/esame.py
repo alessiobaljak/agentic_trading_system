@@ -10,7 +10,7 @@ import numpy as np
 import pandas as pd
 from scipy import stats
 from forex.ricerca.dati import calendario
-from forex.ricerca.vault import controlla_serie
+from forex.ricerca.vault import FINE_SVILUPPO, controlla_serie
 
 GIORNI, RITARDI, SOGLIA_P, SOGLIA_T = 260, 20, 0.80, 3.0
 
@@ -44,8 +44,8 @@ def mesi_in_guadagno(x: pd.Series) -> float:
     return float((m > 0).mean() * 100)
 
 
-def esame(x: pd.Series, sharpe_versioni: list, periodo_di_sviluppo: bool = True) -> dict:
-    """sharpe_versioni = gli Sharpe di tutte le versioni provate, questa compresa."""
+def esame(x: pd.Series, sharpe_versioni: list, periodo_di_sviluppo: bool = True, prova: int | None = None) -> dict:
+    """sharpe_versioni = gli Sharpe di tutte le versioni provate, questa compresa. Per il 2025-2026: periodo_di_sviluppo=False e prova=N (aperta)."""
     if x.isna().any() or not x.index.is_unique: raise ValueError("serie con buchi o date doppie: mettere 0 nei giorni fermi")
     if not len(sharpe_versioni): raise ValueError("sharpe_versioni è vuoto: servono gli Sharpe di tutte le versioni provate, questa compresa")
     x = x.sort_index(); motivi = []
@@ -53,6 +53,9 @@ def esame(x: pd.Series, sharpe_versioni: list, periodo_di_sviluppo: bool = True)
         controlla_serie(x)
         cal = calendario()
         if not x.index.equals(cal): raise ValueError(f"la serie deve avere un numero per ogni giorno di calendario(): ne mancano {len(cal.difference(x.index))}, in più {len(x.index.difference(cal))}")
+    elif x.index[-1] > FINE_SVILUPPO:
+        controlla_serie(x, prova); cal = calendario(prova=prova); cal = cal[cal > FINE_SVILUPPO]
+        if not x.index.equals(cal): raise ValueError(f"nel periodo chiuso serve un numero per ogni giorno dal {cal[0].date()} al {cal[-1].date()}: ne mancano {len(cal.difference(x.index))}, in più {len(x.index.difference(cal))}")
     v = x.to_numpy(float); sh, conto = sharpe(v), np.cumprod(1 + v)
     n = giorni_efficaci(v); t = sh * math.sqrt(n / GIORNI)
     r, r0 = sh / math.sqrt(GIORNI), soglia_versioni(sharpe_versioni, len(v)) / math.sqrt(GIORNI)

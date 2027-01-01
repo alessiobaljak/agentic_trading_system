@@ -27,7 +27,7 @@ def differenze(prova=None):
 def tassi(prova=None):
     """Tassi ufficiali al giorno dalla Banca dei regolamenti internazionali; euro = tasso sui depositi della Banca centrale europea (dal suo sito).
     L'ultima riga è sempre l'ultimo giorno coperto: oltre, `spese.notte` si ferma con un errore."""
-    fuori = _dove(prova); da, a = ("2015-06-01", "2024-12-31") if prova is None else ("2024-06-01", "2026-12-31")
+    fuori = _dove(prova); da, a = ("2015-06-01", "2024-12-31") if prova is None else ("2024-06-01", "2026-10-31")
     leggi = lambda u: urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": "ricerca-forex"}), timeout=120).read()
     z = zipfile.ZipFile(io.BytesIO(leggi("https://data.bis.org/static/bulk/WS_CBPOL_csv_flat.zip"))); u = []
     for c in pd.read_csv(z.open(z.namelist()[0]), usecols=["FREQ:Frequency", "REF_AREA:Reference area", "TIME_PERIOD:Time period or range", "OBS_VALUE:Observation Value"], chunksize=500000, dtype=str):

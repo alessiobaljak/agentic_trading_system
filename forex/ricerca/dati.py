@@ -11,7 +11,7 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 from forex.ricerca.coppie import TUTTE
-from forex.ricerca.vault import FINE_SVILUPPO, PeriodoChiuso, aperta, taglia
+from forex.ricerca.vault import FINE_CHIUSO, FINE_SVILUPPO, PeriodoChiuso, aperta, taglia
 
 DATI = Path(__file__).with_name("dati")
 AGG = {"o": "first", "h": "max", "l": "min", "c": "last"}
@@ -32,7 +32,7 @@ def minuti(coppia: str, anni=None, prova: int | None = None) -> pd.DataFrame:
     if max(anni) > FINE_SVILUPPO.year and not libera: raise PeriodoChiuso("il 2025-2026 è chiuso (forex/VAULT.md)")
     pezzi = [pd.read_parquet(f) for a in anni for f in sorted((DATI / ("chiuso" if a > 2024 else "minuti")).glob(f"{coppia}_{a}*.parquet"))]
     if not pezzi: raise FileNotFoundError(f"{coppia} {anni}: python3 -m forex.ricerca.scarica minuti")
-    d = pulisci(pd.concat(pezzi)); return d if libera else taglia(d)
+    d = pulisci(pd.concat(pezzi)); return d[d.index < FINE_CHIUSO + pd.Timedelta(days=1)] if libera else taglia(d)
 
 
 def candele(coppia: str, passo: str = "h", anni=None, prova: int | None = None) -> pd.DataFrame:
@@ -58,8 +58,8 @@ def in_dollari(valuta: str, prova: int | None = None) -> pd.Series:
 
 
 def calendario(fine: str = "2024-12-31", prova: int | None = None) -> pd.DatetimeIndex:
-    """Con una prova aperta arriva all'ultimo giorno dei prezzi del 2025-2026."""
-    if prova is not None and aperta(prova): fine = giorni("EURUSD", prova).index[-1]
+    """Con una prova aperta arriva alla fine del periodo chiuso (`vault.FINE_CHIUSO`)."""
+    if prova is not None and aperta(prova): fine = FINE_CHIUSO
     g = pd.bdate_range("2016-01-01", fine)
     return g[~(((g.month == 12) & (g.day == 25)) | ((g.month == 1) & (g.day == 1)))]
 

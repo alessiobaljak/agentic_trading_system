@@ -27,4 +27,7 @@ mix = [.1, -.1] + [-9.] * 46; print("48 di cui solo 2 dentro (±0,1):", round(F.
 x = pd.Series(4e-4, index=cal) + g.normal(0, .002, len(cal)); y = x.copy(); y[y.index.year == 2020] = 0.0; print("anno a zero esatto:", F.esame(y, [1.])["anni_in_perdita"])
 z = x.copy(); z.iloc[100] = -1.5; z.iloc[101] = -1.5; r = F.esame(z, [1.]); print("due giorni a -150%:", r["scritta"], "discesa", r["discesa_max"])
 z = x * 3; z.iloc[1000] = -2.; z.iloc[1001] = -3.; r = F.esame(z, [1.]); print("conto azzerato e risalito:", r["scritta"], round(r["discesa_max"], 2), r["rendimento_annuo"])
-x2 = x.drop(x.index[500:700]); print("serie con 200 giorni mancanti in mezzo:", F.esame(x2, [1.])["scritta"])
+try: print("serie con 200 giorni mancanti:", F.esame(x.drop(x.index[500:700]), [1.])["scritta"])
+except ValueError as e: print("serie con 200 giorni mancanti: si ferma,", e)
+try: F.esame(x, [])
+except ValueError as e: print("elenco vuoto: si ferma,", e)
