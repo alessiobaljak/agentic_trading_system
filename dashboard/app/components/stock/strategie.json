@@ -16372,9 +16372,14 @@
   {
    "numero": 336,
    "nome": "Scommettere contro la reazione che la società aveva avuto ai conti precedenti",
-   "esito": "in corso",
-   "perche": "in calcolo",
-   "motivi": [],
+   "esito": "no",
+   "perche": "E (2,8% contro 14,4% l'anno, discesa −50%; perde in tre anni)",
+   "motivi": [
+    {
+     "lettera": "E",
+     "frase": "Perde soldi in qualche anno"
+    }
+   ],
    "con_numeri": false,
    "riga_tabella": null,
    "versione": null,
