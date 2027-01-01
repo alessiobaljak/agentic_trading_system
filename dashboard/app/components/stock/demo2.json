@@ -1,9 +1,9 @@
 {
- "aggiornato": "2026-12-31T16:26-05:00",
+ "aggiornato": "2027-01-01T01:45-05:00",
  "primo_giro": false,
  "messaggio": null,
  "ultimo_giro": "2026-12-22",
- "prossimo_giro": "2026-12-31",
+ "prossimo_giro": "2027-01-04",
  "conto": {
   "valore": 99870.72,
   "parti": 29871.15,
@@ -128,8 +128,8 @@
    "chiusa": "2026-12-31",
    "prossima": {
     "regola": "",
-    "testo": "Chiusa da te il 31/12/2026: vende tutto al prossimo giro, giovedì 31/12/2026.",
-    "data": "2026-12-31"
+    "testo": "Chiusa da te il 31/12/2026: vende tutto al prossimo giro, lunedì 4/1/2027.",
+    "data": "2027-01-04"
    },
    "uguale_a": [
     20,
@@ -176,8 +176,8 @@
    "chiusa": "2026-12-23",
    "prossima": {
     "regola": "",
-    "testo": "Chiusa da te il 23/12/2026: vende tutto al prossimo giro, giovedì 31/12/2026.",
-    "data": "2026-12-31"
+    "testo": "Chiusa da te il 23/12/2026: vende tutto al prossimo giro, lunedì 4/1/2027.",
+    "data": "2027-01-04"
    },
    "uguale_a": [
     20,
