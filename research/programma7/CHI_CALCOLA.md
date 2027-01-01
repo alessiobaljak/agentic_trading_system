@@ -14,7 +14,7 @@ Si legge dopo `METODO_PROVE.md` (metodo, scelte fisse, dati, spese), con le stes
 **Dati**
 7. ...la fine di un contratto si legga dai volumi: il prezzo di riferimento si muove ancora per settimane dopo l'ultimo scambio.
 8. ...un file mancante non diventi «sotto soglia»: «non calcolabile» si conta a parte e si nomina la moneta.
-9. ...«tutti e N i giorni presenti» non tolga una moneta per un mese intero per colpa di un buco: si usa il pannello pieno e si conta chi resta fuori.
+9. ...«tutti e N i giorni presenti» non tolga una moneta per un mese intero per colpa di un buco: si usa `lettori.giornaliere()` e si conta chi resta fuori.
 10. ...i file dell'interesse aperto siano messi in ordine di `create_time` prima di prendere la prima o l'ultima riga.
 11. ...gli eventi persi perché mancano le candele finiscano in un contatore stampato a schermo, mai in silenzio.
 12. ...una serie salvata prima di una correzione non sia usata come ingrediente: si ricalcola o si confronta.
