@@ -1,0 +1,46 @@
+sempre come 150 USDT [settimana]                            216.5%  -43.7% Sh 2.29 t 3.76 |   +344%   +118%   +215%   +225% | lordo 6.10 netto 6.10 | entrate 185 {'posti': 47, 'riposo': 240, 'margine': 43, 'minimi': 1674, 'tolti': 155, 'guardate': 1902} stop 3 ['2021-02-13 02:52:00', '2021-05-19 13:04:00', '2024-03-03 17:00:00']
+      F5TL da sola 202.8% -44.0% | sotto i minimi 1674 | coperte 0 su 185
+sempre come 200 USDT [settimana]                            312.8%  -36.8% Sh 2.80 t 4.46 |   +628%   +154%   +244%   +350% | lordo 6.20 netto 6.20 | entrate 512 {'posti': 1013, 'riposo': 584, 'margine': 40, 'minimi': 156, 'tolti': 122, 'guardate': 708} stop 1 ['2021-02-13 04:38:00']
+      F5TL da sola 236.6% -36.9% | sotto i minimi 156 | coperte 0 su 512
+sempre come 300 USDT [settimana]                            307.8%  -36.8% Sh 2.85 t 4.63 |   +600%   +144%   +279%   +321% | lordo 5.91 netto 5.91 | entrate 528 {'posti': 1051, 'riposo': 605, 'margine': 34, 'minimi': 87, 'tolti': 124, 'guardate': 649} stop 1 ['2021-02-13 03:32:00']
+      F5TL da sola 228.9% -36.8% | sotto i minimi 87 | coperte 0 su 528
+sempre come 400 USDT [settimana]                            316.7%  -36.8% Sh 2.90 t 4.70 |   +659%   +150%   +279%   +313% | lordo 5.91 netto 5.91 | entrate 530 {'posti': 1053, 'riposo': 603, 'margine': 42, 'minimi': 77, 'tolti': 125, 'guardate': 649} stop 1 ['2021-02-13 03:32:00']
+      F5TL da sola 235.6% -36.8% | sotto i minimi 77 | coperte 0 su 530
+sempre come 500 USDT [settimana]                            322.7%  -36.8% Sh 2.94 t 4.75 |   +684%   +148%   +287%   +317% | lordo 6.18 netto 6.18 | entrate 533 {'posti': 1051, 'riposo': 606, 'margine': 47, 'minimi': 68, 'tolti': 130, 'guardate': 648} stop 1 ['2021-02-13 04:38:00']
+      F5TL da sola 236.5% -36.8% | sotto i minimi 68 | coperte 0 su 533
+sempre come 600 USDT [settimana]                            316.5%  -36.8% Sh 2.91 t 4.69 |   +684%   +146%   +276%   +310% | lordo 6.18 netto 6.18 | entrate 535 {'posti': 1052, 'riposo': 613, 'margine': 44, 'minimi': 61, 'tolti': 131, 'guardate': 640} stop 1 ['2021-02-13 04:38:00']
+      F5TL da sola 232.8% -36.8% | sotto i minimi 61 | coperte 0 su 535
+sempre come 750 USDT [settimana]                            317.4%  -36.8% Sh 2.91 t 4.66 |   +705%   +145%   +273%   +305% | lordo 6.18 netto 6.18 | entrate 541 {'posti': 1064, 'riposo': 621, 'margine': 45, 'minimi': 34, 'tolti': 126, 'guardate': 620} stop 1 ['2021-02-13 04:38:00']
+      F5TL da sola 230.6% -36.8% | sotto i minimi 34 | coperte 0 su 541
+sempre come 1000 USDT [settimana]                           316.8%  -36.8% Sh 2.91 t 4.65 |   +722%   +146%   +268%   +299% | lordo 6.18 netto 6.18 | entrate 546 {'posti': 1076, 'riposo': 624, 'margine': 44, 'minimi': 15, 'tolti': 123, 'guardate': 605} stop 1 ['2021-02-13 04:38:00']
+      F5TL da sola 230.3% -36.8% | sotto i minimi 15 | coperte 0 su 546
+sempre come 1500 USDT [settimana]                           317.9%  -36.9% Sh 2.91 t 4.65 |   +734%   +145%   +272%   +295% | lordo 6.35 netto 6.35 | entrate 549 {'posti': 1080, 'riposo': 632, 'margine': 42, 'minimi': 2, 'tolti': 114, 'guardate': 593} stop 1 ['2021-02-13 05:13:00']
+      F5TL da sola 231.6% -36.8% | sotto i minimi 2 | coperte 0 su 549
+sempre come 3000 USDT [settimana]                           311.3%  -36.8% Sh 2.89 t 4.62 |   +706%   +153%   +264%   +280% | lordo 5.88 netto 5.88 | entrate 534 {'posti': 1078, 'riposo': 619, 'margine': 74, 'tolti': 262, 'guardate': 608} stop 1 ['2021-02-13 03:32:00']
+      F5TL da sola 232.9% -36.8% | sotto i minimi 0 | coperte 531 su 534
+sempre come 5000 USDT [settimana]                           310.8%  -36.8% Sh 2.89 t 4.61 |   +705%   +153%   +263%   +280% | lordo 5.88 netto 5.88 | entrate 535 {'posti': 1077, 'riposo': 619, 'margine': 74, 'tolti': 270, 'guardate': 609} stop 1 ['2021-02-13 03:32:00']
+      F5TL da sola 232.6% -36.8% | sotto i minimi 0 | coperte 535 su 535
+cresce da 150 USDT [settimana]                              315.8%  -36.4% Sh 2.91 t 4.58 |   +754%   +153%   +263%   +276% | lordo 6.18 netto 6.18 | entrate 525 {'posti': 1056, 'riposo': 611, 'margine': 61, 'minimi': 52, 'tolti': 221, 'guardate': 638} stop 1 ['2021-02-13 04:38:00']
+      F5TL da sola 234.4% -36.3% | sotto i minimi 52 | coperte 315 su 525
+cresce da 200 USDT [settimana]                              311.3%  -36.8% Sh 2.89 t 4.61 |   +717%   +153%   +262%   +276% | lordo 5.91 netto 5.91 | entrate 531 {'posti': 1061, 'riposo': 614, 'margine': 63, 'minimi': 36, 'tolti': 225, 'guardate': 630} stop 1 ['2021-02-13 03:32:00']
+      F5TL da sola 228.3% -36.8% | sotto i minimi 36 | coperte 337 su 531
+cresce da 300 USDT [settimana]                              310.2%  -36.9% Sh 2.88 t 4.60 |   +713%   +152%   +262%   +276% | lordo 6.20 netto 6.20 | entrate 535 {'posti': 1065, 'riposo': 619, 'margine': 65, 'minimi': 21, 'tolti': 249, 'guardate': 621} stop 1 ['2021-02-13 04:38:00']
+      F5TL da sola 230.4% -36.8% | sotto i minimi 21 | coperte 370 su 535
+cresce da 400 USDT [settimana]                              308.7%  -36.9% Sh 2.87 t 4.60 |   +699%   +153%   +262%   +276% | lordo 6.19 netto 6.19 | entrate 533 {'posti': 1068, 'riposo': 619, 'margine': 70, 'minimi': 15, 'tolti': 257, 'guardate': 618} stop 1 ['2021-02-13 04:38:00']
+      F5TL da sola 230.6% -36.8% | sotto i minimi 15 | coperte 393 su 533
+cresce da 500 USDT [settimana]                              306.4%  -36.8% Sh 2.87 t 4.58 |   +683%   +152%   +262%   +276% | lordo 6.19 netto 6.19 | entrate 533 {'posti': 1068, 'riposo': 619, 'margine': 70, 'minimi': 15, 'tolti': 259, 'guardate': 618} stop 1 ['2021-02-13 04:38:00']
+      F5TL da sola 230.5% -36.8% | sotto i minimi 15 | coperte 422 su 533
+cresce da 600 USDT [settimana]                              310.1%  -36.8% Sh 2.88 t 4.60 |   +712%   +152%   +262%   +275% | lordo 6.18 netto 6.18 | entrate 533 {'posti': 1071, 'riposo': 622, 'margine': 69, 'minimi': 10, 'tolti': 261, 'guardate': 612} stop 1 ['2021-02-13 04:38:00']
+      F5TL da sola 231.1% -36.8% | sotto i minimi 10 | coperte 452 su 533
+cresce da 750 USDT [settimana]                              310.7%  -36.9% Sh 2.90 t 4.60 |   +717%   +152%   +262%   +275% | lordo 6.43 netto 6.43 | entrate 535 {'posti': 1071, 'riposo': 624, 'margine': 69, 'minimi': 7, 'tolti': 263, 'guardate': 611} stop 1 ['2021-02-14 02:10:00']
+      F5TL da sola 232.0% -36.8% | sotto i minimi 7 | coperte 463 su 535
+cresce da 1000 USDT [settimana]                             311.1%  -36.9% Sh 2.89 t 4.60 |   +720%   +152%   +262%   +276% | lordo 6.35 netto 6.35 | entrate 537 {'posti': 1076, 'riposo': 623, 'margine': 67, 'minimi': 2, 'tolti': 258, 'guardate': 606} stop 1 ['2021-02-13 05:13:00']
+      F5TL da sola 232.6% -36.8% | sotto i minimi 2 | coperte 468 su 537
+cresce da 1500 USDT [settimana]                             310.9%  -36.8% Sh 2.89 t 4.61 |   +719%   +152%   +262%   +275% | lordo 6.38 netto 6.38 | entrate 537 {'posti': 1077, 'riposo': 624, 'margine': 67, 'tolti': 257, 'guardate': 604} stop 1 ['2021-02-13 05:11:00']
+      F5TL da sola 232.6% -36.8% | sotto i minimi 0 | coperte 483 su 537
+cresce da 3000 USDT [settimana]                             309.5%  -36.8% Sh 2.88 t 4.60 |   +708%   +152%   +262%   +275% | lordo 5.88 netto 5.88 | entrate 534 {'posti': 1073, 'riposo': 619, 'margine': 79, 'tolti': 276, 'guardate': 613} stop 1 ['2021-02-13 03:32:00']
+      F5TL da sola 232.5% -36.8% | sotto i minimi 0 | coperte 534 su 534
+cresce da 5000 USDT [settimana]                             309.3%  -36.8% Sh 2.88 t 4.60 |   +706%   +152%   +262%   +275% | lordo 5.88 netto 5.88 | entrate 534 {'posti': 1073, 'riposo': 619, 'margine': 79, 'tolti': 277, 'guardate': 613} stop 1 ['2021-02-13 03:32:00']
+      F5TL da sola 232.5% -36.8% | sotto i minimi 0 | coperte 534 su 534
+[giorno] ordini che ci stanno a ogni ora: tutti 50 nel 98.98% delle ore, meno di 50 1.02%, meno di 10 0.00%, zero 0.00%; margine libero piu' piccolo 24.2%
+[settimana] ordini che ci stanno a ogni ora: tutti 50 nel 91.27% delle ore, meno di 50 8.73%, meno di 10 0.15%, zero 0.15%; margine libero piu' piccolo -30.5%

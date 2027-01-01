@@ -114,3 +114,10 @@ Tutte e due le strategie quel periodo l'hanno già visto, e i crolli sono entrat
 4. **Candele a 5 minuti**: in casa (Bitcoin intero, tutte le monete della C); se ne manca una il programma si ferma e lo scrive.
 5. Il controllo «un passo di ritardo», «spese doppie» e «a caso» si fanno solo se la versione passa i criteri 1-4; altrimenti si scrive che non servono.
 6. Una lettura non scritta qui si sceglie dal codice del paper (`bot/portafoglio/paper_crolli.py`, `bot/portafoglio/f5.py`) e si dichiara nel rapporto.
+
+## Correzione dopo la revisione (sessione principale, 1° gennaio 2027, ore 22:15 UTC; `audits/reports/2027-01-01-PROVA_357.md`)
+Il revisore ha trovato che il programma riportava F5 ai pesi del lunedì ogni mezzanotte. Le regole dicevano «F5TL è com'è», cioè come nel paper e nella sua prova: **quantità ferme fino al lunedì dopo**. È un errore del programma, non una scelta nuova: si corregge e si rifanno tutti i criteri, B compresa. I numeri di prima restano scritti accanto.
+1. **Stop**: quello delle regole, segnato ogni ora, ripartenza della prova 275. Accanto, solo come informazione, lo stesso con lo stop al minuto.
+2. **Annullamento degli ordini alla decima posizione**: il criterio resta com'è scritto; accanto si riporta il conto se arrivano fino a 20 posizioni.
+3. **Periodo chiuso**: il confronto con «F5TL negli stessi giorni» è con tutte e due, la serie della sua prova e quella passata per il conto unico. Il programma per il periodo chiuso si scrive ora, non si lancia, e si salva in git prima dell'apertura.
+4. Dopo la correzione il revisore riguarda solo quello che è cambiato. Se A passa ancora tutti i criteri e il revisore dà il PASS, si apre.
