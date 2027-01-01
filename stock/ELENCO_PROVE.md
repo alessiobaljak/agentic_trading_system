@@ -339,10 +339,10 @@ proprietario del 21 dicembre: rendere più della borsa senza scendere di più, i
 | 319 | Vendere le società che scrivono di essere sotto indagine della SEC | no | C, E (3,7% contro 14,4% l'anno: il segnale non sembra a caso, ma i casi sono troppo pochi) | non aperto |
 | 320 | Vendere le azioni delle società appena entrate in fallimento | no | F, E (solo 7 casi in nove anni: la borsa le sospende subito) | non aperto |
 | 321 | Comprare i titoli che la legge ha appena protetto dalle vendite allo scoperto e vendere quelli rimasti senza protezione | in corso | in calcolo | non aperto |
-| 322 | Comprare i titoli nominati nelle stesse notizie di altri che sono appena saliti | in corso | in calcolo | non aperto |
+| 322 | Comprare i titoli nominati nelle stesse notizie di altri che sono appena saliti | no | B, E (−14,0% contro 14,4% l'anno: perde anche senza spese) | non aperto |
 | 323 | Comprare chi viene acquistato con azioni invece che con soldi | no | F (doppione della 247, non calcolata) | non aperto |
 | 324 | Vendere quando i grandi compratori privati ricevono il permesso di rivendere le loro azioni | in corso | in calcolo | non aperto |
-| 325 | Comprare le società nella stagione in cui vendono poco e vendere quelle nella stagione in cui vendono molto | in corso | in coda | non aperto |
+| 325 | Comprare le società nella stagione in cui vendono poco e vendere quelle nella stagione in cui vendono molto | in corso | in calcolo | non aperto |
 
 
 ## I numeri della versione migliore di ogni prova (2016-2024)

@@ -30,3 +30,34 @@ Da nessuna parte: il motore del conto non è stato scritto perché la prova si �
 
 ## Nota sulla regola di pietra
 Alla fine, per copiare il formato del registro delle versioni, ho stampato le prime righe di `prova_316/varianti.csv`, che contengono risultati di un'altra prova. Non andava fatto. Nessuna lettura, scelta o calcolo di questa prova è venuto dopo in base a quei numeri. Chi riprende la prova 322 non deve leggerli.
+
+## Ripresa: letture chiuse il 2027-01-01 02:37 ora universale, prima di ogni rendimento
+
+Controlli rifatti sui soli articoli di nasdaq.com (Nota della sessione): controllo 1 passa (minimo 680 titoli, gennaio 2016), controllo 2 passa (45 coppie su 50, seme 3222), controllo 3: dei 928 titoli dell'universo poi usciti solo 67 hanno collegati (prima 534).
+
+1. Valgono le letture proposte sopra, come chiuse dalla Nota; anche i comprati sono a quote intere.
+2. Quantita' decisa alla chiusura del segnale: quote intere = 4,5% del conto di quella chiusura / prezzo grezzo di quella chiusura. Chi costa di piu' si salta e si prende il successivo; chi e' gia' dentro e costa di piu' esce.
+3. Regola SEC 201: calo della seduta del segnale di almeno 10% -> la vendita nuova si salta e si prende il successivo; apertura a -10% -> la vendita (nuova o aumento) non si fa e il posto resta vuoto.
+4. Prezzo d'esecuzione: asta d'apertura di Alpaca, solo se torna con la serie (entro 5% in apertura e, se c'e', in chiusura); altrimenti l'apertura della barra, contata. Senza prezzo il giorno d'esecuzione: chi e' dentro esce all'ultima chiusura, chi e' nuovo non entra.
+5. V3: decide e riporta al peso una volta al mese (ultima seduta del mese, esecuzione la prima del mese dopo).
+6. V2: settore = prime due cifre del codice dell'ultimo bilancio depositato prima dell'inizio del mese; coppia con un settore ignoto esclusa.
+7. Serie della stessa societa': stesso numero della SEC a fine mese del legame.
+8. Interessi: lo stesso tasso dell'esame (`contanti.py`, per seduta) sui contanti oltre il valore dei comprati.
+9. Rimescolato: ogni mese una permutazione a caso fra i titoli che hanno collegati (seme 322), la stessa per tutte le settimane del mese; tolti il titolo stesso e le serie della sua societa'.
+10. Le due probabilita': (a) quella di `esame` di battere lo Sharpe dello SPY; (b) `esame` sulla serie differenza (conto meno SPY) con gli Sharpe delle tre serie differenza, 3 versioni. La «probabilita' da 0,80» del punto 3 e' quella della serie del conto con lo sconto.
+11. Fine periodo: le posizioni aperte si valutano alla chiusura del 31/12/2024, senza spese d'uscita.
+12. "Titoli oggi non facili da prestare": quelli senza il segno in `titoli_alpaca.csv`, comprese le societa' uscite che non sono nell'elenco.
+
+## Dove sta ogni spesa di `stock/README.md` (in `motore.py`)
+| Voce | Dove |
+|---|---|
+| Commissione 0 | nessuna voce |
+| 0,0043 $ per azione per lato (aste) e registro scambi 0,000003 $ | `paga()` |
+| Tassa SEC 20,60 $ per milione e tassa FINRA 0,000166 $ per azione (max 8,30) sulle vendite | `paga()` |
+| Scarto in asta 0 | prezzo d'asta |
+| Prestito 3% sul valore vero dei corti, per i giorni di calendario | `simula()`, `prestito` |
+| Dividendi (incassati e pagati) | prezzi corretti `o_a`, `c_a` piu' `correggi()` |
+| Debito 6,75% (360 giorni) sui comprati oltre il 100%; il ricavato dei corti non lo riduce | `simula()`, `debito` |
+| Margine minimo e chiusura forzata | `simula()`, ogni chiusura |
+| Tetto 200%: gambe riportate al peso (V1, V2 ogni settimana; V3 ogni mese) | `simula()`; i giorni sopra il 200% si contano |
+| Adesioni volontarie 100 $ | non si aderisce a niente |

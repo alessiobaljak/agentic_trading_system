@@ -15713,9 +15713,18 @@
   {
    "numero": 322,
    "nome": "Comprare i titoli nominati nelle stesse notizie di altri che sono appena saliti",
-   "esito": "in corso",
-   "perche": "in calcolo",
-   "motivi": [],
+   "esito": "no",
+   "perche": "B, E (−14,0% contro 14,4% l'anno: perde anche senza spese)",
+   "motivi": [
+    {
+     "lettera": "B",
+     "frase": "Non c'è proprio un vantaggio"
+    },
+    {
+     "lettera": "E",
+     "frase": "Perde soldi in qualche anno"
+    }
+   ],
    "con_numeri": false,
    "riga_tabella": null,
    "versione": null,
@@ -15836,7 +15845,7 @@
    "numero": 325,
    "nome": "Comprare le società nella stagione in cui vendono poco e vendere quelle nella stagione in cui vendono molto",
    "esito": "in corso",
-   "perche": "in coda",
+   "perche": "in calcolo",
    "motivi": [],
    "con_numeri": false,
    "riga_tabella": null,
