@@ -16977,6 +16977,89 @@
     "dal": null,
     "al": null
    }
+  },
+  {
+   "numero": 349,
+   "nome": "Comprare i titoli da 25 dollari appena nati prima che li debbano comprare i fondi",
+   "esito": "in corso",
+   "perche": "in calcolo",
+   "motivi": [],
+   "con_numeri": false,
+   "riga_tabella": null,
+   "versione": null,
+   "sharpe": null,
+   "annuo": null,
+   "discesa": null,
+   "giorni_guadagno": null,
+   "giorni_n": null,
+   "giorni_nota": null,
+   "anni": {
+    "2016": null,
+    "2017": null,
+    "2018": null,
+    "2019": null,
+    "2020": null,
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null,
+    "2026": null
+   },
+   "parola_2025_26": "non aperto",
+   "promossa": false,
+   "chiuso": null,
+   "capitale": {
+    "iniziale": 10000.0,
+    "finale": null,
+    "profitto": null,
+    "dal": null,
+    "al": null
+   }
+  },
+  {
+   "numero": 350,
+   "nome": "La notte con il modello con più soldi quando la borsa è agitata",
+   "esito": "no",
+   "perche": "E (34,1% contro 13,6% l'anno, ma perde nel 2018 e il vantaggio sulla semplice leva viene dal 2020-2021)",
+   "motivi": [
+    {
+     "lettera": "E",
+     "frase": "Perde soldi in qualche anno"
+    }
+   ],
+   "con_numeri": false,
+   "riga_tabella": null,
+   "versione": null,
+   "sharpe": null,
+   "annuo": null,
+   "discesa": null,
+   "giorni_guadagno": null,
+   "giorni_n": null,
+   "giorni_nota": null,
+   "anni": {
+    "2016": null,
+    "2017": null,
+    "2018": null,
+    "2019": null,
+    "2020": null,
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null,
+    "2026": null
+   },
+   "parola_2025_26": "non aperto",
+   "promossa": false,
+   "chiuso": null,
+   "capitale": {
+    "iniziale": 10000.0,
+    "finale": null,
+    "profitto": null,
+    "dal": null,
+    "al": null
+   }
   }
  ]
 }

@@ -1,0 +1,78 @@
+{
+ "somma_fissa": {
+  "V0": {
+   "prob_sharpe_sopra": 0.5180295623632216,
+   "prob_sharpe_sopra_giorni_veri": 0.5180295623632216,
+   "prob_differenza_con_sconto": 0.9030262492166165,
+   "prob_differenza_senza_sconto": 0.9923238036893937,
+   "giorni_efficaci": 770,
+   "giorni_efficaci_differenza": 700,
+   "sharpe": 2.076948045141637,
+   "sharpe_confronto": 2.0522022667505753,
+   "sharpe_differenza": 1.3511634991819,
+   "t_differenza": 2.251939165303167
+  },
+  "V1": {
+   "prob_sharpe_sopra": 0.4999001373101391,
+   "prob_sharpe_sopra_giorni_veri": 0.4999001373101391,
+   "prob_differenza_con_sconto": 0.8655648057020779,
+   "prob_differenza_senza_sconto": 0.9887155573910577,
+   "giorni_efficaci": 782,
+   "giorni_efficaci_differenza": 816,
+   "sharpe": 2.048703206074586,
+   "sharpe_confronto": 2.0488400911484046,
+   "sharpe_differenza": 1.2171652356246256,
+   "t_differenza": 2.1902533266757094
+  },
+  "V2": {
+   "prob_sharpe_sopra": 0.4197851104364233,
+   "prob_sharpe_sopra_giorni_veri": 0.4197851104364233,
+   "prob_differenza_con_sconto": 0.11715858020440006,
+   "prob_differenza_senza_sconto": 0.5123085618655796,
+   "giorni_efficaci": 860,
+   "giorni_efficaci_differenza": 955,
+   "sharpe": 1.944073149956465,
+   "sharpe_confronto": 2.050576935443981,
+   "sharpe_differenza": 0.015858757912104757,
+   "t_differenza": 0.03087241367623777
+  }
+ },
+ "SPY": {
+  "V0": {
+   "prob_sharpe_sopra": 0.995802566070349,
+   "prob_sharpe_sopra_giorni_veri": 0.995802566070349,
+   "prob_differenza_con_sconto": 0.9119867546540763,
+   "prob_differenza_senza_sconto": 0.9370298898680892,
+   "giorni_efficaci": 770,
+   "giorni_efficaci_differenza": 1146,
+   "sharpe": 2.076948045141637,
+   "sharpe_confronto": 0.6342208587401313,
+   "sharpe_differenza": 0.701988229728535,
+   "t_differenza": 1.4970002358954537
+  },
+  "V1": {
+   "prob_sharpe_sopra": 0.9951540471467427,
+   "prob_sharpe_sopra_giorni_veri": 0.9951540471467427,
+   "prob_differenza_con_sconto": 0.9176959951145227,
+   "prob_differenza_senza_sconto": 0.9413354852415038,
+   "giorni_efficaci": 782,
+   "giorni_efficaci_differenza": 1138,
+   "sharpe": 2.048703206074586,
+   "sharpe_confronto": 0.6342208587401313,
+   "sharpe_differenza": 0.7219582522127446,
+   "t_differenza": 1.5342034164574094
+  },
+  "V2": {
+   "prob_sharpe_sopra": 0.9936088496177431,
+   "prob_sharpe_sopra_giorni_veri": 0.9936088496177431,
+   "prob_differenza_con_sconto": 0.8572668046845148,
+   "prob_differenza_senza_sconto": 0.8951267513862375,
+   "giorni_efficaci": 860,
+   "giorni_efficaci_differenza": 1280,
+   "sharpe": 1.944073149956465,
+   "sharpe_confronto": 0.6342208587401313,
+   "sharpe_differenza": 0.5477729847593152,
+   "t_differenza": 1.2345404498524644
+  }
+ }
+}

@@ -1,0 +1,64 @@
+{
+ "1": {
+  "passa": true,
+  "V0": 0.3405480409202284,
+  "SPY": 0.13636996171296434,
+  "discesa_V0": -0.15186946716360217,
+  "discesa_SPY": -0.3371725559557689
+ },
+ "2": {
+  "passa": true,
+  "V0": 0.3405480409202284,
+  "originale": 0.23210990743444193,
+  "sharpe_V0": 2.076948045141637,
+  "sharpe_originale": 2.03345902620524
+ },
+ "3": {
+  "passa": false,
+  "V0": 0.3405480409202284,
+  "fissa": 0.27730086839510526,
+  "discesa_V0": -0.15186946716360217,
+  "discesa_fissa": -0.1098407497383983,
+  "m_medio": 1.1816776683913015,
+  "prob_sharpe_sopra": 0.5180295623632216,
+  "prob_sharpe_sopra_giorni_veri": 0.5180295623632216,
+  "prob_differenza_con_sconto": 0.9030262492166165,
+  "prob_differenza_senza_sconto": 0.9923238036893937,
+  "giorni_efficaci": 770,
+  "giorni_efficaci_differenza": 700,
+  "sharpe": 2.076948045141637,
+  "sharpe_confronto": 2.0522022667505753,
+  "sharpe_differenza": 1.3511634991819,
+  "t_differenza": 2.251939165303167
+ },
+ "4": {
+  "passa": true,
+  "prob_sharpe_sopra": 0.995802566070349,
+  "prob_sharpe_sopra_giorni_veri": 0.995802566070349,
+  "prob_differenza_con_sconto": 0.9119867546540763,
+  "prob_differenza_senza_sconto": 0.9370298898680892,
+  "giorni_efficaci": 770,
+  "giorni_efficaci_differenza": 1146,
+  "sharpe": 2.076948045141637,
+  "sharpe_confronto": 0.6342208587401313,
+  "sharpe_differenza": 0.701988229728535,
+  "t_differenza": 1.4970002358954537
+ },
+ "5": {
+  "passa": true,
+  "V0": 0.10784894654249344,
+  "fissa": 0.10477020000919723
+ },
+ "7": {
+  "passa": false,
+  "scritta": "esame intero: no (1 anni in perdita (2018), al massimo 0)",
+  "anni_composto": [
+   2018
+  ],
+  "t": 3.63053581155708,
+  "t_giorni_veri": 3.63053581155708,
+  "probabilita_con_sconto": 0.9998858173828065,
+  "giorni_efficaci": 770,
+  "giorni": 1760
+ }
+}

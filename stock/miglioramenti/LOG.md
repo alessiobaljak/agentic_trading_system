@@ -14,3 +14,5 @@
 | 2027-01-01 | voce D (prova 348) | doppioni controllati per nome e scritte le regole della notte con lo SPY al posto dei venduti, 3 versioni; la B resta dopo | in attesa di salvataggio e riga nel registro; nessun calcolo |
 | 2027-01-01 | voce D (prova 348) | parità: originale rifatto uguale; controllo dei prezzi dello SPY fallito, calcolo fermato (`../ricerca/prova_348/RISULTATI.md`) | nessun risultato; serve decidere la fonte dei prezzi dello SPY (proposte le aste ufficiali) |
 | 2027-01-01 | voce D (prova 348) | calcolo fatto con i prezzi d'asta dello SPY (`../ricerca/prova_348/RISULTATI.md`) | non passa: 16,2% l'anno contro 23,2% dell'originale; l'originale resta; prossima la B |
+| 2027-01-01 | voce B (prova 350) | doppioni controllati per nome e scritte le regole della notte con più somma a VIX alto, 3 versioni, confronto a somma fissa | in attesa di salvataggio e riga nel registro; nessun calcolo |
+| 2027-01-01 | voce B (prova 350) | calcolo fatto (`../ricerca/prova_350/RISULTATI.md`), quattro parità passate | non passa (5 su 7): 34,1% l'anno contro 23,2%; l'originale resta; nel piano non restano voci |
