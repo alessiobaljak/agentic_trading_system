@@ -8,14 +8,16 @@
   "scarto_giorni": 9.784924606681678e-17,
   "regge": true
  },
- "F5TL": {
+ "F5TL_ferma": {
   "finale_rifatto": 111.59961291842727,
   "finale_salvato": 111.59961291843106,
   "scarto": 3.397282455352979e-14,
+  "scarto_giorno_massimo": 5.065392549852277e-16,
   "regge": true
  },
  "q_zero": {
-  "scarto": 0.0,
+  "scarto": 5.479838804944848e-12,
+  "entrate": 560,
   "regge": true
  },
  "ciclo_nuovo": {

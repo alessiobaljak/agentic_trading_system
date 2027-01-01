@@ -1,14 +1,14 @@
 {
  "A": {
-  "discesa_5m": -0.2939836898435291,
-  "quando": "2024-01-17 12:55:00",
+  "discesa_5m": -0.3673941536184959,
+  "quando": "2021-02-22 04:55:00",
   "crolli_peggior_momento_del_giorno": -0.14081673427175062,
   "quando_crolli": "2021-05-19 13:05:00"
  },
  "B": {
-  "discesa_5m": -0.2509001432032969,
-  "quando": "2024-01-17 12:55:00",
-  "crolli_peggior_momento_del_giorno": -0.08910460118998481,
+  "discesa_5m": -0.3015723971505021,
+  "quando": "2021-02-13 04:55:00",
+  "crolli_peggior_momento_del_giorno": -0.08910460118998483,
   "quando_crolli": "2021-05-19 13:05:00"
  }
 }
