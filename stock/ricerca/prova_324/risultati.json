@@ -1,0 +1,589 @@
+{
+ "dati": {
+  "minimi_mancanti": 12,
+  "entrata_senza_asta": 15,
+  "asta_lontana": 260,
+  "senza_barra_il_giorno": 1
+ },
+ "V1": {
+  "operazioni": 400,
+  "annuo": 5.704,
+  "discesa": -17.8,
+  "sharpe": 0.712,
+  "spy_annuo": 14.41,
+  "spy_discesa": -33.72,
+  "spy_sharpe": 0.844,
+  "criterio": false,
+  "spese": {
+   "prestito": 540.05,
+   "tasse": 314.41,
+   "scarto": 358.71,
+   "debito": 0.0
+  },
+  "interessi": 2215.8,
+  "finale": 16460.1,
+  "non_aperte": {
+   "quote": 0,
+   "posti": 0,
+   "regola_201": 24
+  },
+  "forzate": 0,
+  "corto_medio": 0.153,
+  "corto_medio_quando_aperto": 0.172,
+  "corto_max": 0.488,
+  "lordo_max": 0.975,
+  "anni_in_perdita": [
+   2017,
+   2018,
+   2020,
+   2024
+  ],
+  "anni_in_perdita_composti": [
+   2017,
+   2018,
+   2020,
+   2024
+  ],
+  "t": 1.33,
+  "t_giorni_veri": 1.33,
+  "giorni_efficaci": 1964,
+  "giorni": 2264,
+  "prob_sconto": 0.848,
+  "prob_senza_sconto_giorni_veri": 0.898,
+  "prob_sharpe_sopra_spy": 0.244,
+  "prob_sharpe_sopra_spy_giorni_veri": 0.244,
+  "prob_differenza": 0.05,
+  "motivi": [
+   "t robusto 1.33 sotto 3",
+   "4 anni in perdita (2017, 2018, 2020, 2024), al massimo 0"
+  ],
+  "scritta": "esame intero: no (t robusto 1.33 sotto 3; 4 anni in perdita (2017, 2018, 2020, 2024), al massimo 0)",
+  "per_anno": {
+   "2016": 2.33,
+   "2017": -1.07,
+   "2018": 1.26,
+   "2019": 5.0,
+   "2020": -0.57,
+   "2021": 5.54,
+   "2022": 33.42,
+   "2023": 20.8,
+   "2024": -9.58
+  },
+  "oltre_contanti": {
+   "2016": 2.02,
+   "2017": -2.0,
+   "2018": -0.68,
+   "2019": 2.92,
+   "2020": -0.93,
+   "2021": 5.49,
+   "2022": 31.39,
+   "2023": 15.64,
+   "2024": -14.68
+  },
+  "spy_per_anno": {
+   "2016": 12.0,
+   "2017": 21.71,
+   "2018": -4.57,
+   "2019": 31.22,
+   "2020": 18.33,
+   "2021": 28.73,
+   "2022": -18.18,
+   "2023": 26.18,
+   "2024": 24.89
+  },
+  "operazioni_per_anno": {
+   "2016": 28,
+   "2017": 54,
+   "2018": 25,
+   "2019": 19,
+   "2020": 44,
+   "2021": 72,
+   "2022": 61,
+   "2023": 42,
+   "2024": 55
+  },
+  "media_operazione": -1.577
+ },
+ "V2": {
+  "operazioni": 738,
+  "annuo": 4.429,
+  "discesa": -25.45,
+  "sharpe": 0.447,
+  "spy_annuo": 14.41,
+  "spy_discesa": -33.72,
+  "spy_sharpe": 0.844,
+  "criterio": false,
+  "spese": {
+   "prestito": 877.55,
+   "tasse": 477.75,
+   "scarto": 578.35,
+   "debito": 0.0
+  },
+  "interessi": 1795.7,
+  "finale": 14760.2,
+  "non_aperte": {
+   "quote": 0,
+   "posti": 10,
+   "regola_201": 35
+  },
+  "forzate": 0,
+  "corto_medio": 0.284,
+  "corto_medio_quando_aperto": 0.292,
+  "corto_max": 0.959,
+  "lordo_max": 1.888,
+  "anni_in_perdita": [
+   2017,
+   2018,
+   2020,
+   2024
+  ],
+  "anni_in_perdita_composti": [
+   2017,
+   2018,
+   2020,
+   2024
+  ],
+  "t": 0.75,
+  "t_giorni_veri": 0.75,
+  "giorni_efficaci": 1969,
+  "giorni": 2264,
+  "prob_sconto": 0.69,
+  "prob_senza_sconto_giorni_veri": 0.772,
+  "prob_sharpe_sopra_spy": 0.1,
+  "prob_sharpe_sopra_spy_giorni_veri": 0.1,
+  "prob_differenza": 0.046,
+  "motivi": [
+   "t robusto 0.75 sotto 3",
+   "probabilita' con lo sconto per 3 versioni 0.69 sotto 0,80",
+   "4 anni in perdita (2017, 2018, 2020, 2024), al massimo 0"
+  ],
+  "scritta": "esame intero: no (t robusto 0.75 sotto 3; probabilita' con lo sconto per 3 versioni 0.69 sotto 0,80; 4 anni in perdita (2017, 2018, 2020, 2024), al massimo 0)",
+  "per_anno": {
+   "2016": 1.11,
+   "2017": -3.69,
+   "2018": -3.45,
+   "2019": 3.88,
+   "2020": -10.72,
+   "2021": 3.73,
+   "2022": 54.24,
+   "2023": 17.47,
+   "2024": -9.93
+  },
+  "oltre_contanti": {
+   "2016": 0.79,
+   "2017": -4.62,
+   "2018": -5.4,
+   "2019": 1.8,
+   "2020": -11.08,
+   "2021": 3.68,
+   "2022": 52.21,
+   "2023": 12.32,
+   "2024": -15.03
+  },
+  "spy_per_anno": {
+   "2016": 12.0,
+   "2017": 21.71,
+   "2018": -4.57,
+   "2019": 31.22,
+   "2020": 18.33,
+   "2021": 28.73,
+   "2022": -18.18,
+   "2023": 26.18,
+   "2024": 24.89
+  },
+  "operazioni_per_anno": {
+   "2016": 51,
+   "2017": 86,
+   "2018": 54,
+   "2019": 46,
+   "2020": 80,
+   "2021": 164,
+   "2022": 108,
+   "2023": 61,
+   "2024": 88
+  },
+  "media_operazione": -0.813
+ },
+ "V3": {
+  "operazioni": 388,
+  "annuo": 6.398,
+  "discesa": -33.97,
+  "sharpe": 0.447,
+  "spy_annuo": 14.41,
+  "spy_discesa": -33.72,
+  "spy_sharpe": 0.844,
+  "criterio": false,
+  "spese": {
+   "prestito": 1690.24,
+   "tasse": 494.74,
+   "scarto": 463.15,
+   "debito": 0.0
+  },
+  "interessi": 1507.8,
+  "finale": 17457.7,
+  "non_aperte": {
+   "quote": 0,
+   "posti": 12,
+   "regola_201": 24
+  },
+  "forzate": 0,
+  "corto_medio": 0.464,
+  "corto_medio_quando_aperto": 0.474,
+  "corto_max": 1.039,
+  "lordo_max": 2.014,
+  "anni_in_perdita": [
+   2017,
+   2019,
+   2024
+  ],
+  "anni_in_perdita_composti": [
+   2017,
+   2019,
+   2020,
+   2021,
+   2024
+  ],
+  "t": 1.09,
+  "t_giorni_veri": 1.0,
+  "giorni_efficaci": 2704,
+  "giorni": 2264,
+  "prob_sconto": 0.763,
+  "prob_senza_sconto_giorni_veri": 0.837,
+  "prob_sharpe_sopra_spy": 0.098,
+  "prob_sharpe_sopra_spy_giorni_veri": 0.119,
+  "prob_differenza": 0.127,
+  "motivi": [
+   "t robusto 1.09 sotto 3",
+   "probabilita' con lo sconto per 3 versioni 0.76 sotto 0,80",
+   "3 anni in perdita (2017, 2019, 2024), al massimo 0"
+  ],
+  "scritta": "esame intero: no (t robusto 1.09 sotto 3; probabilita' con lo sconto per 3 versioni 0.76 sotto 0,80; 3 anni in perdita (2017, 2019, 2024), al massimo 0)",
+  "per_anno": {
+   "2016": 11.04,
+   "2017": -7.25,
+   "2018": 7.59,
+   "2019": 0.5,
+   "2020": 0.07,
+   "2021": -0.62,
+   "2022": 51.21,
+   "2023": 29.43,
+   "2024": -19.46
+  },
+  "oltre_contanti": {
+   "2016": 10.73,
+   "2017": -8.19,
+   "2018": 5.65,
+   "2019": -1.58,
+   "2020": -0.29,
+   "2021": -0.67,
+   "2022": 49.18,
+   "2023": 24.27,
+   "2024": -24.55
+  },
+  "spy_per_anno": {
+   "2016": 12.0,
+   "2017": 21.71,
+   "2018": -4.57,
+   "2019": 31.22,
+   "2020": 18.33,
+   "2021": 28.73,
+   "2022": -18.18,
+   "2023": 26.18,
+   "2024": 24.89
+  },
+  "operazioni_per_anno": {
+   "2016": 28,
+   "2017": 54,
+   "2018": 25,
+   "2019": 19,
+   "2020": 44,
+   "2021": 66,
+   "2022": 56,
+   "2023": 42,
+   "2024": 54
+  },
+  "media_operazione": -2.494
+ },
+ "informazione": {
+  "prestito 0": {
+   "operazioni": 400,
+   "annuo": 6.23,
+   "discesa": -17.58,
+   "sharpe": 0.772,
+   "spy_annuo": 14.41,
+   "spy_discesa": -33.72,
+   "spy_sharpe": 0.844,
+   "criterio": false,
+   "spese": {
+    "prestito": 0.0,
+    "tasse": 322.69,
+    "scarto": 368.27,
+    "debito": 0.0
+   },
+   "interessi": 2287.2,
+   "finale": 17211.4,
+   "non_aperte": {
+    "quote": 0,
+    "posti": 0,
+    "regola_201": 24
+   },
+   "forzate": 0,
+   "corto_medio": 0.154,
+   "corto_medio_quando_aperto": 0.172,
+   "corto_max": 0.487,
+   "lordo_max": 0.972
+  },
+  "prestito 15%": {
+   "operazioni": 400,
+   "annuo": 3.73,
+   "discesa": -18.69,
+   "sharpe": 0.485,
+   "spy_annuo": 14.41,
+   "spy_discesa": -33.72,
+   "spy_sharpe": 0.844,
+   "criterio": false,
+   "spese": {
+    "prestito": 2458.67,
+    "tasse": 285.42,
+    "scarto": 326.14,
+    "debito": 0.0
+   },
+   "interessi": 1970.3,
+   "finale": 13895.4,
+   "non_aperte": {
+    "quote": 0,
+    "posti": 0,
+    "regola_201": 24
+   },
+   "forzate": 0,
+   "corto_medio": 0.153,
+   "corto_medio_quando_aperto": 0.172,
+   "corto_max": 0.486,
+   "lordo_max": 0.972
+  },
+  "solo facili oggi": {
+   "operazioni": 190,
+   "annuo": 1.044,
+   "discesa": -8.89,
+   "sharpe": 0.237,
+   "spy_annuo": 14.41,
+   "spy_discesa": -33.72,
+   "spy_sharpe": 0.844,
+   "criterio": false,
+   "spese": {
+    "prestito": 207.07,
+    "tasse": 101.33,
+    "scarto": 136.22,
+    "debito": 0.0
+   },
+   "interessi": 1705.6,
+   "finale": 10978.1,
+   "non_aperte": {
+    "quote": 0,
+    "posti": 0,
+    "regola_201": 6
+   },
+   "forzate": 0,
+   "corto_medio": 0.073,
+   "corto_medio_quando_aperto": 0.098,
+   "corto_max": 0.421,
+   "lordo_max": 0.798
+  },
+  "barre invece delle aste": {
+   "operazioni": 400,
+   "annuo": 5.771,
+   "discesa": -17.85,
+   "sharpe": 0.718,
+   "spy_annuo": 14.41,
+   "spy_discesa": -33.72,
+   "spy_sharpe": 0.844,
+   "criterio": false,
+   "spese": {
+    "prestito": 542.29,
+    "tasse": 315.45,
+    "scarto": 360.05,
+    "debito": 0.0
+   },
+   "interessi": 2225.0,
+   "finale": 16554.9,
+   "non_aperte": {
+    "quote": 0,
+    "posti": 0,
+    "regola_201": 24
+   },
+   "forzate": 0,
+   "corto_medio": 0.154,
+   "corto_medio_quando_aperto": 0.172,
+   "corto_max": 0.487,
+   "lordo_max": 0.974
+  },
+  "V2 prestito 0": {
+   "operazioni": 738,
+   "annuo": 5.366,
+   "discesa": -24.44,
+   "sharpe": 0.527,
+   "spy_annuo": 14.41,
+   "spy_discesa": -33.72,
+   "spy_sharpe": 0.844,
+   "criterio": false,
+   "spese": {
+    "prestito": 0.0,
+    "tasse": 500.07,
+    "scarto": 603.79,
+    "debito": 0.0
+   },
+   "interessi": 1902.0,
+   "finale": 15993.4,
+   "non_aperte": {
+    "quote": 0,
+    "posti": 10,
+    "regola_201": 35
+   },
+   "forzate": 0,
+   "corto_medio": 0.284,
+   "corto_medio_quando_aperto": 0.292,
+   "corto_max": 0.958,
+   "lordo_max": 1.885
+  },
+  "V2 prestito 15%": {
+   "operazioni": 738,
+   "annuo": 0.768,
+   "discesa": -34.4,
+   "sharpe": 0.125,
+   "spy_annuo": 14.41,
+   "spy_discesa": -33.72,
+   "spy_sharpe": 0.844,
+   "criterio": false,
+   "spese": {
+    "prestito": 3681.35,
+    "tasse": 397.39,
+    "scarto": 483.85,
+    "debito": 0.0
+   },
+   "interessi": 1434.5,
+   "finale": 10711.5,
+   "non_aperte": {
+    "quote": 0,
+    "posti": 10,
+    "regola_201": 35
+   },
+   "forzate": 0,
+   "corto_medio": 0.283,
+   "corto_medio_quando_aperto": 0.291,
+   "corto_max": 0.965,
+   "lordo_max": 1.899
+  },
+  "V2 solo facili oggi": {
+   "operazioni": 349,
+   "annuo": -1.688,
+   "discesa": -25.1,
+   "sharpe": -0.237,
+   "spy_annuo": 14.41,
+   "spy_discesa": -33.72,
+   "spy_sharpe": 0.844,
+   "criterio": false,
+   "spese": {
+    "prestito": 331.83,
+    "tasse": 151.44,
+    "scarto": 216.61,
+    "debito": 0.0
+   },
+   "interessi": 1397.7,
+   "finale": 8581.9,
+   "non_aperte": {
+    "quote": 0,
+    "posti": 0,
+    "regola_201": 10
+   },
+   "forzate": 0,
+   "corto_medio": 0.134,
+   "corto_medio_quando_aperto": 0.148,
+   "corto_max": 0.483,
+   "lordo_max": 0.967
+  },
+  "V3 prestito 0": {
+   "operazioni": 388,
+   "annuo": 7.932,
+   "discesa": -33.0,
+   "sharpe": 0.53,
+   "spy_annuo": 14.41,
+   "spy_discesa": -33.72,
+   "spy_sharpe": 0.844,
+   "criterio": false,
+   "spese": {
+    "prestito": 0.0,
+    "tasse": 536.04,
+    "scarto": 500.14,
+    "debito": 0.0
+   },
+   "interessi": 1647.4,
+   "finale": 19853.2,
+   "non_aperte": {
+    "quote": 0,
+    "posti": 12,
+    "regola_201": 24
+   },
+   "forzate": 0,
+   "corto_medio": 0.464,
+   "corto_medio_quando_aperto": 0.475,
+   "corto_max": 1.039,
+   "lordo_max": 2.014
+  },
+  "V3 prestito 15%": {
+   "operazioni": 388,
+   "annuo": 0.542,
+   "discesa": -44.19,
+   "sharpe": 0.119,
+   "spy_annuo": 14.41,
+   "spy_discesa": -33.72,
+   "spy_sharpe": 0.844,
+   "criterio": false,
+   "spese": {
+    "prestito": 6371.15,
+    "tasse": 364.14,
+    "scarto": 344.86,
+    "debito": 0.0
+   },
+   "interessi": 1075.5,
+   "finale": 10497.8,
+   "non_aperte": {
+    "quote": 0,
+    "posti": 12,
+    "regola_201": 24
+   },
+   "forzate": 0,
+   "corto_medio": 0.463,
+   "corto_medio_quando_aperto": 0.473,
+   "corto_max": 1.041,
+   "lordo_max": 2.019
+  },
+  "V3 solo facili oggi": {
+   "operazioni": 190,
+   "annuo": 0.584,
+   "discesa": -28.12,
+   "sharpe": 0.11,
+   "spy_annuo": 14.41,
+   "spy_discesa": -33.72,
+   "spy_sharpe": 0.844,
+   "criterio": false,
+   "spese": {
+    "prestito": 628.76,
+    "tasse": 136.79,
+    "scarto": 165.83,
+    "debito": 0.0
+   },
+   "interessi": 1360.3,
+   "finale": 10537.0,
+   "non_aperte": {
+    "quote": 0,
+    "posti": 0,
+    "regola_201": 6
+   },
+   "forzate": 0,
+   "corto_medio": 0.227,
+   "corto_medio_quando_aperto": 0.238,
+   "corto_max": 0.704,
+   "lordo_max": 1.36
+  }
+ }
+}

@@ -341,11 +341,11 @@ proprietario del 21 dicembre: rendere più della borsa senza scendere di più, i
 | 321 | Comprare i titoli che la legge ha appena protetto dalle vendite allo scoperto e vendere quelli rimasti senza protezione | in corso | in calcolo | non aperto |
 | 322 | Comprare i titoli nominati nelle stesse notizie di altri che sono appena saliti | no | B, E (−14,0% contro 14,4% l'anno: perde anche senza spese) | non aperto |
 | 323 | Comprare chi viene acquistato con azioni invece che con soldi | no | F (doppione della 247, non calcolata) | non aperto |
-| 324 | Vendere quando i grandi compratori privati ricevono il permesso di rivendere le loro azioni | in corso | in calcolo | non aperto |
+| 324 | Vendere quando i grandi compratori privati ricevono il permesso di rivendere le loro azioni | no | C, E (5,7% contro 14,4% l'anno, discesa più piccola; perde in quattro anni) | non aperto |
 | 325 | Comprare le società nella stagione in cui vendono poco e vendere quelle nella stagione in cui vendono molto | no | B, E (−15,3% contro 14,7% l'anno: la stagione bassa rende meno, non di più) | non aperto |
 | 326 | Vendere i titoli saliti insieme a un'ondata di curiosità su Wikipedia | in corso | in coda (scarico delle visite) | non aperto |
 | 327 | Comprare le società andate male prima della loro assemblea dei soci | in corso | in calcolo | non aperto |
-| 328 | A novembre comprare i titoli in perdita che i fondi comuni hanno venduto per le tasse | in corso | in coda | non aperto |
+| 328 | A novembre comprare i titoli in perdita che i fondi comuni hanno venduto per le tasse | in corso | in calcolo | non aperto |
 
 
 ## I numeri della versione migliore di ogni prova (2016-2024)

@@ -1,0 +1,13 @@
+ora,versione,stato,soglia,tenuta,annuo,discesa,sharpe,operazioni,esito
+2027-01-01 05:13:27,V1,avviata,0.1,20,,,,,
+2027-01-01 05:13:27,V2,avviata,,20,,,,,
+2027-01-01 05:13:27,V3,avviata,0.1,63,,,,,
+2027-01-01 05:13:28,V1,finita,0.1,20,5.704,-17.8,0.712,400,"esame intero: no (t robusto 1.33 sotto 3; 4 anni in perdita (2017, 2018, 2020, 2024), al massimo 0)"
+2027-01-01 05:13:28,V2,finita,,20,4.429,-25.45,0.447,738,"esame intero: no (t robusto 0.75 sotto 3; probabilita' con lo sconto per 3 versioni 0.69 sotto 0,80; 4 anni in perdita (2017, 2018, 2020, 2024), al massimo 0)"
+2027-01-01 05:13:28,V3,finita,0.1,63,6.398,-33.97,0.447,388,"esame intero: no (t robusto 1.09 sotto 3; probabilita' con lo sconto per 3 versioni 0.76 sotto 0,80; 3 anni in perdita (2017, 2019, 2024), al massimo 0)"
+2027-01-01 05:16:36,V1,avviata,0.1,20,,,,,
+2027-01-01 05:16:36,V2,avviata,,20,,,,,
+2027-01-01 05:16:36,V3,avviata,0.1,63,,,,,
+2027-01-01 05:16:37,V1,finita,0.1,20,5.704,-17.8,0.712,400,"esame intero: no (t robusto 1.33 sotto 3; 4 anni in perdita (2017, 2018, 2020, 2024), al massimo 0)"
+2027-01-01 05:16:37,V2,finita,,20,4.429,-25.45,0.447,738,"esame intero: no (t robusto 0.75 sotto 3; probabilita' con lo sconto per 3 versioni 0.69 sotto 0,80; 4 anni in perdita (2017, 2018, 2020, 2024), al massimo 0)"
+2027-01-01 05:16:37,V3,finita,0.1,63,6.398,-33.97,0.447,388,"esame intero: no (t robusto 1.09 sotto 3; probabilita' con lo sconto per 3 versioni 0.76 sotto 0,80; 3 anni in perdita (2017, 2019, 2024), al massimo 0)"

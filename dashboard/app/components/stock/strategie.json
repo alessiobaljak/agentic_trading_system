@@ -15805,9 +15805,18 @@
   {
    "numero": 324,
    "nome": "Vendere quando i grandi compratori privati ricevono il permesso di rivendere le loro azioni",
-   "esito": "in corso",
-   "perche": "in calcolo",
-   "motivi": [],
+   "esito": "no",
+   "perche": "C, E (5,7% contro 14,4% l'anno, discesa più piccola; perde in quattro anni)",
+   "motivi": [
+    {
+     "lettera": "C",
+     "frase": "Protegge nei crolli ma alla fine rende meno della borsa"
+    },
+    {
+     "lettera": "E",
+     "frase": "Perde soldi in qualche anno"
+    }
+   ],
    "con_numeri": false,
    "riga_tabella": null,
    "versione": null,
@@ -15971,7 +15980,7 @@
    "numero": 328,
    "nome": "A novembre comprare i titoli in perdita che i fondi comuni hanno venduto per le tasse",
    "esito": "in corso",
-   "perche": "in coda",
+   "perche": "in calcolo",
    "motivi": [],
    "con_numeri": false,
    "riga_tabella": null,
