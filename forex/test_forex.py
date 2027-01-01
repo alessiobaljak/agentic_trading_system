@@ -45,6 +45,12 @@ def test_ogni_prova_del_registro_ha_le_regole_e_le_varianti_restano():
         if m := re.match(r"\|\s*(\d+)\s*\|", r): assert (F / f"ricerca/prova_{int(m[1]):03d}/REGOLE.md").is_file(), r[:80]
 
 
+def test_i_programmi_delle_prove_non_raccontano_i_risultati():
+    """I file .py li possono leggere chi scrive e chi calcola altre prove (1° gennaio 2027: un programma della prova 2 conteneva l'esito)."""
+    for f in (F / "ricerca").glob("prova_*/*.py"):
+        assert not re.search(r"\bnon passa\b|\| no \||\bbocciata\b", f.read_text(encoding="utf-8")), f
+
+
 # --- l'esame
 def _serie(media, seme=0, vol=0.004):
     v = np.random.default_rng(seme).normal(0, vol, len(GIORNI)); return pd.Series(v - v.mean() + media, index=GIORNI)

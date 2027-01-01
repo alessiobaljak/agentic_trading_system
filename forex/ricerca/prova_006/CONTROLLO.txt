@@ -1,0 +1,5 @@
+| coppia | lato | riempimento (New York) | uscita (Greenwich / Londra) | tipo | s | differenza, punti base | scarto, punti base | interessi | netto a mano, punti base | netto motore | uguali |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| CADCHF | vende | Wed 18/03/2020 20:37 | 01:22 / 01:22 | obiettivo | 0.3704% (20 notti) | 5.062 | 0.00 | 0 | +36.874 | +36.874 | sì |
+| USDCAD | compra | Sun 27/11/2016 20:18 | 02:37 / 02:37 | stop | 0.1436% (20 notti) | 1.878 | 0.20 | 0 | -29.038 | -29.039 | sì |
+| GBPUSD | vende | Tue 25/12/2018 21:21 | 07:00 / 07:00 | ora | 0.1888% (20 notti) | 1.681 | 0.20 | 0 | +2.564 | +2.564 | sì |
