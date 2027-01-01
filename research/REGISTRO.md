@@ -925,7 +925,7 @@ Trovate ma già fatte o varianti (non si rifanno): il funding molto negativo sul
 296. **Smettere di aspettare il prezzo quando scappa** (sessione principale, 22 dicembre; backlog P53): gli ordini del lunedì di F5 restano a limite, ma se il prezzo va contro oltre una soglia fissata prima si compra subito a mercato invece di aspettare l'ora; il 2% di ordini mancati fa 16,7 punti di spesa sui 30 dal 2021 (`miglioramenti/misure_f5/f5_limite_o_mercato.json`) → **prova 290: no** (regole `programma7/DUECENTONOVANTESIMA.md`).
 297. **F5 sui perpetui su azioni, fondi e materie prime** (strategy-scout, 22 dicembre, giro delle 08:17) → **prova 291**, solo in avanti.
 298. **I minuti fra la mezzanotte e l'acquisto** (sessione principale, 22 dicembre; il bot compra alle 00:09-00:24, la ricerca alle 00:00; prova 277: un'ora di ritardo toglie molto alla tendenza) → **prova 292: no** (regole `programma7/DUECENTONOVANTADUESIMA.md`).
-299. **I tagli del valore in garanzia annunciati da Binance come vendita forzata** (stesso giro; nel rapporto dello scout è la 298): chi usa la moneta come garanzia deve vendere entro un'ora nota; circa 9 date fino al 2024, quindi probabile «inconcludente»; regole da scrivere. (dato in casa dal 1° gennaio 2027: `lettori.testi_annunci()`)
+299. **I tagli del valore in garanzia annunciati da Binance come vendita forzata** (stesso giro; nel rapporto dello scout è la 298): chi usa la moneta come garanzia deve vendere entro un'ora nota; circa 9 date fino al 2024, quindi probabile «inconcludente»; regole da scrivere. (dato in casa dal 1° gennaio 2027: `lettori.testi_annunci()`) (casi contati il 1° gennaio 2027: nel 2021 solo 3 testi sui tagli di garanzia, per moneta da contare; `scout/idee_2027-01-01_annunci.md`)
 300. **La moneta di una catena trascina i suoi gettoni** (stesso giro; Cohen e Frazzini 2008): vicina alle prove 118 e 143; debole, in coda.
 301. **Gli avvisi di cautela e di chiusura di Upbit** (stesso giro): manca il dato (l'elenco risponde 403 da qui; da provare dalla macchina); in coda.
 302. **Inclinare i due lati di F5 con il clima del mercato, a somma dei pesi fissa** (strategy-scout, 22 dicembre, giro delle 20:17; finora provate solo le riduzioni: 92, 169, 206, 274) → **prova 293: no** (regole `programma7/DUECENTONOVANTATREESIMA.md`).
@@ -973,7 +973,7 @@ Trovate ma già fatte o varianti (non si rifanno): il funding molto negativo sul
 344. **Ordine in attesa dove scatta la liquidazione dei compratori a leva appena entrati** (stessa ricerca; interesse aperto) → **prova 312: no** (regole `programma7/TRECENTODODICESIMA.md`).
 345. **Ordine in attesa sulla moneta che si stacca dalle sue simili** (stessa ricerca) → **prova 314**: passa il 2021-2024, **no sul 2025-2026** (regole `programma7/TRECENTOQUATTORDICESIMA.md`).
 346. **Ordini profondi sulle monete appena quotate** (stessa ricerca) → **prova 313: no** (regole `programma7/TRECENTOTREDICESIMA.md`).
-347. **L'ora in cui Binance abbassa la leva massima di una moneta** (stessa ricerca): non si calcola ora, casi contati troppo pochi per un verdetto (al massimo 6 annunci nel 2021, poi 22, 23 e 16 casi l'anno; è il dato che manca, non una stima); regole pronte in `scout/regole_idea_347_leva_massima.md`. (dato in casa dal 1° gennaio 2027: `lettori.testi_annunci()`)
+347. **L'ora in cui Binance abbassa la leva massima di una moneta** (stessa ricerca): non si calcola ora, casi contati troppo pochi per un verdetto (al massimo 6 annunci nel 2021, poi 22, 23 e 16 casi l'anno; è il dato che manca, non una stima); regole pronte in `scout/regole_idea_347_leva_massima.md`. (dato in casa dal 1° gennaio 2027: `lettori.testi_annunci()`) (ricontati con i testi: 4 / 89 / 55 / 38 coppie, 2 / 22 / 23 / 9 istanti; `scout/idee_2027-01-01_annunci.md`)
 348. **L'ora prima di un funding estremo** (stessa ricerca) → **prova 315: no** (regole `programma7/TRECENTOQUINDICESIMA.md`).
 349. **Gli sblocchi di gettoni con ordini in attesa** (stessa ricerca): in coda; calendario gratuito trovato il 30 dicembre (`https://defillama-datasets.llama.fi/emissionsIndex`, versione di oggi, senza i progetti morti): 25, 25, 73 e 134 sblocchi di almeno l'1% nel 2021-2024.
 350. **I contratti in chiusura** (stessa ricerca): non si prova da sola, solo 23 casi nel 2021-2024 (è il dato che manca, non una stima).
@@ -984,7 +984,7 @@ Trovate ma già fatte o varianti (non si rifanno): il funding molto negativo sul
 355. **Le monete sorelle dopo un annuncio di quotazione** (stesso giro): in coda, casi da contare. (dato in casa dal 1° gennaio 2027: `lettori.testi_annunci()`)
 356. **Ordine a scatto sul massimo di sempre** (stesso giro; strategia dei rialzi con ordine in attesa): casi 124, 1, 6 e 30 nel 2021-2024; da sola non può avere ogni anno positivo, si può provare solo come compagna (decisione del 15 dicembre) → **prova 319: no** (regole `programma7/TRECENTODICIANNOVESIMA.md`).
 357. **Ordini in attesa nell'ultima ora di un perpetuo che chiude** (stesso giro): non si prova da sola, 2, 9, 2 e 12 casi l'anno (è il dato che manca, non una stima).
-358. **Vendere dopo la fotografia di una distribuzione gratuita** (stesso giro): in coda, casi da contare. (dato in casa dal 1° gennaio 2027: `lettori.testi_annunci()`)
+358. **Vendere dopo la fotografia di una distribuzione gratuita** (stesso giro): in coda, casi da contare. (dato in casa dal 1° gennaio 2027: `lettori.testi_annunci()`) (casi contati: 7 / 1 / 0 / 1 dal 2021 al 2024, nessun verdetto possibile; `scout/idee_2027-01-01_annunci.md`)
 359. **La rottura nelle monete affollate** (scout, 30 dicembre pomeriggio, da studi e forum; richiesta del proprietario) → **prova 325: no** (regole `programma7/TRECENTOVENTICINQUESIMA.md`).
 360. **I compagni della moneta che esplode** (stesso giro): la stessa idea della 371, trovata dai due scout ognuno per conto suo → **prova 330** (il numero 326 resta vuoto).
 361. **Il letargo che si rompe** (stesso giro) → **prova 327: no** (regole `programma7/TRECENTOVENTISETTESIMA.md`).
@@ -1029,13 +1029,13 @@ Trovate ma già fatte o varianti (non si rifanno): il funding molto negativo sul
 403. **Un ordine d'acquisto lontano che segue il Bitcoin** (stesso giro; ordini in attesa) → **prova 348: passa** il 2021-2024, la revisione e il 2025-2026 (1° gennaio 2027).
 404. **Le monete con i possessori in perdita contro quelle in guadagno** (stesso giro; Grinblatt e Han 2005; valore al costo sulla catena, dato mai usato, gratuito): in coda, solo 45-55 monete hanno il dato; parente dell'idea 280. (dato in casa dal 1° gennaio 2027: `lettori.coinmetrics("valore_al_costo", …)`) → **prova 350**
 405. **La quota del volume su Coinbase fra le monete** (stesso giro): in coda, manca uno studio.
-406. **Le coppie a margine tolte da Binance** (stesso giro): in coda, annunci da contare. (dato in casa dal 1° gennaio 2027: `lettori.testi_annunci()`)
+406. **Le coppie a margine tolte da Binance** (stesso giro): in coda, annunci da contare. (dato in casa dal 1° gennaio 2027: `lettori.testi_annunci()`) (casi contati: 0 / 13 / 160 / 28; `scout/idee_2027-01-01_annunci.md`)
 407. **Vendere le monete con il funding instabile** (stesso giro): in coda, bassa.
-408. **Il passo di prezzo ridotto su un perpetuo** (stesso giro): in coda, verso incerto. (dato in casa dal 1° gennaio 2027: `lettori.testi_annunci()`)
+408. **Il passo di prezzo ridotto su un perpetuo** (stesso giro): in coda, verso incerto. (dato in casa dal 1° gennaio 2027: `lettori.testi_annunci()`) (casi contati: 0 / 14 / 8 / 65; `scout/idee_2027-01-01_annunci.md`)
 409. **Le aggiunte di Robinhood** (stesso giro): in coda, pochi casi nel 2021-2024.
 410. **Gli avvisi di cautela di Upbit** (stesso giro): non si prova oggi, la pagina degli annunci è chiusa ai programmi (è il dato che manca, non una stima).
 411. **La falsa rottura del minimo e del massimo di 20 giorni** (strategy-scout, 1° gennaio, giro delle 20:20; Raschke e Connors 1995, Osler 2002) → **prova 354**
 412. **La prima giornata in calo dopo una salita verticale** (stesso giro; Kullamägi, Goren 2025, Rahman 2026) → **prova 355**
 413. **Le nuove garanzie accettate da Binance** (stesso giro): in coda, regole da scrivere (dato in casa: `lettori.testi_annunci()`)
-414. **Le rinomine dei gettoni** (stesso giro): in coda, casi da contare (dato in casa: `lettori.testi_annunci()`)
+414. **Le rinomine dei gettoni** (stesso giro): in coda, casi da contare (dato in casa: `lettori.testi_annunci()`) (casi contati: 1 / 1 / 5 / 6; `scout/idee_2027-01-01_annunci.md`)
 415. **Le rimozioni dal listino di OKX** (stesso giro): non si prova oggi, l'elenco parte solo da settembre 2025 (è il dato che manca, non una stima)
