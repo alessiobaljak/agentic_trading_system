@@ -525,3 +525,4 @@ Il demo delle azioni deve girare sulla macchina con un servizio suo, non con ses
 * 1/1/2027, prova 300 (lettere della SEC): **non passa**, −4,0% l'anno contro 14,6%, sette anni in perdita. Partita la 320 (fallimenti). In calcolo 233 (scarico), 288 (scarico), 318, 319, 320. Prossimo numero: 321.
 * 1/1/2027, prova 320 (società appena fallite): **non passa**, solo 7 casi in nove anni, 1,7% l'anno contro 14,4%. In calcolo 233 (scarico), 288 (scarico), 318, 319; scout dalla 321.
 * 1/1/2027, scout: una regola, 321 (divieto di vendita allo scoperto dopo il -10%), partita. In calcolo 233 (scarico), 288 (scarico), 318, 319, 321. Prossimo numero: 322.
+* 1/1/2027, prova 319 (indagini della SEC dichiarate): **non passa**, 3,7% l'anno contro 14,4%, due anni in perdita, 63 casi. In calcolo 233 (scarico), 288 (scarico), 318, 321; scout dalla 322.

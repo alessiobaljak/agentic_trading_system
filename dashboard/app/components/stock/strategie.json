@@ -15573,9 +15573,18 @@
   {
    "numero": 319,
    "nome": "Vendere le società che scrivono di essere sotto indagine della SEC",
-   "esito": "in corso",
-   "perche": "in calcolo",
-   "motivi": [],
+   "esito": "no",
+   "perche": "C, E (3,7% contro 14,4% l'anno: il segnale non sembra a caso, ma i casi sono troppo pochi)",
+   "motivi": [
+    {
+     "lettera": "C",
+     "frase": "Protegge nei crolli ma alla fine rende meno della borsa"
+    },
+    {
+     "lettera": "E",
+     "frase": "Perde soldi in qualche anno"
+    }
+   ],
    "con_numeri": false,
    "riga_tabella": null,
    "versione": null,

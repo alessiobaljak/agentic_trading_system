@@ -656,6 +656,7 @@ Video: due ricerche su youtube.com, nessuna regola completa.
 * 284 (vendere chi paga i dipendenti in azioni, dopo i conti) **non passa il 2016-2024**: in quei giorni quei titoli salgono. Numeri in `REGISTRO.md`.
 * 282 (comprare dopo la pausa di borsa per crollo) **non misurabile** prima del 2020: nessun rendimento calcolato. Motivo in `REGISTRO.md`.
 * 287 (vendere le azioni ferme prima dei conti) **non passa il 2016-2024**: il segnale va al contrario. Numeri in `REGISTRO.md`.
+* 319 (indagini della SEC dichiarate) **non passa il 2016-2024**: segnale non a caso ma solo 63 casi. Numeri in `REGISTRO.md`.
 * 320 (società appena fallite) **non passa il 2016-2024**: 7 casi soltanto. Numeri in `REGISTRO.md`.
 * 300 (lettere della SEC) **non passa il 2016-2024**: perde. Numeri in `REGISTRO.md`.
 * 315 (visti per specialisti stranieri) **non passa il 2016-2024**. Numeri in `REGISTRO.md`.
