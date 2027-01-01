@@ -58,3 +58,12 @@ Uno dei quattro punti; legame nomi-società sotto la soglia.
   l'elenco delle quotate di ogni anno si scrive **prima** di guardare chi è legato; i 45 su 50 si contano **sui legami automatici, senza la tabella a mano** (2015: 46); un anno solo sotto 45 ferma la prova. Nel rapporto si scrive anche il conto alla lettera.
 * **Gennaio-marzo 2016.** La scelta di aprile 2015 non si può fare (i prezzi cominciano il 4 gennaio 2016): tutte le versioni tengono lo SPY fino al 1° aprile 2016, V2 resta ferma. Accanto, come informazione, i numeri contati solo dal 1° aprile 2016.
 * **Vecchia Dow Chemical** (gennaio 2016 - agosto 2017): manca nel file comune dei prezzi. Prima dei rendimenti si calcola la sua intensità del 2015 e del 2016: se sarebbe fra le 50, la serie si scarica in `dati/p288/`; se no, si scrive e si va avanti.
+
+## Seconda nota della sessione (1° gennaio 2027, 14:00 UTC, nessun rendimento calcolato)
+* **Il controllo dei legami non passa**: 46, 43, 44, 43, 46, 43, 44, 46, 47 legami automatici su 50 dal 2015 al 2023, ne servivano 45 ogni anno. I nomi mancati sono quasi tutti di società quotate scritte con una parola in più (un ufficio, una controllata di servizi) o con la sigla.
+  Il controllo serve a sapere se i nomi vengono riconosciuti: si corregge **una volta sola** il riconoscimento, con regole generali scritte qui prima di rifare il conto, non nome per nome.
+* **Le due regole in più** (`legami.py`, solo se il nome intero non trova niente e solo se il risultato è una società sola dell'universo di quell'anno):
+  1. si tolgono dalla fine del nome, una alla volta, le parole: `usa`, `us`, `america`, `north america`, `american`, `washington`, `client services`, `business services`, `corporate services`, `management services`, `services`, `service`, `operations`, `management`, `global`, `international`, `worldwide`, `group`, `holdings`; dopo ogni parola tolta si riprova;
+  2. un nome di una parola sola di almeno tre lettere, uguale al simbolo di borsa usato quell'anno dalla società, vale come legame.
+* L'elenco `tabelle/quotate.csv` resta quello di oggi, com'è. Il conto si rifà **una volta**: se un anno solo resta sotto 45 la prova si chiude per sempre come non misurabile, senza altre correzioni. Nel rapporto si scrivono i due conti, prima e dopo, e 30 legami nuovi presi a caso letti a mano: più di 2 sbagliati fermano la prova.
+* Se passa, la tabella a mano si completa sulle spese più grandi prima dei rendimenti, come al punto 15 di `AMBIGUITA.md`, e si riparte dal punto 3 della «Ripresa».

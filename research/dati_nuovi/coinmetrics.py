@@ -1,7 +1,10 @@
 """CoinMetrics gratuito (community, senza chiave), un valore al giorno: il valore di mercato diviso il valore al costo di ogni moneta (CapMVRVCur) e, solo per Bitcoin ed Ether, le monete
 che entrano ed escono dalle borse e quelle ferme lì (FlowInExNtv, FlowOutExNtv, SplyExNtv). Uso: python3 coinmetrics.py  (riprendibile, un file per moneta)."""
 import csv, io
-import comune as c
+try:
+    from research.dati_nuovi import comune as c
+except ImportError:                          # lanciato dalla sua cartella
+    import comune as c
 
 B = "https://community-api.coinmetrics.io/v4/"
 OUT = c.GREZZI / "coinmetrics"

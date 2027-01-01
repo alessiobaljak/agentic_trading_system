@@ -1,0 +1,4 @@
+quando_utc,versione,stato,risultato
+2027-01-01T14:07:00+00:00,V1,non eseguita,"non misurabile: 328 casi (minimo 500); controllo dei 40: 31 annunci veri sicuri, 3 dubbi, 6 falsi (minimo 34); nessun rendimento calcolato"
+2027-01-01T14:07:00+00:00,V2,non eseguita,"non misurabile: 328 casi (minimo 500); controllo dei 40: 31 annunci veri sicuri, 3 dubbi, 6 falsi (minimo 34); nessun rendimento calcolato"
+2027-01-01T14:07:00+00:00,V3,non eseguita,"non misurabile: 328 casi (minimo 500); controllo dei 40: 31 annunci veri sicuri, 3 dubbi, 6 falsi (minimo 34); nessun rendimento calcolato"

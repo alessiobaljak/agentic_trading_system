@@ -1,0 +1,37 @@
+{
+ "candidati_dopo_la_cernita_larga": 900,
+ "senza_testo_o_voce": 5,
+ "passano_consigliere": 458,
+ "passano_finanza": 49,
+ "consigliere_senza_frase_resign": 13,
+ "con_serie": 506,
+ "prezzo_e_scambi": 442,
+ "fondi_tolti": 0,
+ "fondi_nomi": [],
+ "consigliere_per_anno": {
+  "2016": 40,
+  "2017": 51,
+  "2018": 38,
+  "2019": 40,
+  "2020": 36,
+  "2021": 63,
+  "2022": 50,
+  "2023": 42,
+  "2024": 42
+ },
+ "consigliere_non_facili": 11,
+ "consigliere_totale": 402,
+ "solo_finanza_per_anno": {
+  "2016": 7,
+  "2017": 5,
+  "2018": 5,
+  "2019": 4,
+  "2020": 6,
+  "2021": 5,
+  "2022": 3,
+  "2023": 2,
+  "2024": 3
+ },
+ "solo_finanza_non_facili": 1,
+ "solo_finanza_totale": 40
+}
