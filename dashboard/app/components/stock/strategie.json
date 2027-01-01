@@ -17108,9 +17108,14 @@
   {
    "numero": 352,
    "nome": "Vendere la società quando il suo socio chiude l'accordo",
-   "esito": "in corso",
-   "perche": "in calcolo",
-   "motivi": [],
+   "esito": "no",
+   "perche": "F (57 casi in nove anni, ne servivano 60)",
+   "motivi": [
+    {
+     "lettera": "F",
+     "frase": "Non misurabile"
+    }
+   ],
    "con_numeri": false,
    "riga_tabella": null,
    "versione": null,
@@ -17147,9 +17152,14 @@
   {
    "numero": 353,
    "nome": "Comprare le azioni dove le macchine cancellano poche proposte",
-   "esito": "in corso",
-   "perche": "in calcolo",
-   "motivi": [],
+   "esito": "no",
+   "perche": "B (−9,8% contro 14,8% l'anno)",
+   "motivi": [
+    {
+     "lettera": "B",
+     "frase": "Non c'è proprio un vantaggio"
+    }
+   ],
    "con_numeri": false,
    "riga_tabella": null,
    "versione": null,

@@ -657,6 +657,7 @@ Video: due ricerche su youtube.com, nessuna regola completa.
 * 282 (comprare dopo la pausa di borsa per crollo) **non misurabile** prima del 2020: nessun rendimento calcolato. Motivo in `REGISTRO.md`.
 * 287 (vendere le azioni ferme prima dei conti) **non passa il 2016-2024**: il segnale va al contrario. Numeri in `REGISTRO.md`.
 * 318 (chi cerca un compratore) **non misurabile**: il segnale cercato nei testi è sbagliato più di una volta su due.
+* 352 (il socio che chiude l'accordo) **non misurabile**: 57 casi, minimo 60. 353 (poche proposte cancellate per scambio) **non passa il 2016-2024**: −9,8% l'anno. Numeri in `REGISTRO.md`.
 * 349 (titoli da 25 $ appena quotati, prima dei fondi) **non passa il 2016-2024**: 0,2% l'anno; il vantaggio lordo c'è (+0,70% contro +0,26% in 18 giorni) ma non paga le spese. Numeri in `REGISTRO.md`.
 * 350 (la notte con più somma quando il VIX è alto) **non passa il 2018-2024**: 34,1% l'anno con discesa −15,2%, in perdita solo il 2018 (−2,9%); gran parte del vantaggio è leva e 2020-2021. Numeri in `REGISTRO.md`.
 * 345 (tono dei dirigenti nelle telefonate sui conti) **non passa il 2016-2024**. Numeri in `REGISTRO.md`.
