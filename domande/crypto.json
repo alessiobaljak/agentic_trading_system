@@ -1,7 +1,28 @@
 {
  "nota": "Le domande della sessione crypto per il proprietario, mostrate in dashboard («Domande per te»). Regole in domande/README.md.",
- "aggiornato": "2026-12-31T16:26:00Z",
+ "aggiornato": "2027-01-01T12:35:00Z",
  "domande": [
+  {
+   "id": "revisione-agenti",
+   "titolo": "Faccio le cinque aggiunte della revisione degli agenti?",
+   "del": "2027-01-01",
+   "testo": "Nove controllori hanno guardato agenti, prove e strada verso i soldi veri. Nessun agente nuovo: cinque cose che mancano.",
+   "punti": [
+    "Una scheda dei fatti per ogni area (dati, spese, orari, errori da non rifare), per chi cerca e chi calcola. Mai i risultati delle strategie.",
+    "Il blocco che nasconde i risultati delle altre prove anche a chi calcola: oggi ferma solo chi cerca.",
+    "Dati mai usati, scaricati nelle ore in cui la macchina è ferma.",
+    "Il revisore controlla subito gli strumenti del forex.",
+    "Una pagina con le soglie per passare ai soldi veri, da approvare insieme."
+   ],
+   "opzioni": [
+    "Sì, fai tutte e cinque",
+    "Solo la scheda dei fatti",
+    "No, prima spiegami meglio"
+   ],
+   "consiglio": "Sì: costano poco, e due evitano errori già successi.",
+   "seNo": "si continua come oggi: gli stessi errori sui dati si riscoprono a ogni prova.",
+   "quandoVuoi": false
+  },
   {
    "id": "nove-scelte",
    "titolo": "Vanno bene le nove regole per i casi limite del conto vero?",
