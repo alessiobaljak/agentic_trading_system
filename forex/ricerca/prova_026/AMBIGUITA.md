@@ -1,6 +1,6 @@
 # Prova 026: letture scelte prima di ogni rendimento
 
-Chiuse il 1° gennaio 2027 alle 14:23 (ora di Greenwich), prima di calcolare qualunque rendimento. Regole: salvataggio 3d9c3494.
+Chiuse il 1° gennaio 2027 alle 14:23 (ora di Greenwich), prima di calcolare qualunque rendimento. Regole: salvataggio 1d5a4699 (3d9c3494, scritto anche nelle prime righe di varianti.csv, era il salvataggio più recente del deposito in quel momento).
 
 ## Segnale
 1. Solo prezzi 2016-2024, come dice «Dati»: il 2013-2015 non si usa come storia. I primi segnali arrivano dopo 40 giorni di scambio del 2016.

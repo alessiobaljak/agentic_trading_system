@@ -83,6 +83,8 @@ risultati delle altre, nemmeno di crypto e azioni; vede prima il **2016-2024** (
 * Mancano un'ora la domenica di fine marzo e, nel 2024, una di fine ottobre. Le feste hanno pochi minuti: `giorni()` scarta i giorni con meno di 60 minuti e ha la colonna `minuti`.
 * Nel 2023, fra le 3 e le 12 di New York, alla fine di una candela di 1, 2 o 4 ore il prezzo manca per oltre 5 minuti da 6 a 16 volte su 100; negli altri anni quasi mai (1° gennaio 2027).
 * Fine mese (1° gennaio 2027): 16 ultimi giorni del mese su 108 hanno una riunione di banca centrale (11 del Giappone); nel 2023, a fine mese, il prezzo delle 16:00 di Londra manca per oltre 5 minuti in circa 20 casi su 100.
+* Nel 2023, sulle 28 coppie principali e incroci, sono incomplete o mancanti circa 10 candele di 1 ora su 100 e 23 di 4 ore su 100 fra quelle che finiscono dalle 19 alle 13 di New York; negli altri anni meno di 1 su 100 (1° gennaio 2027).
+* Chi entra a mercato alla fine di una candela di ore cade spesso in un'ora con la spesa per 3: 7:00 e 12:00 di Londra, 10:00 e 14:00 di New York (1° gennaio 2027).
 * Un buco può andare dal venerdì al lunedì (EURHUF, 19-22 maggio 2023): anche chi chiude in giornata può ritrovarsi con una notte da pagare (1° gennaio 2027).
 * Nel 2023 mancano spesso anche il venerdì fra le 15 e le 16 e la domenica fra le 18 e le 19 di New York (642 e 411 coppie-settimana su 2.544); in quelle ore EURHUF, EURTRY e USDTRY non hanno prezzi in molte settimane di tutti gli anni (1° gennaio 2027).
 * Nelle settimane in cui l'ora legale di New York e di Londra non coincide, le 3:00 di New York sono le 7:00 di Londra: lì la spesa va per 3 (1° gennaio 2027).
@@ -116,6 +118,7 @@ risultati delle altre, nemmeno di crypto e azioni; vede prima il **2016-2024** (
 * L'ultimo prezzo «prima delle 17:00» o «delle 16:00» può essere vecchio di ore nei giorni con buchi: controllare quanti minuti ha.
 * Sulle coppie poco scambiate la differenza può essere più larga della distanza di una protezione stretta: l'operazione si chiude nel minuto in cui nasce.
 * Il segno degli interessi cambia con il lato e con quale valuta sta davanti: controllarlo a mano su una coppia con il dollaro davanti e una con il dollaro dietro.
+* L'indice di `dati.minuti` è in microsecondi: cercare con un istante in nanosecondi converte ogni volta tutta la colonna e rallenta di decine di volte. Prima del ciclo si porta tutto alla stessa unità.
 
 ## Gli strumenti comuni (`ricerca/`)
 * `dati.minuti / candele / giorni / in_dollari / calendario / guadagno`: una candela si conosce solo **alla sua fine**; si entra al prezzo dopo.
