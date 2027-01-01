@@ -15844,9 +15844,18 @@
   {
    "numero": 325,
    "nome": "Comprare le società nella stagione in cui vendono poco e vendere quelle nella stagione in cui vendono molto",
-   "esito": "in corso",
-   "perche": "in calcolo",
-   "motivi": [],
+   "esito": "no",
+   "perche": "B, E (−15,3% contro 14,7% l'anno: la stagione bassa rende meno, non di più)",
+   "motivi": [
+    {
+     "lettera": "B",
+     "frase": "Non c'è proprio un vantaggio"
+    },
+    {
+     "lettera": "E",
+     "frase": "Perde soldi in qualche anno"
+    }
+   ],
    "con_numeri": false,
    "riga_tabella": null,
    "versione": null,

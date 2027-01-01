@@ -342,7 +342,7 @@ proprietario del 21 dicembre: rendere più della borsa senza scendere di più, i
 | 322 | Comprare i titoli nominati nelle stesse notizie di altri che sono appena saliti | no | B, E (−14,0% contro 14,4% l'anno: perde anche senza spese) | non aperto |
 | 323 | Comprare chi viene acquistato con azioni invece che con soldi | no | F (doppione della 247, non calcolata) | non aperto |
 | 324 | Vendere quando i grandi compratori privati ricevono il permesso di rivendere le loro azioni | in corso | in calcolo | non aperto |
-| 325 | Comprare le società nella stagione in cui vendono poco e vendere quelle nella stagione in cui vendono molto | in corso | in calcolo | non aperto |
+| 325 | Comprare le società nella stagione in cui vendono poco e vendere quelle nella stagione in cui vendono molto | no | B, E (−15,3% contro 14,7% l'anno: la stagione bassa rende meno, non di più) | non aperto |
 
 
 ## I numeri della versione migliore di ogni prova (2016-2024)
