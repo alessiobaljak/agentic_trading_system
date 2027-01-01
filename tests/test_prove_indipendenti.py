@@ -191,7 +191,7 @@ def test_chi_calcola_apre_la_sua_prova_e_non_le_altre(calcola):
         assert not calcola("Bash", command=lecito), lecito
     for vietato in ("cat research/programma7/RISULTATI_TRECENTOQUARANTASEIESIMA.md", "zcat research/programma7/risultati_trecentoquarantaquattresima/settimane_A.csv.gz | head -2", "cat research/trials/trecentoquarantasettesima.csv",
                     "git log --oneline -3", "git log -3 --format='%h %s'", "python3 -m research.src.registro --riepilogo", "python3 -m research.src.registro --prova 346", "grep -rn t research/programma7", "tail docs/andremo_live.md", "cat docs/leve_di_profitto.md",
-                    "cat audits/reports/2027-01-01-REVISIONE_AGENTI.md", "cat research/REGISTRO.md", "cat docs/decisioni_del_proprietario.md", "cat research/programma7/TRECENTOQUARANTASEIESIMA.md"):
+                    "cat audits/reports/2027-01-01-REVISIONE_AGENTI.md", "cat research/REGISTRO.md", "python3 -m research.src.registro", "python3 -m research.src.registro | head", "cat docs/conto_vero.md", "cat docs/decisioni_del_proprietario.md", "cat research/programma7/TRECENTOQUARANTASEIESIMA.md"):
         assert calcola("Bash", command=vietato), vietato
     assert calcola("Read", file_path="/r/research/programma7/RISULTATI_TRECENTESIMA.md") and not calcola("Read", file_path="/r/research/programma7/RISULTATI_TRECENTOQUARANTOTTESIMA.md")
     assert calcola("Grep", pattern="t", path="/r/research/programma7") and not calcola("Grep", pattern="t", path="/r/research/programma7", glob="*.py")
@@ -226,3 +226,37 @@ def test_il_blocco_e_collegato_anche_a_chi_scrive_file():
     d = json.loads((RADICE / ".claude" / "settings.json").read_text(encoding="utf-8"))
     collegati = {g["matcher"] for g in d["hooks"]["PreToolUse"] if any("prove_indipendenti.py" in h["command"] for h in g["hooks"])}
     assert collegati == {"Bash|Read|Grep|Glob", "Edit|Write"}
+
+
+# ---- i nomi senza esiti (1° gennaio 2027) ----
+@pytest.mark.parametrize("prima,dopo", [
+    ("CM: il funding coperto (la 157 rifatta dopo il FAIL di backtest-auditor): due portafogli", "CM: il funding coperto: due portafogli"),
+    ("FS: con lo stop al minuto (idea 281; i due problemi della revisione della 278 prima di proporre F5T per il demo; regole in X)", "FS: con lo stop al minuto (idea 281; regole in X)"),
+    ("Comprare al lunedì (vicina alla 35, già nel paper e sul demo)", "Comprare al lunedì (vicina alla 35)"),
+    ("**Il Bitcoin che passa un numero tondo**", "Il Bitcoin che passa un numero tondo"),
+    ("Il valore del prospetto (Barberis, Mukherjee e Wang 2016)", "Il valore del prospetto (Barberis, Mukherjee e Wang 2016)")])
+def test_il_nome_di_una_prova_non_dice_com_e_andata(prima, dopo):
+    assert registro.senza_esiti(registro.senza_numeri(prima)) == dopo
+
+
+def test_nessun_titolo_dei_doppioni_dice_un_esito():
+    """Con parole che prendono quasi tutto, nelle tre aree: niente «rifatta dopo il FAIL», «già nel paper», «bocciata»."""
+    dati = registro.leggi(registro.REGISTRO)
+    righe = {r for w in ("e", "a", "o") for r in registro.doppioni(dati, w)}
+    assert len(righe) > 600
+    colpe = [r for r in righe if re.search(r"\bFAIL\b|nel paper|sul demo|conto vero|bocciat|promettent|backtest-auditor|\*\*", r) and not r.startswith("idea 137:")]      # la 137 è «Il riesame delle prove bocciate di poco»: non dice quali
+    assert not colpe, colpe[:5]
+
+
+def test_non_si_cerca_com_e_andata(capsys):
+    for parola in ("bocciata", "nel paper", "promettente", "3,5"):
+        registro.main(["--doppioni", parola])
+        assert "chiede com'è andata" in capsys.readouterr().out
+
+
+def test_i_file_che_arrivano_da_soli_non_dicono_quale_strategia_ha_vinto():
+    """CLAUDE.md arriva anche a chi cerca e a chi calcola: 25 frasi dicevano un esito. Le decisioni intere stanno in docs/decisioni_del_proprietario.md."""
+    for f in ("CLAUDE.md", "REGOLE_COMUNI.md", "research/INCARICHI.md", ".claude/agents/strategy-scout.md", ".claude/agents/strategy-researcher.md", "research/programma7/METODO_PROVE.md", "research/VAULT.md"):
+        trovate = [r[:160] for r in (RADICE / f).read_text(encoding="utf-8").splitlines() if re.search(r"\b(F5T?|G1[NT]?|G11)\b", r)]
+        assert not trovate, (f, trovate)
+

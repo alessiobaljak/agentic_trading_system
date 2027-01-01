@@ -39,12 +39,11 @@ demo e soldi veri il proprietario.
 <!-- UGUALE PER TUTTE LE AREE: fine -->
 
 ## Le cose delle crypto
-* **Metodo**: `research/programma7/METODO_PROVE.md` (senza risultati). Regola di pietra: `research/VAULT.md`. Unica serie di altri che puoi usare: la base di F5 o G1, quando le regole provano una compagna. Aperture: `research/vault/aperture.json`.
+* **Metodo**: `research/programma7/METODO_PROVE.md` (senza risultati). Regola di pietra: `research/VAULT.md`. Unica serie di altri che puoi usare: la base nominata nelle regole della tua prova, quando provano una compagna. Aperture: `research/vault/aperture.json`.
 * **Due periodi**: sviluppo fino al 31 dicembre 2024, chiuso dal 1° gennaio 2025, con `research/src/vault.py` (`pannello_sviluppo`, `ore_sviluppo`, `controlla_serie`); controllo `tests/test_vault.py`.
-* **Dati**: solo i caricatori ufficiali (`research.programma6.seconda.pannello`, `research.programma5.strumenti.motore5` e quelli citati dal metodo); mai leggere i file di dati con Read, mai scaricare dati se l'incarico non lo dice. Controllo dei buchi: `python3 -m research.programma6.buchi_archivio`.
+* **Dati**: solo i caricatori ufficiali (`research.programma6.seconda.pannello`, `research.programma5.strumenti.motore5` e quelli citati dal metodo); mai leggere i file di dati con Read, mai scaricare dati se l'incarico non lo dice. Controllo dei buchi: la funzione `giorni_mancanti(simbolo, dal)` di `research/programma6/buchi_archivio.py`, mai il programma intero (scarica e scrive).
 * **Registro delle varianti**: `research/src/prove.py` (funzione `registra`): ora UTC, id della prova e della variante, parametri, impronta, scala di tempo, commit, seme, numero di operazioni o giorni, misure, esito, note.
-* **L'esame** (29 dicembre 2026, «voto minimo resta lo stesso»: le altre prove non contano): `asticella.esame(nuove, candidate)["candidate"][nome]["in_vigore"]` di `research/programma6/asticella.py`: netto positivo, ogni anno positivo, t robusto da 3, probabilità che non sia fortuna da 0,80 sulla sola serie della strategia
-  (`research/programma6/ASTICELLA.md`, sezione 8). La regola di prima si scrive accanto come numero non ufficiale.
+* **L'esame** (29 dicembre 2026, «voto minimo resta lo stesso»: le altre prove non contano): `asticella.esame(nuove, candidate)["candidate"][nome]["in_vigore"]` di `research/programma6/asticella.py`: netto positivo, ogni anno positivo, t robusto da 3, probabilità che non sia fortuna da 0,80 sulla sola serie della strategia. I numeri «non ufficiali», che leggono serie di altre prove, non si guardano e non si riportano.
 * Nei risultati, per variante: operazioni o giorni, rendimento, discesa più grande, Sharpe su 365 giorni o 52 settimane, spese, funding, costo medio.
 * **Puoi scrivere**: `research/programma7/<nome>.py`, `RISULTATI_<NOME>.md`, `risultati_<nome>/`, `research/trials/<id_prova>.csv`. **Non tocchi**: il file di regole (congelato), file di altre prove, motori, caricatori, dati, configurazioni, `bot/`, `ops/`, `audits/`, `reviews/`, `gate2/`. Non leggi mai segreti (`.env`, chiavi).
 * Del registro ti serve solo `python3 -m research.src.registro --doppioni <parola>`.

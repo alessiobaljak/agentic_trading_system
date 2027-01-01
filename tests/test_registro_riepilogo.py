@@ -142,3 +142,12 @@ def test_cerca_trova_anche_le_idee_della_coda(tmp_path, capsys, monkeypatch):
     registro.main(["--cerca", "hyperliquid"])
     out = capsys.readouterr().out
     assert "(trovate 0)" in out and "idea 7 (aperta" in out and "(idee trovate 1)" in out
+
+
+def test_freccia_in_grassetto_e_prova_ancora_da_fare(tmp_path):
+    """1° gennaio 2027: «→ **prova N**» non era riconosciuta (230 idee «aperte» invece di 66); e un'idea che punta a una prova ancora «da fare» aspetta, non è provata."""
+    testo = ("# R\n\n| 305 | OA | 3 | numeri | **no** |  |\n| 225 | LV | — | da fare (aspetta la chiave) | da fare |  |\n\n## 5. Idee in coda\n"
+             "1. **A** (scout) → **prova 305**\n2. **B** (scout) → **prova 305: no** (regole)\n3. **C** (scout) → **prova 225**\n4. **D** (scout): in coda\n")
+    f = tmp_path / "R.md"
+    f.write_text(testo, encoding="utf-8")
+    assert [v["stato"] for v in registro.leggi(f)["idee"]] == ["provata", "provata", "in attesa", "aperta"]

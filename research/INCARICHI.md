@@ -1,7 +1,7 @@
 # Gli incarichi fissi per gli agenti della ricerca (crypto)
 Dal 31 dicembre 2026, come le azioni dal 29 (`stock/INCARICHI.md`): il proprietario vuole «stessi processi, protocollo, agenti e modi di lavorare». Regola di pietra (`research/VAULT.md`): chi scrive o calcola una prova non vede né gli anni né i risultati delle altre. La sessione principale quei risultati li ha visti: per questo gli incarichi si
 copiano così come sono e si cambiano solo le parti fra parentesi quadre.
-**Non si aggiunge mai**: risultati, lezioni, «questo tipo di idea perde», preferenze, idee nate da altre prove, file di stato. Uniche aggiunte ammesse: un'idea del proprietario con le sue parole; per le compagne, le circostanze in cui F5 perde.
+**Non si aggiunge mai**: risultati, lezioni, «questo tipo di idea perde», preferenze, idee nate da altre prove, file di stato. Uniche aggiunte ammesse: un'idea del proprietario con le sue parole; per le compagne, le circostanze di mercato in cui la base perde.
 
 ## Chi cerca (strategy-scout)
 > Area **crypto** del repository /home/user/agentic_trading_system. Rispondi in italiano. Giro delle [HH:MM] del [giorno].
