@@ -1,0 +1,64 @@
+{
+ "totale": 0.8271317404410609,
+ "entro 24 ore da un avviso di chiusura": {
+  "n": 1,
+  "somma": -0.029,
+  "media_posizione": -0.2873,
+  "vinte": 0.0,
+  "casi": [
+   [
+    "AIAUSDT_prima_del_2026-01-20",
+    "2025-12-11",
+    -0.029
+   ]
+  ]
+ },
+ "da 1 a 30 giorni dopo un avviso": {
+  "n": 2,
+  "somma": 0.027,
+  "media_posizione": 0.136,
+  "vinte": 1.0,
+  "casi": [
+   [
+    "HIFIUSDT",
+    "2025-10-01",
+    0.014
+   ],
+   [
+    "BAKEUSDT",
+    "2025-10-03",
+    0.014
+   ]
+  ]
+ },
+ "negli ultimi 30 giorni del contratto (fra i file letti)": {
+  "n": 3,
+  "somma": 0.038,
+  "media_posizione": 0.1254,
+  "vinte": 1.0,
+  "casi": [
+   [
+    "PTBUSDT",
+    "2026-01-31",
+    0.013
+   ],
+   [
+    "GIGGLEUSDT",
+    "2026-01-31",
+    0.012
+   ],
+   [
+    "LIGHTUSDT",
+    "2026-01-31",
+    0.013
+   ]
+  ]
+ },
+ "entro 4 giorni da un attacco noto": {
+  "n": 0,
+  "somma": 0.0,
+  "media_posizione": null,
+  "vinte": null,
+  "casi": []
+ }
+}

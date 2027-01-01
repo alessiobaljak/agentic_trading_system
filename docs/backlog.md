@@ -1472,6 +1472,9 @@ Le regole scritte non si cambiano a metà: si aggiunge accanto una seconda colon
 `scripts/ops_agent.py` gira ogni minuto come root dalla cartella del repository, e il bot anche: chi riesce a scrivere nel ramo comanda la macchina, e la lista dei comandi permessi da sola non basta a fermarlo. Oggi ci sono solo soldi finti. Prima del conto vero: una copia di `ops_agent.py` e di `installa_azioni.py` fuori dal repository, di root, aggiornata solo dal proprietario; il ramo protetto su GitHub;
 l'approvazione della versione con il suo identificativo, come già previsto per il conto vero (`conto_vero_versione_approvata`).
 
+### P80 — La prova 348 prima del demo o dei soldi veri (1° gennaio 2027)
+Da `audits/reports/2027-01-01-PROVA_348.md`. (1) La quota per posizione: al 10% il 10 ottobre 2025 costa il 54-57% dentro la giornata, al 5% circa il 29%. (2) Lo stop del conto a −35% dal massimo (`bot/portafoglio/demo_binance.py`) scatterebbe quasi sul fondo: con quello stop il 2025 fa −14% e la prova non passa; serve uno stop diverso o la quota più piccola. (3) Togliere 40 ordini entro 53 secondi dalla decima esecuzione, partendo dagli avvisi della borsa e non da un giro a minuti: da misurare sul demo. (4) Le fasce di margine del 10 ottobre 2025 non sono pubblicate: il conto usa quelle di oggi.
+
 ### P79 — L'installatore: quello che resta (31 dicembre 2026)
 **Primo uso vero il 31 dicembre, 14:31 UTC: riuscito** (versione 0536da50, 59 secondi, prova a posto, `ops/results/0914`); il blocco dell'agente provato in una sessione vera.
 Da `reviews/reports/2026-12-31-installatore.md`. (1) **Il primo demo delle azioni si installa ancora a mano** (C526): la sua `--prova` non carica strategia né librerie, e `installa.sh` aggiorna le librerie del servizio acceso. Prima di aprirlo: una prova che carica davvero tutto, e il ritorno anche delle librerie. (2) Mentre installa (al massimo 15 minuti) `ops_agent` non fa altro: si fermano la guardia del bot e i

@@ -1,0 +1,357 @@
+{
+ "confronto": {
+  "mie": 637,
+  "sue": 637,
+  "solo_in_una": 0,
+  "uscite_diverse": 0,
+  "netto": 1.4210854715202004e-14,
+  "giorni": 3.191891195797325e-16,
+  "settimane": 2.983724378680108e-16,
+  "finale": 2069.346216947546,
+  "saltate": {
+   "posti": 198,
+   "riposo": 1843,
+   "minimi": 0
+  },
+  "senza_copertura": 4
+ },
+ "come la prova": {
+  "2025": 0.3093,
+  "2026": 0.5806,
+  "composto": 1.0693,
+  "sharpe": 1.427,
+  "t": 1.86,
+  "p": 0.964,
+  "discesa": -0.239,
+  "n": 637,
+  "criterio": true
+ },
+ "severa (0,5% e copertura 0,10%)": {
+  "2025": 0.286,
+  "2026": -0.0116,
+  "composto": 0.2711,
+  "sharpe": 0.559,
+  "t": 0.66,
+  "p": 0.7418,
+  "discesa": -0.407,
+  "n": 595,
+  "criterio": false
+ },
+ "solo copertura 0,10%": {
+  "2025": 0.2797,
+  "2026": 0.4673,
+  "composto": 0.8778,
+  "sharpe": 1.253,
+  "t": 1.63,
+  "p": 0.9435,
+  "discesa": -0.243,
+  "n": 637,
+  "criterio": true
+ },
+ "solo riempimento 0,5%": {
+  "2025": 0.3134,
+  "2026": 0.0556,
+  "composto": 0.3864,
+  "sharpe": 0.713,
+  "t": 0.84,
+  "p": 0.7976,
+  "discesa": -0.383,
+  "n": 595,
+  "criterio": true
+ },
+ "riempimento 0,1%": {
+  "2025": 0.3443,
+  "2026": 0.3649,
+  "composto": 0.8349,
+  "sharpe": 1.198,
+  "t": 1.56,
+  "p": 0.9378,
+  "discesa": -0.252,
+  "n": 629,
+  "criterio": true
+ },
+ "riempimento 0,2%": {
+  "2025": 0.3618,
+  "2026": 0.2394,
+  "composto": 0.6878,
+  "sharpe": 1.043,
+  "t": 1.35,
+  "p": 0.9062,
+  "discesa": -0.288,
+  "n": 620,
+  "criterio": true
+ },
+ "riempimento 0,3%": {
+  "2025": 0.3236,
+  "2026": 0.1147,
+  "composto": 0.4754,
+  "sharpe": 0.825,
+  "t": 1.05,
+  "p": 0.8485,
+  "discesa": -0.345,
+  "n": 605,
+  "criterio": true
+ },
+ "riempimento 1%": {
+  "2025": 0.3624,
+  "2026": -0.1969,
+  "composto": 0.0942,
+  "sharpe": 0.289,
+  "t": 0.35,
+  "p": 0.6345,
+  "discesa": -0.425,
+  "n": 559,
+  "criterio": false
+ },
+ "limite 0,05%": {
+  "2025": 0.3003,
+  "2026": 0.5439,
+  "composto": 1.0074,
+  "sharpe": 1.373,
+  "t": 1.79,
+  "p": 0.9585,
+  "discesa": -0.241,
+  "n": 637,
+  "criterio": true
+ },
+ "copertura 0,20%": {
+  "2025": 0.2453,
+  "2026": 0.3672,
+  "composto": 0.7025,
+  "sharpe": 1.077,
+  "t": 1.41,
+  "p": 0.9165,
+  "discesa": -0.247,
+  "n": 637,
+  "criterio": true
+ },
+ "fissa 100": {
+  "2025": 0.2886,
+  "2026": 0.5128,
+  "composto": 0.8013,
+  "sharpe": 1.408,
+  "t": 1.84,
+  "p": 0.9604,
+  "discesa": -0.171,
+  "n": 637,
+  "criterio": true
+ },
+ "fissa 100 severa": {
+  "2025": 0.2757,
+  "2026": 0.0648,
+  "composto": 0.3405,
+  "sharpe": 0.599,
+  "t": 0.72,
+  "p": 0.7591,
+  "discesa": -0.335,
+  "n": 595,
+  "criterio": true
+ },
+ "50 posti da 4%": {
+  "2025": 0.3152,
+  "2026": 0.3788,
+  "composto": 0.8134,
+  "sharpe": 1.357,
+  "t": 1.88,
+  "p": 0.9987,
+  "discesa": -0.101,
+  "n": 758,
+  "criterio": true
+ },
+ "50 posti da 2%": {
+  "2025": 0.1341,
+  "2026": 0.1617,
+  "composto": 0.3175,
+  "sharpe": 1.322,
+  "t": 1.78,
+  "p": 0.9959,
+  "discesa": -0.05,
+  "n": 751,
+  "criterio": true
+ },
+ "20 posti da 5%": {
+  "2025": 0.2471,
+  "2026": 0.385,
+  "composto": 0.7272,
+  "sharpe": 1.469,
+  "t": 1.98,
+  "p": 0.9905,
+  "discesa": -0.124,
+  "n": 695,
+  "criterio": true
+ },
+ "scelta a caso": {
+  "2025": 0.3923,
+  "2026": 0.9506,
+  "composto": 1.7159,
+  "sharpe": 1.874,
+  "t": 2.25,
+  "p": 0.9866,
+  "discesa": -0.241,
+  "n": 642,
+  "criterio": true
+ },
+ "senza i 10 giorni migliori": {
+  "2025": -0.0631,
+  "2026": 0.1483,
+  "composto": 0.0758,
+  "sharpe": 0.234,
+  "t": 0.32,
+  "p": 0.6229,
+  "discesa": -0.292,
+  "n": 581,
+  "criterio": false
+ },
+ "senza le 10 monete migliori": {
+  "2025": 0.1152,
+  "2026": -0.0653,
+  "composto": 0.0423,
+  "sharpe": 0.199,
+  "t": 0.26,
+  "p": 0.6029,
+  "discesa": -0.299,
+  "n": 540,
+  "criterio": false
+ },
+ "senza i 10 giorni peggiori": {
+  "2025": 0.3657,
+  "2026": 2.175,
+  "composto": 3.3362,
+  "sharpe": 3.062,
+  "t": 3.88,
+  "p": 1.0,
+  "discesa": -0.181,
+  "n": 617,
+  "criterio": true
+ },
+ "senza le 10 monete migliori e le 10 peggiori": {
+  "2025": 0.4805,
+  "2026": 0.4213,
+  "composto": 1.1042,
+  "sharpe": 1.599,
+  "t": 2.2,
+  "p": 0.987,
+  "discesa": -0.195,
+  "n": 470,
+  "criterio": true
+ },
+ "distanza 10,8%": {
+  "2025": 0.162,
+  "2026": 0.0605,
+  "composto": 0.2323,
+  "sharpe": 0.444,
+  "t": 0.56,
+  "p": 0.7092,
+  "discesa": -0.369,
+  "n": 784,
+  "criterio": false
+ },
+ "distanza 13,2%": {
+  "2025": 0.6461,
+  "2026": 0.5144,
+  "composto": 1.493,
+  "sharpe": 1.703,
+  "t": 2.15,
+  "p": 0.9839,
+  "discesa": -0.274,
+  "n": 542,
+  "criterio": true
+ },
+ "distanza 9,6%": {
+  "2025": 0.0467,
+  "2026": 0.0584,
+  "composto": 0.1079,
+  "sharpe": 0.274,
+  "t": 0.33,
+  "p": 0.6278,
+  "discesa": -0.384,
+  "n": 984,
+  "criterio": false
+ },
+ "distanza 14,4%": {
+  "2025": 0.6594,
+  "2026": 0.7245,
+  "composto": 1.8615,
+  "sharpe": 1.941,
+  "t": 2.59,
+  "p": 0.9968,
+  "discesa": -0.229,
+  "n": 463,
+  "criterio": true
+ },
+ "tenuta 19,2 ore": {
+  "2025": 0.2736,
+  "2026": 0.7095,
+  "composto": 1.1773,
+  "sharpe": 1.482,
+  "t": 2.05,
+  "p": 0.9779,
+  "discesa": -0.233,
+  "n": 644,
+  "criterio": true
+ },
+ "tenuta 28,8 ore": {
+  "2025": 0.3421,
+  "2026": 0.6966,
+  "composto": 1.2771,
+  "sharpe": 1.603,
+  "t": 2.14,
+  "p": 0.9825,
+  "discesa": -0.224,
+  "n": 630,
+  "criterio": true
+ },
+ "livello di 10 minuti prima": {
+  "2025": 0.2376,
+  "2026": 0.4698,
+  "composto": 0.8191,
+  "sharpe": 1.177,
+  "t": 1.56,
+  "p": 0.9324,
+  "discesa": -0.248,
+  "n": 642,
+  "criterio": true
+ },
+ "giorni": {
+  "2025-02-03": 0.128,
+  "2025-09-22": 0.076,
+  "2025-11-21": 0.062,
+  "2026-06-05": 0.053,
+  "2026-09-23": 0.051,
+  "2026-01-31": 0.048,
+  "2025-08-14": 0.048,
+  "2026-08-26": 0.045,
+  "2026-08-13": 0.045,
+  "2026-06-30": 0.041
+ },
+ "monete": {
+  "BTWUSDT": 0.121,
+  "RIVERUSDT": 0.114,
+  "BRUSDT": 0.071,
+  "ESPORTSUSDT": 0.062,
+  "FUNUSDT": 0.061,
+  "EVAAUSDT": 0.059,
+  "USUSDT": 0.058,
+  "MYXUSDT": 0.055,
+  "HUSDT": 0.054,
+  "LIGHTUSDT": 0.053
+ },
+ "quote": {
+  "somma": 0.8271317404410609,
+  "dieci_giorni": 0.5975414636327254,
+  "dieci_monete": 0.7099554923004158,
+  "cinque_operazioni": 0.11113195848048651,
+  "media_posizione": {
+   "2025": 0.01779369047294561,
+   "2026": 0.011437553358038633
+  },
+  "vinte": {
+   "2025": 0.6242774566473989,
+   "2026": 0.6206896551724138
+  },
+  "casi": {
+   "2025": 173,
+   "2026": 464
+  }
+ }
+}

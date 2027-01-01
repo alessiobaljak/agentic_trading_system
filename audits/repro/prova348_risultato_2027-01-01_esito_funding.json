@@ -1,0 +1,19 @@
+{
+ "senza funding": {
+  "2025": 0.2059,
+  "2026": 0.3119,
+  "composto": 0.582,
+  "sharpe": 0.928,
+  "t": 1.22,
+  "p": 0.8854,
+  "discesa": -0.283,
+  "n": 637,
+  "criterio": true
+ },
+ "per_anno": {
+  "2025": 0.0824,
+  "2026": 0.1746
+ },
+ "operazioni_con_oltre_mezzo_punto": 17,
+ "somma_delle_10_maggiori": 0.128
+}

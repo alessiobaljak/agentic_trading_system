@@ -1,0 +1,174 @@
+{
+ "2025": {
+  "base": 0.302,
+  "severa": 0.281,
+  "perse": 30,
+  "perse_sottili": 30,
+  "somma_perse": 0.111,
+  "somma_perse_sottili": 0.111,
+  "nuove": 15,
+  "somma_nuove": 0.106,
+  "comuni": 143,
+  "costo_copertura_e_altro": -0.016,
+  "perse_che_pesano": [
+   [
+    "HUSDT",
+    "2025-11-26",
+    0.014
+   ],
+   [
+    "VINEUSDT",
+    "2025-04-12",
+    0.014
+   ],
+   [
+    "WLDUSDT",
+    "2025-02-03",
+    0.014
+   ],
+   [
+    "AIAUSDT_prima_del_2026-01-20",
+    "2025-11-03",
+    0.014
+   ],
+   [
+    "FARTCOINUSDT",
+    "2025-06-03",
+    0.014
+   ],
+   [
+    "PNUTUSDT",
+    "2025-05-10",
+    0.013
+   ]
+  ],
+  "nuove_che_pesano": [
+   [
+    "LAYERUSDT",
+    "2025-05-06",
+    -0.011
+   ],
+   [
+    "MYXUSDT",
+    "2025-10-06",
+    -0.002
+   ],
+   [
+    "NEIROUSDT",
+    "2025-03-08",
+    -0.001
+   ],
+   [
+    "MYXUSDT",
+    "2025-09-15",
+    0.001
+   ],
+   [
+    "VOXELUSDT",
+    "2025-05-02",
+    0.002
+   ],
+   [
+    "ARCUSDT",
+    "2025-04-03",
+    0.003
+   ],
+   [
+    "PIPPINUSDT",
+    "2025-12-16",
+    0.004
+   ],
+   [
+    "MYXUSDT",
+    "2025-09-12",
+    0.013
+   ]
+  ]
+ },
+ "2026": {
+  "base": 0.525,
+  "severa": 0.056,
+  "perse": 92,
+  "perse_sottili": 86,
+  "somma_perse": 0.135,
+  "somma_perse_sottili": 0.229,
+  "nuove": 65,
+  "somma_nuove": -0.266,
+  "comuni": 372,
+  "costo_copertura_e_altro": -0.068,
+  "perse_che_pesano": [
+   [
+    "RIVERUSDT",
+    "2026-01-27",
+    0.025
+   ],
+   [
+    "COTIUSDT",
+    "2026-08-13",
+    0.018
+   ],
+   [
+    "HOMEUSDT",
+    "2026-07-18",
+    0.017
+   ],
+   [
+    "RIVERUSDT",
+    "2026-04-13",
+    0.016
+   ],
+   [
+    "BTWUSDT",
+    "2026-12-23",
+    0.014
+   ],
+   [
+    "FIGHTUSDT",
+    "2026-12-01",
+    0.014
+   ]
+  ],
+  "nuove_che_pesano": [
+   [
+    "BULLAUSDT",
+    "2026-12-04",
+    -0.088
+   ],
+   [
+    "POWERUSDT",
+    "2026-03-02",
+    -0.083
+   ],
+   [
+    "AINUSDT",
+    "2026-11-05",
+    -0.058
+   ],
+   [
+    "SKYAIUSDT",
+    "2026-06-02",
+    -0.045
+   ],
+   [
+    "SIRENUSDT",
+    "2026-03-26",
+    -0.039
+   ],
+   [
+    "AKEUSDT",
+    "2026-10-30",
+    -0.037
+   ],
+   [
+    "BEATUSDT",
+    "2026-06-15",
+    -0.025
+   ],
+   [
+    "RIVERUSDT",
+    "2026-01-16",
+    -0.024
+   ]
+  ]
+ }
+}
