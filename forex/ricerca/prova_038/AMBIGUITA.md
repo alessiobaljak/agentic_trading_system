@@ -26,3 +26,12 @@ La fonte non dà i prezzi del petrolio (WTIUSD) dopo il 1° dicembre 2023.
 | Notizie forti e banche centrali, per 3 | finestre fisse del README e `banche_centrali.csv` |
 | Interessi della notte | `spese.notte`, solo se un buco obbliga a passare le 17:00 |
 | Lira turca a 20 punti in più | non serve: nessuna lira nelle 20 coppie |
+
+## Come è stato chiuso il blocco sul petrolio (scritto alle 18:01 UTC, prima di ogni rendimento)
+La sessione principale ha aggiunto in fondo a `/home/user/agentic_trading_system/forex/ricerca/prova_038/REGOLE.md` (salvato in git) che la guida del petrolio è il Brent (`BCOUSD`) per tutto il 2016-2024; il WTI non si usa. Controllo dei dati: `controllo_brent.py` e `controllo_brent.csv`. Le letture 1-8 valgono con BCOUSD al posto di WTIUSD. La tabella delle spese qui sopra vale; il motore è `motore.py`.
+
+## Letture aggiunte (stessa ora, prima di ogni rendimento)
+9. La pausa del Brent (17-20, fino alle 21 a marzo 2019) non è una candela mancante: per il petrolio la lettura 2 guarda le ore dalle 21:00 di New York in poi, per l'oro dalle 18:00.
+10. Banche centrali: tutte le riunioni di `banche_centrali.csv` valgono per tutte le coppie.
+11. Ogni posizione è 0,25 volte il conto di inizio giorno; in giornata il guadagno è in frazione senza cambio (il cambio del giorno prima è lo stesso all'entrata e all'uscita).
+12. Perdita dentro il giorno: somma, minuto per minuto, del prezzo peggiore del minuto di ogni posizione aperta (lettura prudente).

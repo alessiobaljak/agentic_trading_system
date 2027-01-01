@@ -2,3 +2,8 @@ ora_utc,versione,stato,operazioni,rendimento_annuo,sharpe,t_robusto,probabilita,
 2027-01-01 17:55,A,non eseguita,,,,,,controllo dei dati fallito: manca il petrolio da dicembre 2023 a dicembre 2024
 2027-01-01 17:55,B,non eseguita,,,,,,controllo dei dati fallito: manca il petrolio da dicembre 2023 a dicembre 2024
 2027-01-01 17:55,C,non eseguita,,,,,,controllo dei dati fallito: manca il petrolio da dicembre 2023 a dicembre 2024
+2027-01-01 18:07,A,eseguita,9297,-0.07061,-1.908,-5.578,0.000,Brent come guida del petrolio
+2027-01-01 18:07,B,eseguita,7457,-0.07761,-1.765,-4.732,0.000,Brent come guida del petrolio
+2027-01-01 18:07,C,eseguita,14001,-0.11644,-2.039,-6.095,0.000,Brent come guida del petrolio
+2027-01-01 18:07,controllo,controllo (non conta),10994,-0.09772,-2.320,-6.637,,scosse spostate al giorno dopo
+2027-01-01 18:07,doppia,controllo (non conta),9297,-0.16312,-4.496,-11.263,,versione A con differenza doppia
