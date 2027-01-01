@@ -1,6 +1,6 @@
 {
  "nota": "Le domande della sessione crypto per il proprietario, mostrate in dashboard («Domande per te»). Regole in domande/README.md.",
- "aggiornato": "2027-01-01T13:46:00Z",
+ "aggiornato": "2027-01-01T16:27:00Z",
  "domande": [
   {
    "id": "leva-conto-vero",
@@ -22,22 +22,22 @@
    "quandoVuoi": false
   },
   {
-   "id": "soglie-soldi-veri",
-   "titolo": "Vanno bene le soglie per passare ai soldi veri?",
+   "id": "soglie-approvate",
+   "titolo": "Approvi i cinque semafori prima dei soldi veri?",
    "del": "2027-01-01",
-   "testo": "Senza soglie approvate il confronto del lunedì non può mai dire sì o no. La pagina intera è docs/soglie_soldi_veri.md.",
+   "testo": "Sono cinque controlli scritti prima. Il conto vero può partire solo se sono tutti verdi, e comunque solo quando lo dici tu. Servono a non decidere d'istinto, né io né tu, dopo una settimana buona o una cattiva. Oggi due sono verdi, uno si misura fra fine gennaio e inizio febbraio, uno è appena fuori e uno è da completare.",
    "punti": [
-    "Sul passato: ogni anno in guadagno e caduta non oltre −32% (oltre, solo con il tuo sì scritto).",
-    "In avanti: 28 giorni di paper a prezzi veri, al massimo 1 punto peggio del calcolo.",
-    "Ordini: almeno 9 su 10 al prezzo voluto.",
-    "Il conto vende tutto e aspetta il tuo sì se scatta lo stop al 200%, al secondo stop in un anno al 300%, o dopo 12 mesi in perdita.",
-    "Alcune soglie le ho riscritte dopo aver visto i numeri: nella pagina sono segnate una per una."
+    "Il passato è solido: ogni anno in guadagno e mai una caduta oltre il 32%. Oggi: verde al 200%, rosso al 300%.",
+    "Il conto finto fa quello che dice il calcolo: in 28 giorni al massimo 1 punto peggio. Si misura fra il 26 gennaio e il 1° febbraio.",
+    "Gli ordini funzionano: almeno 9 su 10 al prezzo voluto, spese vicine a quelle previste. Oggi: gli ordini sì (95 su 100), le spese appena sopra.",
+    "Le monete si possono comprare tutte: al massimo il 3% manca. Oggi: verde, non ne manca nessuna.",
+    "C'è un freno: il conto vende tutto da solo a −35%, e nei casi gravi aspetta il tuo sì per ripartire. Una parte è ancora da scrivere nel codice."
    ],
-   "consiglio": "Sì: sono severe ma si possono rispettare.",
-   "seNo": "il confronto del lunedì continua senza un verdetto.",
+   "consiglio": "Sì: sono severi ma si possono rispettare.",
+   "seNo": "il confronto del lunedì continua senza poter dire né sì né no.",
    "opzioni": [
     "Sì, approvo",
-    "No, prima spiegami meglio"
+    "No, ne vorrei cambiare uno"
    ],
    "quandoVuoi": false
   },
@@ -106,6 +106,13 @@
  "daFareTitolo": "Prima di accendere il conto vero, quando lo decidi tu",
  "risposte": [
   {
+   "id": "soglie-soldi-veri",
+   "titolo": "Vanno bene le soglie per passare ai soldi veri?",
+   "risposta": "Spiegami cosa sono e cosa servono ?",
+   "del": "2027-01-01",
+   "fatto": "Spiegate in chat e riscritte in parole semplici: la domanda nuova è «Approvi i cinque semafori prima dei soldi veri?»."
+  },
+  {
    "id": "revisione-agenti",
    "titolo": "Faccio le cinque aggiunte della revisione degli agenti?",
    "risposta": "Fai tutte e cinque.",
@@ -164,13 +171,6 @@
    "risposta": "Se ordini sotto non hanno passato toglile, ma questa idea mi piaceva, cercane altre così.",
    "del": "2026-12-29",
    "fatto": "Tolte dal paper e dalla dashboard, lo storico resta salvato. La ricerca di altre idee con ordini in attesa continua."
-  },
-  {
-   "titolo": "Quale strategia per il conto vero?",
-   "risposta": "Per gennaio aspettiamo, preferisco avere più dati da confrontare.",
-   "del": "2026-12-25",
-   "fatto": "Il conto vero resta spento. Il confronto arriva ogni lunedì; te lo richiedo quando ci sono abbastanza settimane.",
-   "id": "strategia-vera"
   }
  ]
 }

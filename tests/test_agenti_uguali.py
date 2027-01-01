@@ -63,10 +63,11 @@ def test_gli_incarichi_fissi_ci_sono_per_tutte_le_aree_e_non_hanno_risultati():
 
 def test_il_controllo_del_lunedi_gira_e_conosce_tutti_gli_agenti():
     from scripts import parita_aree as pa
-    assert PER_TUTTI <= set(pa.AGENTI) and set(pa.AREE) == {"crypto", "azioni"}
+    assert PER_TUTTI <= set(pa.AGENTI) and set(pa.AREE) == {"crypto", "azioni", "forex"}
     assert "scripts.parita_aree" in (RADICE / "REGOLE_COMUNI.md").read_text(encoding="utf-8")
     prove = pa.regole_prima({"research/programma7/PRIMA.md": (2, 0.0), "research/programma7/RISULTATI_PRIMA.md": (2, 0.0),
-                             "stock/ricerca/prova_224/RISULTATI.md": (3, 0.0)})
+                             "stock/ricerca/prova_224/RISULTATI.md": (3, 0.0), "forex/ricerca/prova_001/REGOLE.md": (3, 0.0), "forex/ricerca/prova_001/RISULTATI.md": (4, 0.0)})
+    assert prove["forex"] == (["001"], [])
     assert prove["crypto"] == (["prima"], ["prima"])                    # regole e risultato nello stesso salvataggio: da guardare
 
 

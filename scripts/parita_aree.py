@@ -1,4 +1,4 @@
-"""Le due sessioni lavorano allo stesso modo? (il proprietario, 31 dicembre 2026: «le due sessioni crypto e stock devono seguire stessi processi, protocollo, agenti
+"""Le tre sessioni (crypto, azioni e, dal 1° gennaio 2027, forex) lavorano allo stesso modo? (il proprietario, 31 dicembre 2026: «le due sessioni crypto e stock devono seguire stessi processi, protocollo, agenti
 e modi di lavorare»; `REGOLE_COMUNI.md`, sezioni 5 e 5b). Guarda i fatti nella storia di git, non le intenzioni, e scrive `docs/parita_aree.md`.
 
 Uso: `python3 -m scripts.parita_aree` (ogni lunedì, dopo il confronto e il capitale). Uscita 1 se un'area è fuori regola."""
@@ -22,17 +22,22 @@ AREE = {
     "azioni": {"incarichi": "stock/INCARICHI.md", "domande": "domande/azioni.json", "vault": "stock/VAULT.md",
                "blocco_paper": "stock/paper/ordine.py", "ordini": ["stock/servizio", "stock/demo2", "stock/demo_notte"],
                "revisioni_ordini": ["stock/revisioni/*demo*", "stock/revisioni/*servizio*", "stock/revisioni/*ordine*", "stock/revisioni/*leva*"]},
+    "forex": {"incarichi": "forex/INCARICHI.md", "domande": "domande/forex.json", "vault": "forex/VAULT.md",
+              "blocco_paper": "forex/ricerca/vault.py", "ordini": ["forex/servizio"], "revisioni_ordini": ["forex/revisioni/*servizio*", "forex/revisioni/*ordini*"]},
 }
+# finché nel forex non c'è una strategia nel paper, chi lavora su quelle accese non ha niente da fare: si dice, e non è un guaio
+SENZA_STRATEGIE = {"forex"} - {a for a in ("forex",) if any((RADICE / a / "paper").glob("*.csv")) or any((RADICE / a / "paper").glob("*.json"))}
+ASPETTANO = {"strategy-improver", "strategy-combiner", "gate2-reconciler", "portfolio-allocator"}
 # agente -> (ogni quanti giorni al massimo, percorsi delle sue tracce per area); None = si chiama quando serve, si riporta e basta
 AGENTI = {
-    "chi cerca": (2, {"crypto": ["research/scout"], "azioni": ["stock/ricerca/*/REGOLE.md"]}),
-    "chi calcola": (3, {"crypto": ["research/programma7/RISULTATI_*.md"], "azioni": ["stock/ricerca/*/RISULTATI*.md"]}),
-    "backtest-auditor": (None, {"crypto": ["audits/reports"], "azioni": ["stock/revisioni/*prova*.md"]}),
-    "strategy-improver": (2, {"crypto": ["research/miglioramenti/LOG.md"], "azioni": ["stock/miglioramenti"]}),
-    "strategy-combiner": (9, {"crypto": ["research/insieme"], "azioni": ["stock/insieme"]}),
-    "gate2-reconciler": (9, {"crypto": ["gate2/reports"], "azioni": ["stock/revisioni/*confronto*"]}),
-    "portfolio-allocator": (9, {"crypto": ["allocazione/reports"], "azioni": ["stock/revisioni/*capitale*"]}),
-    "live-path-reviewer": (None, {"crypto": ["reviews/reports"], "azioni": ["stock/revisioni/*demo*", "stock/revisioni/*servizio*"]}),
+    "chi cerca": (2, {"crypto": ["research/scout"], "azioni": ["stock/ricerca/*/REGOLE.md"], "forex": ["forex/ricerca/*/REGOLE.md"]}),
+    "chi calcola": (3, {"crypto": ["research/programma7/RISULTATI_*.md"], "azioni": ["stock/ricerca/*/RISULTATI*.md"], "forex": ["forex/ricerca/*/RISULTATI*.md"]}),
+    "backtest-auditor": (None, {"crypto": ["audits/reports"], "azioni": ["stock/revisioni/*prova*.md"], "forex": ["forex/revisioni"]}),
+    "strategy-improver": (2, {"crypto": ["research/miglioramenti/LOG.md"], "azioni": ["stock/miglioramenti"], "forex": ["forex/miglioramenti"]}),
+    "strategy-combiner": (9, {"crypto": ["research/insieme"], "azioni": ["stock/insieme"], "forex": ["forex/insieme"]}),
+    "gate2-reconciler": (9, {"crypto": ["gate2/reports"], "azioni": ["stock/revisioni/*confronto*"], "forex": ["forex/revisioni/*confronto*"]}),
+    "portfolio-allocator": (9, {"crypto": ["allocazione/reports"], "azioni": ["stock/revisioni/*capitale*"], "forex": ["forex/revisioni/*capitale*"]}),
+    "live-path-reviewer": (None, {"crypto": ["reviews/reports"], "azioni": ["stock/revisioni/*demo*", "stock/revisioni/*servizio*"], "forex": ["forex/revisioni/*ordini*", "forex/revisioni/*servizio*"]}),
 }
 
 
@@ -52,7 +57,7 @@ def prime_volte(adesso: float) -> dict:
     out: dict = {}
     ora = n = 0
     for r in git("log", "--reverse", "--no-merges", f"--since={int(adesso - GIORNI * GIORNO)}", "--diff-filter=A", "--name-only", "--format=@%ct", "--",
-                 "research/programma7", "stock/ricerca", "stock/insieme").splitlines():
+                 "research/programma7", "stock/ricerca", "stock/insieme", "forex/ricerca").splitlines():
         if r.startswith("@"):
             ora, n = float(r[1:]), n + 1
         elif r:
@@ -62,12 +67,12 @@ def prime_volte(adesso: float) -> dict:
 
 def regole_prima(file: dict) -> dict:
     """{area: (prove controllate, prove con il risultato salvato prima o insieme alle regole)}."""
-    out = {"crypto": ([], []), "azioni": ([], [])}
+    out = {a: ([], []) for a in AREE}
     for f, (n, _) in file.items():
         if (m := re.fullmatch(r"research/programma7/RISULTATI_([A-Z_0-9]+)\.md", f)):
             area, regole, nome = "crypto", f"research/programma7/{m[1]}.md", m[1].lower()
-        elif (m := re.fullmatch(r"stock/ricerca/prova_(\d+)/RISULTATI\.md", f)):
-            area, regole, nome = "azioni", f"stock/ricerca/prova_{m[1]}/REGOLE.md", m[1]
+        elif (m := re.fullmatch(r"(stock|forex)/ricerca/prova_(\d+)/RISULTATI\.md", f)):
+            area, regole, nome = {"stock": "azioni", "forex": "forex"}[m[1]], f"{m[1]}/ricerca/prova_{m[2]}/REGOLE.md", m[2]
         else:
             continue
         if not (RADICE / regole).exists():
@@ -135,11 +140,12 @@ def controlla(adesso: float | None = None) -> tuple[list, list]:
 
     esame = (RADICE / "research/programma6/asticella.py").read_text(encoding="utf-8"), (RADICE / "stock/ricerca/giudizio.py").read_text(encoding="utf-8")
     ammessi = {"crypto": 0 if "ogni_anno_positivo" in esame[0] else None, "azioni": int(m[1]) if (m := re.search(r"^ANNI_AMMESSI = (\d+)", esame[1], re.M)) else None}
+    ammessi["forex"] = 0 if "if neg: motivi.append(" in (RADICE / "forex/ricerca/esame.py").read_text(encoding="utf-8") else None
     riga("Anni in perdita ammessi nell'esame (il proprietario, 31 dicembre 2026: nessuno)", {a: (ammessi[a] == 0, "nessuno" if ammessi[a] == 0 else f"{ammessi[a]}") for a in AREE})
 
-    persi = con_anni_in_perdita()
+    persi = {"forex": {}} | con_anni_in_perdita()
     riga("Strategie accese con un anno in perdita (in dashboard, dal 2021)",
-         {a: (not persi[a], "nessuna, oltre a quelle tenute dal proprietario" if not persi[a] else "; ".join(f"{n} ({', '.join(f'{k} {v:+.1%}' for k, v in x.items())})" for n, x in persi[a].items())) for a in AREE})
+         {a: (not persi[a], "nessuna strategia accesa" if a in SENZA_STRATEGIE else "nessuna, oltre a quelle tenute dal proprietario" if not persi[a] else "; ".join(f"{n} ({', '.join(f'{k} {v:+.1%}' for k, v in x.items())})" for n, x in persi[a].items())) for a in AREE})
 
     def domande(a: str) -> tuple:
         d = json.loads((RADICE / AREE[a]["domande"]).read_text(encoding="utf-8"))
@@ -149,12 +155,15 @@ def controlla(adesso: float | None = None) -> tuple[list, list]:
     def ordini(a: str) -> tuple:
         codice, rev = ultimo(AREE[a]["ordini"], solo_py=True), ultimo(AREE[a]["revisioni_ordini"])
         bene = codice is None or (rev is not None and codice <= rev + 6 * 3600)
-        return (bene, "ultimo cambio già rivisto" if bene else f"codice cambiato {(codice - (rev or 0)) / GIORNO:.0f} giorni dopo l'ultima revisione")
+        return (bene, "nessun codice degli ordini" if codice is None else "ultimo cambio già rivisto" if bene else f"codice cambiato {(codice - (rev or 0)) / GIORNO:.0f} giorni dopo l'ultima revisione")
     riga("Codice degli ordini passato dal revisore", {a: ordini(a) for a in AREE})
 
     for nome, (massimo, dove) in AGENTI.items():
         esiti = {}
         for a in AREE:
+            if a in SENZA_STRATEGIE and nome in ASPETTANO:
+                esiti[a] = (True, "non serve ancora")
+                continue
             u = ultimo(dove[a])
             g = None if u is None else (adesso - u) / GIORNO
             esiti[a] = (massimo is None or (g is not None and g <= massimo), "mai" if g is None else "oggi" if g < 1 else f"{g:.0f} giorni fa")
@@ -164,10 +173,10 @@ def controlla(adesso: float | None = None) -> tuple[list, list]:
 
 def main() -> int:
     righe, guai = controlla()
-    t = [f"# Le due sessioni lavorano allo stesso modo?\n\nGenerato il {time.strftime('%Y-%m-%d %H:%M', time.gmtime())} UTC da `scripts/parita_aree.py`, ogni lunedì. Regole: `REGOLE_COMUNI.md`, sezioni 5 e 5b.\n",
-         "**Tutto in regola.**\n" if not guai else "**Da sistemare:**\n" + "\n".join(f"* {g}" for g in guai) + "\n", "| Punto | Crypto | Azioni |\n|---|---|---|"]
-    USCITA.write_text("\n".join(t) + "\n" + "\n".join(f"| {a} | {b} | {c} |" for a, b, c in righe) + "\n", encoding="utf-8")
-    print("\n".join(f"{a}: {b} | {c}" for a, b, c in righe))
+    t = [f"# Le tre sessioni lavorano allo stesso modo?\n\nGenerato il {time.strftime('%Y-%m-%d %H:%M', time.gmtime())} UTC da `scripts/parita_aree.py`, ogni lunedì. Regole: `REGOLE_COMUNI.md`, sezioni 5 e 5b.\n",
+         "**Tutto in regola.**\n" if not guai else "**Da sistemare:**\n" + "\n".join(f"* {g}" for g in guai) + "\n", "| Punto | Crypto | Azioni | Forex |\n|---|---|---|---|"]
+    USCITA.write_text("\n".join(t) + "\n" + "\n".join(f"| {' | '.join(r)} |" for r in righe) + "\n", encoding="utf-8")
+    print("\n".join(f"{r[0]}: {' | '.join(r[1:])}" for r in righe))
     print("tutto in regola" if not guai else f"{len(guai)} da sistemare")
     return 1 if guai else 0
 
