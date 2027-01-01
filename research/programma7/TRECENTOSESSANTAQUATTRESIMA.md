@@ -60,5 +60,12 @@ Il segnale acceso nelle settimane di discesa (soldi arrivati per coprire margini
 Regole com'erano, nessun cambio.
 La 227 non è mai stata calcolata: questa prende il suo posto.
 
-## Chiuso prima del calcolo
-Lo riempie la sessione principale dopo la verifica.
+## Chiuso prima del calcolo (sessione principale, 1° gennaio 2027, dopo la verifica di strategy-researcher; nessun rendimento calcolato)
+1. **Ultimo lunedì**: il 30 dicembre 2024 si chiude e non si apre (metodo, punto 21). Casi corretti nel 2024: A 30 settimane e 14 ingressi, B 38 settimane.
+2. **Terzo più alto (C)**: acceso se il valore è strettamente sopra il quantile 2/3 (interpolazione lineare) dei 52 valori dei lunedì precedenti, tutti presenti.
+3. **Somme**: 7 e 28 righe che finiscono con quella della domenica; salto = strettamente oltre 1 miliardo per ogni moneta e giorno; somma esattamente zero = spento; divisore di C = USDT più USDC, saldo grezzo, alla riga di 7 giorni prima di quella domenica.
+4. **1-3 gennaio 2021**: si apre secondo la decisione di lunedì 28 dicembre 2020; è fuori dall'esame.
+5. **Riferimento**: 50% Bitcoin e 50% Ether riportati ogni lunedì, stessi giorni, spese, funding e minimi.
+6. **Segnale spostato a caso**: rotazione circolare della serie acceso/spento dei lunedì dal 4 gennaio 2021, scarto a caso fra 1 e N−1 settimane, per ogni versione; 200 estrazioni, seme 364.
+7. **2019-2020**: con `lettori.pronti_2018_2020()`, senza scaricare; fine alla chiusura del 27 dicembre 2020, spese 0,15% per lato. Informano.
+8. Se una versione passa, i dieci giorni peggiori al minuto: si possono scaricare solo i minuti che mancano.
