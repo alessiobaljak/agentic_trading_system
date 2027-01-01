@@ -40,6 +40,22 @@ export interface StatoDettaglio extends StatoRamo {
   casi_in_attesa?: number;
   media_a_caso?: number | null;
   stop?: number;
+  /** solo le monete che crollano (paper_crolli.py): quota di ordini che si sarebbero riempiti per intero, e su quanti */
+  pieni?: number | null;
+  misurati?: number;
+}
+
+/** Un acquisto delle monete che crollano da sole: senza `px` è ancora aperto. */
+export interface Crollo {
+  id: string;
+  s: string;
+  entrata: number;
+  L: number;
+  valore: number;
+  px?: number;
+  uscita?: number;
+  tipo?: string;
+  netto?: number;
 }
 
 /** Un caso delle monete di tendenza: la prima gamba è la venduta, le altre le dieci comprate. */
@@ -101,11 +117,12 @@ export interface Dettaglio {
   aperte: Operazione[];
   chiuse: Operazione[];
   casi: Caso[];
+  crolli: Crollo[];
   arrivato: boolean;
 }
 
 const VUOTO: Dettaglio = {
-  stato: null, giorni: null, diario: null, ribilancio: null, pesi: null, confronto: null, aperte: [], chiuse: [], casi: [], arrivato: false,
+  stato: null, giorni: null, diario: null, ribilancio: null, pesi: null, confronto: null, aperte: [], chiuse: [], casi: [], crolli: [], arrivato: false,
 };
 
 /** I dati della strategia scelta, letti in diretta; si riparte da zero quando cambia la strategia. */
@@ -141,6 +158,8 @@ export function useDettaglio(def: DefStrategia): Dettaglio {
       // gli ordini in attesa sotto il prezzo: nessun peso voluto e nessun confronto
     } else if (def.casi) {
       stop.push(onValue(query(ref(db, `${ramo}/casi`), orderByKey(), limitToLast(40)), (x) => metti('casi', Object.values((x.val() ?? {}) as Record<string, Caso>))));
+    } else if (def.crolli) {
+      stop.push(onValue(query(ref(db, `${ramo}/casi`), orderByKey(), limitToLast(40)), (x) => metti('crolli', Object.values((x.val() ?? {}) as Record<string, Crollo>))));
     } else if (def.tipo === 'demo') {
       // il demo esegue la decisione del suo paper (demo_binance: G1; demo_binance_2: F5 con la tendenza e il tetto al 50%)
       stop.push(onValue(ref(db, `${def.segue ?? 'paper_g1'}/posizioni`), (x) => metti('pesi', x.val())));
@@ -152,7 +171,7 @@ export function useDettaglio(def: DefStrategia): Dettaglio {
       stop.push(onValue(query(ref(db, 'paper_eventi/chiuse'), orderByKey(), limitToLast(30)), (x) => metti('chiuse', lista(x.val()))));
     }
     return () => stop.forEach((f) => f());
-  }, [ramo, ramoDopo, def.tipo, def.segue, def.rete, def.casi]);
+  }, [ramo, ramoDopo, def.tipo, def.segue, def.rete, def.casi, def.crolli]);
   return useMemo(() => (def.dal28 ? { ...d, stato: unisciStato(def, d.stato, dopo.stato), giorni: unisciGiorni(def, d.giorni, dopo.giorni) } : d), [def, d, dopo]);
 }
 

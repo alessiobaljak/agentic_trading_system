@@ -62,7 +62,7 @@ def test_un_conto_solo_per_strategia_con_lo_storico_di_sempre():
     testo = (RADICE / "dashboard" / "app" / "lib" / "strategie.ts").read_text(encoding="utf-8")
     valori = dict(re.findall(r"(\w+): ([\d.]+)", re.search(r"const VALORE_AL_28: Record<string, number> = \{([^}]+)\}", testo)[1]))
     assert set(valori) == set(STRATEGIE) and all(9000 < float(v) < 12000 for v in valori.values()) and f"`{RAMO_MERCATO}/${{nome}}`" in testo
-    assert "vecchio" not in testo and testo.count(RAMO_MERCATO + "/") <= 4          # nessuna scheda in più per i conti nuovi
+    assert "vecchio" not in testo and testo.count(RAMO_MERCATO + "/") <= 5          # nessuna scheda in più per i conti di sempre; le due strategie nate lì (tendenza, crolli) hanno la loro
     for ramo, pagina in (("paper_f5", "f5"), ("paper_g1", "g1"), ("paper_g11", "g11"), ("paper_g1n", "g1neutra")):
         assert f"ramo: '{ramo}', pagina: '{pagina}'" in testo
     assert all(f"ramo: 'paper_come_demo/{n}'" in testo for n in RETI)

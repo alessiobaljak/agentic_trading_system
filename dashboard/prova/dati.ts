@@ -316,6 +316,12 @@ export function creaDati(scenario: string | null): Albero {
         id: `c${9 - i}`, s, posto: 3 + i, ingresso: adesso - Number(h) * 3600, stato: r == null ? 'aperto' : 'chiuso', ...(r == null ? {} : { lordo: r, uscita: adesso - (Number(h) - 72) * 3600, stop: Number(r) < -0.2 }),
         gambe: [s, 'M1USDT', 'SUIUSDT', 'ADAUSDT', 'XRPUSDT', 'DOGEUSDT', 'APTUSDT', 'ARBUSDT', 'OPUSDT', 'TIAUSDT', 'SEIUSDT'].map((x) => ({ s: x, dentro: 1 })),
       }])),
+    }, crolli: {
+      stato: { stato: 'acceso', equity: 1_018.7, capitale_iniziale: 1_000, conto_ridotto: 1_000, rendimento: 0.0187, long: 2, short: 1, casi_aperti: 2, operazioni_chiuse: 3, media_a_caso: 0.031, pieni: 1, misurati: 5, massimo: 1_018.7, aggiornato: adesso - 300 },
+      giorni: { [g(2)]: 1_000, [g(1)]: 1_011.2, [g(0)]: 1_018.7 },
+      casi: Object.fromEntries([['GOATUSDT', null, 3, ''], ['1000BONKUSDT', null, 9, ''], ['ONDOUSDT', 15.03, 30, 'limite'], ['LAYERUSDT', -14.45, 52, 'tempo'], ['OMUSDT', 8.12, 60, 'apertura']].map(([s, r, h, t], i) => [`k${9 - i}`, {
+        id: `k${9 - i}`, s, entrata: adesso - Number(h) * 3600, L: 1, valore: 101, ...(r == null ? {} : { px: 1.1, netto: r, tipo: t, uscita: adesso - (Number(h) - 12) * 3600 }),
+      }])),
     }, ...Object.fromEntries((['f5', 'g1', 'g11', 'g1n', 'g1t', 'g1tm', 'f5t', 'f5tc', 'f5tb', 'f5tl'] as const).map((n, i) => [n, {
       stato: { stato: 'acceso', equity: 1023.11 + 6 * (i % 4) - 5 * i, capitale_iniziale: 1_000, conto_ridotto: 1_000, long: 31, short: 25, limite_eseguiti: 54, limite_totali: 56, aggiornato: adesso - 600 },
       giorni: { '2026-12-28': 1008.1, [g(0)]: 1023.11 + 6 * (i % 4) - 5 * i },

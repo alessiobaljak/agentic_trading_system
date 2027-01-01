@@ -1,0 +1,4 @@
+ora_utc,versione,parametri,operazioni,annuo,discesa,sharpe,spese_dollari,esito
+2027-01-01 12:25,V1,"8% per caso, massimo 15, IWM 50%, uscita 126",,,,,,"non eseguita: prova non misurabile (41 casi, meno di 150)"
+2027-01-01 12:25,V2,"10% per caso, massimo 10, senza copertura, uscita 126",,,,,,"non eseguita: prova non misurabile (41 casi, meno di 150)"
+2027-01-01 12:25,V3,"come V1, uscita 63",,,,,,"non eseguita: prova non misurabile (41 casi, meno di 150)"
