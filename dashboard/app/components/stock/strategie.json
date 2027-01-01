@@ -17069,9 +17069,14 @@
   {
    "numero": 351,
    "nome": "Comprare la sera chi crolla senza notizie della società e vendere al mattino",
-   "esito": "in corso",
-   "perche": "in calcolo",
-   "motivi": [],
+   "esito": "no",
+   "perche": "B (−18,4% contro 14,7% l'anno: il prezzo la mattina dopo non torna su)",
+   "motivi": [
+    {
+     "lettera": "B",
+     "frase": "Non c'è proprio un vantaggio"
+    }
+   ],
    "con_numeri": false,
    "riga_tabella": null,
    "versione": null,
