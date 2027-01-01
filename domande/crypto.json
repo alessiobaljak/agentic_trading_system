@@ -1,7 +1,46 @@
 {
  "nota": "Le domande della sessione crypto per il proprietario, mostrate in dashboard («Domande per te»). Regole in domande/README.md.",
- "aggiornato": "2027-01-01T12:36:00Z",
+ "aggiornato": "2027-01-01T13:46:00Z",
  "domande": [
+  {
+   "id": "leva-conto-vero",
+   "titolo": "Con quanta leva parte il conto vero, quando partirà?",
+   "del": "2027-01-01",
+   "testo": "Il conto vero resta spento finché non lo dici tu. Serve saperlo ora perché il conto paper di prova deve girare 28 giorni alla stessa leva. Numeri dal 2021 al 2026, con lo stop a −35%.",
+   "punti": [
+    "Mesi e anni in guadagno sono uguali: F5 50 mesi su 72 e 6 anni su 6, sia al 200% sia al 300%.",
+    "Caduta più grande di F5: −29% al 200%, −45% al 300%. F5 con la tendenza e il tetto: −27% e −53%.",
+    "Lo stop al 200% non è mai scattato; al 300% 3 volte con F5 e 5 con la tendenza.",
+    "Con 300% i soldi finali sono molti di più quando va bene: F5 da 1.000 a 102.000 invece di 29.000."
+   ],
+   "consiglio": "200% per i primi tre mesi, poi 300% se le soglie tengono.",
+   "seNo": "resta il 300% che hai già scelto a dicembre.",
+   "opzioni": [
+    "200% per i primi tre mesi",
+    "300% da subito"
+   ],
+   "quandoVuoi": false
+  },
+  {
+   "id": "soglie-soldi-veri",
+   "titolo": "Vanno bene le soglie per passare ai soldi veri?",
+   "del": "2027-01-01",
+   "testo": "Senza soglie approvate il confronto del lunedì non può mai dire sì o no. La pagina intera è docs/soglie_soldi_veri.md.",
+   "punti": [
+    "Sul passato: ogni anno in guadagno e caduta non oltre −32% (oltre, solo con il tuo sì scritto).",
+    "In avanti: 28 giorni di paper a prezzi veri, al massimo 1 punto peggio del calcolo.",
+    "Ordini: almeno 9 su 10 al prezzo voluto.",
+    "Il conto vende tutto e aspetta il tuo sì se scatta lo stop al 200%, al secondo stop in un anno al 300%, o dopo 12 mesi in perdita.",
+    "Alcune soglie le ho riscritte dopo aver visto i numeri: nella pagina sono segnate una per una."
+   ],
+   "consiglio": "Sì: sono severe ma si possono rispettare.",
+   "seNo": "il confronto del lunedì continua senza un verdetto.",
+   "opzioni": [
+    "Sì, approvo",
+    "No, prima spiegami meglio"
+   ],
+   "quandoVuoi": false
+  },
   {
    "id": "nove-scelte",
    "titolo": "Vanno bene le nove regole per i casi limite del conto vero?",
@@ -71,7 +110,7 @@
    "titolo": "Faccio le cinque aggiunte della revisione degli agenti?",
    "risposta": "Fai tutte e cinque.",
    "del": "2027-01-01",
-   "fatto": "Partite subito. L'obiettivo nelle regole è corretto: ogni mese quando si può, ogni anno sempre."
+   "fatto": "Tutte e cinque fatte il 1° gennaio: blocco dei risultati, scheda dei fatti, quattro dati nuovi scaricati, strumenti del forex revisionati e corretti, soglie pronte da approvare. L'obiettivo nelle regole è: ogni mese quando si può, ogni anno sempre."
   },
   {
    "id": "eventi-2021",

@@ -1,3 +1,4 @@
+# Programma: soglie_2027-01-01.py. «F5T» è F5 con la tendenza E il tetto al 50% (in proporzione alla leva); «F5T50» ha il tetto al 50% del conto anche al 200%. «minuto»: lo stop guardato ogni minuto.
 F5 300% senza   da 1.000:      128,361 mesi 50/72 anni 6/6 caduta -41.1% stop [] {2021: 425, 2022: 58, 2023: 50, 2024: 150, 2025: 94, 2026: 112} 
 F5 300% ora     da 1.000:       99,529 mesi 49/72 anni 6/6 caduta -45.9% stop [('2021-02-13', 4.0), ('2024-01-12', 15.0), ('2026-08-06', 6.0)] {2021: 415, 2022: 58, 2023: 50, 2024: 142, 2025: 94, 2026: 73} 
 F5 300% minuto  da 1.000:      102,406 mesi 50/72 anni 6/6 caduta -44.7% stop [('2021-02-13', 3.0), ('2023-12-31', 20.42), ('2026-08-06', 5.4)] {2021: 431, 2022: 58, 2023: 37, 2024: 158, 2025: 94, 2026: 79} (32, 0)

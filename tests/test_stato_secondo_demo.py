@@ -62,3 +62,16 @@ def test_i_conti_paper_come_il_demo_e_le_letture_pubbliche_del_mercato_demo():
     assert "- G1: acceso, equity 1,001.50" in t and "- Gemello sui dati del demo, G1: acceso, equity 1,003.20" in t and t.count("non ancora partito") == 14
     t = "\n".join(s.sezione_paper_come_demo(fb, lambda *a, **k: SimpleNamespace(status_code=451, json=lambda: {})))
     assert "regole: NON LETTO (HTTP 451)" in t and "prezzi mark" not in t
+
+
+def test_le_misure_del_confronto_dei_28_giorni_si_vedono():
+    """1° gennaio 2027: il confronto del lunedì non poteva misurare i conti a prezzi veri, lo stato stampava solo il valore del momento."""
+    rib = {"2027-01-03": {"ordini": 1}, "2027-01-04": {"ordini": 20, "limite": {"eseguiti_a_limite": 18, "a_mercato": 2}, "sotto_il_minimo": {"variazioni": 3, "valore_in_frazione_del_conto": 0.041}, "rifiutati": [{}]}}
+    fb = _Fb({"/paper_mercato/f5/stato": {"stato": "acceso", "equity": 1001.5, "limite_eseguiti": 54, "limite_totali": 56, "a_mercato": 2}, "/paper_mercato/f5/ribilanciamenti": rib,
+              "/paper_mercato/f5/confronto": {"ora": 1_800_000_000, "monete": 50, "scarto_totale": 0.031}, "/paper_mercato/f5/giorni": {"2026-12-28": 1000.0, "2026-12-29": 1012.345, "strano": 1},
+              "/paper_mercato/g1/giorni": {"2026-12-29": 998}, "/demo_binance_2/stato": {"stato": "acceso", "equity": 1000, "limite_eseguiti": 9, "limite_totali": 10}, "/demo_binance_2/ribilanciamenti": rib})
+    t = "\n".join(s.sezione_paper_come_demo(fb, lambda *a, **k: (_ for _ in ()).throw(RuntimeError("giù"))))
+    assert "F5, gli ordini:" in t and "ordini limite eseguiti 54 su 56, finiti a mercato 2" in t and "sotto il minimo 3 variazioni (4.1% del conto)" in t and "scarto totale 3.1% del conto" in t
+    assert "| giorno | f5 | g1 |" in t and "| 2026-12-28 | 1,000.00 | — |" in t and "| 2026-12-29 | 1,012.35 | 998.00 |" in t and "strano" not in t
+    d = "\n".join(s.sezione_secondo_demo(fb))
+    assert "ordini limite eseguiti 9 su 10" in d and "ultima decisione 2027-01-04: 20 ordini, a limite 18, a mercato 2" in d

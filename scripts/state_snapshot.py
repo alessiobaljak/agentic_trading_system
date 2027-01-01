@@ -747,6 +747,36 @@ def sezione_paper_tendenza(fb) -> list:
     return righe + [""]
 
 
+def righe_ordini(fb, ramo: str, st: dict) -> list:
+    """Gli ordini di un conto demo o paper per il confronto del lunedì (1° gennaio 2027, `docs/soglie_soldi_veri.md`): quanti a limite, quanti a mercato, che cosa è
+    rimasto sotto il minimo all'ultima decisione, e le posizioni vere contro quelle volute. Solo letture."""
+    righe = []
+    if st.get("limite_totali"):
+        righe.append(f"- ordini limite eseguiti {st.get('limite_eseguiti', 0)} su {st['limite_totali']}, finiti a mercato {st.get('a_mercato', 0)}")
+    rib = fb.get_rtdb(f"{ramo}/ribilanciamenti") or {}
+    if isinstance(rib, dict) and rib and isinstance(rib[max(rib)], dict):
+        x = rib[max(rib)]
+        lim, sotto = (x.get(k) if isinstance(x.get(k), dict) else {} for k in ("limite", "sotto_il_minimo"))
+        righe.append(f"- ultima decisione {max(rib)}: {x.get('ordini', 0)} ordini, a limite {lim.get('eseguiti_a_limite', 0)}, a mercato {lim.get('a_mercato', 0)}; sotto il minimo "
+                     f"{sotto.get('variazioni', 0)} variazioni ({100 * (_numero_o_none(sotto.get('valore_in_frazione_del_conto')) or 0):.1f}% del conto); rifiutati {len(x.get('rifiutati') or [])}"
+                     + (f"; non disponibili: {', '.join(map(str, x['monete_mancanti_sul_demo']))}" if x.get("monete_mancanti_sul_demo") else ""))
+    cf = fb.get_rtdb(f"{ramo}/confronto")
+    if isinstance(cf, dict) and cf:
+        righe.append(f"- posizioni vere contro volute ({_ts(cf.get('ora'))}): {cf.get('monete', 0)} monete, scarto totale {100 * (_numero_o_none(cf.get('scarto_totale')) or 0):.1f}% del conto")
+    return righe
+
+
+def tabella_giorni_paper(fb, conti: list, giorni: int = 35) -> list:
+    """Il valore a fine giornata di ogni conto paper a prezzi veri (`giorni` su Firebase): serve al confronto dei 28 giorni con la ricerca."""
+    serie = {n: (fb.get_rtdb(f"/{ramo}/{n}/giorni") or {}) for ramo, n in conti}
+    serie = {n: x for n, x in serie.items() if isinstance(x, dict) and x}
+    date = sorted({g for x in serie.values() for g in x if _e_un_giorno(g)})[-giorni:]
+    if not date:
+        return []
+    testa = ["Valore a fine giornata in USDT (ultimo valore scritto nel giorno; l'ultima riga è in corso):", "", "| giorno | " + " | ".join(serie) + " |", "|---|" + "---|" * len(serie)]
+    return testa + [f"| {g} | " + " | ".join(f"{v:,.2f}" if (v := _numero_o_none(x.get(g))) is not None else "—" for x in serie.values()) + " |" for g in date] + [""]
+
+
 def sezione_secondo_demo(fb) -> list:
     """Il secondo conto demo (RTDB /demo_binance_2, `bot/portafoglio/demo_binance_2.py`; revisione del 20 dicembre 2026, C416, C425): stato, avvio, ultimo
     errore e allarmi accesi, sempre letti (con le chiavi rifiutate da Binance il bot scrive avvio ed errore ma non lo stato). Solo letture; nessuna chiave."""
@@ -760,6 +790,7 @@ def sezione_secondo_demo(fb) -> list:
     if eq is not None:
         righe.append(f"- equity: **${eq:,.2f}**" + (f" ({100 * ren:+.2f}%)" if ren is not None else "")
                      + f" · posizioni {st.get('long', 0)} long, {st.get('short', 0)} short")
+    righe += righe_ordini(fb, "/demo_binance_2", st)
     if avvio:
         righe.append(f"- avvio: {_ts(avvio.get('ora'))}, decisione da {avvio.get('file_della_decisione')}, indirizzo {avvio.get('indirizzo')}")
     if err:
@@ -831,6 +862,9 @@ def righe_crolli(fb) -> list:
     return out
 
 
+DA_CONFRONTARE = ("f5", "f5tb", "g1")      # le candidate del conto vero: di loro si stampano anche gli ordini
+
+
 def sezione_paper_come_demo(fb, http=None) -> list:
     """I conti paper da 1.000 USDT con lo stesso codice dei demo (`bot/portafoglio/paper_come_demo.py`): quelli sui dati del mercato vero (dal 28
     dicembre 2026), gli ordini sotto il prezzo, i due gemelli sui dati del demo; e se il mercato demo si legge."""
@@ -863,7 +897,13 @@ def sezione_paper_come_demo(fb, http=None) -> list:
         if err.get("ora") and time.time() - float(err["ora"]) < 86400:
             out.append(f"  - errore del {_ts(err['ora'])}: {str(err.get('testo'))[:160]}")
     out += righe_tendenza(fb) + righe_crolli(fb)
-    return out + ["- mercato demo, letture pubbliche: " + "; ".join(righe_mercato_demo(http)), ""]
+    out += ["- mercato demo, letture pubbliche: " + "; ".join(righe_mercato_demo(http)), ""]
+    for ramo, n, nome in conti:
+        if ramo == RAMO_MERCATO and n in DA_CONFRONTARE:
+            st = fb.get_rtdb(f"/{ramo}/{n}/stato")
+            r = righe_ordini(fb, f"/{ramo}/{n}", st if isinstance(st, dict) else {})
+            out += [f"{nome}, gli ordini:", *r] if r else []
+    return out + [""] + tabella_giorni_paper(fb, [(r, n) for r, n, _ in conti if r == RAMO_MERCATO])
 
 
 def sezione_demo_binance(fb) -> list:
