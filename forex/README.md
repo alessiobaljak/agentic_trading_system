@@ -51,12 +51,12 @@ risultati delle altre, nemmeno di crypto e azioni; vede prima il **2016-2024** (
 `ricerca/candele_spese.csv` (rifatto con `ricerca/candele_spese.py`): ampiezza mediana, dal minimo al massimo, di una candela fra le 8 e le 17 di Londra, divisa per la spesa di un giro intero. Serve per il conto a mente di chi scambia in giornata; non dice niente su chi guadagna.
 | Coppia | Spesa di un giro | 5 minuti | 15 minuti | 1 ora | 4 ore |
 |---|---|---|---|---|---|
-| GBPUSD | 0,022% | 2,4 volte | 4,3 | 8,8 | 14,9 |
-| EURUSD | 0,017% | 2,3 | 4,1 | 8,7 | 14,6 |
-| GBPJPY | 0,026% | 2,2 | 3,8 | 7,9 | 13,4 |
-| USDJPY | 0,019% | 2,0 | 3,6 | 7,4 | 12,4 |
-| USDZAR | 0,077% | 1,2 | 2,2 | 4,6 | 7,7 |
-| EURTRY | 0,119% | 0,6 | 1,0 | 2,2 | 3,6 |
+| GBPUSD | 0,021% | 2,4 volte | 4,4 | 9,1 | 15,3 |
+| EURUSD | 0,017% | 2,3 | 4,2 | 8,7 | 14,7 |
+| GBPJPY | 0,026% | 2,2 | 3,9 | 8,2 | 13,9 |
+| USDJPY | 0,019% | 2,0 | 3,6 | 7,5 | 12,6 |
+| USDZAR | 0,073% | 1,2 | 2,3 | 4,8 | 8,1 |
+| EURTRY | 0,100% | 0,7 | 1,2 | 2,6 | 4,3 |
 
 ## I dati
 | Dato | Da dove | Note |
