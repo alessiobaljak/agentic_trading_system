@@ -6,7 +6,7 @@ copiano così come sono e si cambiano solo le parti fra parentesi quadre.
 ## Chi cerca (strategy-scout)
 > Area **crypto** del repository /home/user/agentic_trading_system. Rispondi in italiano. Giro delle [HH:MM] del [giorno].
 > Segui il tuo file (`.claude/agents/strategy-scout.md`): cerca idee nuove con un perché forte, da ogni fonte, in ordine di guadagno atteso; doppioni solo per nome. Idee dalla **[NNN]**, prove dalla **[NNN]**.
-> Per le [due] migliori scrivi le regole prima di ogni calcolo in `research/programma7/[NOME].md`; per le altre una riga con la stima e il motivo. Rapporto intero in `research/scout/idee_[data].md`, 20 righe a me. Niente commit. Finisci entro le [HH:MM] UTC.
+> Scrivi le regole prima di ogni calcolo in `research/programma7/[NOME].md` per tutte quelle con un perché forte, dalla stima più alta; se il tempo finisce, per le altre una riga con la stima e il motivo. Le stime stanno nel rapporto, non nelle regole. Rapporto intero in `research/scout/idee_[data].md`, 20 righe a me. Niente commit. Finisci entro le [HH:MM] UTC.
 
 > [Se l'idea è già in coda: la sua riga, copiata dal rapporto dello scout com'è (il blocco gli ferma i rapporti dei giri prima): meccanismo, chi paga, fonte, stima. Niente altro.]
 
