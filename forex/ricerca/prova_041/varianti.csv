@@ -1,0 +1,15 @@
+ora_utc,versione,candela_ore,lettura,stato,nota
+2027-01-01 18:18:23,A,4,28 48 coppie-sole doppia lira,avvio,
+2027-01-01 18:18:36,A,4,gennaio-2015,finita,
+2027-01-01 18:18:37,B,2,gennaio-2015,finita,
+2027-01-01 18:18:39,C,1,gennaio-2015,finita,
+2027-01-01 18:20:11,A,4,28 48 coppie-sole doppia lira,finita,
+2027-01-01 18:20:11,B,2,28 48 coppie-sole doppia lira,avvio,
+2027-01-01 18:28:35,B,2,28 48 coppie-sole doppia lira,interrotta,limite di tempo del comando; programma reso piu veloce senza cambiare le regole e rilanciato da capo
+2027-01-01 18:31:50,A,4,28 48 coppie-sole doppia lira,avvio,
+2027-01-01 18:32:23,A,4,28 48 coppie-sole doppia lira,finita,
+2027-01-01 18:32:23,B,2,28 48 coppie-sole doppia lira,avvio,
+2027-01-01 18:33:38,B,2,28 48 coppie-sole doppia lira,finita,
+2027-01-01 18:33:38,C,1,28 48 coppie-sole doppia lira,avvio,
+2027-01-01 18:35:52,C,1,28 48 coppie-sole doppia lira,finita,
+2027-01-01 18:38:07,A,4,controllo-a-mano-su-EURUSD-e-USDJPY (prima del calcolo intero; due esecuzioni),finita,

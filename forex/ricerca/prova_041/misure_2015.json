@@ -1,0 +1,191 @@
+{
+ "A": {
+  "chiusura": 0.004112844931287267,
+  "dentro": -0.030038098679185183,
+  "operazioni_col_franco": 6,
+  "franco": [
+   {
+    "coppia": "EURCHF",
+    "lato": 1,
+    "netto": -0.000613446763637282,
+    "motivo": "protezione"
+   },
+   {
+    "coppia": "NZDCHF",
+    "lato": -1,
+    "netto": -0.00450463364970588,
+    "motivo": "protezione"
+   },
+   {
+    "coppia": "CADCHF",
+    "lato": -1,
+    "netto": -0.0029168565663761914,
+    "motivo": "protezione"
+   },
+   {
+    "coppia": "AUDCHF",
+    "lato": -1,
+    "netto": 0.040707639625439884,
+    "motivo": "incasso"
+   },
+   {
+    "coppia": "CADCHF",
+    "lato": -1,
+    "netto": 0.05159115984672369,
+    "motivo": "incasso"
+   },
+   {
+    "coppia": "EURCHF",
+    "lato": 1,
+    "netto": -0.029815507760558857,
+    "motivo": "protezione"
+   }
+  ]
+ },
+ "B": {
+  "chiusura": -0.033694993220470225,
+  "dentro": -0.036083790522373656,
+  "operazioni_col_franco": 6,
+  "franco": [
+   {
+    "coppia": "CADCHF",
+    "lato": -1,
+    "netto": -0.0014260271188939466,
+    "motivo": "protezione"
+   },
+   {
+    "coppia": "USDCHF",
+    "lato": -1,
+    "netto": -0.0023962542160125277,
+    "motivo": "protezione"
+   },
+   {
+    "coppia": "AUDCHF",
+    "lato": -1,
+    "netto": -0.0387028765530284,
+    "motivo": "incasso"
+   },
+   {
+    "coppia": "NZDCHF",
+    "lato": -1,
+    "netto": -0.018564463508755624,
+    "motivo": "incasso"
+   },
+   {
+    "coppia": "GBPCHF",
+    "lato": 1,
+    "netto": -2.0000000000020002e-05,
+    "motivo": "pareggio"
+   },
+   {
+    "coppia": "EURCHF",
+    "lato": 1,
+    "netto": -2.0000000000020002e-05,
+    "motivo": "pareggio"
+   }
+  ]
+ },
+ "C": {
+  "chiusura": 0.027724453759673195,
+  "dentro": -0.01236637752407977,
+  "operazioni_col_franco": 16,
+  "franco": [
+   {
+    "coppia": "USDCHF",
+    "lato": -1,
+    "netto": -1.999999999990898e-05,
+    "motivo": "pareggio"
+   },
+   {
+    "coppia": "CADCHF",
+    "lato": -1,
+    "netto": 0.0004081486461667838,
+    "motivo": "incasso"
+   },
+   {
+    "coppia": "USDCHF",
+    "lato": -1,
+    "netto": -0.0013349515646929877,
+    "motivo": "protezione"
+   },
+   {
+    "coppia": "AUDCHF",
+    "lato": -1,
+    "netto": -0.0018216078338768593,
+    "motivo": "protezione"
+   },
+   {
+    "coppia": "NZDCHF",
+    "lato": -1,
+    "netto": -0.002548623808661832,
+    "motivo": "protezione"
+   },
+   {
+    "coppia": "CHFJPY",
+    "lato": 1,
+    "netto": 0.14607211838081757,
+    "motivo": "incasso"
+   },
+   {
+    "coppia": "AUDCHF",
+    "lato": -1,
+    "netto": -0.004834280949813863,
+    "motivo": "incasso"
+   },
+   {
+    "coppia": "CADCHF",
+    "lato": -1,
+    "netto": 0.00283096388423254,
+    "motivo": "incasso"
+   },
+   {
+    "coppia": "NZDCHF",
+    "lato": -1,
+    "netto": -0.00576711916645456,
+    "motivo": "incasso"
+   },
+   {
+    "coppia": "EURCHF",
+    "lato": 1,
+    "netto": -0.008115386852883377,
+    "motivo": "protezione"
+   },
+   {
+    "coppia": "GBPCHF",
+    "lato": 1,
+    "netto": -0.010966773658527829,
+    "motivo": "protezione"
+   },
+   {
+    "coppia": "GBPCHF",
+    "lato": 1,
+    "netto": -2.0000000000020002e-05,
+    "motivo": "pareggio"
+   },
+   {
+    "coppia": "EURCHF",
+    "lato": 1,
+    "netto": -1.999999999990898e-05,
+    "motivo": "pareggio"
+   },
+   {
+    "coppia": "CADCHF",
+    "lato": -1,
+    "netto": 0.022850142498536785,
+    "motivo": "incasso"
+   },
+   {
+    "coppia": "AUDCHF",
+    "lato": -1,
+    "netto": 0.017677442945055244,
+    "motivo": "incasso"
+   },
+   {
+    "coppia": "CHFJPY",
+    "lato": 1,
+    "netto": 0.02095263856458396,
+    "motivo": "incasso"
+   }
+  ]
+ }
+}
