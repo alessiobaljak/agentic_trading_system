@@ -1,0 +1,141 @@
+A conto finale 12546.92 rifatto a parte 12546.92
+B conto finale 11798.08 rifatto a parte 11798.08
+C conto finale 13819.25 rifatto a parte 13819.25
+mano EURUSD 2017-02-01 15:00:00 ordine del programma: c'è, spesa per unità uguale
+mano EURUSD 2017-03-01 15:00:00 ordine del programma: c'è, spesa per unità uguale
+mano USDCHF 2018-07-02 14:00:00 ordine del programma: c'è, spesa per unità uguale
+mano USDCHF 2018-08-01 14:00:00 ordine del programma: c'è, spesa per unità uguale
+mano USDZAR 2019-03-01 15:00:00 ordine del programma: c'è, spesa per unità uguale
+mano USDZAR 2019-04-01 14:00:00 ordine del programma: c'è, spesa per unità uguale
+
+== versione A
+        prezzo  int_incassati  int_pagati  differenza  scarto  somma  composto  sharpe  discesa  ordini  sett_chiuse
+giorno                                                                                                              
+2016      0.06           2.76       -0.46       -0.37   -0.12   1.87      0.48    0.11   -10.26     113            7
+2017     -1.77           3.89       -0.12       -0.11   -0.03   1.86      1.18    0.16   -11.83     104            1
+2018     -7.71           2.87       -0.22       -0.58   -0.17  -5.82     -5.94   -0.75   -12.42     139           21
+2019      6.44           5.14       -0.70       -0.08   -0.03  10.78     10.96    1.25   -11.47      87            0
+2020      4.83           1.40       -0.79       -0.21   -0.04   5.18      5.02    0.68    -5.47      81           18
+2021      2.68           1.37       -1.13       -0.20   -0.06   2.66      2.37    0.34    -7.98     106            3
+2022     -0.14           2.32       -0.07       -0.59   -0.18   1.35      1.14    0.21    -8.96     112           32
+2023      1.68           7.38       -0.07       -0.29   -0.06   8.64      8.42    0.82    -6.77     102            1
+2024     -2.82           4.72       -0.50       -0.48   -0.18   0.74      0.31    0.08   -12.67     121            7
+totali % del conto (somma): {'prezzo': 3.25, 'int_incassati': 31.85, 'int_pagati': -4.06, 'differenza': -2.91, 'scarto': -0.88, 'netto': 27.26}
+media annua %: {'prezzo': 0.36, 'int_incassati': 3.54, 'int_pagati': -0.45, 'differenza': -0.32, 'scarto': -0.1, 'netto': 3.03}
+ordini 965 per 3: 678 rinviati: 15 posizioni 168 leva massima 3.21 salti {'uscite_rinviate': 7, 'entrate_rinviate': 8, 'entrate_perse': 7}
+guadagno $ per valuta: {'CZK': -564.0, 'PLN': -524.0, 'NOK': -466.0, 'HUF': -126.0, 'NZD': 25.0, 'CAD': 28.0, 'CHF': 156.0, 'EUR': 254.0, 'ZAR': 296.0, 'MXN': 316.0, 'AUD': 410.0, 'SEK': 799.0, 'JPY': 1942.0}
+quota della prima valuta sul guadagno netto: JPY 76% | sui soli guadagni positivi: 46%
+per valuta e voce $:
+voce    differenza  int_incassati  int_pagati  prezzo  scarto
+valuta                                                       
+AUD           -9.0           21.0       -25.0   424.0    -2.0
+CAD           -8.0            0.0       -51.0    89.0    -2.0
+CHF          -22.0          475.0         0.0  -293.0    -4.0
+CZK          -42.0           45.0      -153.0  -398.0   -16.0
+EUR          -15.0          230.0        -9.0    51.0    -4.0
+HUF          -34.0          375.0       -84.0  -372.0   -11.0
+JPY          -16.0          516.0       -38.0  1483.0    -4.0
+MXN          -37.0         1010.0         0.0  -636.0   -21.0
+NOK          -18.0           14.0       -34.0  -425.0    -2.0
+NZD          -10.0           38.0       -17.0    16.0    -2.0
+PLN          -11.0           17.0       -30.0  -495.0    -6.0
+SEK          -48.0          196.0        -9.0   666.0    -6.0
+ZAR          -55.0          653.0         0.0  -282.0   -20.0
+mesi in cui ogni valuta è comprata/venduta:
+{'USD': (19, 0), 'EUR': (0, 108), 'GBP': (0, 0), 'JPY': (0, 99), 'CHF': (0, 108), 'AUD': (33, 0), 'NZD': (34, 0), 'CAD': (19, 0), 'NOK': (0, 22), 'SEK': (0, 86), 'MXN': (108, 0), 'ZAR': (101, 0), 'PLN': (15, 0), 'HUF': (56, 0), 'CZK': (47, 9)}
+esposizione lorda media 2.36, giorni fermi 449
+giorno 2016-10-07 netto %-0.74 aperto
+giorno 2019-01-03 netto %-0.23 aperto
+giorno 2024-08-05 netto %-1.73 aperto
+giorno 2016-06-24 netto %-0.82 aperto
+giorno 2016-11-09 netto %-3.55 aperto
+marzo 2020: %0.00, giorni senza posizioni 22 su 22
+cinque giorni peggiori: {'2016-01-07': -3.72, '2016-11-09': -3.55, '2016-11-10': -3.15, '2016-01-15': -2.79, '2016-03-10': -2.59}
+settimane chiuse 90 su 470 primo lunedì con freno attivo possibile 2016-05-02
+
+== versione B
+        prezzo  int_incassati  int_pagati  differenza  scarto  somma  composto  sharpe  discesa  ordini  sett_chiuse
+giorno                                                                                                              
+2016      6.02           0.96       -0.26       -0.28   -0.05   6.38      5.87    0.55    -5.74      85            7
+2017     -8.75           1.23       -0.16       -0.10   -0.02  -7.80     -7.91   -0.84   -14.53      66            1
+2018     -4.45           1.45       -0.55       -0.42   -0.08  -4.05     -4.15   -0.66   -17.31      96           21
+2019      3.76           2.88       -1.29       -0.13   -0.02   5.19      5.12    0.82   -15.07      63            0
+2020      4.02           0.33       -0.75       -0.17   -0.02   3.40      3.22    0.50   -13.69      58           18
+2021     10.99           0.06       -0.93       -0.11   -0.02   9.99     10.21    1.38   -10.05      69            3
+2022     -7.48           0.68       -0.23       -0.35   -0.06  -7.44     -7.34   -1.24    -9.31      77           32
+2023     -1.04           4.10       -0.80       -0.13   -0.03   2.11      1.82    0.27   -12.70      64            1
+2024      8.90           3.59       -0.65       -0.31   -0.06  11.47     11.88    1.63   -10.27      78            7
+totali % del conto (somma): {'prezzo': 11.96, 'int_incassati': 15.28, 'int_pagati': -5.62, 'differenza': -2.0, 'scarto': -0.36, 'netto': 19.26}
+media annua %: {'prezzo': 1.33, 'int_incassati': 1.7, 'int_pagati': -0.62, 'differenza': -0.22, 'scarto': -0.04, 'netto': 2.14}
+ordini 656 per 3: 459 rinviati: 8 posizioni 120 leva massima 3.17 salti {'uscite_rinviate': 1, 'entrate_rinviate': 7, 'entrate_perse': 4}
+guadagno $ per valuta: {'NZD': -922.0, 'NOK': -192.0, 'CAD': -192.0, 'GBP': -151.0, 'EUR': 76.0, 'CHF': 168.0, 'AUD': 367.0, 'SEK': 613.0, 'JPY': 2031.0}
+quota della prima valuta sul guadagno netto: JPY 113% | sui soli guadagni positivi: 62%
+per valuta e voce $:
+voce    differenza  int_incassati  int_pagati  prezzo  scarto
+valuta                                                       
+AUD          -19.0           29.0       -57.0   417.0    -3.0
+CAD          -21.0            1.0      -182.0    15.0    -4.0
+CHF          -28.0          575.0         0.0  -373.0    -6.0
+EUR          -21.0          278.0       -11.0  -163.0    -6.0
+GBP          -10.0            0.0       -60.0   -79.0    -2.0
+JPY          -12.0          474.0       -45.0  1617.0    -3.0
+NOK          -24.0            0.0       -42.0  -124.0    -2.0
+NZD          -40.0           53.0      -184.0  -745.0    -6.0
+SEK          -33.0          185.0        -0.0   466.0    -4.0
+esposizione lorda media 2.11, giorni fermi 449
+giorno 2016-10-07 netto %-0.67 aperto
+giorno 2019-01-03 netto %0.17 aperto
+giorno 2024-08-05 netto %-1.81 aperto
+giorno 2016-06-24 netto %1.01 aperto
+giorno 2016-11-09 netto %-0.76 aperto
+marzo 2020: %0.00, giorni senza posizioni 22 su 22
+cinque giorni peggiori: {'2016-01-07': -2.28, '2022-12-20': -2.21, '2024-08-02': -2.11, '2017-06-27': -2.01, '2016-03-10': -1.94}
+settimane chiuse 90 su 470 primo lunedì con freno attivo possibile 2016-05-02
+
+== versione C
+        prezzo  int_incassati  int_pagati  differenza  scarto  somma  composto  sharpe  discesa  ordini  sett_chiuse
+giorno                                                                                                              
+2016      9.04           3.20       -0.51       -0.22   -0.07  11.44     10.43    0.66   -10.26      97            0
+2017     -1.16           3.96       -0.12       -0.03   -0.01   2.63      1.94    0.22    -9.38      96            0
+2018     -5.65           4.77       -0.36       -0.08   -0.02  -1.33     -1.85   -0.13    -7.60      89            0
+2019      6.44           5.14       -0.70       -0.08   -0.03  10.78     10.96    1.25    -6.61      87            0
+2020    -13.32           2.32       -1.21       -0.36   -0.07 -12.64    -12.97   -0.80   -23.24     101            0
+2021      2.45           1.48       -1.16       -0.11   -0.03   2.64      2.30    0.31   -16.47      98            0
+2022      9.75           6.03       -0.14       -0.25   -0.07  15.33     15.92    1.46   -13.18      99            0
+2023      1.27           7.49       -0.07       -0.23   -0.04   8.42      8.18    0.80    -6.77      94            0
+2024     -3.20           5.44       -0.58       -0.16   -0.06   1.44      0.96    0.15   -12.67     105            0
+totali % del conto (somma): {'prezzo': 5.62, 'int_incassati': 39.83, 'int_pagati': -4.85, 'differenza': -1.5, 'scarto': -0.4, 'netto': 38.7}
+media annua %: {'prezzo': 0.62, 'int_incassati': 4.43, 'int_pagati': -0.54, 'differenza': -0.17, 'scarto': -0.04, 'netto': 4.3}
+ordini 866 per 3: 858 rinviati: 15 posizioni 28 leva massima 3.27 salti {'uscite_rinviate': 7, 'entrate_rinviate': 8, 'entrate_perse': 7}
+guadagno $ per valuta: {'CZK': -636.0, 'HUF': -453.0, 'NOK': -326.0, 'CAD': -312.0, 'PLN': -146.0, 'NZD': -89.0, 'CHF': 65.0, 'ZAR': 469.0, 'EUR': 479.0, 'AUD': 608.0, 'MXN': 673.0, 'SEK': 1138.0, 'JPY': 2351.0}
+quota della prima valuta sul guadagno netto: JPY 62% | sui soli guadagni positivi: 41%
+per valuta e voce $:
+voce    differenza  int_incassati  int_pagati  prezzo  scarto
+valuta                                                       
+AUD           -8.0           24.0       -30.0   623.0    -1.0
+CAD           -7.0            0.0       -60.0  -243.0    -2.0
+CHF           -6.0          624.0         0.0  -552.0    -1.0
+CZK          -27.0          110.0      -183.0  -527.0   -10.0
+EUR           -4.0          317.0       -11.0   177.0    -1.0
+HUF          -13.0          531.0       -92.0  -875.0    -4.0
+JPY           -5.0          659.0       -47.0  1745.0    -1.0
+MXN           -9.0         1374.0         0.0  -687.0    -5.0
+NOK          -25.0           16.0       -35.0  -280.0    -2.0
+NZD           -4.0           44.0       -29.0  -100.0    -1.0
+PLN          -17.0           54.0       -46.0  -129.0    -8.0
+SEK          -31.0          268.0       -20.0   925.0    -3.0
+ZAR          -20.0          840.0         0.0  -343.0    -8.0
+esposizione lorda media 2.92, giorni fermi 0
+giorno 2016-10-07 netto %-0.74 aperto
+giorno 2019-01-03 netto %-0.23 aperto
+giorno 2024-08-05 netto %-1.73 aperto
+giorno 2016-06-24 netto %-0.82 aperto
+giorno 2016-11-09 netto %-3.55 aperto
+marzo 2020: %-14.34, giorni senza posizioni 0 su 22
+cinque giorni peggiori: {'2020-03-16': -5.16, '2020-03-09': -4.75, '2016-01-07': -3.72, '2016-11-09': -3.55, '2016-11-10': -3.15}
+settimane chiuse 0 su 470 primo lunedì con freno attivo possibile 2016-05-02
+A {2016: 0.48, 2017: 1.18, 2018: -5.94, 2019: 10.96, 2020: 5.02, 2021: 2.37, 2022: 1.14, 2023: 8.42, 2024: 0.31} sh 0.301 t 0.90 p 0.784 giorni eff 2336
+B {2016: 5.87, 2017: -7.91, 2018: -4.15, 2019: 5.12, 2020: 3.22, 2021: 10.21, 2022: -7.34, 2023: 1.82, 2024: 11.88} sh 0.275 t 0.83 p 0.761 giorni eff 2336
+C {2016: 10.43, 2017: 1.94, 2018: -1.85, 2019: 10.96, 2020: -12.97, 2021: 2.3, 2022: 15.92, 2023: 8.18, 2024: 0.96} sh 0.363 t 1.09 p 0.833 giorni eff 2336
+A_differenza_doppia {2016: 0.1, 2017: 1.07, 2018: -6.48, 2019: 10.88, 2020: 4.8, 2021: 2.17, 2022: 0.54, 2023: 8.1, 2024: -0.17} sh 0.269 t 0.81 p 0.754 giorni eff 2336
+A_margini_doppi {2016: -2.6, 2017: -1.99, 2018: -7.63, 2019: 7.41, 2020: 2.45, 2021: -1.35, 2022: -0.47, 2023: 4.14, 2024: -3.25} sh 0.005 t 0.02 p 0.461 giorni eff 2336
