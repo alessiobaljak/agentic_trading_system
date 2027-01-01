@@ -1,0 +1,21 @@
+,0,1,2
+coppia,GBPCAD,NZDJPY,EURPLN
+ore,4,1,2
+lato,vende,vende,vende
+segnale_confermato,True,True,True
+fine_candela_del_segnale_ny,2022-03-29 09:00:00,2017-11-14 20:00:00,2020-08-31 05:00:00
+entrata_ny,2022-03-29 13:00:00,2017-11-14 20:33:00,2020-08-31 08:45:00
+uscita_ny,2022-04-04 01:00:00,2017-11-14 21:06:00,2020-08-31 08:58:00
+motivo,tempo,obiettivo,protezione
+motivo_uguale,True,True,True
+ora_entrata_uguale,True,True,True
+ora_uscita_uguale,True,True,True
+prezzi_uguali,True,True,True
+differenza_pct,0.03712,0.02855,0.06532
+differenza_uguale,True,True,True
+scarto_pct,0.004,0.002,0.02
+scarto_uguale,True,True,True
+notti,4,0,0
+interessi_pct,-0.01667,0.0,0.0
+interessi_uguali,True,True,True
+netto_uguale,True,True,True
