@@ -1,0 +1,850 @@
+{
+ "2021": [
+  {
+   "coppia": "XLMBTC",
+   "a": "XLM",
+   "q": "BTC",
+   "posto": 11,
+   "volume_usdt": 10498402
+  },
+  {
+   "coppia": "SUSHIBTC",
+   "a": "SUSHI",
+   "q": "BTC",
+   "posto": 12,
+   "volume_usdt": 8957076
+  },
+  {
+   "coppia": "EOSBTC",
+   "a": "EOS",
+   "q": "BTC",
+   "posto": 13,
+   "volume_usdt": 7893668
+  },
+  {
+   "coppia": "EGLDBTC",
+   "a": "EGLD",
+   "q": "BTC",
+   "posto": 14,
+   "volume_usdt": 6994515
+  },
+  {
+   "coppia": "AAVEBTC",
+   "a": "AAVE",
+   "q": "BTC",
+   "posto": 15,
+   "volume_usdt": 6850387
+  },
+  {
+   "coppia": "DOTBTC",
+   "a": "DOT",
+   "q": "BTC",
+   "posto": 16,
+   "volume_usdt": 6606009
+  },
+  {
+   "coppia": "THETABTC",
+   "a": "THETA",
+   "q": "BTC",
+   "posto": 17,
+   "volume_usdt": 5319834
+  },
+  {
+   "coppia": "XRPETH",
+   "a": "XRP",
+   "q": "ETH",
+   "posto": 18,
+   "volume_usdt": 4760422
+  },
+  {
+   "coppia": "UNFIBTC",
+   "a": "UNFI",
+   "q": "BTC",
+   "posto": 19,
+   "volume_usdt": 4342429
+  },
+  {
+   "coppia": "WAVESBTC",
+   "a": "WAVES",
+   "q": "BTC",
+   "posto": 20,
+   "volume_usdt": 3647269
+  },
+  {
+   "coppia": "UNIBTC",
+   "a": "UNI",
+   "q": "BTC",
+   "posto": 21,
+   "volume_usdt": 3337197
+  },
+  {
+   "coppia": "XTZBTC",
+   "a": "XTZ",
+   "q": "BTC",
+   "posto": 22,
+   "volume_usdt": 3288341
+  },
+  {
+   "coppia": "INJBTC",
+   "a": "INJ",
+   "q": "BTC",
+   "posto": 23,
+   "volume_usdt": 3214597
+  },
+  {
+   "coppia": "DASHBTC",
+   "a": "DASH",
+   "q": "BTC",
+   "posto": 24,
+   "volume_usdt": 3178690
+  },
+  {
+   "coppia": "ATOMBTC",
+   "a": "ATOM",
+   "q": "BTC",
+   "posto": 25,
+   "volume_usdt": 3176715
+  },
+  {
+   "coppia": "FILBTC",
+   "a": "FIL",
+   "q": "BTC",
+   "posto": 26,
+   "volume_usdt": 3082690
+  },
+  {
+   "coppia": "NEOBTC",
+   "a": "NEO",
+   "q": "BTC",
+   "posto": 27,
+   "volume_usdt": 2958338
+  },
+  {
+   "coppia": "SNXBTC",
+   "a": "SNX",
+   "q": "BTC",
+   "posto": 28,
+   "volume_usdt": 2956439
+  },
+  {
+   "coppia": "ALGOBTC",
+   "a": "ALGO",
+   "q": "BTC",
+   "posto": 29,
+   "volume_usdt": 2913550
+  },
+  {
+   "coppia": "ZECBTC",
+   "a": "ZEC",
+   "q": "BTC",
+   "posto": 30,
+   "volume_usdt": 2585195
+  },
+  {
+   "coppia": "OCEANBTC",
+   "a": "OCEAN",
+   "q": "BTC",
+   "posto": 31,
+   "volume_usdt": 2491322
+  },
+  {
+   "coppia": "BNBETH",
+   "a": "BNB",
+   "q": "ETH",
+   "posto": 32,
+   "volume_usdt": 2395903
+  },
+  {
+   "coppia": "SXPBTC",
+   "a": "SXP",
+   "q": "BTC",
+   "posto": 33,
+   "volume_usdt": 2387138
+  },
+  {
+   "coppia": "ETCBTC",
+   "a": "ETC",
+   "q": "BTC",
+   "posto": 34,
+   "volume_usdt": 2233375
+  },
+  {
+   "coppia": "CRVBTC",
+   "a": "CRV",
+   "q": "BTC",
+   "posto": 35,
+   "volume_usdt": 2119961
+  },
+  {
+   "coppia": "OMGBTC",
+   "a": "OMG",
+   "q": "BTC",
+   "posto": 36,
+   "volume_usdt": 2011840
+  },
+  {
+   "coppia": "EOSETH",
+   "a": "EOS",
+   "q": "ETH",
+   "posto": 37,
+   "volume_usdt": 1993043
+  },
+  {
+   "coppia": "BANDBTC",
+   "a": "BAND",
+   "q": "BTC",
+   "posto": 38,
+   "volume_usdt": 1946919
+  },
+  {
+   "coppia": "COMPBTC",
+   "a": "COMP",
+   "q": "BTC",
+   "posto": 39,
+   "volume_usdt": 1893794
+  },
+  {
+   "coppia": "TRXETH",
+   "a": "TRX",
+   "q": "ETH",
+   "posto": 40,
+   "volume_usdt": 1763255
+  }
+ ],
+ "2022": [
+  {
+   "coppia": "XRPBTC",
+   "a": "XRP",
+   "q": "BTC",
+   "posto": 11,
+   "volume_usdt": 23866378
+  },
+  {
+   "coppia": "BNBETH",
+   "a": "BNB",
+   "q": "ETH",
+   "posto": 12,
+   "volume_usdt": 21512922
+  },
+  {
+   "coppia": "LTCBTC",
+   "a": "LTC",
+   "q": "BTC",
+   "posto": 13,
+   "volume_usdt": 18417430
+  },
+  {
+   "coppia": "MANABTC",
+   "a": "MANA",
+   "q": "BTC",
+   "posto": 14,
+   "volume_usdt": 18405365
+  },
+  {
+   "coppia": "FTMBTC",
+   "a": "FTM",
+   "q": "BTC",
+   "posto": 15,
+   "volume_usdt": 15718688
+  },
+  {
+   "coppia": "GALABTC",
+   "a": "GALA",
+   "q": "BTC",
+   "posto": 16,
+   "volume_usdt": 14454785
+  },
+  {
+   "coppia": "NEARBTC",
+   "a": "NEAR",
+   "q": "BTC",
+   "posto": 17,
+   "volume_usdt": 12024529
+  },
+  {
+   "coppia": "XLMBTC",
+   "a": "XLM",
+   "q": "BTC",
+   "posto": 18,
+   "volume_usdt": 11399478
+  },
+  {
+   "coppia": "SUSHIBTC",
+   "a": "SUSHI",
+   "q": "BTC",
+   "posto": 19,
+   "volume_usdt": 10154621
+  },
+  {
+   "coppia": "ATOMBTC",
+   "a": "ATOM",
+   "q": "BTC",
+   "posto": 20,
+   "volume_usdt": 10087250
+  },
+  {
+   "coppia": "LRCBTC",
+   "a": "LRC",
+   "q": "BTC",
+   "posto": 21,
+   "volume_usdt": 9075227
+  },
+  {
+   "coppia": "XMRBTC",
+   "a": "XMR",
+   "q": "BTC",
+   "posto": 22,
+   "volume_usdt": 8969108
+  },
+  {
+   "coppia": "ENJBTC",
+   "a": "ENJ",
+   "q": "BTC",
+   "posto": 23,
+   "volume_usdt": 8485564
+  },
+  {
+   "coppia": "CRVBTC",
+   "a": "CRV",
+   "q": "BTC",
+   "posto": 24,
+   "volume_usdt": 8372709
+  },
+  {
+   "coppia": "AAVEBTC",
+   "a": "AAVE",
+   "q": "BTC",
+   "posto": 25,
+   "volume_usdt": 7746554
+  },
+  {
+   "coppia": "UNIBTC",
+   "a": "UNI",
+   "q": "BTC",
+   "posto": 26,
+   "volume_usdt": 7530233
+  },
+  {
+   "coppia": "ROSEBTC",
+   "a": "ROSE",
+   "q": "BTC",
+   "posto": 27,
+   "volume_usdt": 6491774
+  },
+  {
+   "coppia": "GXSBTC",
+   "a": "GXS",
+   "q": "BTC",
+   "posto": 28,
+   "volume_usdt": 6368721
+  },
+  {
+   "coppia": "ADAETH",
+   "a": "ADA",
+   "q": "ETH",
+   "posto": 29,
+   "volume_usdt": 6333092
+  },
+  {
+   "coppia": "AXSBTC",
+   "a": "AXS",
+   "q": "BTC",
+   "posto": 30,
+   "volume_usdt": 5843814
+  },
+  {
+   "coppia": "SOLETH",
+   "a": "SOL",
+   "q": "ETH",
+   "posto": 31,
+   "volume_usdt": 5778956
+  },
+  {
+   "coppia": "LTOBTC",
+   "a": "LTO",
+   "q": "BTC",
+   "posto": 32,
+   "volume_usdt": 5557106
+  },
+  {
+   "coppia": "MATICETH",
+   "a": "MATIC",
+   "q": "ETH",
+   "posto": 33,
+   "volume_usdt": 5396291
+  },
+  {
+   "coppia": "XTZBTC",
+   "a": "XTZ",
+   "q": "BTC",
+   "posto": 34,
+   "volume_usdt": 4963424
+  },
+  {
+   "coppia": "DUSKBTC",
+   "a": "DUSK",
+   "q": "BTC",
+   "posto": 35,
+   "volume_usdt": 4909569
+  },
+  {
+   "coppia": "CAKEBTC",
+   "a": "CAKE",
+   "q": "BTC",
+   "posto": 36,
+   "volume_usdt": 4863870
+  },
+  {
+   "coppia": "ALGOBTC",
+   "a": "ALGO",
+   "q": "BTC",
+   "posto": 37,
+   "volume_usdt": 4820297
+  },
+  {
+   "coppia": "PYRBTC",
+   "a": "PYR",
+   "q": "BTC",
+   "posto": 38,
+   "volume_usdt": 4765123
+  },
+  {
+   "coppia": "SYSBTC",
+   "a": "SYS",
+   "q": "BTC",
+   "posto": 39,
+   "volume_usdt": 4655642
+  },
+  {
+   "coppia": "EGLDBTC",
+   "a": "EGLD",
+   "q": "BTC",
+   "posto": 40,
+   "volume_usdt": 4556862
+  }
+ ],
+ "2023": [
+  {
+   "coppia": "LINKBTC",
+   "a": "LINK",
+   "q": "BTC",
+   "posto": 11,
+   "volume_usdt": 1923014
+  },
+  {
+   "coppia": "HOOKBTC",
+   "a": "HOOK",
+   "q": "BTC",
+   "posto": 12,
+   "volume_usdt": 1692783
+  },
+  {
+   "coppia": "CHZBTC",
+   "a": "CHZ",
+   "q": "BTC",
+   "posto": 13,
+   "volume_usdt": 1360135
+  },
+  {
+   "coppia": "FTMBTC",
+   "a": "FTM",
+   "q": "BTC",
+   "posto": 14,
+   "volume_usdt": 1306857
+  },
+  {
+   "coppia": "TWTBTC",
+   "a": "TWT",
+   "q": "BTC",
+   "posto": 15,
+   "volume_usdt": 1048859
+  },
+  {
+   "coppia": "XRPETH",
+   "a": "XRP",
+   "q": "ETH",
+   "posto": 16,
+   "volume_usdt": 903485
+  },
+  {
+   "coppia": "XMRETH",
+   "a": "XMR",
+   "q": "ETH",
+   "posto": 17,
+   "volume_usdt": 884774
+  },
+  {
+   "coppia": "TRXETH",
+   "a": "TRX",
+   "q": "ETH",
+   "posto": 18,
+   "volume_usdt": 779961
+  },
+  {
+   "coppia": "QNTBTC",
+   "a": "QNT",
+   "q": "BTC",
+   "posto": 19,
+   "volume_usdt": 777831
+  },
+  {
+   "coppia": "APTBTC",
+   "a": "APT",
+   "q": "BTC",
+   "posto": 20,
+   "volume_usdt": 763202
+  },
+  {
+   "coppia": "FILBTC",
+   "a": "FIL",
+   "q": "BTC",
+   "posto": 21,
+   "volume_usdt": 670227
+  },
+  {
+   "coppia": "NEARBTC",
+   "a": "NEAR",
+   "q": "BTC",
+   "posto": 22,
+   "volume_usdt": 638427
+  },
+  {
+   "coppia": "ATOMBTC",
+   "a": "ATOM",
+   "q": "BTC",
+   "posto": 23,
+   "volume_usdt": 635156
+  },
+  {
+   "coppia": "SANDBTC",
+   "a": "SAND",
+   "q": "BTC",
+   "posto": 24,
+   "volume_usdt": 607349
+  },
+  {
+   "coppia": "RUNEBTC",
+   "a": "RUNE",
+   "q": "BTC",
+   "posto": 25,
+   "volume_usdt": 587917
+  },
+  {
+   "coppia": "AVAXBTC",
+   "a": "AVAX",
+   "q": "BTC",
+   "posto": 26,
+   "volume_usdt": 567361
+  },
+  {
+   "coppia": "WAVESBTC",
+   "a": "WAVES",
+   "q": "BTC",
+   "posto": 27,
+   "volume_usdt": 564269
+  },
+  {
+   "coppia": "APEBTC",
+   "a": "APE",
+   "q": "BTC",
+   "posto": 28,
+   "volume_usdt": 561107
+  },
+  {
+   "coppia": "LTCETH",
+   "a": "LTC",
+   "q": "ETH",
+   "posto": 29,
+   "volume_usdt": 540596
+  },
+  {
+   "coppia": "LINKETH",
+   "a": "LINK",
+   "q": "ETH",
+   "posto": 30,
+   "volume_usdt": 519956
+  },
+  {
+   "coppia": "ETCBTC",
+   "a": "ETC",
+   "q": "BTC",
+   "posto": 31,
+   "volume_usdt": 473261
+  },
+  {
+   "coppia": "ALGOBTC",
+   "a": "ALGO",
+   "q": "BTC",
+   "posto": 32,
+   "volume_usdt": 471798
+  },
+  {
+   "coppia": "FETBTC",
+   "a": "FET",
+   "q": "BTC",
+   "posto": 33,
+   "volume_usdt": 471231
+  },
+  {
+   "coppia": "HFTBTC",
+   "a": "HFT",
+   "q": "BTC",
+   "posto": 34,
+   "volume_usdt": 466456
+  },
+  {
+   "coppia": "UNIBTC",
+   "a": "UNI",
+   "q": "BTC",
+   "posto": 35,
+   "volume_usdt": 464803
+  },
+  {
+   "coppia": "MANABTC",
+   "a": "MANA",
+   "q": "BTC",
+   "posto": 36,
+   "volume_usdt": 454626
+  },
+  {
+   "coppia": "ZECBTC",
+   "a": "ZEC",
+   "q": "BTC",
+   "posto": 37,
+   "volume_usdt": 436647
+  },
+  {
+   "coppia": "SOLETH",
+   "a": "SOL",
+   "q": "ETH",
+   "posto": 38,
+   "volume_usdt": 403012
+  },
+  {
+   "coppia": "MATICETH",
+   "a": "MATIC",
+   "q": "ETH",
+   "posto": 39,
+   "volume_usdt": 399488
+  },
+  {
+   "coppia": "ADAETH",
+   "a": "ADA",
+   "q": "ETH",
+   "posto": 40,
+   "volume_usdt": 398430
+  }
+ ],
+ "2024": [
+  {
+   "coppia": "ORDIBTC",
+   "a": "ORDI",
+   "q": "BTC",
+   "posto": 11,
+   "volume_usdt": 3692589
+  },
+  {
+   "coppia": "LTCBTC",
+   "a": "LTC",
+   "q": "BTC",
+   "posto": 12,
+   "volume_usdt": 3643467
+  },
+  {
+   "coppia": "DOTBTC",
+   "a": "DOT",
+   "q": "BTC",
+   "posto": 13,
+   "volume_usdt": 3257643
+  },
+  {
+   "coppia": "BNBETH",
+   "a": "BNB",
+   "q": "ETH",
+   "posto": 14,
+   "volume_usdt": 3190269
+  },
+  {
+   "coppia": "FTMBTC",
+   "a": "FTM",
+   "q": "BTC",
+   "posto": 15,
+   "volume_usdt": 3172655
+  },
+  {
+   "coppia": "TIABTC",
+   "a": "TIA",
+   "q": "BTC",
+   "posto": 16,
+   "volume_usdt": 2765461
+  },
+  {
+   "coppia": "ARBBTC",
+   "a": "ARB",
+   "q": "BTC",
+   "posto": 17,
+   "volume_usdt": 2587922
+  },
+  {
+   "coppia": "INJBTC",
+   "a": "INJ",
+   "q": "BTC",
+   "posto": 18,
+   "volume_usdt": 2458052
+  },
+  {
+   "coppia": "NEARBTC",
+   "a": "NEAR",
+   "q": "BTC",
+   "posto": 19,
+   "volume_usdt": 2432991
+  },
+  {
+   "coppia": "SEIBTC",
+   "a": "SEI",
+   "q": "BTC",
+   "posto": 20,
+   "volume_usdt": 2177710
+  },
+  {
+   "coppia": "RNDRBTC",
+   "a": "RNDR",
+   "q": "BTC",
+   "posto": 21,
+   "volume_usdt": 2164925
+  },
+  {
+   "coppia": "ATOMBTC",
+   "a": "ATOM",
+   "q": "BTC",
+   "posto": 22,
+   "volume_usdt": 1909488
+  },
+  {
+   "coppia": "OPBTC",
+   "a": "OP",
+   "q": "BTC",
+   "posto": 23,
+   "volume_usdt": 1904671
+  },
+  {
+   "coppia": "STXBTC",
+   "a": "STX",
+   "q": "BTC",
+   "posto": 24,
+   "volume_usdt": 1718703
+  },
+  {
+   "coppia": "AVAXETH",
+   "a": "AVAX",
+   "q": "ETH",
+   "posto": 25,
+   "volume_usdt": 1517035
+  },
+  {
+   "coppia": "FETBTC",
+   "a": "FET",
+   "q": "BTC",
+   "posto": 26,
+   "volume_usdt": 1469320
+  },
+  {
+   "coppia": "FILBTC",
+   "a": "FIL",
+   "q": "BTC",
+   "posto": 27,
+   "volume_usdt": 1448741
+  },
+  {
+   "coppia": "APTBTC",
+   "a": "APT",
+   "q": "BTC",
+   "posto": 28,
+   "volume_usdt": 1437454
+  },
+  {
+   "coppia": "RUNEBTC",
+   "a": "RUNE",
+   "q": "BTC",
+   "posto": 29,
+   "volume_usdt": 1321580
+  },
+  {
+   "coppia": "WLDBTC",
+   "a": "WLD",
+   "q": "BTC",
+   "posto": 30,
+   "volume_usdt": 1271909
+  },
+  {
+   "coppia": "SUIBTC",
+   "a": "SUI",
+   "q": "BTC",
+   "posto": 31,
+   "volume_usdt": 1241379
+  },
+  {
+   "coppia": "XRPETH",
+   "a": "XRP",
+   "q": "ETH",
+   "posto": 32,
+   "volume_usdt": 1210392
+  },
+  {
+   "coppia": "ARBETH",
+   "a": "ARB",
+   "q": "ETH",
+   "posto": 33,
+   "volume_usdt": 1192191
+  },
+  {
+   "coppia": "ADAETH",
+   "a": "ADA",
+   "q": "ETH",
+   "posto": 34,
+   "volume_usdt": 1162371
+  },
+  {
+   "coppia": "NEARETH",
+   "a": "NEAR",
+   "q": "ETH",
+   "posto": 35,
+   "volume_usdt": 1130884
+  },
+  {
+   "coppia": "QNTBTC",
+   "a": "QNT",
+   "q": "BTC",
+   "posto": 36,
+   "volume_usdt": 1015685
+  },
+  {
+   "coppia": "XMRETH",
+   "a": "XMR",
+   "q": "ETH",
+   "posto": 37,
+   "volume_usdt": 1011245
+  },
+  {
+   "coppia": "SANDBTC",
+   "a": "SAND",
+   "q": "BTC",
+   "posto": 38,
+   "volume_usdt": 1000075
+  },
+  {
+   "coppia": "OPETH",
+   "a": "OP",
+   "q": "ETH",
+   "posto": 39,
+   "volume_usdt": 994973
+  },
+  {
+   "coppia": "DYDXBTC",
+   "a": "DYDX",
+   "q": "BTC",
+   "posto": 40,
+   "volume_usdt": 972842
+  }
+ ]
+}

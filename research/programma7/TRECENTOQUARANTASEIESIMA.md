@@ -75,3 +75,19 @@ Regole come scritte, con questi punti fissati:
 2. Confronto con la stima dell'idea (31 dicembre, letta dalla sessione): 3-15 punti l'anno se riesce, 15%; conversioni a mercato in libri sottili, spese alte. Il meccanismo è lo stesso.
 3. Il giudizio è sul 2021-2024; un anno in perdita basta per il no. Il paper chiederebbe un conto a pronti finto, da costruire solo dopo il periodo chiuso.
 4. Spazio sul disco: 17 GB liberi in tutto, in due prove; lo scarico di questa resta sotto 5 GB e ogni file compresso si cancella appena ridotto.
+
+## Chiuso prima del calcolo (sessione principale, 1° gennaio 2027, dopo la verifica di strategy-researcher; nessun rendimento calcolato)
+Conteggi 2021 / 2022 / 2023 / 2024: 1% 18.579 / 8.748 / 5.316 / 4.854; 2% 2.921 / 1.445 / 965 / 930; coppie in Ether 4 / 4 / 8 / 8 su 30. Mancano 46 mesi-coppia a pronti (GXS, RNDR, XMR): lì niente ordini.
+1. Classifica: volume mediano della coppia portato in USDT, 25 giorni per la coppia e per quella in USDT; esclusioni da un elenco fisso (gettoni a leva = moneta nota più UP, DOWN, BULL, BEAR).
+2. Quantità: sempre 25 USDT, senza composto; cambio e soglia dei 300 USDT con la chiusura del minuto prima; il limite non si arrotonda al passo di prezzo.
+3. Tempi: ordine nuovo dal 61° minuto dopo il riempimento; nessun ordine negli ultimi 61 minuti di ogni anno, così nessuna uscita tocca il 2025.
+4. Uscita: il primo minuto con scambi su ciascuna coppia in USDT; se la moneta non scambia più, l'ultima chiusura.
+5. Versione C, vendita in attesa dal minuto m+1 al m+60: rifiutata se apre sopra il livello, riempita se il massimo lo supera, poi a mercato al minuto m+61; i Bitcoin o Ether incassati si valutano all'apertura dopo, senza spese.
+6. Versione C, contratto di Bitcoin: 25 USDT sono sotto il minimo di 50, quindi non si riduce mai (5.570 casi su 5.570): si resta come si è e si conta. Ether sì.
+7. Versione C, contratto della moneta: dallo stesso archivio, anche quelli a 1000 pezzi; funding vero nei due segni; coperti 4.830 casi, sotto il minimo 120, senza contratto 1.311.
+8. Scorta: l'acquisto iniziale paga le spese; quantità fissa nell'anno, riportata a 750 USDT a gennaio; nessuna chiusura finale; funding dall'archivio pubblico.
+9. Garanzia: 250 USDT contro 750 venduti finiscono con un rialzo di circa il 33%. Non si simulano chiusure forzate né spostamenti; si riporta il rialzo massimo di ogni anno. Se una versione passasse, questo è il primo punto per il revisore.
+10. Esame sulle settimane intere dal 4 gennaio 2021 al 29 dicembre 2024, risultato nel giorno d'uscita; i giorni ai bordi solo nel rapporto.
+11. Conti severi: il primo tocca solo l'entrata (il prezzo resta il limite), il secondo solo le uscite a mercato.
+12. «La regola di prima accanto» non si riporta: userebbe le serie di altre prove.
+13. Il file delle operazioni mette il giorno d'uscita nella prima colonna (`tests/test_vault.py` controlla le date).

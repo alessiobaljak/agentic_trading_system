@@ -1,13 +1,13 @@
 # Le due sessioni lavorano allo stesso modo?
 
-Generato il 2026-12-31 16:25 UTC da `scripts/parita_aree.py`, ogni lunedì. Regole: `REGOLE_COMUNI.md`, sezioni 5 e 5b.
+Generato il 2027-01-01 07:32 UTC da `scripts/parita_aree.py`, ogni lunedì. Regole: `REGOLE_COMUNI.md`, sezioni 5 e 5b.
 
 **Da sistemare:**
-* azioni: Regole salvate prima del risultato (ultimi 14 giorni): 192 prove su 194; da guardare: 208, 211
+* azioni: Regole salvate prima del risultato (ultimi 14 giorni): 206 prove su 208; da guardare: 208, 211
 
 | Punto | Crypto | Azioni |
 |---|---|---|
-| Regole salvate prima del risultato (ultimi 14 giorni) | 89 prove su 89 | 192 prove su 194; da guardare: 208, 211 |
+| Regole salvate prima del risultato (ultimi 14 giorni) | 81 prove su 81 | 206 prove su 208; da guardare: 208, 211 |
 | Incarichi fissi per chi cerca e chi calcola | c'è, senza risultati | c'è, senza risultati |
 | Regola di pietra e periodo chiuso scritti | sì | sì |
 | Il codice ferma il paper prima del periodo chiuso | sì | sì |
@@ -18,8 +18,8 @@ Generato il 2026-12-31 16:25 UTC da `scripts/parita_aree.py`, ogni lunedì. Rego
 | chi cerca, ultimo lavoro (al massimo 2 giorni) | oggi | oggi |
 | chi calcola, ultimo lavoro (al massimo 3 giorni) | oggi | oggi |
 | backtest-auditor, ultimo lavoro (quando serve) | oggi | oggi |
-| strategy-improver, ultimo lavoro (al massimo 2 giorni) | oggi | oggi |
-| strategy-combiner, ultimo lavoro (al massimo 9 giorni) | 1 giorni fa | oggi |
-| gate2-reconciler, ultimo lavoro (al massimo 9 giorni) | 3 giorni fa | 3 giorni fa |
-| portfolio-allocator, ultimo lavoro (al massimo 9 giorni) | 3 giorni fa | 3 giorni fa |
+| strategy-improver, ultimo lavoro (al massimo 2 giorni) | oggi | 1 giorni fa |
+| strategy-combiner, ultimo lavoro (al massimo 9 giorni) | 2 giorni fa | 1 giorni fa |
+| gate2-reconciler, ultimo lavoro (al massimo 9 giorni) | 4 giorni fa | 4 giorni fa |
+| portfolio-allocator, ultimo lavoro (al massimo 9 giorni) | 4 giorni fa | 4 giorni fa |
 | live-path-reviewer, ultimo lavoro (quando serve) | oggi | oggi |
