@@ -1,0 +1,88 @@
+ora,versione,stato,casi,posizioni,annuo,annuo_spy,discesa,discesa_spy,sharpe,sharpe_spy,spese_dollari,finale
+2027-01-01 14:41:36,A,avviata,,,,,,,,,,
+2027-01-01 14:41:36,A,calcolata,453,422,0.0461,0.146,-0.477,-0.3372,0.2986,0.8536,1639.5684,14983.6054
+2027-01-01 14:41:36,B,avviata,,,,,,,,,,
+2027-01-01 14:41:36,B,calcolata,317,310,0.0149,0.146,-0.3927,-0.3372,0.1781,0.8536,1246.788,11420.6243
+2027-01-01 14:41:36,C,avviata,,,,,,,,,,
+2027-01-01 14:41:36,C,calcolata,211,208,0.0606,0.146,-0.2686,-0.3372,0.3404,0.8536,1059.1505,16964.004
+2027-01-01 14:41:36,A accanto: prestito 0%,avviata,,,,,,,,,,
+2027-01-01 14:41:36,A accanto: prestito 0%,calcolata,453,422,0.0579,0.146,-0.4724,-0.3372,0.3353,0.8536,707.1403,16578.1617
+2027-01-01 14:41:36,A accanto: prestito 15%,avviata,,,,,,,,,,
+2027-01-01 14:41:36,A accanto: prestito 15%,calcolata,453,422,0.0022,0.146,-0.5234,-0.3372,0.1594,0.8536,4505.7788,10197.4973
+2027-01-01 14:41:36,"A accanto: scarto 0,05% per lato",avviata,,,,,,,,,,
+2027-01-01 14:41:36,"A accanto: scarto 0,05% per lato",calcolata,453,422,0.0244,0.146,-0.4807,-0.3372,0.2304,0.8536,3298.9281,12419.9313
+2027-01-01 14:41:36,A accanto: debito compensato,avviata,,,,,,,,,,
+2027-01-01 14:41:36,A accanto: debito compensato,calcolata,453,422,0.0461,0.146,-0.477,-0.3372,0.2986,0.8536,1639.2549,14983.9289
+2027-01-01 14:41:36,A accanto: solo facili oggi,avviata,,,,,,,,,,
+2027-01-01 14:41:36,A accanto: solo facili oggi,calcolata,296,289,0.0157,0.146,-0.4456,-0.3372,0.2029,0.8536,1006.9317,11498.896
+2027-01-01 14:41:36,A accanto: senza i segnati non facili,avviata,,,,,,,,,,
+2027-01-01 14:41:36,A accanto: senza i segnati non facili,calcolata,369,351,0.0099,0.146,-0.4227,-0.3372,0.1777,0.8536,1206.064,10924.3676
+2027-01-01 14:41:36,B accanto: prestito 0%,avviata,,,,,,,,,,
+2027-01-01 14:41:37,B accanto: prestito 0%,calcolata,317,310,0.0224,0.146,-0.3905,-0.3372,0.2097,0.8536,529.4188,12202.6249
+2027-01-01 14:41:37,B accanto: prestito 15%,avviata,,,,,,,,,,
+2027-01-01 14:41:37,B accanto: prestito 15%,calcolata,317,310,-0.018,0.146,-0.4355,-0.3372,0.0354,0.8536,3605.5062,8498.1594
+2027-01-01 14:41:37,"B accanto: scarto 0,05% per lato",avviata,,,,,,,,,,
+2027-01-01 14:41:37,"B accanto: scarto 0,05% per lato",calcolata,317,310,-0.0033,0.146,-0.4081,-0.3372,0.0995,0.8536,2552.0404,9704.0913
+2027-01-01 14:41:37,B accanto: debito compensato,avviata,,,,,,,,,,
+2027-01-01 14:41:37,B accanto: debito compensato,calcolata,317,310,0.0151,0.146,-0.3926,-0.3372,0.1792,0.8536,1247.0647,11445.4357
+2027-01-01 14:41:37,B accanto: solo facili oggi,avviata,,,,,,,,,,
+2027-01-01 14:41:37,B accanto: solo facili oggi,calcolata,202,199,0.0055,0.146,-0.2995,-0.3372,0.1314,0.8536,790.3567,10507.2148
+2027-01-01 14:41:37,B accanto: senza i segnati non facili,avviata,,,,,,,,,,
+2027-01-01 14:41:37,B accanto: senza i segnati non facili,calcolata,259,255,-0.0071,0.146,-0.3976,-0.3372,0.079,0.8536,955.4187,9383.6862
+2027-01-01 14:41:37,C accanto: prestito 0%,avviata,,,,,,,,,,
+2027-01-01 14:41:37,C accanto: prestito 0%,calcolata,211,208,0.0662,0.146,-0.2686,-0.3372,0.3564,0.8536,491.8485,17783.2656
+2027-01-01 14:41:37,C accanto: prestito 15%,avviata,,,,,,,,,,
+2027-01-01 14:41:37,C accanto: prestito 15%,calcolata,211,208,0.038,0.146,-0.2774,-0.3372,0.2756,0.8536,3020.8575,13981.4409
+2027-01-01 14:41:37,"C accanto: scarto 0,05% per lato",avviata,,,,,,,,,,
+2027-01-01 14:41:37,"C accanto: scarto 0,05% per lato",calcolata,211,208,0.0488,0.146,-0.2762,-0.3372,0.3064,0.8536,2126.62,15334.175
+2027-01-01 14:41:37,C accanto: debito compensato,avviata,,,,,,,,,,
+2027-01-01 14:41:37,C accanto: debito compensato,calcolata,211,208,0.0606,0.146,-0.2686,-0.3372,0.3404,0.8536,1059.1505,16964.004
+2027-01-01 14:41:37,C accanto: solo facili oggi,avviata,,,,,,,,,,
+2027-01-01 14:41:37,C accanto: solo facili oggi,calcolata,144,144,0.0468,0.146,-0.1951,-0.3372,0.3003,0.8536,688.565,15082.4217
+2027-01-01 14:41:37,C accanto: senza i segnati non facili,avviata,,,,,,,,,,
+2027-01-01 14:41:37,C accanto: senza i segnati non facili,calcolata,189,187,0.0553,0.146,-0.263,-0.3372,0.3252,0.8536,916.6518,16218.9297
+2027-01-01 14:41:42,A segnale rimescolato (100 giri),"calcolata, criterio passa 0 volte",453,,-0.0454,,-0.5293,,,,,
+2027-01-01 14:42:50,nota,"le righe sopra usavano aste sbagliate per AM, SPB e WES (simbolo riusato): superate, si rifa tutto",,,,,,,,,,
+2027-01-01 14:42:53,A,avviata,,,,,,,,,,
+2027-01-01 14:42:53,A,calcolata,449,419,0.048,0.146,-0.479,-0.3372,0.3666,0.8536,1690.5466,15233.8549
+2027-01-01 14:42:53,B,avviata,,,,,,,,,,
+2027-01-01 14:42:53,B,calcolata,316,309,0.015,0.146,-0.3927,-0.3372,0.1764,0.8536,1268.4678,11426.9382
+2027-01-01 14:42:53,C,avviata,,,,,,,,,,
+2027-01-01 14:42:53,C,calcolata,205,202,0.0601,0.146,-0.2685,-0.3372,0.605,0.8536,1055.3676,16889.802
+2027-01-01 14:42:53,A accanto: prestito 0%,avviata,,,,,,,,,,
+2027-01-01 14:42:53,A accanto: prestito 0%,calcolata,449,419,0.0611,0.146,-0.4724,-0.3372,0.4416,0.8536,718.911,17028.076
+2027-01-01 14:42:53,A accanto: prestito 15%,avviata,,,,,,,,,,
+2027-01-01 14:42:53,A accanto: prestito 15%,calcolata,449,419,0.0029,0.146,-0.5001,-0.3372,0.1021,0.8536,4650.0918,10265.5359
+2027-01-01 14:42:53,"A accanto: scarto 0,05% per lato",avviata,,,,,,,,,,
+2027-01-01 14:42:53,"A accanto: scarto 0,05% per lato",calcolata,449,419,0.0279,0.146,-0.479,-0.3372,0.2501,0.8536,3402.2128,12802.6085
+2027-01-01 14:42:53,A accanto: debito compensato,avviata,,,,,,,,,,
+2027-01-01 14:42:54,A accanto: debito compensato,calcolata,449,419,0.048,0.146,-0.479,-0.3372,0.3666,0.8536,1690.1058,15234.5678
+2027-01-01 14:42:54,A accanto: solo facili oggi,avviata,,,,,,,,,,
+2027-01-01 14:42:54,A accanto: solo facili oggi,calcolata,292,285,0.0191,0.146,-0.402,-0.3372,0.2098,0.8536,1058.907,11856.6865
+2027-01-01 14:42:54,A accanto: senza i segnati non facili,avviata,,,,,,,,,,
+2027-01-01 14:42:54,A accanto: senza i segnati non facili,calcolata,365,350,0.0111,0.146,-0.4192,-0.3372,0.1509,0.8536,1245.5139,11039.9217
+2027-01-01 14:42:54,B accanto: prestito 0%,avviata,,,,,,,,,,
+2027-01-01 14:42:54,B accanto: prestito 0%,calcolata,316,309,0.023,0.146,-0.3914,-0.3372,0.2333,0.8536,527.1567,12263.8834
+2027-01-01 14:42:54,B accanto: prestito 15%,avviata,,,,,,,,,,
+2027-01-01 14:42:54,B accanto: prestito 15%,calcolata,316,309,-0.0199,0.146,-0.4027,-0.3372,-0.0758,0.8536,3676.42,8345.2743
+2027-01-01 14:42:54,"B accanto: scarto 0,05% per lato",avviata,,,,,,,,,,
+2027-01-01 14:42:54,"B accanto: scarto 0,05% per lato",calcolata,316,309,-0.0025,0.146,-0.3952,-0.3372,0.0506,0.8536,2582.0741,9779.3627
+2027-01-01 14:42:54,B accanto: debito compensato,avviata,,,,,,,,,,
+2027-01-01 14:42:54,B accanto: debito compensato,calcolata,316,309,0.015,0.146,-0.3927,-0.3372,0.1764,0.8536,1268.3691,11427.0455
+2027-01-01 14:42:54,B accanto: solo facili oggi,avviata,,,,,,,,,,
+2027-01-01 14:42:54,B accanto: solo facili oggi,calcolata,201,198,0.0067,0.146,-0.261,-0.3372,0.1161,0.8536,817.7078,10615.7108
+2027-01-01 14:42:54,B accanto: senza i segnati non facili,avviata,,,,,,,,,,
+2027-01-01 14:42:54,B accanto: senza i segnati non facili,calcolata,258,254,-0.0071,0.146,-0.3974,-0.3372,0.0073,0.8536,978.3805,9384.0604
+2027-01-01 14:42:54,C accanto: prestito 0%,avviata,,,,,,,,,,
+2027-01-01 14:42:54,C accanto: prestito 0%,calcolata,205,202,0.0661,0.146,-0.2672,-0.3372,0.6584,0.8536,480.7136,17762.0082
+2027-01-01 14:42:54,C accanto: prestito 15%,avviata,,,,,,,,,,
+2027-01-01 14:42:54,C accanto: prestito 15%,calcolata,205,202,0.0362,0.146,-0.2768,-0.3372,0.3873,0.8536,3030.8493,13761.1574
+2027-01-01 14:42:54,"C accanto: scarto 0,05% per lato",avviata,,,,,,,,,,
+2027-01-01 14:42:54,"C accanto: scarto 0,05% per lato",calcolata,205,202,0.0477,0.146,-0.2763,-0.3372,0.4917,0.8536,2100.6677,15195.1061
+2027-01-01 14:42:54,C accanto: debito compensato,avviata,,,,,,,,,,
+2027-01-01 14:42:54,C accanto: debito compensato,calcolata,205,202,0.0601,0.146,-0.2685,-0.3372,0.605,0.8536,1055.3676,16889.802
+2027-01-01 14:42:54,C accanto: solo facili oggi,avviata,,,,,,,,,,
+2027-01-01 14:42:54,C accanto: solo facili oggi,calcolata,138,138,0.0456,0.146,-0.1322,-0.3372,0.6296,0.8536,682.97,14923.475
+2027-01-01 14:42:54,C accanto: senza i segnati non facili,avviata,,,,,,,,,,
+2027-01-01 14:42:54,C accanto: senza i segnati non facili,calcolata,183,181,0.0546,0.146,-0.2628,-0.3372,0.5886,0.8536,912.5623,16114.5452
+2027-01-01 14:42:59,A segnale rimescolato (100 giri),"calcolata, criterio passa 0 volte",449,,-0.043,,-0.4627,,,,,

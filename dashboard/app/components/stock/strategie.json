@@ -16876,9 +16876,14 @@
   {
    "numero": 347,
    "nome": "Comprare la società madre o la figlia quotata che resta indietro e vendere l'altra",
-   "esito": "in corso",
-   "perche": "in calcolo",
-   "motivi": [],
+   "esito": "no",
+   "perche": "E (4,8% contro 14,6% l'anno, discesa −48%: lo scarto spesso si allarga invece di rientrare)",
+   "motivi": [
+    {
+     "lettera": "E",
+     "frase": "Perde soldi in qualche anno"
+    }
+   ],
    "con_numeri": false,
    "riga_tabella": null,
    "versione": null,

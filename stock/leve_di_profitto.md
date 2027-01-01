@@ -657,6 +657,7 @@ Video: due ricerche su youtube.com, nessuna regola completa.
 * 282 (comprare dopo la pausa di borsa per crollo) **non misurabile** prima del 2020: nessun rendimento calcolato. Motivo in `REGISTRO.md`.
 * 287 (vendere le azioni ferme prima dei conti) **non passa il 2016-2024**: il segnale va al contrario. Numeri in `REGISTRO.md`.
 * 318 (chi cerca un compratore) **non misurabile**: il segnale cercato nei testi è sbagliato più di una volta su due.
+* 347 (madri e figlie quotate) **non passa il 2016-2024**: rende poco e scende molto. Numeri in `REGISTRO.md`.
 * 348 (la notte coperta con lo SPY) **non passa il 2018-2024**: toglie 400 $ di commissioni l'anno ma ne perde di più in guadagno. Numeri in `REGISTRO.md`.
 * **346 (le quattro accese in un conto solo): il risultato più alto visto finora, ma non passa**: 39,3% l'anno contro 13,7%, discesa −13,0%, in perdita solo il 2018 (−1,1%). Le due scommesse (borsa e notte) non si somigliano e insieme rendono molto più di ciascuna. Freni: le spese della notte (9,7 punti l'anno), le aste da 30.000 $, il peso del 2020-2021. Numeri in `insieme/RISULTATI_346.md`.
 * 343 (petrolio nei giorni delle scorte) **non passa il 2016-2024**: il segno è al contrario. Numeri in `REGISTRO.md`.

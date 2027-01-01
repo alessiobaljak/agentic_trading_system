@@ -18,7 +18,8 @@ A_MANO = [("BHVN", "2022-10-04", "comprata in contanti a 148,50 $; dal giorno do
           ("UHAL", "2022-11-10", "nove azioni UHAL.B per ogni UHAL, non corrette"),
           ("IAC", "2020-07-01", "separazione di Match: in alcune serie non corretta (-67%), dove è corretta la notte diventa zero e cambia poco"),
           ("TNL", "2018-06-01", "Wyndham Worldwide: scorporo degli alberghi, non corretto (-55%)"),
-          ("UA", "2016-04-08", "Under Armour: una azione di classe C per ogni azione, non corretta (-49%)")]
+          ("UA", "2016-04-08", "Under Armour: una azione di classe C per ogni azione, non corretta (-49%)"),
+          ("NTGR", "2019-01-02", "Netgear: distribuite 1,98 azioni Arlo per ogni azione, non corrette (-36%)")]
 
 
 def sospetti(c, r):
