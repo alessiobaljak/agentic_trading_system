@@ -66,5 +66,14 @@ Le monete non scendono più di quelle a caso (il perpetuo aveva già tolto il vi
 ## Adottata dalla sessione principale (1° gennaio 2027, prima di ogni calcolo)
 Regole com'erano, nessun cambio.
 
-## Chiuso prima del calcolo
-Lo riempie la sessione principale dopo la verifica.
+## Chiuso prima del calcolo (sessione principale, 1° gennaio 2027, dopo la verifica di strategy-researcher; nessun rendimento calcolato)
+1. **Solo le monete rese davvero prendibili in prestito** danno un evento: (a) nel titolo fra Add/Adds e on/to/as, (b) nella stessa frase prima di «borrowable» o di «as (a) new … asset», senza le coppie `X/Y`, (c) nella tabella «New Borrowable Assets». Le coppie nuove servono solo a segnare la moneta come già vista. Motivo: in 11 annunci su 20 riletti la regola scritta prendeva monete che ricevevano solo una coppia.
+2. **Memoria delle monete già viste**: tutti gli annunci con `margin` e add/list, di tutte le sezioni, tolti solo `remov|delist`. Il filtro degli eventi resta quello scritto.
+3. **Casi con queste due letture**: 18, 21, 17, 4 (60 in tutto), istanti 9, 13, 14, 4. **Pochi casi in tutti gli anni, pochissimi nel 2024.** Prima dei rendimenti le 60 monete si rileggono una per una sul testo; quelle sbagliate si tolgono e si scrive quali.
+4. **Testo**: parole senza distinzione fra maiuscole e minuscole, sigle solo maiuscole, entità HTML sciolte.
+5. **Contratto**: `X`, `1000X` o `1000000X` (non `1M`) con scambi a d−1 e d−8; BNX e TLM con la colonna viva in quei giorni; il nome resta «già visto» anche se dopo cambia contratto.
+6. **Copertura**: a ogni ora con un'entrata o un'uscita il Bitcoin va alla somma del valore corrente delle posizioni aperte, in giù a 0,001. Se la somma è sotto un passo la posizione nuova si salta e si conta.
+7. **Posti**: prima le uscite della stessa ora, poi le aperture; volume mediano sui 30 giorni fino a d−1, parità per nome; quota 10% del conto all'apertura della candela d'entrata.
+8. **Bordi**: conta l'ora d'entrata, dal 1° gennaio 2021 al 31 dicembre 2024; quello che resta aperto si chiude all'ultima chiusura del 2024.
+9. **Controllo a caso**: monete con scambi a d−1 e d−8, senza Bitcoin, senza quelle dell'annuncio e quelle già in posizione, stessi posti.
+10. **Età del perpetuo**: dal primo giorno con scambi a d−1. La rilettura a mano del controllo 6 è sostituita dal punto 3.
