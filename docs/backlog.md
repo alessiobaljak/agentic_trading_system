@@ -1497,8 +1497,8 @@ Rapporto `audits/reports/2027-01-01-REVISIONE_AGENTI.md`. Rimandate apposta (un 
 * quanto consumano gli agenti delle tre sessioni: un conto il lunedì, prima di aumentare i giri dello scout;
 * la prova della fuga una volta al mese: la prima (1° gennaio) dice che le pagine dei fatti sono pulite, ma una sessione già aperta passa ai suoi agenti la versione di `CLAUDE.md` che aveva in memoria: dopo ogni riassunto si ricontrolla.
 
-### P84 — La ricerca giorno per giorno per F5 e per F5 con la tendenza e il tetto (1° gennaio 2027)
-Il confronto dei 28 giorni (`docs/soglie_soldi_veri.md`) ha bisogno del rendimento della ricerca giorno per giorno con le stesse regole del bot: c'è per G1, non per F5 né per il tetto al 50%. Da scrivere e provare entro l'11 gennaio. Il valore dei conti paper a fine giornata è nello stato della macchina dal 1° gennaio; i prezzi e le quantità di ogni ora sono su Firebase (`/paper_mercato/<nome>/ore`).
+### P84 — FATTO il 1° gennaio 2027: la ricerca giorno per giorno per F5, F5 con la tendenza e il tetto, G1
+`python3 -W ignore -m gate2.confronto_giorni` (ogni lunedì, e quando serve): rifà i pesi con le regole del bot, legge il valore dei conti paper da `docs/state.md` e scrive `gate2/confronto_giorni.md`. Controllato sui conti del 21-25 dicembre del controllore: F5 con la tendenza e il tetto identico. Il pannello arriva a due giorni fa: gli ultimi giorni si aggiungono al giro dopo.
 
 ### P79 — L'installatore: quello che resta (31 dicembre 2026)
 **Primo uso vero il 31 dicembre, 14:31 UTC: riuscito** (versione 0536da50, 59 secondi, prova a posto, `ops/results/0914`); il blocco dell'agente provato in una sessione vera.

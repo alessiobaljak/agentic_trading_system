@@ -70,7 +70,7 @@ Detto onestamente: sul passato queste regole avrebbero fermato per niente F5 a m
 
 ## 5. Da quando si può
 * **Con il 300%**: primo confronto che può dire sì o no il **26 gennaio**. **Con il 200%**: il **1° febbraio**, se la leva è scelta entro domenica 3 gennaio (la sessione accende un conto paper al 200% accanto agli altri, con revisione e riavvio; ogni settimana persa sposta la data di una settimana).
-* **Servono ancora**: il calcolo giorno per giorno della ricerca per F5 e per F5 con la tendenza e il tetto (oggi c'è solo per G1), le regole di spegnimento nel codice, e le cose della lista che tocca a lui (`docs/da_fare_proprietario.md`, circa mezz'ora).
+* **Servono ancora**: le regole di spegnimento nel codice, e le cose della lista che tocca a lui (`docs/da_fare_proprietario.md`, circa mezz'ora).
 * Quindi, se tutto va bene, **da febbraio**. In 28 giorni F5 decide solo quattro volte: il «sì» dice che la macchina fa quello che deve, non che la strategia guadagnerà.
 
 ---
