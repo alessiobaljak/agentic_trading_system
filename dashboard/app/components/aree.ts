@@ -9,6 +9,7 @@
 import type { ComponentType, ReactNode } from 'react';
 import { AREA_CRYPTO } from './crypto/area';
 import { AREA_AZIONI } from './stock/area';
+import { AREA_FOREX } from './AreaForex';
 import { conAggiunteAzioni, conAggiunteCrypto } from './aggiunte';
 
 export interface PropsPagina {
@@ -43,4 +44,4 @@ export interface Area {
   Conto?: ComponentType;
 }
 
-export const AREE: Area[] = [conAggiunteCrypto(AREA_CRYPTO), conAggiunteAzioni(AREA_AZIONI)];
+export const AREE: Area[] = [conAggiunteCrypto(AREA_CRYPTO), conAggiunteAzioni(AREA_AZIONI), AREA_FOREX];

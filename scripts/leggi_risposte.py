@@ -28,8 +28,17 @@ def _senza_segreti(testo: str) -> str:
     return _SEGRETO.sub("[tolto]", testo)
 
 
+def _per_area(grezze: object) -> object:
+    """Le risposte del forex arrivano fra quelle delle crypto con `forex-` davanti (dashboard/app/lib/domande.ts): le regole di Firebase pubblicate conoscono solo crypto e azioni."""
+    if not isinstance(grezze, dict) or not isinstance(grezze.get("crypto"), dict):
+        return grezze
+    mie = {str(k): v for k, v in grezze["crypto"].items()}
+    return {**grezze, "crypto": {k: v for k, v in mie.items() if not k.startswith("forex-")}, "forex": {k[6:]: v for k, v in mie.items() if k.startswith("forex-")}}
+
+
 def pulite(grezze: object) -> dict:
     """Solo quello che ha la forma giusta: area nota, identificativo semplice, una frase corta e un'ora."""
+    grezze = _per_area(grezze)
     fuori: dict = {}
     for area in AREE:
         voci = grezze.get(area) if isinstance(grezze, dict) else None

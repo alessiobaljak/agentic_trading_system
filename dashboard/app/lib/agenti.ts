@@ -14,7 +14,7 @@ import storico from '../data/agenti.json';
  * Cosa NON si vede: i passi interni di un agente fra un salvataggio e l'altro. «Al lavoro» vuol dire: le regole di una prova sono salvate e il suo
  * risultato non c'è ancora.
  */
-export type AreaAgenti = 'crypto' | 'azioni';
+export type AreaAgenti = 'crypto' | 'azioni' | 'forex';
 export type IdAgente =
   | 'tu' | 'sessione' | 'scout' | 'ricercatore' | 'revisore' | 'regista' | 'ordini' | 'installatore' | 'macchina' | 'confronto' | 'miglioratore' | 'allocatore';
 
@@ -28,6 +28,14 @@ export interface DefAgente {
   quando: string;
 }
 
+const MACCHINA: Record<AreaAgenti, DefAgente> = {
+  crypto: { id: 'macchina', nome: 'Bot', ruolo: 'Compra e vende nel paper e sui conti demo di Binance, giorno e notte.', riceve: 'le strategie approvate',
+    consegna: 'i valori dei conti che vedi in questa dashboard', quando: 'Sempre acceso.' },
+  azioni: { id: 'macchina', nome: 'Servizio della borsa', ruolo: 'Compra e vende sui conti demo di Alpaca, a borsa aperta.', riceve: 'le strategie approvate',
+    consegna: 'i valori dei conti che vedi in questa dashboard', quando: 'Sempre acceso.' },
+  forex: { id: 'macchina', nome: 'Conto finto', ruolo: 'Terrà i conti delle strategie che passano l\'esame, con i prezzi veri. Oggi è vuoto: nessuna è ancora passata.', riceve: 'le strategie che passano l\'esame',
+    consegna: 'i valori dei conti finti', quando: 'Quando passa la prima strategia.' },
+};
 const DEF = (area: AreaAgenti): DefAgente[] => [
   { id: 'sessione', nome: 'Sessione principale', ruolo: 'Coordina tutti: affida il lavoro, controlla quello che torna e lo salva.',
     riceve: 'le tue richieste e le consegne degli agenti', consegna: 'gli incarichi, i salvataggi e le risposte a te', quando: 'Sempre, a ogni giro e a ogni tuo messaggio.' },
@@ -35,7 +43,7 @@ const DEF = (area: AreaAgenti): DefAgente[] => [
     consegna: 'le richieste e i sì', quando: 'Quando vuoi.' },
   { id: 'scout', nome: 'Scout', ruolo: 'Cerca idee nuove in studi, libri, forum e video, e scrive le regole della prova prima di ogni calcolo.',
     riceve: 'un incarico senza i risultati delle altre strategie', consegna: 'le regole di una prova',
-    quando: area === 'crypto' ? 'Due volte al giorno, e quando la coda è vuota.' : 'A ogni giro, quando le prove in corso sono meno di tre.' },
+    quando: area === 'azioni' ? 'A ogni giro, quando le prove in corso sono meno di tre.' : 'Due volte al giorno, e quando la coda è vuota.' },
   { id: 'ricercatore', nome: 'Ricercatore', ruolo: 'Controlla che le regole siano chiare, poi fa il calcolo sul passato. Ne lavorano fino a tre insieme.',
     riceve: 'le regole già salvate', consegna: 'i risultati, belli o brutti', quando: 'Appena c\'è una prova con le regole pronte.' },
   { id: 'revisore', nome: 'Revisore', ruolo: 'Rifà i conti di ogni risultato promettente e dice se è vero o falso.', riceve: 'le prove che sembrano buone',
@@ -45,18 +53,16 @@ const DEF = (area: AreaAgenti): DefAgente[] => [
   { id: 'ordini', nome: 'Guardiano degli ordini', ruolo: 'Rilegge ogni modifica al codice che muove gli ordini.', riceve: 'le modifiche prima del riavvio',
     consegna: 'approvato, oppure cosa correggere', quando: 'Prima di ogni riavvio che tocca gli ordini.' },
   { id: 'installatore', nome: 'Installatore', ruolo: 'Porta sul server le versioni già approvate e controlla che funzionino. Esegue gli ordini della sessione: da solo non decide niente.',
-    riceve: 'un ordine della sessione principale, dopo il sì del guardiano', consegna: 'installata, oppure perché no', quando: area === 'crypto' ? 'Quando c\'è una versione nuova per la stock. Il bot delle crypto si riavvia con il tuo ok.' : 'Quando c\'è una versione nuova per i conti demo.' },
-  { id: 'macchina', nome: area === 'crypto' ? 'Bot' : 'Servizio della borsa',
-    ruolo: area === 'crypto' ? 'Compra e vende nel paper e sui conti demo di Binance, giorno e notte.' : 'Compra e vende sui conti demo di Alpaca, a borsa aperta.',
-    riceve: 'le strategie approvate', consegna: 'i valori dei conti che vedi in questa dashboard', quando: 'Sempre acceso.' },
+    riceve: 'un ordine della sessione principale, dopo il sì del guardiano', consegna: 'installata, oppure perché no', quando: area === 'crypto' ? 'Quando c\'è una versione nuova per la stock. Il bot delle crypto si riavvia con il tuo ok.' : area === 'azioni' ? 'Quando c\'è una versione nuova per i conti demo.' : 'Per ora niente da installare: nel forex non c\'è ancora una strategia accesa.' },
+  MACCHINA[area],
   { id: 'confronto', nome: 'Controllore dei conti', ruolo: 'Confronta quello che paper e demo hanno fatto davvero con quello che la ricerca prevede.',
     riceve: 'i conti della settimana', consegna: 'le differenze, e da dove vengono', quando: 'Ogni lunedì, e sempre prima dei soldi veri.' },
   { id: 'miglioratore', nome: 'Miglioratore', ruolo: 'Prova versioni migliori delle strategie che girano già. L\'originale non si tocca mai.',
-    riceve: 'le strategie in corso', consegna: 'una variante da mettere accanto', quando: area === 'crypto' ? 'Ogni mattina, un passo alla volta.' : 'Quando la sessione delle azioni lo chiama.' },
+    riceve: 'le strategie in corso', consegna: 'una variante da mettere accanto', quando: area === 'crypto' ? 'Ogni mattina, un passo alla volta.' : area === 'azioni' ? 'Quando la sessione delle azioni lo chiama.' : 'Quando ci sarà una strategia accesa.' },
   { id: 'allocatore', nome: 'Allocatore', ruolo: 'Dice quale strategia usare e con quanto capitale. Propone, non esegue.', riceve: 'i confronti della settimana',
     consegna: 'una proposta per te', quando: 'Ogni lunedì, dopo il controllore dei conti.' },
 ];
-const PER_AREA: Record<AreaAgenti, DefAgente[]> = { crypto: DEF('crypto'), azioni: DEF('azioni') };
+const PER_AREA: Record<AreaAgenti, DefAgente[]> = { crypto: DEF('crypto'), azioni: DEF('azioni'), forex: DEF('forex') };
 export const agentiDi = (area: AreaAgenti) => PER_AREA[area];
 export const defAgente = (area: AreaAgenti, id: IdAgente) => PER_AREA[area].find((a) => a.id === id)!;
 
@@ -81,7 +87,7 @@ export interface Evento {
   implicito?: boolean;
 }
 
-export const areaDi = (titolo: string): AreaAgenti | 'forex' => (/^azioni\b/i.test(titolo) ? 'azioni' : /^forex\b/i.test(titolo) ? 'forex' : 'crypto');
+export const areaDi = (titolo: string): AreaAgenti => (/^azioni\b/i.test(titolo) ? 'azioni' : /^forex\b/i.test(titolo) ? 'forex' : 'crypto');
 
 /** I pezzi di un titolo, divisi dai «;» fuori dalle parentesi. */
 export function pezzi(titolo: string): string[] {
@@ -108,7 +114,10 @@ export function numeriDiProva(pezzo: string): number[] {
   }
   const testa = pezzo.split(/:|\(|\snon passa|\sno\b|\spassa|\sprima\b|\sfermata|\smancano/)[0];
   if (!/\bprov[ae]\b|\bregole\b|\brevision|\brivista|^\d{3}\b/i.test(testa)) return [];
-  return Array.from(testa.matchAll(/(?<![\d.,%+-])\b(\d{2,3})\b(?![\d%.,]\d|%)/g), (m) => Number(m[1]));
+  const numeri = Array.from(testa.matchAll(/(?<![\d.,%+-])\b(\d{2,3})\b(?![\d%.,]\d|%)/g), (m) => Number(m[1]));
+  // le prime nove prove di un'area nuova hanno una cifra sola: vale solo subito dopo «prova» o «prove»
+  const prime = numeri.length ? null : testa.match(/\bprov[ae]\s+(\d(?:(?:,\s*|\s+e\s+)\d)*)(?!\d)/i);
+  return prime ? Array.from(prime[1].matchAll(/\d/g), (m) => Number(m[0])) : numeri;
 }
 
 const RE = {
@@ -125,11 +134,11 @@ const RE = {
   miglioratore: /\bmigliora(re|ment|t)|\bvariante nuova/i,
   macchina: /^ops: risposte|riavvi|segnale di vita del bot|stato e log del bot|nel paper dal|entra nel paper/i,
   tu: /richiesta del proprietario|decision[ei] del proprietario|regole comuni/i,
-  no: /non passa|\bno\b|bocciat|non (è|sono) confermat|non misurabile/i,
+  no: /non passa|\bno\b|bocciat|non (è|sono) confermat|non misurabile|non regge|ferma (prima di ogni rendimento|per il dato)/i,
   quasi: /mancano \d|sotto l'esame ma|guadagna quando|per poco|per una condizione|per una probabilit/i,
 };
 
-const senzaArea = (t: string) => t.replace(/^azioni[:,]\s*/i, '');
+const senzaArea = (t: string) => t.replace(/^(azioni|forex)[:,]\s*/i, '');
 const maiuscola = (t: string) => t.charAt(0).toUpperCase() + t.slice(1);
 const quali = (n: number[]) => (n.length === 1 ? `la prova ${n[0]}` : n.length === 2 ? `le prove ${n[0]} e ${n[1]}` : `${n.length} prove`);
 
@@ -283,7 +292,7 @@ export function situazione(area: AreaAgenti, eventi: Evento[], quando: number): 
     } else if (a.id === 'sessione' && corso.length) {
       stato = 'lavora';
       frase = `Segue ${quali(corso.map((x) => x.numero))} in corso`;
-    } else if (a.id === 'macchina') stato = 'lavora';
+    } else if (a.id === 'macchina' && area !== 'forex') stato = 'lavora';      // nel forex il conto finto è ancora vuoto
     out[a.id] = { stato, frase, ultimo, oggi: suoi.filter((e) => e.t > quando - 86400).length, settimana: suoi.filter((e) => e.t > quando - 7 * 86400).length, prossimo };
   }
   return out;
@@ -310,6 +319,10 @@ export const GIRI: Record<AreaAgenti, Giro[]> = {
     { nome: 'Confronto della settimana', chi: 'confronto', ore: [[8, 13]], fuso: 'Europe/Zurich', soloLunedi: true },
     { nome: 'Strategie insieme', chi: 'regista', ore: [[8, 13]], fuso: 'Europe/Zurich', soloLunedi: true },
     { nome: 'Proposta sul capitale', chi: 'allocatore', ore: [[8, 13]], fuso: 'Europe/Zurich', soloLunedi: true },
+  ],
+  forex: [
+    { nome: 'Idee e prove', chi: 'scout', ore: [[10, 38], [18, 38]], fuso: 'Europe/Zurich' },
+    { nome: 'Riepilogo della settimana', chi: 'sessione', ore: [[9, 52]], fuso: 'Europe/Zurich', soloLunedi: true },
   ],
 };
 

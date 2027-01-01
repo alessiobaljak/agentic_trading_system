@@ -111,7 +111,7 @@ def test_le_domande_per_il_proprietario_sono_leggibili():
     consiglio, cosa succede se non risponde e risposte pronte; niente segreti né indirizzi email (il repository è pubblico)."""
     radice = DASH.parent
     assert "id: 'domande'" in leggi("aggiunte.tsx") and "<AvvisoDomande" in leggi("DashboardShell.tsx")
-    for area in ("crypto", "azioni"):
+    for area in ("crypto", "azioni", "forex"):
         testo = (radice / "domande" / f"{area}.json").read_text(encoding="utf-8")
         d = json.loads(testo)
         assert "@" not in testo and not re.search(r"[A-Za-z0-9]{28,}", testo)
@@ -157,7 +157,7 @@ def test_la_pagina_mostra_solo_le_domande_aperte_e_i_numeri_dicono_la_stessa_cos
     corpo = pagina[pagina.index("export default function Domande("):pagina.index("export function Passato(")]
     assert "risposte.map" not in corpo and "daFare" not in corpo                                          # il passato sta in Archivio
     assert "p.id === 'archivio' ? conPassato(p)" in leggi("aggiunte.tsx") and "<a.Conto />" in leggi("DashboardShell.tsx")
-    for area in ("crypto", "azioni"):                                                                     # una domanda già risposta non resta in lista
+    for area in ("crypto", "azioni", "forex"):                                                                     # una domanda già risposta non resta in lista
         d = json.loads((DASH.parent / "domande" / f"{area}.json").read_text(encoding="utf-8"))
         assert not {x["titolo"] for x in d["domande"]} & {x["titolo"] for x in d["risposte"]}
 
@@ -225,3 +225,19 @@ def test_i_demo_sono_fuori_dalla_classifica():
     # 31 dicembre 2026: la scheda del demo diceva ancora «prezzi veri»; deve dire a cosa serve e dove si guarda il guadagno
     testo = (DASH / "app" / "lib" / "strategie.ts").read_text(encoding="utf-8")
     assert testo.count("Non dice quanto si guadagna: sul demo mancano alcune monete e i prezzi sono suoi") == 2 and "ordini e prezzi veri" not in testo
+
+
+def test_il_forex_ha_la_sua_sezione_e_le_sue_risposte_arrivano(tmp_path):
+    """1° gennaio 2027: la sessione del forex aveva una domanda per il proprietario che la dashboard non mostrava. Le risposte passano dal ramo delle crypto con `forex-` davanti, che le regole di Firebase già pubblicate accettano."""
+    from scripts import leggi_risposte as lr
+    app = APP
+    assert "AREA_FOREX]" in (app / "components" / "aree.ts").read_text(encoding="utf-8")
+    sito = (app / "lib" / "domande.ts").read_text(encoding="utf-8")
+    assert "const FOREX = 'forex-';" in sito and "ramoDi(area)" in sito and "'forex'" not in (DASH.parent / "firebase" / "database.rules.json").read_text(encoding="utf-8")
+    p = lr.pulite({"crypto": {"demo": {"scelta": "Sì", "ora": 1_800_000_000_000}, "forex-dollaro": {"scelta": "Tienila ", "ora": 1_800_000_000_000}, "forex-dollaro--2": {"scelta": "da parte", "ora": 1_800_000_000_000}}})
+    assert set(p["crypto"]) == {"demo"} and p["forex"]["dollaro"]["scelta"] == "Tienila da parte"
+    for area in ("crypto", "azioni"):
+        d = json.loads((DASH.parent / "domande" / f"{area}.json").read_text(encoding="utf-8"))
+        assert not [x["id"] for x in d["domande"] if x["id"].startswith("forex-")]
+    d = json.loads((DASH.parent / "domande" / "forex.json").read_text(encoding="utf-8"))
+    assert all(len(f"{x['id']}--4") <= 40 for x in d["domande"])

@@ -9,7 +9,8 @@ import { firebaseReady, getRtdb } from './firebase';
  * queste conversazioni rischio di perderle»). Le scrive ogni sessione in `domande/<area>.json`, la pagina le legge dal repository ogni cinque minuti: una
  * domanda nuova si vede senza ripubblicare il sito. Le risposte si danno con un tocco (stesso giorno: «venga salvata e tu la leggi da qualche parte senza che la copio»).
  */
-export type AreaDomande = 'crypto' | 'azioni';
+export type AreaDomande = 'crypto' | 'azioni' | 'forex';
+const AREE: AreaDomande[] = ['crypto', 'azioni', 'forex'];
 export interface Domanda { id: string; titolo: string; del: string; testo: string; punti?: string[]; consiglio: string; seNo: string; opzioni: string[]; quandoVuoi?: boolean }
 export interface DaFare { titolo: string; dove: string; tempo: string; sblocca: string }
 export interface Risposta { titolo: string; risposta: string; del: string; fatto: string }
@@ -18,7 +19,7 @@ type Tutte = Record<AreaDomande, DomandeArea | null>;
 
 const BASE = 'https://raw.githubusercontent.com/alessiobaljak/agentic_trading_system/claude/brave-albattani-1b12fv/domande';
 const OGNI_MS = 5 * 60_000;
-let memoria: { dati: Tutte; letto: number; errore: boolean } = { dati: { crypto: null, azioni: null }, letto: 0, errore: false };
+let memoria: { dati: Tutte; letto: number; errore: boolean } = { dati: { crypto: null, azioni: null, forex: null }, letto: 0, errore: false };
 const ascolto = new Set<(m: typeof memoria) => void>();
 
 async function leggi(): Promise<void> {
@@ -29,11 +30,10 @@ async function leggi(): Promise<void> {
     const x = (await r.json()) as Partial<DomandeArea>;
     return { aggiornato: x.aggiornato ?? '', domande: x.domande ?? [], daFareTitolo: x.daFareTitolo, daFare: x.daFare ?? [], risposte: x.risposte ?? [] };
   };
-  const [crypto, azioni] = await Promise.allSettled([uno('crypto'), uno('azioni')]);
-  memoria = {
-    letto: Date.now(), errore: crypto.status === 'rejected' && azioni.status === 'rejected',
-    dati: { crypto: crypto.status === 'fulfilled' ? crypto.value : memoria.dati.crypto, azioni: azioni.status === 'fulfilled' ? azioni.value : memoria.dati.azioni },
-  };
+  const lette = await Promise.allSettled(AREE.map(uno));
+  const dati = { ...memoria.dati };
+  lette.forEach((x, i) => { if (x.status === 'fulfilled') dati[AREE[i]] = x.value; });
+  memoria = { letto: Date.now(), errore: lette.every((x) => x.status === 'rejected'), dati };
   ascolto.forEach((f) => f(memoria));
 }
 
@@ -54,12 +54,27 @@ export function useDomande(): { dati: Tutte; errore: boolean } {
 export interface Data { scelta: string; ora: number }
 export type DateDaQui = Partial<Record<AreaDomande, Record<string, Data>>>;
 
+/**
+ * Le risposte del forex stanno fra quelle delle crypto con `forex-` davanti: le regole di Firebase già pubblicate accettano solo crypto e azioni, e così il proprietario non deve ripubblicarle
+ * (1° gennaio 2027). Lo stesso passaggio in scripts/leggi_risposte.py; nessuna domanda delle crypto può cominciare con `forex-` (tests/test_dashboard_agenti.py).
+ */
+const FOREX = 'forex-';
+const ramoDi = (area: AreaDomande) => (area === 'forex' ? 'crypto' : area);
+const chiaveDi = (area: AreaDomande, id: string) => (area === 'forex' ? FOREX + id : id);
+const perArea = (x: Partial<Record<string, Record<string, Data>>>): DateDaQui => {
+  const mie = Object.entries(x.crypto ?? {});
+  return {
+    crypto: Object.fromEntries(mie.filter(([k]) => !k.startsWith(FOREX))), azioni: x.azioni,
+    forex: Object.fromEntries(mie.filter(([k]) => k.startsWith(FOREX)).map(([k, v]) => [k.slice(FOREX.length), v])),
+  };
+};
+
 /** Le risposte salvate su Firebase (`/risposte/<area>/<id>`): le scrive solo il proprietario, le legge la sessione (scripts/leggi_risposte.py). */
 export function useRisposteDate(): DateDaQui {
   const [date, setDate] = useState<DateDaQui>({});
   useEffect(() => {
     if (!firebaseReady) return undefined;
-    return onValue(ref(getRtdb(), 'risposte'), (x) => setDate((x.val() as DateDaQui | null) ?? {}), () => setDate({}));
+    return onValue(ref(getRtdb(), 'risposte'), (x) => setDate(perArea(x.val() ?? {})), () => setDate({}));
   }, []);
   return date;
 }
@@ -89,8 +104,8 @@ const aPezzi = (testo: string): string[] => {
 const scrivi = (area: AreaDomande, id: string, testo: string | null) => {
   const voci: Record<string, unknown> = {};
   const pezzi = testo ? aPezzi(testo) : [];
-  for (let k = 0; k < PEZZI; k += 1) voci[voce(id, k)] = pezzi[k] ? { scelta: pezzi[k], ora: serverTimestamp() } : null;
-  return update(ref(getRtdb(), `risposte/${area}`), voci);
+  for (let k = 0; k < PEZZI; k += 1) voci[voce(chiaveDi(area, id), k)] = pezzi[k] ? { scelta: pezzi[k], ora: serverTimestamp() } : null;
+  return update(ref(getRtdb(), `risposte/${ramoDi(area)}`), voci);
 };
 export const salvaRisposta = (area: AreaDomande, id: string, testo: string) => scrivi(area, id, testo.trim().replace(/\s+/g, ' ').slice(0, RISPOSTA_MASSIMA));
 export const togliRisposta = (area: AreaDomande, id: string) => scrivi(area, id, null);

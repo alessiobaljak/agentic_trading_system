@@ -2912,3 +2912,11 @@ b, strong { font-weight: 640; }
 @media (prefers-reduced-motion: reduce) {
   .q-ruota.viva .q-giro, .ag-vivo.acceso i, .ag-prova:not(.ag-prova-testa) .ag-passi i.qui, .ag-flusso li.nuovo { animation: none; }
 }
+
+/* ---- forex (1° gennaio 2027): l'elenco delle prove lette dal registro */
+.fx-prove { list-style: none; margin: 0; padding: 0; }
+.fx-prove li { display: grid; grid-template-columns: 1fr auto; gap: 12px; align-items: start; padding: 10px 0; border-top: 1px solid var(--border); }
+.fx-prove li:first-child { border-top: 0; }
+.fx-prove b { font-variant-numeric: tabular-nums; }
+.fx-prove small { display: block; margin-top: 3px; font-size: 12px; line-height: 1.45; color: var(--text-dim); }
+

@@ -7,6 +7,7 @@ import { STRATEGIE } from '../lib/strategie';
 import { SEZIONI_ARCHIVIO } from './Archivio';
 import { AREE, type Area } from './aree';
 import { AvvisoDomande } from './domande/Domande';
+import type { AreaDomande } from '../lib/domande';
 
 /**
  * Il guscio della PLANCIA (terza tornata, 10 nov 2026; il proprietario: «la dashboard si chiama Trading Bot (magari trova un altro
@@ -199,7 +200,7 @@ export default function DashboardShell() {
           </span>
           <div>
             Plancia
-            <small>crypto e azioni · niente soldi veri</small>
+            <small>crypto, azioni e forex · niente soldi veri</small>
           </div>
         </div>
 
@@ -219,7 +220,7 @@ export default function DashboardShell() {
           ))}
         </nav>
 
-        <AvvisoDomande area={area.id === 'azioni' ? 'azioni' : 'crypto'} />
+        <AvvisoDomande area={area.id as AreaDomande} />
         <Orologio />
 
         <div className="cr-utente">

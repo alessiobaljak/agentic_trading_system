@@ -14,7 +14,7 @@ import Nastro from './Nastro';
 import Segno from './icone';
 
 /**
- * La pagina «Agenti» (il proprietario, 30 dicembre 2026): chi c'è, cosa sta facendo, come si passano il lavoro. Uguale per crypto e azioni. Dal vivo si legge
+ * La pagina «Agenti» (il proprietario, 30 dicembre 2026): chi c'è, cosa sta facendo, come si passano il lavoro. Uguale per crypto, azioni e forex. Dal vivo si legge
  * da sola ogni due minuti; «Rivedi» fa ripassare la giornata sulla mappa. Da dove vengono i dati e cosa non si vede: `lib/agenti.ts`.
  */
 const PERIODI = [{ nome: '24 ore', s: 86400 }, { nome: '3 giorni', s: 3 * 86400 }, { nome: '7 giorni', s: 7 * 86400 }];
@@ -46,7 +46,7 @@ function Prove({ prove, adesso }: { prove: Percorso[]; adesso: number }) {
   const [quante, setQuante] = useState(8);
   return (
     <Pannello titolo="La strada di ogni prova" destra={`${prove.filter((x) => inCorso(x, adesso)).length} in corso`}
-      info="Un'idea si ferma al primo no: le regole si scrivono prima, poi il controllo, il calcolo sul 2021-2024 (azioni: 2016-2024), la revisione, e solo alla fine il 2025-2026. Un cerchio pieno è un passo fatto; quello che lampeggia è dove si trova adesso.">
+      info="Un'idea si ferma al primo no: le regole si scrivono prima, poi il controllo, il calcolo sul 2021-2024 (azioni e forex: 2016-2024), la revisione, e solo alla fine il 2025-2026. Un cerchio pieno è un passo fatto; quello che lampeggia è dove si trova adesso.">
       <div className="ag-prove" role="table" aria-label="le prove passo per passo">
         <div className="ag-prova ag-prova-testa" role="row">
           <span role="columnheader">Prova</span>

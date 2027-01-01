@@ -1,5 +1,6 @@
 'use client';
 
+import type { AreaDomande } from '../lib/domande';
 import { useStatoCrypto } from '../lib/strategie';
 import type { Area, Pagina, PropsPagina } from './aree';
 import Agenti from './agenti/Agenti';
@@ -22,7 +23,7 @@ function AgentiAzioni() {
   return <Agenti area="azioni" battito={dati?.battito ?? null} />;
 }
 
-const pagina = (Contenuto: Pagina['Contenuto']): Pagina => ({
+export const pagina = (Contenuto: Pagina['Contenuto']): Pagina => ({
   id: 'agenti', nome: 'Agenti', Contenuto,
   icona: (
     <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
@@ -31,7 +32,7 @@ const pagina = (Contenuto: Pagina['Contenuto']): Pagina => ({
   ),
 });
 
-const domande = (area: 'crypto' | 'azioni'): Pagina => ({
+export const domande = (area: AreaDomande): Pagina => ({
   id: 'domande', nome: 'Domande', Contenuto: () => <Domande area={area} />, Conto: () => <ContoDomande area={area} />,
   icona: (
     <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">

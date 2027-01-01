@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Lo storico del lavoro degli agenti per la pagina «Agenti» della dashboard (il proprietario, 30 dicembre 2026), dai commit del repository: niente dati nuovi.
 
-Scrive `dashboard/app/data/agenti.json`: `salvataggi = [[istante, commit, titolo, [indizi]], ...]` degli ultimi `GIORNI` giorni, crypto e azioni insieme. Gli
+Scrive `dashboard/app/data/agenti.json`: `salvataggi = [[istante, commit, titolo, [indizi]], ...]` degli ultimi `GIORNI` giorni, crypto, azioni e forex insieme. Gli
 indizi dicono quale agente ha scritto i file del commit (ogni agente ha la sua cartella: `audits/` il revisore, `gate2/` il confronto, ...). Il resto lo
 capisce la pagina dal titolo (`app/lib/agenti.ts`), che legge da sola su GitHub i salvataggi più nuovi di questo file, ogni due minuti.
 
@@ -17,11 +17,11 @@ RADICE = Path(__file__).resolve().parents[2]
 FILE = RADICE / "dashboard" / "app" / "data" / "agenti.json"
 GIORNI = 10
 INDIZI = [
-    ("revisore", r"^audits/reports/|^stock/revisioni/.*prov[ae]"),
+    ("revisore", r"^audits/reports/|^(stock|forex)/revisioni/.*(prov[ae]|strumenti)"),
     ("ordini", r"^reviews/reports/|^stock/revisioni/.*(servizio|demo-notte|demo2-macchina)"),
     ("confronto", r"^gate2/reports/|^stock/revisioni/.*(gate2|confronto|riconcil)"),
     ("allocatore", r"^allocazione/reports/|^stock/revisioni/.*capitale"),
-    ("regista", r"^(research|stock)/insieme/(PROVA|RISULTATI|risultati|REGOLE)_"),
+    ("regista", r"^(research|stock|forex)/insieme/(PROVA|RISULTATI|risultati|REGOLE)_"),
     ("scout", r"^research/scout/"),
 ]
 
