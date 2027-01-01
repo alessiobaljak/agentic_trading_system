@@ -69,7 +69,7 @@ def test_giorni_efficaci_e_sconto():
 # --- le spese
 def test_differenza_di_notte_costa_di_piu():
     giorno, notte = pd.Timestamp("2023-06-14 14:00"), pd.Timestamp("2023-06-14 21:10")                # 10:00 e 17:10 di New York
-    for c in ("EURUSD", "GBPJPY"): a, b = S.differenza(c, [giorno, notte]); assert S.RICARICO < a < 0.0005 and b > 2 * a
+    for c in ("EURUSD", "GBPJPY"): a, b = S.differenza(c, [giorno, notte]); assert S.RICARICO < a < 0.0005 and b - S.RICARICO > 2 * (a - S.RICARICO)      # il ricarico è uguale a ogni ora
     assert S.differenza("USDTRY", [giorno])[0] > S.differenza("EURUSD", [giorno])[0]
 
 
