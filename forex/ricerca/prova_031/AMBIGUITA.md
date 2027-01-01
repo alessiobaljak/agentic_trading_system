@@ -2,8 +2,8 @@
 
 Scritte il 2027-01-01 14:44 UTC, prima di ogni rendimento. Nessun calcolo è stato eseguito.
 
-## Blocco aperto (ferma la prova)
-* La tabella degli indici di borsa non è nelle regole di questa prova. Va scritta in `INDICI.csv` in questa cartella (colonne `valuta,simbolo`), con le eventuali note su come si scaricano e si controllano gli indici.
+## Blocco chiuso prima di ogni calcolo
+La tabella degli indici mancava dalle regole: l'ha aggiunta la sessione principale in `INDICI.csv` (salvataggio 36c10e11), insieme alle soglie dei controlli.
 
 ## Letture scelte
 1. Giorno u: il giorno di `calendario()` prima di t. Serve la chiusura datata u (ora della borsa) per tutti e due gli indici; il rendimento è contro la chiusura precedente dello stesso indice.
