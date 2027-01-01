@@ -42,3 +42,4 @@ file delle prove; la riga nel registro la scrive la sessione principale.
 | 1 gen 2027, 06:55 | idee 392 e 393, già in coda: regole delle prove 345 (pronti delle monete piccole) e 346 (coppie in Bitcoin o Ether) |
 | 1 gen 2027, giro delle 08:17 | idee 402-410; regole delle prove 347 (contanti contro leva) e 348 (ordine lontano che segue il Bitcoin). Rapporto: research/scout/idee_2027-01-01_mattina.md |
 | 1 gen 2027, giro delle 20:20 | idee 411-415; regole delle prove 354 (falsa rottura di 20 giorni) e 355 (prima giornata in calo dopo la salita). Dalla coda, con i dati nuovi: prove 349-353. Rapporti: research/scout/idee_2027-01-01_sera.md e idee_2027-01-01_coda.md |
+| 1 gen 2027, sera, secondo passaggio | dalla coda: prove 358 e 359 (annunci di Binance), 362-365 (Coinbase, numero tondo, dollari digitali, coppie in Bitcoin); idea nuova 416. Rapporti: research/scout/idee_2027-01-01_annunci.md e idee_2027-01-01_notte.md |
