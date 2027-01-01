@@ -373,6 +373,20 @@
    "spese": 0.0,
    "borsa": -0.022763,
    "cambi": []
+  },
+  "224-insieme": {
+   "partenza": "2026-12-31",
+   "giorni": {},
+   "posizioni": {
+    "SPY": 0.8871,
+    "TLT": -0.0448,
+    "GLD": -0.0171,
+    "DBC": 0.0221,
+    "UUP": 0.0529
+   },
+   "spese": 0.0,
+   "borsa": null,
+   "cambi": []
   }
  },
  "borsa": {
