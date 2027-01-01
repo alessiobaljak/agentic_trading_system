@@ -545,6 +545,14 @@ class TradingBot:
         except Exception as exc:  # noqa: BLE001
             self.tendenza = None
             print(f"[paper_mercato/tendenza] conto non creato: {type(exc).__name__}: {str(exc)[:200]}")
+        # comprare le monete che crollano da sole, con un ordine lontano che segue il Bitcoin (prova 348, passa il 2021-2024, la revisione e il 2025-2026; 1° gennaio 2027): conto paper da 1.000 USDT calcolato
+        # sulle candele finite del mercato vero, solo letture pubbliche; interruttore ops/paper_crolli_acceso
+        try:
+            from bot.portafoglio.paper_crolli import crea_crolli
+            self.crolli = crea_crolli(self.fb, mercato_vero)
+        except Exception as exc:  # noqa: BLE001
+            self.crolli = None
+            print(f"[paper_mercato/crolli] conto non creato: {type(exc).__name__}: {str(exc)[:200]}")
         # G1 sul conto vero di Binance (fase 2 del piano, docs/conto_vero.md): NASCE SPENTO. Ordini veri solo con l'interruttore
         # ops/conto_vero_acceso, DRY_RUN falso, il codice della versione approvata dal proprietario su Firebase (dalla dashboard)
         # e il capitale letto dal saldo USDT dei future, al massimo 1.000 USDT (3 dicembre 2026; prima 300); parla solo
@@ -2872,6 +2880,11 @@ class TradingBot:
                     self.tendenza.tick(time.time())
             except Exception as exc:  # noqa: BLE001
                 print(f"[paper_tendenza] errore: {exc}")
+            try:
+                if getattr(self, "crolli", None) is not None:
+                    self.crolli.tick(time.time())
+            except Exception as exc:  # noqa: BLE001
+                print(f"[paper_crolli] errore: {exc}")
             self._fra_un_giro_e_l_altro()
             # G1T e G1TM subito dopo G1 e il demo: partono dalla decisione di G1 appena presa (nessuno scaricamento, pochi secondi),
             # cosi' comprano quasi alla stessa ora di G1 (revisione del 19 dicembre 2026, C401 e C402)

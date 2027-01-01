@@ -813,6 +813,24 @@ def righe_tendenza(fb) -> list:
     return out
 
 
+def righe_crolli(fb) -> list:
+    """Le monete che crollano da sole (`bot/portafoglio/paper_crolli.py`, prova 348): il conto, la quota di ordini pieni e gli ultimi casi, che servono a rifarli con la ricerca (60 casi)."""
+    st, err = fb.get_rtdb("/paper_mercato/crolli/stato") or {}, fb.get_rtdb("/paper_mercato/crolli/errore") or {}
+    if not st:
+        return ["- Comprare i crolli: non ancora partito"]
+    media = f", in media {float(st['media_a_caso']):+.2%} a caso" if st.get("media_a_caso") is not None else ""
+    pieni = f", ordini pieni {float(st['pieni']):.0%} su {st.get('misurati')}" if st.get("pieni") is not None else ""
+    out = [f"- Comprare i crolli: {st.get('stato')}, equity {float(st.get('equity') or 0):,.2f} ({float(st.get('rendimento') or 0):+.2%}), minimo {float(st.get('minimo') or 0):,.2f}, {st.get('casi_aperti', 0)} aperti, "
+           f"{st.get('operazioni_chiuse', 0)} chiusi{media}{pieni}; non fatti: {st.get('non_fatti') or 'nessuno'}; candele fino alle {_ts(st.get('ultima_candela'))}, aggiornato {_ts(st.get('aggiornato'))}"]
+    casi = fb.get_rtdb("/paper_mercato/crolli/casi") or {}
+    for c in sorted(casi.values(), key=lambda c: float(c.get("entrata") or 0))[-20:]:
+        esito = f"> {c['px']:g} ({c.get('tipo')}) {float(c.get('netto') or 0):+.2f} USDT" if c.get("px") is not None else "aperta"
+        out.append(f"  - {c.get('id')} {float(c.get('valore') or 0):.0f} USDT a {c.get('L'):g} {esito}; sotto il livello {float(c.get('sotto') or 0):,.0f} USDT")
+    if err.get("ora") and time.time() - float(err["ora"]) < 86400:
+        out.append(f"  - errore del {_ts(err['ora'])}: {str(err.get('testo'))[:160]}")
+    return out
+
+
 def sezione_paper_come_demo(fb, http=None) -> list:
     """I conti paper da 1.000 USDT con lo stesso codice dei demo (`bot/portafoglio/paper_come_demo.py`): quelli sui dati del mercato vero (dal 28
     dicembre 2026), gli ordini sotto il prezzo, i due gemelli sui dati del demo; e se il mercato demo si legge."""
@@ -844,7 +862,7 @@ def sezione_paper_come_demo(fb, http=None) -> list:
                        f"{len(u.get('sotto_il_minimo') or [])}, rifiutati {len(u.get('rifiutati') or [])}; minimo del conto {st.get('minimo')}, operazioni chiuse {st.get('operazioni_chiuse')}")
         if err.get("ora") and time.time() - float(err["ora"]) < 86400:
             out.append(f"  - errore del {_ts(err['ora'])}: {str(err.get('testo'))[:160]}")
-    out += righe_tendenza(fb)
+    out += righe_tendenza(fb) + righe_crolli(fb)
     return out + ["- mercato demo, letture pubbliche: " + "; ".join(righe_mercato_demo(http)), ""]
 
 
