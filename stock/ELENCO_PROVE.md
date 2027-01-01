@@ -366,6 +366,7 @@ proprietario del 21 dicembre: rendere più della borsa senza scendere di più, i
 | 346 | Le quattro strategie accese in un conto solo | no | E (39,3% contro 13,7% l'anno e discesa −13%, ma perde nel 2018: −1,1%) | non aperto |
 | 347 | Comprare la società madre o la figlia quotata che resta indietro e vendere l'altra | no | E (4,8% contro 14,6% l'anno, discesa −48%: lo scarto spesso si allarga invece di rientrare) | non aperto |
 | 348 | La notte con il modello coperta con la borsa al posto dei titoli venduti | no | C, E (16,2% l'anno contro 23,2% dell'originale: i titoli venduti valgono più della loro commissione) | non aperto |
+| 349 | Comprare i titoli da 25 dollari appena nati prima che li debbano comprare i fondi | in corso | in calcolo | non aperto |
 
 
 ## I numeri della versione migliore di ogni prova (2016-2024)
