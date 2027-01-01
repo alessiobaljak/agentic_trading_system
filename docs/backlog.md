@@ -1492,6 +1492,9 @@ Rapporto `audits/reports/2027-01-01-REVISIONE_AGENTI.md`. Rimandate apposta (un 
 * quanto consumano gli agenti delle tre sessioni: un conto il lunedì, prima di aumentare i giri dello scout;
 * la prova della fuga una volta al mese: la prima (1° gennaio) dice che le pagine dei fatti sono pulite, ma una sessione già aperta passa ai suoi agenti la versione di `CLAUDE.md` che aveva in memoria: dopo ogni riassunto si ricontrolla.
 
+### P84 — La ricerca giorno per giorno per F5 e per F5 con la tendenza e il tetto (1° gennaio 2027)
+Il confronto dei 28 giorni (`docs/soglie_soldi_veri.md`) ha bisogno del rendimento della ricerca giorno per giorno con le stesse regole del bot: c'è per G1, non per F5 né per il tetto al 50%. Da scrivere e provare entro l'11 gennaio. Il valore dei conti paper a fine giornata è nello stato della macchina dal 1° gennaio; i prezzi e le quantità di ogni ora sono su Firebase (`/paper_mercato/<nome>/ore`).
+
 ### P79 — L'installatore: quello che resta (31 dicembre 2026)
 **Primo uso vero il 31 dicembre, 14:31 UTC: riuscito** (versione 0536da50, 59 secondi, prova a posto, `ops/results/0914`); il blocco dell'agente provato in una sessione vera.
 Da `reviews/reports/2026-12-31-installatore.md`. (1) **Il primo demo delle azioni si installa ancora a mano** (C526): la sua `--prova` non carica strategia né librerie, e `installa.sh` aggiorna le librerie del servizio acceso. Prima di aprirlo: una prova che carica davvero tutto, e il ritorno anche delle librerie. (2) Mentre installa (al massimo 15 minuti) `ops_agent` non fa altro: si fermano la guardia del bot e i

@@ -33,15 +33,16 @@ Da 1.000 USDT, dal 4 gennaio 2021 al 13 dicembre 2026, con lo stop del conto a �
 | Esame sul passato | ogni anno in guadagno, voto da 3, probabilità da 0,80 | uguale (già approvata) | passano F5 e F5 con la tendenza; G1 sul 2021-2024 ha voto 2,7: **no** |
 | Caduta più grande sul passato | −32% | uguale; oltre, solo con il suo sì scritto | al 200% passano tutte, al 300% nessuna |
 | Stop sul passato | al massimo 2 | uguale | al 200% zero; al 300% F5 3, con la tendenza 5 |
-| Giorni in avanti | 28 | 28, **cambiata**: solo da quando i conti paper usano prezzi veri e il codice dei demo, da lunedì a lunedì | 28 dicembre → **25 gennaio** |
-| Paper contro ricerca, in 28 giorni | entro 1 punto | non peggio di −1 punto al 200%, −1,5 al 300%. **Cambiata**: conta solo se il paper fa peggio | da misurare il 25 gennaio |
-| Paper contro ricerca, giorno per giorno | entro 0,5 punti 8 giorni su 10, mai oltre 1,5 | **cambiata**: non decide più, dice solo quale giorno guardare. Anche una copia perfetta la supererebbe per caso tre volte su quattro | G1: 10 giorni su 16 |
+| Giorni in avanti | 28 | 28 giorni interi, **cambiata**: solo sui conti paper a prezzi veri, partiti il 28 dicembre alle 08:08, e **alla leva scelta** | al 300%: dal 29 dicembre al **26 gennaio**. Al 200% serve un conto paper nuovo: dal 4 gennaio al **1° febbraio** |
+| Paper contro ricerca, in 28 giorni (conto composto, spese e funding compresi, stessa leva) | entro 1 punto | fra −1 e +2 punti al 200%, fra −1,5 e +2 al 300%. **Cambiata**: più larga verso l'alto, ma un paper molto migliore della ricerca è anch'esso un errore da capire | si misura alla fine dei 28 giorni |
+| Paper contro ricerca, giorno per giorno | entro 0,5 punti 8 giorni su 10, mai oltre 1,5 | **cambiata**: non decide più, dice solo quale giorno guardare. Anche una copia perfetta la mancherebbe per caso tre volte su quattro | G1: 10 giorni su 15 |
 | Demo contro paper e contro ricerca | entro 1 punto | **tolta**: sul demo mancano monete che sul Binance vero ci sono. Il demo serve solo per gli ordini (sua decisione del 31 dicembre) | 30-43% del conto mancante |
-| Ordini (stesso codice per tutte le strategie, misurati sui due demo insieme) | 9 su 10 al prezzo voluto; spese entro 1,25 volte; posizioni entro il 10% | uguali, sulla media di quattro lunedì e senza contare gli ordini sotto il minimo | 95 su 100; spese 1,2-1,4 volte: **non ancora** |
-| Monete che il conto non può comprare | 3% | 3%, **cambiata**: letta sul conto vero, che non manda ordini | da leggere |
+| Ordini (stesso codice per tutte le strategie, misurati sui due demo insieme, su quattro lunedì) | 9 su 10 al prezzo voluto; spese entro 1,25 volte; posizioni entro il 10% | almeno 9 ordini su 10, contati per numero, eseguiti a limite; commissioni al massimo lo 0,025% del valore scambiato (1,25 volte lo 0,02% della ricerca), contando gli ordini a mercato allo 0,05% del conto vero; posizioni entro il 10%, gli ordini sotto il minimo a parte | 95 su 100: bene. Commissioni 0,023% sul demo, **0,026%** con la tariffa vera: appena sopra |
+| Monete che il conto non può comprare | 3% | 3%, **cambiata**: letta sui conti paper a prezzi veri, che usano il listino vero di Binance, non più sul demo | da leggere il 4 gennaio |
 | Funding incassato | non peggio di 0,05 punti al giorno | uguale, sul paper | G1: 0,01, bene |
+| Regole e codice | uguali alla ricerca, altrimenti il confronto non vale | uguale | si ricontrolla ogni lunedì |
 
-**Tre risposte, non due.** *Sì*: tutte rispettate. *Non ancora*: manca un dato o una soglia è superata di poco; si corregge la causa e si guardano altri 28 giorni. *No*: superata due volte di fila senza una spiegazione. Decide gate2-reconciler il lunedì, con i numeri; i soldi veri li decide sempre e solo il proprietario.
+**Tre risposte, non due.** *Sì*: tutte rispettate. *Non ancora*: manca un dato, oppure una soglia non è rispettata; si cerca la causa, si corregge e si guardano altri 28 giorni. *No*: la stessa soglia non rispettata in due periodi di fila senza una causa dimostrata. Lo dice gate2-reconciler con i numeri; i soldi veri li decide sempre e solo il proprietario.
 
 ## 3. Il giorno dell'accensione deve essere vero che
 
@@ -68,9 +69,9 @@ Da 1.000 USDT, dal 4 gennaio 2021 al 13 dicembre 2026, con lo stop del conto a �
 Detto onestamente: sul passato queste regole avrebbero fermato per niente F5 a maggio 2024 (poi +208% in un anno), G1 a gennaio 2024 e F5 con la tendenza al 300% a settembre 2021. È il prezzo di un freno.
 
 ## 5. Da quando si può
-* **25 gennaio**: primo confronto che può dire sì o no.
-* **Servono ancora**: le regole nuove nel codice e la leva scelta (pochi giorni, con revisione e riavvio) e le cose della lista che tocca a lui (`docs/da_fare_proprietario.md`, circa mezz'ora).
-* Quindi, se tutto va bene, **da febbraio**.
+* **Con il 300%**: primo confronto che può dire sì o no il **26 gennaio**. **Con il 200%**: il **1° febbraio**, se la leva è scelta entro domenica 3 gennaio (la sessione accende un conto paper al 200% accanto agli altri, con revisione e riavvio; ogni settimana persa sposta la data di una settimana).
+* **Servono ancora**: il calcolo giorno per giorno della ricerca per F5 e per F5 con la tendenza e il tetto (oggi c'è solo per G1), le regole di spegnimento nel codice, e le cose della lista che tocca a lui (`docs/da_fare_proprietario.md`, circa mezz'ora).
+* Quindi, se tutto va bene, **da febbraio**. In 28 giorni F5 decide solo quattro volte: il «sì» dice che la macchina fa quello che deve, non che la strategia guadagnerà.
 
 ---
 **Fonti.** Conti della sezione 1: rifatti due volte da zero il 1° gennaio, con i pesi, i prezzi al minuto, il funding e le spese del repository (`audits/repro/soglie_2027-01-01.txt`); la prima stesura aveva mescolato due versioni dei dati e dava −38% invece di −53% a F5 con la tendenza. Misure in avanti: `gate2/reports/` del 14, 21 e 28 dicembre, `ops/results/0919-1gen-stato-dopo-riavvio.md`. Giri lenti: `docs/backlog.md` P62 e P74. Una moneta sola: `audits/reports/2026-12-08-F5_300_CONTO_VERO.md`.
