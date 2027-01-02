@@ -97,3 +97,5 @@ Guadagno atteso = guadagno se riesce × probabilità di passare l'esame. **Sono 
 | 91 | Coppie che tornano alla media scelte da una prova statistica, 48 coppie | ogni giorno | chi spinge lontano un cambio ancorato; raccolta quant-trading | 3%, 0,02 | da scrivere, vicina alla prova 2 |
 | 92 | Petrolio e valore giusto di corona norvegese e dollaro canadese | ogni giorno | esportatori che convertono; raccolta quant-trading, «Oil Money» | 3%, 0,02 | da scrivere, vicina alla prova 38 |
 | 93 | Valute che salgono quando esplode la paura, per chi ha molti crediti esteri | a eventi | chi deve coprirsi; Liao e Zhang 2025 | 2%, 0,02 | da scrivere, manca il dato sui crediti esteri |
+
+Il numero 46 non si usa: le regole scritte da un cercatore facevano la stessa domanda della 53 (la direzione degli ultimi 12 mesi, coppia per coppia), che la contiene tutta (2 gennaio 2027).
