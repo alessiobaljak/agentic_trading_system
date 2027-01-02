@@ -17,7 +17,7 @@ PAGINE = {"500": "List of S&P 500 companies", "400": "List of S&P 400 companies"
 _ultima = [0.0]
 
 
-def chiedi(url: str, tentativi: int = 12) -> bytes | None:
+def chiedi(url: str, tentativi: int = 120) -> bytes | None:
     """Una richiesta educata: pausa fissa, attesa chiesta dal sito dopo un rifiuto, niente per una pagina che non c'e'."""
     for n in range(tentativi):
         time.sleep(max(0.0, PAUSA - (time.time() - _ultima[0])))
