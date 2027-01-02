@@ -45,3 +45,10 @@ Comune a tutte e tre: le 150 monete più scambiate nei 30 giorni chiusi prima; d
 **Chi va avanti** (cambiato adesso, prima di leggere il 2023-2024): ogni ricetta che passa il suo esame va avanti da sola, con la sua revisione e il suo 2025-2026 una volta sola. Il motivo: il t di una ricetta scende anche per i mesi molto buoni, e sceglierne una sola con il t manderebbe indietro quella che fa crescere di più il conto.
 
 **Controlli che informano e non bloccano**, sul 2023-2024 e sui due anni separati: prezzi veri due minuti dopo l'ora con uno scatto intero di scarto; scarto 0,10%; un'ora dopo; mai oltre lo 0,5% del volume del giorno; senza i cinque giorni migliori; solo le 50 monete più scambiate; conto da 10.000. Le cifre composte sono solo aritmetica: accanto si scrive sempre la somma dei giorni e la riga con il tetto dello 0,5%.
+
+## Dati completi (scritto il 2 gennaio 2027 alle 16:35 UTC, prima di conoscerne l'effetto)
+Il premio del perpetuo e il volume a pronti in casa erano stati scaricati solo per le monete passate almeno una volta fra le 100 più scambiate di tutta la storia. Nell'universo delle 150 ne passano 343: 88 non hanno nessun premio, 93 nessun volume a pronti. Il dato che manca può quindi dire ai modelli «questa moneta non diventerà mai grande», che nel momento della scelta non si sa. È un errore nei dati, non nella ricetta. Trovato dalla sessione principale dopo il giudizio, con un conteggio senza rendimenti (3,1%, 2,9%, 1,7% e 7,4% dei giorni-moneta nei quattro anni).
+
+* Il premio e i pronti mancanti sono stati scaricati (dove la coppia a pronti esiste). Ricette e programma restano identici: cambia solo il dato letto.
+* **Il voto che conta è quello con i dati completi**, su tutto il 2021-2024 e sul 2023-2024 da solo, per A e per B, con le stesse soglie. Se con i dati completi una ricetta non passa, si ferma, anche se con i dati di casa passava. C resta fuori.
+* Il 2025-2026, se si apre, si calcola con i dati completi.
