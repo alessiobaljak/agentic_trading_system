@@ -21,3 +21,9 @@ Riepilogo: il 12 dicembre la prova 13 (FAIL come netto: costo d'asta circa zero,
 | Servizio: barre dello SPY fino a ieri e allarme VIX che resta | 2026-12-16 | APPROVE | decidi() ferma ancora senza la barra di ieri; 403 = allarme; Bassi 1-5; 25 passed; `2026-12-16-barre-spy-allarmi.md` |
 | Servizio: fonte del VIX (cdn-api.cboe.com, Yahoo con agente da browser) | 2026-12-15 | APPROVE | Medio 1: Cboe 200 senza ieri non prova Yahoo; Bassi 2-3; 23 passed; `2026-12-15-fonte-vix.md` |
 | Servizio v2 (ordini demo, regola VIX) | 2026-12-13 | APPROVE al ricontrollo (prima REQUEST CHANGES) | interruttore `/var/lib/trading-stock/FERMA`, ordini solo ai cambi di stato; `2026-12-13-servizio-v2.md` |
+
+## Righe tolte dall'indice il 2/1/2027
+| Prova 021->039 (azioni piccole, asimmetria K=252, tenuta 21), 2016-2024 e 2025-2026 | 2026-12-17 | FAIL come eseguibile | rifatta identica (2,62); Bloccante: guadagno solo dai corti non prestabili oggi (solo prestabili −0,19 / +0,17); `2026-12-17-prove-013-021.md` |
+| Prova 13 (notte fra azioni), 2016-2024 e 2025-2026 | 2026-12-17 | INCONCLUSIVE sul netto (12 dicembre: FAIL come netto) | rifatta identica (1,04); Alto: beta 1,00 sulla notte contro la regola ±0,3; Alto tornato: costo d'asta circa zero, pareggio 3,9 punti base; `2026-12-17-prove-013-021.md` |
+| Servizio: ordine «day» a mercato al posto di «cls» | 2026-12-16 | APPROVE | Medio 1 parziale e esito non riletto; Medio 2 racconto del 14 dicembre in STATO.md contraddetto; Bassi 3-6; 25 passed; `2026-12-16-ordine-day.md` |
+| Prova 64 (fondi tematici nuovi corti, coperti con QQQ o SPY) | 2026-12-15 | PASS tecnico del «non passa» | Alto 1: 4 società nel campione (SDC, HLTH, STRN, CAPA); Alto condizionato; Medi: leva fino a 5x, t col tetto, prestito; `2026-12-15-prova-064.md` |

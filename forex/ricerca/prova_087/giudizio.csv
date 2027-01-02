@@ -1,0 +1,1426 @@
+ricetta,voce,dettaglio,valore
+1,differenza massima dalla serie del lancio,,4.998596978174341e-09
+1,dopo le spese %,2016,20.852139401042045
+1,prima di spese e interessi %,2016,20.893871348036065
+1,conto rifatto senza spese %,2016,20.879365735006992
+1,annuo dopo le spese %,2016,20.852139401042045
+1,sharpe,2016,1.2475636092728135
+1,spese (punti),2016,0.26561716030481725
+1,interessi pagati (punti),2016,-0.7838983573371809
+1,interessi incassati (punti),2016,1.0150735261613724
+1,discesa %,2016,-7.793352401653464
+1,mesi in guadagno su 100,2016,66.66666666666666
+1,ordini,2016,358
+1,operazioni intere (aperte nel periodo),2016,29
+1,"media per operazione prima, dal file (punti base)",2016,70.2678884091366
+1,"media per operazione dopo, dal file (punti base)",2016,69.52475808427089
+1,guadagno lordo diviso operazioni (punti base),2016,69.90588020490082
+1,guadagno netto diviso operazioni (punti base),2016,69.7871147170366
+1,differenza doppia %,2016,20.68385239115249
+1,giorno peggiore %,2016,-2.7229813760958232
+1,leva media,2016,2.7534246194822503
+1,dopo le spese %,2017,39.99955602175922
+1,prima di spese e interessi %,2017,47.45543587432239
+1,conto rifatto senza spese %,2017,47.63856918643143
+1,annuo dopo le spese %,2017,40.18154880401605
+1,sharpe,2017,1.8207636566001757
+1,spese (punti),2017,0.2397786080301997
+1,interessi pagati (punti),2017,-5.069659280727679
+1,interessi incassati (punti),2017,0.11008321274198794
+1,discesa %,2017,-10.458489515199254
+1,mesi in guadagno su 100,2017,58.333333333333336
+1,ordini,2017,340
+1,operazioni intere (aperte nel periodo),2017,35
+1,"media per operazione prima, dal file (punti base)",2017,126.78605961076292
+1,"media per operazione dopo, dal file (punti base)",2017,111.10506244599038
+1,guadagno lordo diviso operazioni (punti base),2017,116.43700172420814
+1,guadagno netto diviso operazioni (punti base),2017,101.58170264987702
+1,differenza doppia %,2017,39.830518864904874
+1,giorno peggiore %,2017,-2.708019232765868
+1,leva media,2017,3.0549834107491884
+1,dopo le spese %,2018,21.585169515335156
+1,prima di spese e interessi %,2018,18.748755722115273
+1,conto rifatto senza spese %,2018,18.381217498116275
+1,annuo dopo le spese %,2018,21.67695391384028
+1,sharpe,2018,1.0749408555178874
+1,spese (punti),2018,0.2189008247750641
+1,interessi pagati (punti),2018,-0.5570067662678269
+1,interessi incassati (punti),2018,3.1376507401481124
+1,discesa %,2018,-14.17576209264093
+1,mesi in guadagno su 100,2018,66.66666666666666
+1,ordini,2018,329
+1,operazioni intere (aperte nel periodo),2018,24
+1,"media per operazione prima, dal file (punti base)",2018,89.28827805981295
+1,"media per operazione dopo, dal file (punti base)",2018,103.75099909424932
+1,guadagno lordo diviso operazioni (punti base),2018,79.96510753185554
+1,guadagno netto diviso operazioni (punti base),2018,89.80570398646061
+1,differenza doppia %,2018,21.447105085515126
+1,giorno peggiore %,2018,-3.2687826337891357
+1,leva media,2018,3.843293390833365
+1,dopo le spese %,2019,9.497373535969555
+1,prima di spese e interessi %,2019,8.873475606016212
+1,conto rifatto senza spese %,2019,8.924177395329869
+1,annuo dopo le spese %,2019,9.535738317074593
+1,sharpe,2019,0.790450236177395
+1,spese (punti),2019,0.4375420713417225
+1,interessi pagati (punti),2019,-1.369917980382137
+1,interessi incassati (punti),2019,2.3809555065085077
+1,discesa %,2019,-6.715978641353426
+1,mesi in guadagno su 100,2019,66.66666666666666
+1,ordini,2019,556
+1,operazioni intere (aperte nel periodo),2019,70
+1,"media per operazione prima, dal file (punti base)",2019,13.961222246779055
+1,"media per operazione dopo, dal file (punti base)",2019,12.722495247930802
+1,guadagno lordo diviso operazioni (punti base),2019,13.251619144561676
+1,guadagno netto diviso operazioni (punti base),2019,14.070898365682595
+1,differenza doppia %,2019,9.254832638565457
+1,giorno peggiore %,2019,-3.0382451597900317
+1,leva media,2019,3.0730335164515687
+1,dopo le spese %,2020,10.80846753365774
+1,prima di spese e interessi %,2020,12.844008298107257
+1,conto rifatto senza spese %,2020,12.861334527628365
+1,annuo dopo le spese %,2020,10.80846753365774
+1,sharpe,2020,1.1853979826959897
+1,spese (punti),2020,0.35804101734278365
+1,interessi pagati (punti),2020,-1.4906779145635909
+1,interessi incassati (punti),2020,0.02755732919048384
+1,discesa %,2020,-5.0918946066097925
+1,mesi in guadagno su 100,2020,66.66666666666666
+1,ordini,2020,435
+1,operazioni intere (aperte nel periodo),2020,68
+1,"media per operazione prima, dal file (punti base)",2020,2.7321102795178955
+1,"media per operazione dopo, dal file (punti base)",2020,-2.8709130455294107
+1,guadagno lordo diviso operazioni (punti base),2020,18.36575870217249
+1,guadagno netto diviso operazioni (punti base),2020,15.687579874649119
+1,differenza doppia %,2020,10.582732511669612
+1,giorno peggiore %,2020,-2.202801487334982
+1,leva media,2020,1.7159252503288585
+1,dopo le spese %,2021,-3.1880263442392143
+1,prima di spese e interessi %,2021,0.2210226535611648
+1,conto rifatto senza spese %,2021,0.13779144990702097
+1,annuo dopo le spese %,2021,-3.1880263442392143
+1,sharpe,2021,-0.24849833166566218
+1,spese (punti),2021,0.3029778982602609
+1,interessi pagati (punti),2021,-3.1633943910460047
+1,interessi incassati (punti),2021,0.007749995509638744
+1,discesa %,2021,-10.559072797997771
+1,mesi in guadagno su 100,2021,41.66666666666667
+1,ordini,2021,426
+1,operazioni intere (aperte nel periodo),2021,39
+1,"media per operazione prima, dal file (punti base)",2021,16.484183425758598
+1,"media per operazione dopo, dal file (punti base)",2021,14.073476641878086
+1,guadagno lordo diviso operazioni (punti base),2021,2.0312191962216244
+1,guadagno netto diviso operazioni (punti base),2021,-6.837043095564599
+1,differenza doppia %,2021,-3.3389084177064876
+1,giorno peggiore %,2021,-2.071009766343568
+1,leva media,2021,3.0283147661939296
+1,dopo le spese %,2022,19.359415137383817
+1,prima di spese e interessi %,2022,20.399938923744255
+1,conto rifatto senza spese %,2022,20.395621447852186
+1,annuo dopo le spese %,2022,19.359415137383817
+1,sharpe,2022,0.9414375296913331
+1,spese (punti),2022,0.4691205039537194
+1,interessi pagati (punti),2022,-1.34224886302089
+1,interessi incassati (punti),2022,0.9429977385908046
+1,discesa %,2022,-12.972378413432327
+1,mesi in guadagno su 100,2022,50.0
+1,ordini,2022,493
+1,operazioni intere (aperte nel periodo),2022,45
+1,"media per operazione prima, dal file (punti base)",2022,46.72166002170765
+1,"media per operazione dopo, dal file (punti base)",2022,44.83264862652435
+1,guadagno lordo diviso operazioni (punti base),2022,46.2089713206293
+1,guadagno netto diviso operazioni (punti base),2022,44.279256590887506
+1,differenza doppia %,2022,19.016317723148603
+1,giorno peggiore %,2022,-3.615302587200264
+1,leva media,2022,2.63638442441821
+1,dopo le spese %,2023,-5.061954784782663
+1,prima di spese e interessi %,2023,-3.8645729518403282
+1,conto rifatto senza spese %,2023,-3.852588195341944
+1,annuo dopo le spese %,2023,-5.0809938780815855
+1,sharpe,2023,-0.3377489744772352
+1,spese (punti),2023,0.3155772107991883
+1,interessi pagati (punti),2023,-1.6827220204573188
+1,interessi incassati (punti),2023,0.7451854128871229
+1,discesa %,2023,-15.671156345593696
+1,mesi in guadagno su 100,2023,50.0
+1,ordini,2023,462
+1,operazioni intere (aperte nel periodo),2023,95
+1,"media per operazione prima, dal file (punti base)",2023,6.015201104369604
+1,"media per operazione dopo, dal file (punti base)",2023,3.3202153309477054
+1,guadagno lordo diviso operazioni (punti base),2023,-3.2681238369016845
+1,guadagno netto diviso operazioni (punti base),2023,-4.587191014132611
+1,differenza doppia %,2023,-5.226675870258235
+1,giorno peggiore %,2023,-4.83479587993445
+1,leva media,2023,2.271726901304313
+1,dopo le spese %,2024,20.52896149247301
+1,prima di spese e interessi %,2024,23.51363073425614
+1,conto rifatto senza spese %,2024,23.527258175146628
+1,annuo dopo le spese %,2024,20.52896149247301
+1,sharpe,2024,1.5973286917768086
+1,spese (punti),2024,0.5258469364026973
+1,interessi pagati (punti),2024,-2.8513636376705644
+1,interessi incassati (punti),2024,0.9293367829818556
+1,discesa %,2024,-6.936536902190826
+1,mesi in guadagno su 100,2024,75.0
+1,ordini,2024,603
+1,operazioni intere (aperte nel periodo),2024,38
+1,"media per operazione prima, dal file (punti base)",2024,30.7657008170453
+1,"media per operazione dopo, dal file (punti base)",2024,27.70602422020646
+1,guadagno lordo diviso operazioni (punti base),2024,57.52361935761737
+1,guadagno netto diviso operazioni (punti base),2024,51.08184622316631
+1,differenza doppia %,2024,20.209465284635385
+1,giorno peggiore %,2024,-2.4679692226334815
+1,leva media,2024,3.3389719538114213
+1,dopo le spese %,2016-2020,149.5963653181104
+1,prima di spese e interessi %,2016-2020,160.07267908199364
+1,conto rifatto senza spese %,2016-2020,159.71932916861422
+1,annuo dopo le spese %,2016-2020,20.124451087257
+1,sharpe,2016-2020,1.2227502619702892
+1,spese (punti),2016-2020,1.5198796817945872
+1,interessi pagati (punti),2016-2020,-9.271160299278417
+1,interessi incassati (punti),2016-2020,6.6713203147504645
+1,discesa %,2016-2020,-14.175762092640976
+1,mesi in guadagno su 100,2016-2020,65.0
+1,ordini,2016-2020,2018
+1,operazioni intere (aperte nel periodo),2016-2020,226
+1,"media per operazione prima, dal file (punti base)",2016-2020,43.279949468844805
+1,"media per operazione dopo, dal file (punti base)",2016-2020,40.222441276879024
+1,guadagno lordo diviso operazioni (punti base),2016-2020,45.124836720889334
+1,guadagno netto diviso operazioni (punti base),2016-2020,43.30195191278201
+1,differenza doppia %,2016-2020,147.60891351647442
+1,giorno peggiore %,2016-2020,-3.2687826337891357
+1,leva media,2016-2020,2.8871243936173676
+1,dopo le spese %,2021-2024,32.22618137963962
+1,prima di spese e interessi %,2021-2024,43.279297862039435
+1,conto rifatto senza spese %,2021-2024,43.188817102626764
+1,annuo dopo le spese %,2021-2024,7.240432025623522
+1,sharpe,2021-2024,0.5456847955448347
+1,spese (punti),2021-2024,1.6135225494158658
+1,interessi pagati (punti),2021-2024,-9.039728912194779
+1,interessi incassati (punti),2021-2024,2.6252699299694213
+1,discesa %,2021-2024,-15.837446712810399
+1,mesi in guadagno su 100,2021-2024,54.166666666666664
+1,ordini,2021-2024,1984
+1,operazioni intere (aperte nel periodo),2021-2024,217
+1,"media per operazione prima, dal file (punti base)",2021-2024,20.672343735227017
+1,"media per operazione dopo, dal file (punti base)",2021-2024,18.131724212141563
+1,guadagno lordo diviso operazioni (punti base),2021-2024,18.590078475413648
+1,guadagno netto diviso operazioni (punti base),2021-2024,14.89054781567115
+1,differenza doppia %,2021-2024,31.06386881431753
+1,giorno peggiore %,2021-2024,-4.83479587993445
+1,leva media,2021-2024,2.81937609719725
+1,dopo le spese %,2021-2022,15.554205538474285
+1,prima di spese e interessi %,2021-2022,20.66605006363973
+1,conto rifatto senza spese %,2021-2022,20.561516320269636
+1,annuo dopo le spese %,2021-2022,7.4961420416910896
+1,sharpe,2021-2022,0.5143419157663505
+1,spese (punti),2021-2022,0.7720984022139803
+1,interessi pagati (punti),2021-2022,-4.505643254066895
+1,interessi incassati (punti),2021-2022,0.9507477341004436
+1,discesa %,2021-2022,-13.205116104448466
+1,mesi in guadagno su 100,2021-2022,45.83333333333333
+1,ordini,2021-2022,919
+1,operazioni intere (aperte nel periodo),2021-2022,84
+1,"media per operazione prima, dal file (punti base)",2021-2022,32.68283160215987
+1,"media per operazione dopo, dal file (punti base)",2021-2022,30.55160449079573
+1,guadagno lordo diviso operazioni (punti base),2021-2022,25.697872120011446
+1,guadagno netto diviso operazioni (punti base),2021-2022,20.546688879320456
+1,differenza doppia %,2021-2022,15.042471872246278
+1,giorno peggiore %,2021-2022,-3.615302587200264
+1,leva media,2021-2022,2.83234959530607
+1,dopo le spese %,2023-2024,14.427839959156197
+1,prima di spese e interessi %,2023-2024,18.74035636906415
+1,conto rifatto senza spese %,2023-2024,18.768261608661497
+1,annuo dopo le spese %,2023-2024,6.984839348945959
+1,sharpe,2023-2024,0.6000513360513043
+1,spese (punti),2023-2024,0.8414241472018857
+1,interessi pagati (punti),2023-2024,-4.534085658127883
+1,interessi incassati (punti),2023-2024,1.6745221958689782
+1,discesa %,2023-2024,-15.837446712810344
+1,mesi in guadagno su 100,2023-2024,62.5
+1,ordini,2023-2024,1065
+1,operazioni intere (aperte nel periodo),2023-2024,133
+1,"media per operazione prima, dal file (punti base)",2023-2024,13.086772450848377
+1,"media per operazione dopo, dal file (punti base)",2023-2024,10.287589299307347
+1,guadagno lordo diviso operazioni (punti base),2023-2024,14.100945647246615
+1,guadagno netto diviso operazioni (punti base),2023-2024,11.318248196524225
+1,differenza doppia %,2023-2024,13.926506168836994
+1,giorno peggiore %,2023-2024,-4.83479587993445
+1,leva media,2023-2024,2.806377601982248
+1,dopo le spese %,2016-2024,230.03174272251513
+1,prima di spese e interessi %,2016-2024,272.6303085196733
+1,conto rifatto senza spese %,2016-2024,271.88903522341377
+1,annuo dopo le spese %,2016-2024,14.21311097980964
+1,sharpe,2016-2024,0.9340635667883714
+1,spese (punti),2016-2024,3.1334022312104532
+1,interessi pagati (punti),2016-2024,-18.310889211473196
+1,interessi incassati (punti),2016-2024,9.296590244719887
+1,discesa %,2016-2024,-17.12173573253517
+1,mesi in guadagno su 100,2016-2024,60.18518518518518
+1,ordini,2016-2024,4002
+1,operazioni intere (aperte nel periodo),2016-2024,443
+1,"media per operazione prima, dal file (punti base)",2016-2024,32.205794967275814
+1,"media per operazione dopo, dal file (punti base)",2016-2024,29.401480547650962
+1,guadagno lordo diviso operazioni (punti base),2016-2024,32.12699803179627
+1,guadagno netto diviso operazioni (punti base),2016-2024,29.384853291849605
+1,differenza doppia %,2016-2024,224.5258215837912
+1,giorno peggiore %,2016-2024,-4.83479587993445
+1,leva media,2016-2024,2.8569914826668104
+1,giorno peggiore data,2023-11-14,-4.83479587993445
+1,leva massima,,5.323797876681473
+1,leva massima quando apre,,4.9956052193234735
+1,10 giorni migliori: somma (punti),2016-2024,52.738642967920946
+1,somma di tutti i giorni (punti),2016-2024,130.17490008289386
+1,composto senza i 10 giorni migliori %,2016-2024,97.54484657964709
+1,coppia netto (punti) 2016-2024,EURUSD,22.39796155210924
+1,coppia netto (punti) 2016-2024,GBPUSD,18.508511994485104
+1,coppia netto (punti) 2016-2024,USDSEK,20.16888615490743
+1,coppia netto (punti) 2016-2024,USDNOK,13.436307269249365
+1,coppia netto (punti) 2016-2024,EURAUD,9.493838014578358
+1,coppia netto (punti) 2016-2024,EURCAD,8.78101769425896
+1,coppia netto (punti) 2016-2024,EURJPY,1.0531253603529356
+1,coppia netto (punti) 2016-2024,EURNZD,9.363225066084274
+1,coppia netto (punti) 2016-2024,AUDUSD,10.107503353587735
+1,coppia netto (punti) 2016-2024,NZDUSD,9.276750726320484
+1,coppia netto (punti) 2016-2024,USDCAD,7.587772896959853
+1,10 giorni migliori: somma (punti),2021-2024,39.12233070052886
+1,somma di tutti i giorni (punti),2021-2024,32.31248876000665
+1,composto senza i 10 giorni migliori %,2021-2024,-9.905569570827144
+1,coppia netto (punti) 2021-2024,EURUSD,7.808150427695784
+1,coppia netto (punti) 2021-2024,GBPUSD,7.502828056099162
+1,coppia netto (punti) 2021-2024,USDSEK,4.270196147441525
+1,coppia netto (punti) 2021-2024,USDNOK,4.50552209451975
+1,coppia netto (punti) 2021-2024,EURAUD,1.254297706241319
+1,coppia netto (punti) 2021-2024,EURCAD,0.44577406538105213
+1,coppia netto (punti) 2021-2024,EURJPY,-6.050532785921868
+1,coppia netto (punti) 2021-2024,EURNZD,-0.2895139734442009
+1,coppia netto (punti) 2021-2024,AUDUSD,4.463184247436699
+1,coppia netto (punti) 2021-2024,NZDUSD,6.936186611743393
+1,coppia netto (punti) 2021-2024,USDCAD,1.4663961628137834
+1,"valuta, prezzo (punti) 2016-2024",EUR,67.42168304530325
+1,"valuta, prezzo (punti) 2021-2024",EUR,9.174270774901427
+1,"valuta, prezzo (punti) 2016-2024",GBP,19.729225019429673
+1,"valuta, prezzo (punti) 2021-2024",GBP,8.3682027704103
+1,"valuta, prezzo (punti) 2016-2024",SEK,19.994997674842267
+1,"valuta, prezzo (punti) 2021-2024",SEK,3.8918167570673825
+1,"valuta, prezzo (punti) 2016-2024",NOK,14.344881067748103
+1,"valuta, prezzo (punti) 2021-2024",NOK,4.708256997124343
+1,"valuta, prezzo (punti) 2016-2024",AUD,10.44430537420282
+1,"valuta, prezzo (punti) 2021-2024",AUD,7.33651248867526
+1,"valuta, prezzo (punti) 2016-2024",CAD,6.6271606197255
+1,"valuta, prezzo (punti) 2021-2024",CAD,2.999981817037363
+1,"valuta, prezzo (punti) 2016-2024",JPY,-6.9317945493247155
+1,"valuta, prezzo (punti) 2021-2024",JPY,-5.074080538656651
+1,"valuta, prezzo (punti) 2016-2024",NZD,8.453745002639321
+1,"valuta, prezzo (punti) 2021-2024",NZD,7.295891315997018
+1,giorni con almeno una coppia senza prezzo 8:05,2016,1
+1,coppie-giorno senza prezzo 8:05,2016,11
+1,giorni con almeno una coppia senza prezzo 8:05,2017,1
+1,coppie-giorno senza prezzo 8:05,2017,2
+1,giorni con almeno una coppia senza prezzo 8:05,2018,0
+1,coppie-giorno senza prezzo 8:05,2018,0
+1,giorni con almeno una coppia senza prezzo 8:05,2019,1
+1,coppie-giorno senza prezzo 8:05,2019,8
+1,giorni con almeno una coppia senza prezzo 8:05,2020,1
+1,coppie-giorno senza prezzo 8:05,2020,11
+1,giorni con almeno una coppia senza prezzo 8:05,2021,1
+1,coppie-giorno senza prezzo 8:05,2021,11
+1,giorni con almeno una coppia senza prezzo 8:05,2022,0
+1,coppie-giorno senza prezzo 8:05,2022,0
+1,giorni con almeno una coppia senza prezzo 8:05,2023,1
+1,coppie-giorno senza prezzo 8:05,2023,2
+1,giorni con almeno una coppia senza prezzo 8:05,2024,1
+1,coppie-giorno senza prezzo 8:05,2024,1
+1,ordini eseguiti dopo le 8:05,2016-2024,0
+1,giorno da ricordare %,2016-06-24,8.281786587271323
+1,giorno da ricordare %,2016-10-07,-0.3061334252679182
+1,giorno da ricordare %,2016-11-09,1.2672261067150137
+1,giorno da ricordare %,2019-01-03,-0.3302893819495667
+1,giorno da ricordare %,2024-08-02,1.4889458152378632
+1,giorno da ricordare %,2024-08-05,0.4527908198971309
+1,giorno da ricordare %,2024-08-06,-0.16456954955461622
+1,5 agosto 2024: quota in conto,EURUSD,-0.024436766205013
+1,5 agosto 2024: netto (punti),EURUSD,-0.009062923879660957
+1,5 agosto 2024: quota in conto,GBPUSD,-0.023779643506412356
+1,5 agosto 2024: netto (punti),GBPUSD,0.005337088373240439
+1,5 agosto 2024: quota in conto,USDSEK,0.04526264067265422
+1,5 agosto 2024: netto (punti),USDSEK,-0.006980767090425547
+1,5 agosto 2024: quota in conto,USDNOK,0.04363644404161634
+1,5 agosto 2024: netto (punti),USDNOK,0.031568024680804906
+1,5 agosto 2024: quota in conto,EURAUD,0.4900134065763147
+1,5 agosto 2024: netto (punti),EURAUD,0.28709090880939087
+1,5 agosto 2024: quota in conto,EURCAD,0.6596481215407038
+1,5 agosto 2024: netto (punti),EURCAD,0.044985413835880526
+1,5 agosto 2024: quota in conto,EURJPY,0.2560055715546734
+1,5 agosto 2024: netto (punti),EURJPY,-0.3286057501929522
+1,5 agosto 2024: quota in conto,EURNZD,0.5173051222481047
+1,5 agosto 2024: netto (punti),EURNZD,0.32105116496306196
+1,5 agosto 2024: quota in conto,AUDUSD,0.5001112415134109
+1,5 agosto 2024: netto (punti),AUDUSD,-0.09889000824636349
+1,5 agosto 2024: quota in conto,NZDUSD,0.5190179347816192
+1,5 agosto 2024: netto (punti),NZDUSD,-0.13961093725292734
+1,5 agosto 2024: quota in conto,USDCAD,-0.9578155967244482
+1,5 agosto 2024: netto (punti),USDCAD,0.34590860589708966
+1,peggior momento dentro un giorno % (approssimato),2023-11-14,-4.876417406266845
+1,prezzo al posto del flusso,2016,-16.18642939769487
+1,prezzo al posto del flusso,2017,4.824946488787152
+1,prezzo al posto del flusso,2018,8.388795253997273
+1,prezzo al posto del flusso,2019,-19.027327688965535
+1,prezzo al posto del flusso,2020,-19.19943133240628
+1,prezzo al posto del flusso,2021,-8.234315140859149
+1,prezzo al posto del flusso,2022,-3.4488528128549634
+1,prezzo al posto del flusso,2023,-9.762861418849889
+1,prezzo al posto del flusso,2024,-3.9623118404412128
+1,prezzo al posto del flusso,annuo 2016-2024,-7.878884083597892
+1,prezzo al posto del flusso,annuo 2021-2024,-6.3972554267714195
+1,prezzo al posto del flusso,sharpe 2016-2024,-0.435625444451817
+1,prezzo al posto del flusso,sharpe 2021-2024,-0.2899753414270926
+1,"prezzo al posto del flusso, verso opposto",2016,13.377910571191443
+1,"prezzo al posto del flusso, verso opposto",2017,-13.021877571810093
+1,"prezzo al posto del flusso, verso opposto",2018,-18.107461789806845
+1,"prezzo al posto del flusso, verso opposto",2019,14.669784611695679
+1,"prezzo al posto del flusso, verso opposto",2020,11.264810866364039
+1,"prezzo al posto del flusso, verso opposto",2021,0.2996566099438436
+1,"prezzo al posto del flusso, verso opposto",2022,-11.519657050977228
+1,"prezzo al posto del flusso, verso opposto",2023,5.724202721670446
+1,"prezzo al posto del flusso, verso opposto",2024,-0.322090781109452
+1,"prezzo al posto del flusso, verso opposto",annuo 2016-2024,-0.4115267511269338
+1,"prezzo al posto del flusso, verso opposto",annuo 2021-2024,-1.661654246429456
+1,"prezzo al posto del flusso, verso opposto",sharpe 2016-2024,0.05361927732883679
+1,"prezzo al posto del flusso, verso opposto",sharpe 2021-2024,-0.009925846283640426
+2,differenza massima dalla serie del lancio,,4.9963563130556166e-09
+2,dopo le spese %,2016,19.491427293987428
+2,prima di spese e interessi %,2016,19.31216250805312
+2,conto rifatto senza spese %,2016,19.315503645006828
+2,annuo dopo le spese %,2016,19.491427293987428
+2,sharpe,2016,1.2488301479975494
+2,spese (punti),2016,0.31223715985280176
+2,interessi pagati (punti),2016,-0.6378036456828129
+2,interessi incassati (punti),2016,1.1003936167229893
+2,discesa %,2016,-8.180663324260994
+2,mesi in guadagno su 100,2016,66.66666666666666
+2,ordini,2016,423
+2,operazioni intere (aperte nel periodo),2016,68
+2,"media per operazione prima, dal file (punti base)",2016,30.94601234612273
+2,"media per operazione dopo, dal file (punti base)",2016,30.776340855946227
+2,guadagno lordo diviso operazioni (punti base),2016,27.648992988811113
+2,guadagno netto diviso operazioni (punti base),2016,27.870100064086664
+2,differenza doppia %,2016,19.316684772275394
+2,giorno peggiore %,2016,-2.324702248854771
+2,leva media,2016,2.725854781748032
+2,dopo le spese %,2017,38.4672129176282
+2,prima di spese e interessi %,2017,45.98495027438081
+2,conto rifatto senza spese %,2017,45.86525775860053
+2,annuo dopo le spese %,2017,38.64132231749144
+2,sharpe,2017,1.8222965935637008
+2,spese (punti),2017,0.32409396112703814
+2,interessi pagati (punti),2017,-5.085745947680066
+2,interessi incassati (punti),2017,0.11480707411712643
+2,discesa %,2017,-9.429515513942999
+2,mesi in guadagno su 100,2017,66.66666666666666
+2,ordini,2017,397
+2,operazioni intere (aperte nel periodo),2017,59
+2,"media per operazione prima, dal file (punti base)",2017,76.82310824678667
+2,"media per operazione dopo, dal file (punti base)",2017,66.82113262411421
+2,guadagno lordo diviso operazioni (punti base),2017,67.14971755409972
+2,guadagno netto diviso operazioni (punti base),2017,58.17508563089637
+2,differenza doppia %,2017,38.23108882570765
+2,giorno peggiore %,2017,-3.0038520276265634
+2,leva media,2017,3.1448581745615107
+2,dopo le spese %,2018,19.291474643528737
+2,prima di spese e interessi %,2018,17.235260899568328
+2,conto rifatto senza spese %,2018,17.073866568840756
+2,annuo dopo le spese %,2018,19.372749336361238
+2,sharpe,2018,1.0233071802282556
+2,spese (punti),2018,0.4269166453709903
+2,interessi pagati (punti),2018,-0.8153278670682141
+2,interessi incassati (punti),2018,2.9810276558438353
+2,discesa %,2018,-12.12745756940099
+2,mesi in guadagno su 100,2018,58.333333333333336
+2,ordini,2018,499
+2,operazioni intere (aperte nel periodo),2018,49
+2,"media per operazione prima, dal file (punti base)",2018,29.76267283245411
+2,"media per operazione dopo, dal file (punti base)",2018,36.07152730547654
+2,guadagno lordo diviso operazioni (punti base),2018,36.12795891922097
+2,guadagno netto diviso operazioni (punti base),2018,39.67649594657736
+2,differenza doppia %,2018,19.047264247904838
+2,giorno peggiore %,2018,-2.6278517030064896
+2,leva media,2018,3.6699374823563016
+2,dopo le spese %,2019,4.220631116869944
+2,prima di spese e interessi %,2019,3.244741581459465
+2,conto rifatto senza spese %,2019,3.167696662947961
+2,annuo dopo le spese %,2019,4.237267473326245
+2,sharpe,2019,0.39522759929710966
+2,spese (punti),2019,0.7050690242166747
+2,interessi pagati (punti),2019,-1.2627114731400366
+2,interessi incassati (punti),2019,2.9098062605992623
+2,discesa %,2019,-7.396070027716817
+2,mesi in guadagno su 100,2019,50.0
+2,ordini,2019,794
+2,operazioni intere (aperte nel periodo),2019,90
+2,"media per operazione prima, dal file (punti base)",2019,15.348775648584478
+2,"media per operazione dopo, dal file (punti base)",2019,14.478722951436088
+2,guadagno lordo diviso operazioni (punti base),2019,4.403068451318776
+2,guadagno netto diviso operazioni (punti base),2019,5.449763743810498
+2,differenza doppia %,2019,3.816798528793308
+2,giorno peggiore %,2019,-3.0910021072313665
+2,leva media,2019,3.2126344012634633
+2,dopo le spese %,2020,32.32123183316218
+2,prima di spese e interessi %,2020,35.78959212007759
+2,conto rifatto senza spese %,2020,35.96191152133172
+2,annuo dopo le spese %,2020,32.32123183316218
+2,sharpe,2020,2.576095785426015
+2,spese (punti),2020,0.7027347876683206
+2,interessi pagati (punti),2020,-1.9088918034352267
+2,interessi incassati (punti),2020,0.018022119112435068
+2,discesa %,2020,-4.558160267237755
+2,mesi in guadagno su 100,2020,58.333333333333336
+2,ordini,2020,675
+2,operazioni intere (aperte nel periodo),2020,102
+2,"media per operazione prima, dal file (punti base)",2020,10.328981443127585
+2,"media per operazione dopo, dal file (punti base)",2020,7.155692138520048
+2,guadagno lordo diviso operazioni (punti base),2020,30.61138977020699
+2,guadagno netto diviso operazioni (punti base),2020,28.06864028786276
+2,differenza doppia %,2020,31.844045027776513
+2,giorno peggiore %,2020,-1.8492352001033163
+2,leva media,2020,1.8951679143114588
+2,dopo le spese %,2021,-2.8427234166434556
+2,prima di spese e interessi %,2021,1.3252565827370777
+2,conto rifatto senza spese %,2021,1.299748904735476
+2,annuo dopo le spese %,2021,-2.8427234166434556
+2,sharpe,2021,-0.1741169178306646
+2,spese (punti),2021,0.6029789663061693
+2,interessi pagati (punti),2021,-3.604507205317061
+2,interessi incassati (punti),2021,0.009720757682764179
+2,discesa %,2021,-13.94727199829231
+2,mesi in guadagno su 100,2021,41.66666666666667
+2,ordini,2021,768
+2,operazioni intere (aperte nel periodo),2021,59
+2,"media per operazione prima, dal file (punti base)",2021,15.94948707792392
+2,"media per operazione dopo, dal file (punti base)",2021,11.27050968267978
+2,guadagno lordo diviso operazioni (punti base),2021,3.495610830158874
+2,guadagno netto diviso operazioni (punti base),2021,-3.6192458036385258
+2,differenza doppia %,2021,-3.110816164922814
+2,giorno peggiore %,2021,-2.385678116674872
+2,leva media,2021,3.484162332736998
+2,dopo le spese %,2022,16.030179521272903
+2,prima di spese e interessi %,2022,16.49576600465492
+2,conto rifatto senza spese %,2022,16.115198238157525
+2,annuo dopo le spese %,2022,16.030179521272903
+2,sharpe,2022,0.8613483779569964
+2,spese (punti),2022,0.5736443845913854
+2,interessi pagati (punti),2022,-1.0422014808919131
+2,interessi incassati (punti),2022,1.2145931487648685
+2,discesa %,2022,-11.512156848434307
+2,mesi in guadagno su 100,2022,50.0
+2,ordini,2022,539
+2,operazioni intere (aperte nel periodo),2022,99
+2,"media per operazione prima, dal file (punti base)",2022,18.502656952821543
+2,"media per operazione dopo, dal file (punti base)",2022,18.00027874554673
+2,guadagno lordo diviso operazioni (punti base),2022,17.325283668166982
+2,guadagno netto diviso operazioni (punti base),2022,16.91997789370392
+2,differenza doppia %,2022,15.516903770362255
+2,giorno peggiore %,2022,-3.2223926259245417
+2,leva media,2022,2.6846074512639566
+2,dopo le spese %,2023,-6.697449866180316
+2,prima di spese e interessi %,2023,-4.804926025746004
+2,conto rifatto senza spese %,2023,-4.773372564425471
+2,annuo dopo le spese %,2023,-6.722419454807548
+2,sharpe,2023,-0.519704127980505
+2,spese (punti),2023,0.508896169997584
+2,interessi pagati (punti),2023,-2.382098392344685
+2,interessi incassati (punti),2023,0.8835861774316353
+2,discesa %,2023,-13.265501579795414
+2,mesi in guadagno su 100,2023,50.0
+2,ordini,2023,574
+2,operazioni intere (aperte nel periodo),2023,117
+2,"media per operazione prima, dal file (punti base)",2023,-1.1921469286507964
+2,"media per operazione dopo, dal file (punti base)",2023,-4.023211336471416
+2,guadagno lordo diviso operazioni (punti base),2023,-3.5967517366768136
+2,guadagno netto diviso operazioni (punti base),2023,-5.312485398993594
+2,differenza doppia %,2023,-6.946268064584249
+2,giorno peggiore %,2023,-3.829881989248518
+2,leva media,2023,2.471691369489832
+2,dopo le spese %,2024,10.984542948032727
+2,prima di spese e interessi %,2024,14.76086411311275
+2,conto rifatto senza spese %,2024,14.670706655202515
+2,annuo dopo le spese %,2024,10.984542948032727
+2,sharpe,2024,0.8701627501159399
+2,spese (punti),2024,0.7325990435251764
+2,interessi pagati (punti),2024,-3.6989453545980466
+2,interessi incassati (punti),2024,1.0851520189865265
+2,discesa %,2024,-7.684881608355354
+2,mesi in guadagno su 100,2024,50.0
+2,ordini,2024,724
+2,operazioni intere (aperte nel periodo),2024,76
+2,"media per operazione prima, dal file (punti base)",2024,13.87864472800794
+2,"media per operazione dopo, dal file (punti base)",2024,11.034944401851387
+2,guadagno lordo diviso operazioni (punti base),2024,19.20818960806743
+2,guadagno netto diviso operazioni (punti base),2024,14.8050417407823
+2,differenza doppia %,2024,10.604860832151486
+2,giorno peggiore %,2024,-2.5307735213956017
+2,leva media,2024,3.7061309228544945
+2,dopo le spese %,2016-2020,172.19261671332868
+2,prima di spese e interessi %,2016-2020,186.27635780197122
+2,conto rifatto senza spese %,2016-2020,185.80492009190377
+2,annuo dopo le spese %,2016-2020,22.229615205495847
+2,sharpe,2016-2020,1.3591778625100868
+2,spese (punti),2016-2020,2.4710515782358256
+2,interessi pagati (punti),2016-2020,-9.710480737006359
+2,interessi incassati (punti),2016-2020,7.124056726395649
+2,discesa %,2016-2020,-12.127457569401045
+2,mesi in guadagno su 100,2016-2020,60.0
+2,ordini,2016-2020,2788
+2,operazioni intere (aperte nel periodo),2016-2020,368
+2,"media per operazione prima, dal file (punti base)",2016-2020,28.61469866972453
+2,"media per operazione dopo, dal file (punti base)",2016-2020,26.727468762917738
+2,guadagno lordo diviso operazioni (punti base),2016-2020,30.24693685639313
+2,guadagno netto diviso operazioni (punti base),2016-2020,28.87262283768483
+2,differenza doppia %,2016-2020,168.75371573588276
+2,giorno peggiore %,2016-2020,-3.0910021072313665
+2,leva media,2016-2020,2.9287357641051797
+2,dopo le spese %,2021-2024,16.735328197300237
+2,prima di spese e interessi %,2021-2024,28.954392221236482
+2,conto rifatto senza spese %,2021-2024,28.44237553288529
+2,annuo dopo le spese %,2021-2024,3.9481458497332644
+2,sharpe,2021-2024,0.3395243110446159
+2,spese (punti),2021-2024,2.4181185644203147
+2,interessi pagati (punti),2021-2024,-10.727752433151707
+2,interessi incassati (punti),2021-2024,3.193052102865794
+2,discesa %,2021-2024,-20.019130400708175
+2,mesi in guadagno su 100,2021-2024,47.91666666666667
+2,ordini,2021-2024,2605
+2,operazioni intere (aperte nel periodo),2021-2024,351
+2,"media per operazione prima, dal file (punti base)",2021-2024,10.507346394881207
+2,"media per operazione dopo, dal file (punti base)",2021-2024,8.01973708051505
+2,guadagno lordo diviso operazioni (punti base),2021-2024,8.434320738318638
+2,guadagno netto diviso operazioni (punti base),2021-2024,5.598759799655896
+2,differenza doppia %,2021-2024,15.19373140060727
+2,giorno peggiore %,2021-2024,-3.829881989248518
+2,leva media,2021-2024,3.0872398926662976
+2,dopo le spese %,2021-2022,12.731762437648243
+2,prima di spese e interessi %,2021-2022,18.039633812241473
+2,conto rifatto senza spese %,2021-2022,17.624404255489168
+2,annuo dopo le spese %,2021-2022,6.175214827966435
+2,sharpe,2021-2022,0.4496460167489727
+2,spese (punti),2021-2022,1.1766233508975548
+2,interessi pagati (punti),2021-2022,-4.646708686208974
+2,interessi incassati (punti),2021-2022,1.2243139064476323
+2,discesa %,2021-2022,-13.94727199829231
+2,mesi in guadagno su 100,2021-2022,45.83333333333333
+2,ordini,2021-2022,1307
+2,operazioni intere (aperte nel periodo),2021-2022,158
+2,"media per operazione prima, dal file (punti base)",2021-2022,17.54925807548635
+2,"media per operazione dopo, dal file (punti base)",2021-2022,15.487263715741983
+2,guadagno lordo diviso operazioni (punti base),2021-2022,12.161038747644964
+2,guadagno netto diviso operazioni (punti base),2021-2022,9.25026777887351
+2,differenza doppia %,2021-2022,11.923385254655505
+2,giorno peggiore %,2021-2022,-3.2223926259245417
+2,leva media,2021-2022,3.0843848920004775
+2,dopo le spese %,2023-2024,3.5514088248789877
+2,prima di spese e interessi %,2023-2024,9.246689485970784
+2,conto rifatto senza spese %,2023-2024,9.19704660429026
+2,annuo dopo le spese %,2023-2024,1.7636339489207398
+2,sharpe,2023-2024,0.20219901495341341
+2,spese (punti),2023-2024,1.2414952135227602
+2,interessi pagati (punti),2023-2024,-6.081043746942733
+2,interessi incassati (punti),2023-2024,1.9687381964181616
+2,discesa %,2023-2024,-14.516760052879974
+2,mesi in guadagno su 100,2023-2024,50.0
+2,ordini,2023-2024,1298
+2,operazioni intere (aperte nel periodo),2023-2024,193
+2,"media per operazione prima, dal file (punti base)",2023-2024,4.742465329929846
+2,"media per operazione dopo, dal file (punti base)",2023-2024,1.9064251200702071
+2,guadagno lordo diviso operazioni (punti base),2023-2024,5.383432419802784
+2,guadagno netto diviso operazioni (punti base),2023-2024,2.609442386617641
+2,differenza doppia %,2023-2024,2.921950706289689
+2,giorno peggiore %,2023-2024,-3.829881989248518
+2,leva media,2023-2024,3.0901003942967917
+2,dopo le spese %,2016-2024,217.74494444912574
+2,prima di spese e interessi %,2016-2024,269.1659372766251
+2,conto rifatto senza spese %,2016-2024,267.0946287559063
+2,annuo dopo le spese %,2016-2024,13.731833729355426
+2,sharpe,2016-2024,0.9243754100445641
+2,spese (punti),2016-2024,4.889170142656141
+2,interessi pagati (punti),2016-2024,-20.438233170158064
+2,interessi incassati (punti),2016-2024,10.317108829261446
+2,discesa %,2016-2024,-20.01913040070782
+2,mesi in guadagno su 100,2016-2024,54.629629629629626
+2,ordini,2016-2024,5393
+2,operazioni intere (aperte nel periodo),2016-2024,719
+2,"media per operazione prima, dal file (punti base)",2016-2024,19.775087197582653
+2,"media per operazione dopo, dal file (punti base)",2016-2024,17.59476525732199
+2,guadagno lordo diviso operazioni (punti base),2016-2024,19.59849699902992
+2,guadagno netto diviso operazioni (punti base),2016-2024,17.510834344850117
+2,differenza doppia %,2016-2024,209.58743343394235
+2,giorno peggiore %,2016-2024,-3.829881989248518
+2,leva media,2016-2024,2.999234817861602
+2,giorno peggiore data,2023-11-14,-3.829881989248518
+2,leva massima,,5.148210021672297
+2,leva massima quando apre,,4.996904193267735
+2,10 giorni migliori: somma (punti),2016-2024,48.60898980491444
+2,somma di tutti i giorni (punti),2016-2024,125.90289893947228
+2,composto senza i 10 giorni migliori %,2016-2024,97.76212170938636
+2,coppia netto (punti) 2016-2024,EURUSD,40.20837144730244
+2,coppia netto (punti) 2016-2024,GBPUSD,14.87489734928813
+2,coppia netto (punti) 2016-2024,USDSEK,13.127350522656606
+2,coppia netto (punti) 2016-2024,USDNOK,11.15495418549376
+2,coppia netto (punti) 2016-2024,EURAUD,6.8985985558201515
+2,coppia netto (punti) 2016-2024,EURCAD,15.382705463092408
+2,coppia netto (punti) 2016-2024,EURJPY,-8.379748439072518
+2,coppia netto (punti) 2016-2024,EURNZD,7.805422878343796
+2,coppia netto (punti) 2016-2024,AUDUSD,9.64226592899678
+2,coppia netto (punti) 2016-2024,NZDUSD,8.601773047323265
+2,coppia netto (punti) 2016-2024,USDCAD,6.586308000227542
+2,10 giorni migliori: somma (punti),2021-2024,35.56424854363209
+2,somma di tutti i giorni (punti),2021-2024,19.651646896791974
+2,composto senza i 10 giorni migliori %,2021-2024,-17.67540955258586
+2,coppia netto (punti) 2021-2024,EURUSD,12.878290604158082
+2,coppia netto (punti) 2021-2024,GBPUSD,5.37416077970938
+2,coppia netto (punti) 2021-2024,USDSEK,2.4410422291356237
+2,coppia netto (punti) 2021-2024,USDNOK,3.5505656430095436
+2,coppia netto (punti) 2021-2024,EURAUD,-2.2430259205085985
+2,coppia netto (punti) 2021-2024,EURCAD,1.2869234731803223
+2,coppia netto (punti) 2021-2024,EURJPY,-10.717359784123826
+2,coppia netto (punti) 2021-2024,EURNZD,-1.3645079993753935
+2,coppia netto (punti) 2021-2024,AUDUSD,3.2758049015895803
+2,coppia netto (punti) 2021-2024,NZDUSD,4.660062688123383
+2,coppia netto (punti) 2021-2024,USDCAD,0.5096902818940992
+2,"valuta, prezzo (punti) 2016-2024",EUR,85.70751160183086
+2,"valuta, prezzo (punti) 2021-2024",EUR,18.975380624267775
+2,"valuta, prezzo (punti) 2016-2024",GBP,15.506143637922015
+2,"valuta, prezzo (punti) 2021-2024",GBP,5.814808898635857
+2,"valuta, prezzo (punti) 2016-2024",SEK,13.392007283591697
+2,"valuta, prezzo (punti) 2021-2024",SEK,2.5056520160093645
+2,"valuta, prezzo (punti) 2016-2024",NOK,11.841430118660872
+2,"valuta, prezzo (punti) 2021-2024",NOK,3.681874700744615
+2,"valuta, prezzo (punti) 2016-2024",AUD,10.124353364713118
+2,"valuta, prezzo (punti) 2021-2024",AUD,1.9050882189374316
+2,"valuta, prezzo (punti) 2016-2024",CAD,8.32078642556586
+2,"valuta, prezzo (punti) 2021-2024",CAD,1.410378677815334
+2,"valuta, prezzo (punti) 2016-2024",JPY,-13.079232053476792
+2,"valuta, prezzo (punti) 2021-2024",JPY,-10.21751411105553
+2,"valuta, prezzo (punti) 2016-2024",NZD,6.352754749800342
+2,"valuta, prezzo (punti) 2021-2024",NZD,3.7591885166564443
+2,giorni con almeno una coppia senza prezzo 8:05,2016,1
+2,coppie-giorno senza prezzo 8:05,2016,11
+2,giorni con almeno una coppia senza prezzo 8:05,2017,1
+2,coppie-giorno senza prezzo 8:05,2017,2
+2,giorni con almeno una coppia senza prezzo 8:05,2018,0
+2,coppie-giorno senza prezzo 8:05,2018,0
+2,giorni con almeno una coppia senza prezzo 8:05,2019,1
+2,coppie-giorno senza prezzo 8:05,2019,8
+2,giorni con almeno una coppia senza prezzo 8:05,2020,1
+2,coppie-giorno senza prezzo 8:05,2020,11
+2,giorni con almeno una coppia senza prezzo 8:05,2021,1
+2,coppie-giorno senza prezzo 8:05,2021,11
+2,giorni con almeno una coppia senza prezzo 8:05,2022,0
+2,coppie-giorno senza prezzo 8:05,2022,0
+2,giorni con almeno una coppia senza prezzo 8:05,2023,1
+2,coppie-giorno senza prezzo 8:05,2023,2
+2,giorni con almeno una coppia senza prezzo 8:05,2024,1
+2,coppie-giorno senza prezzo 8:05,2024,1
+2,ordini eseguiti dopo le 8:05,2016-2024,0
+2,giorno da ricordare %,2016-06-24,6.015765429541209
+2,giorno da ricordare %,2016-10-07,-0.838496320569293
+2,giorno da ricordare %,2016-11-09,1.0596569201546169
+2,giorno da ricordare %,2019-01-03,-0.48772258141188685
+2,giorno da ricordare %,2024-08-02,2.201907419006721
+2,giorno da ricordare %,2024-08-05,0.5414797326346088
+2,giorno da ricordare %,2024-08-06,-0.7594129312010978
+2,5 agosto 2024: quota in conto,EURUSD,-0.07120489169306442
+2,5 agosto 2024: netto (punti),EURUSD,-0.026130903451928245
+2,5 agosto 2024: quota in conto,GBPUSD,-0.027716055817998107
+2,5 agosto 2024: netto (punti),GBPUSD,0.0061553177692924435
+2,5 agosto 2024: quota in conto,USDSEK,0.015854983329676706
+2,5 agosto 2024: netto (punti),USDSEK,-0.00237901720563267
+2,5 agosto 2024: quota in conto,USDNOK,0.015054473618009356
+2,5 agosto 2024: netto (punti),USDNOK,0.010595761214753148
+2,5 agosto 2024: quota in conto,EURAUD,0.8424910326951108
+2,5 agosto 2024: netto (punti),EURAUD,0.48658520498639146
+2,5 agosto 2024: quota in conto,EURCAD,1.1415857008948265
+2,5 agosto 2024: netto (punti),EURCAD,0.07703496807646983
+2,5 agosto 2024: quota in conto,EURJPY,0.35641196246679163
+2,5 agosto 2024: netto (punti),EURJPY,-0.44968742144131363
+2,5 agosto 2024: quota in conto,EURNZD,0.5301063998733803
+2,5 agosto 2024: netto (punti),EURNZD,0.3255446146789087
+2,5 agosto 2024: quota in conto,AUDUSD,0.287129771363238
+2,5 agosto 2024: netto (punti),AUDUSD,0.025073166486990022
+2,5 agosto 2024: quota in conto,NZDUSD,0.29812841641531085
+2,5 agosto 2024: netto (punti),NZDUSD,-0.08097865857180282
+2,5 agosto 2024: quota in conto,USDCAD,-0.4776307049786765
+2,5 agosto 2024: netto (punti),USDCAD,0.16966670009248622
+2,peggior momento dentro un giorno % (approssimato),2022-03-29,-4.845864781472966
+2,prezzo al posto del flusso,2016,-1.8159510132754741
+2,prezzo al posto del flusso,2017,0.5170335682846305
+2,prezzo al posto del flusso,2018,-3.3498547491109587
+2,prezzo al posto del flusso,2019,-7.8715025739397815
+2,prezzo al posto del flusso,2020,-14.61408743916357
+2,prezzo al posto del flusso,2021,-1.5806195799293654
+2,prezzo al posto del flusso,2022,-4.779157186173288
+2,prezzo al posto del flusso,2023,-2.8972360376467443
+2,prezzo al posto del flusso,2024,-2.309290534243824
+2,prezzo al posto del flusso,annuo 2016-2024,-4.4063907344339075
+2,prezzo al posto del flusso,annuo 2021-2024,-2.901598618791079
+2,prezzo al posto del flusso,sharpe 2016-2024,-0.6706602368888481
+2,prezzo al posto del flusso,sharpe 2021-2024,-0.43530932308300724
+2,"prezzo al posto del flusso, verso opposto",2016,0.21313712430504062
+2,"prezzo al posto del flusso, verso opposto",2017,-4.302859434340012
+2,"prezzo al posto del flusso, verso opposto",2018,-1.450224822101398
+2,"prezzo al posto del flusso, verso opposto",2019,5.109854866144259
+2,"prezzo al posto del flusso, verso opposto",2020,11.020287731389189
+2,"prezzo al posto del flusso, verso opposto",2021,-1.6478898411862342
+2,"prezzo al posto del flusso, verso opposto",2022,-0.1150456871924943
+2,"prezzo al posto del flusso, verso opposto",2023,0.9445848806246548
+2,"prezzo al posto del flusso, verso opposto",2024,-1.4322628871675458
+2,"prezzo al posto del flusso, verso opposto",annuo 2016-2024,0.8396632291013395
+2,"prezzo al posto del flusso, verso opposto",annuo 2021-2024,-0.5687244392387436
+2,"prezzo al posto del flusso, verso opposto",sharpe 2016-2024,0.16316862712481742
+2,"prezzo al posto del flusso, verso opposto",sharpe 2021-2024,-0.060459607441814764
+3,differenza massima dalla serie del lancio,,4.996256443290381e-09
+3,dopo le spese %,2016,16.90109063949954
+3,prima di spese e interessi %,2016,16.6729311472954
+3,conto rifatto senza spese %,2016,16.717866587423803
+3,annuo dopo le spese %,2016,16.90109063949954
+3,sharpe,2016,0.9779773727114086
+3,spese (punti),2016,0.3019337803884881
+3,interessi pagati (punti),2016,-0.5527179440453425
+3,interessi incassati (punti),2016,1.0503669494682564
+3,discesa %,2016,-10.414179990791784
+3,mesi in guadagno su 100,2016,66.66666666666666
+3,ordini,2016,384
+3,operazioni intere (aperte nel periodo),2016,39
+3,"media per operazione prima, dal file (punti base)",2016,44.711317670796234
+3,"media per operazione dopo, dal file (punti base)",2016,44.990180145866134
+3,guadagno lordo diviso operazioni (punti base),2016,43.4260420306822
+3,guadagno netto diviso operazioni (punti base),2016,43.92787594102689
+3,differenza doppia %,2016,16.73922068906679
+3,giorno peggiore %,2016,-2.72595140656412
+3,leva media,2016,2.6669385240963983
+3,dopo le spese %,2017,40.16723111549074
+3,prima di spese e interessi %,2017,48.36925145435886
+3,conto rifatto senza spese %,2017,49.24113334849274
+3,annuo dopo le spese %,2017,40.35009049271656
+3,sharpe,2017,1.7166616893079099
+3,spese (punti),2017,0.33063136218095457
+3,interessi pagati (punti),2017,-5.464443951799184
+3,interessi incassati (punti),2017,0.09909184894784266
+3,discesa %,2017,-10.304865839147858
+3,mesi in guadagno su 100,2017,66.66666666666666
+3,ordini,2017,390
+3,operazioni intere (aperte nel periodo),2017,56
+3,"media per operazione prima, dal file (punti base)",2017,78.67976968505576
+3,"media per operazione dopo, dal file (punti base)",2017,67.86790590336537
+3,guadagno lordo diviso operazioni (punti base),2017,74.38488381105698
+3,guadagno netto diviso operazioni (punti base),2017,64.21348476635644
+3,differenza doppia %,2017,39.952697068119946
+3,giorno peggiore %,2017,-3.331441794979262
+3,leva media,2017,3.0470858198448285
+3,dopo le spese %,2018,14.584736229876683
+3,prima di spese e interessi %,2018,11.900698226227435
+3,conto rifatto senza spese %,2018,11.819868916951592
+3,annuo dopo le spese %,2018,14.6449840022016
+3,sharpe,2018,0.8434519218842741
+3,spese (punti),2018,0.4746210475642139
+3,interessi pagati (punti),2018,-0.4766087745973304
+3,interessi incassati (punti),2018,3.321270388183828
+3,discesa %,2018,-12.804204417911635
+3,mesi in guadagno su 100,2018,58.333333333333336
+3,ordini,2018,514
+3,operazioni intere (aperte nel periodo),2018,49
+3,"media per operazione prima, dal file (punti base)",2018,31.864495332047618
+3,"media per operazione dopo, dal file (punti base)",2018,38.83945054159398
+3,guadagno lordo diviso operazioni (punti base),2018,26.2694671683644
+3,guadagno netto diviso operazioni (punti base),2018,31.106284650042518
+3,differenza doppia %,2018,14.35221588962101
+3,giorno peggiore %,2018,-2.8015246552933415
+3,leva media,2018,3.249718234695874
+3,dopo le spese %,2019,7.8719307601221145
+3,prima di spese e interessi %,2019,5.8852575541393115
+3,conto rifatto senza spese %,2019,5.9501767196234345
+3,annuo dopo le spese %,2019,7.90349500200993
+3,sharpe,2019,0.612030933245126
+3,spese (punti),2019,0.734628340969329
+3,interessi pagati (punti),2019,-0.7152631149398436
+3,interessi incassati (punti),2019,3.3112250672893766
+3,discesa %,2019,-10.221563199338357
+3,mesi in guadagno su 100,2019,66.66666666666666
+3,ordini,2019,740
+3,operazioni intere (aperte nel periodo),2019,78
+3,"media per operazione prima, dal file (punti base)",2019,12.260387449715543
+3,"media per operazione dopo, dal file (punti base)",2019,12.388518201746184
+3,guadagno lordo diviso operazioni (punti base),2019,8.582288116210721
+3,guadagno netto diviso operazioni (punti base),2019,10.968613259005853
+3,differenza doppia %,2019,7.5082106253934855
+3,giorno peggiore %,2019,-3.368804709879325
+3,leva media,2019,2.8936228400332995
+3,dopo le spese %,2020,23.891452338070284
+3,prima di spese e interessi %,2020,27.022032690798703
+3,conto rifatto senza spese %,2020,27.054898944229567
+3,annuo dopo le spese %,2020,23.891452338070284
+3,sharpe,2020,2.057207493415071
+3,spese (punti),2020,0.7190000999291954
+3,interessi pagati (punti),2020,-1.7953331205623257
+3,interessi incassati (punti),2020,0.014338798593159266
+3,discesa %,2020,-8.030442587893983
+3,mesi in guadagno su 100,2020,50.0
+3,ordini,2020,648
+3,operazioni intere (aperte nel periodo),2020,96
+3,"media per operazione prima, dal file (punti base)",2020,10.142863829032546
+3,"media per operazione dopo, dal file (punti base)",2020,6.603096824394835
+3,guadagno lordo diviso operazioni (punti base),2020,25.519838390297917
+3,guadagno netto diviso operazioni (punti base),2020,22.915677534153797
+3,differenza doppia %,2020,23.441165480581173
+3,giorno peggiore %,2020,-2.1393442576077337
+3,leva media,2020,1.60955025147689
+3,dopo le spese %,2021,-5.406863155088459
+3,prima di spese e interessi %,2021,-1.4232263465537076
+3,conto rifatto senza spese %,2021,-1.2850373997279063
+3,annuo dopo le spese %,2021,-5.406863155088459
+3,sharpe,2021,-0.3621160040898145
+3,spese (punti),2021,0.6147481698413501
+3,interessi pagati (punti),2021,-3.5173561682919052
+3,interessi incassati (punti),2021,0.010589722940268541
+3,discesa %,2021,-17.29270301876592
+3,mesi in guadagno su 100,2021,33.33333333333333
+3,ordini,2021,677
+3,operazioni intere (aperte nel periodo),2021,50
+3,"media per operazione prima, dal file (punti base)",2021,14.75324016516922
+3,"media per operazione dopo, dal file (punti base)",2021,9.719819271748062
+3,guadagno lordo diviso operazioni (punti base),2021,-1.183065413017235
+3,guadagno netto diviso operazioni (punti base),2021,-9.426094643403212
+3,differenza doppia %,2021,-5.676054307721734
+3,giorno peggiore %,2021,-3.5530160074191297
+3,leva media,2021,3.265172729197677
+3,dopo le spese %,2022,9.695733315700705
+3,prima di spese e interessi %,2022,9.47746314111766
+3,conto rifatto senza spese %,2022,9.554070406971649
+3,annuo dopo le spese %,2022,9.695733315700705
+3,sharpe,2022,0.5886230367026517
+3,spese (punti),2022,0.599049343658847
+3,interessi pagati (punti),2022,-0.5535325585917631
+3,interessi incassati (punti),2022,1.3519297508147063
+3,discesa %,2022,-13.68810310788845
+3,mesi in guadagno su 100,2022,58.333333333333336
+3,ordini,2022,508
+3,operazioni intere (aperte nel periodo),2022,84
+3,"media per operazione prima, dal file (punti base)",2022,12.510775554569584
+3,"media per operazione dopo, dal file (punti base)",2022,12.711421262630394
+3,guadagno lordo diviso operazioni (punti base),2022,12.845204656430692
+3,guadagno netto diviso operazioni (punti base),2022,13.082523523768904
+3,differenza doppia %,2022,9.324048417029784
+3,giorno peggiore %,2022,-3.0611357928004734
+3,leva media,2022,2.312587425665423
+3,dopo le spese %,2023,-7.929349063191083
+3,prima di spese e interessi %,2023,-6.281236835588078
+3,conto rifatto senza spese %,2023,-6.254969757449691
+3,annuo dopo le spese %,2023,-7.958712414455437
+3,sharpe,2023,-0.5034441650093202
+3,spese (punti),2023,0.5297861983003833
+3,interessi pagati (punti),2023,-2.1996931409211684
+3,interessi incassati (punti),2023,0.9560245987806952
+3,discesa %,2023,-15.627026408880173
+3,mesi in guadagno su 100,2023,50.0
+3,ordini,2023,563
+3,operazioni intere (aperte nel periodo),2023,108
+3,"media per operazione prima, dal file (punti base)",2023,-2.3455532030015322
+3,"media per operazione dopo, dal file (punti base)",2023,-4.573037372818999
+3,guadagno lordo diviso operazioni (punti base),2023,-5.049376148480263
+3,guadagno netto diviso operazioni (punti base),2023,-6.691463871110689
+3,differenza doppia %,2023,-8.182583926207688
+3,giorno peggiore %,2023,-4.9160172953528924
+3,leva media,2023,2.272607421771541
+3,dopo le spese %,2024,13.430273380528446
+3,prima di spese e interessi %,2024,16.51021638819936
+3,conto rifatto senza spese %,2024,16.499584052450246
+3,annuo dopo le spese %,2024,13.430273380528446
+3,sharpe,2024,0.8694277883696292
+3,spese (punti),2024,0.7145347715889386
+3,interessi pagati (punti),2024,-3.1723286570272444
+3,interessi incassati (punti),2024,1.2076589197443404
+3,discesa %,2024,-7.837064454901299
+3,mesi in guadagno su 100,2024,50.0
+3,ordini,2024,637
+3,operazioni intere (aperte nel periodo),2024,70
+3,"media per operazione prima, dal file (punti base)",2024,19.85728291185094
+3,"media per operazione dopo, dal file (punti base)",2024,16.67903659449277
+3,guadagno lordo diviso operazioni (punti base),2024,23.63194994467854
+3,guadagno netto diviso operazioni (punti base),2024,19.804514932004487
+3,differenza doppia %,2024,13.054933509244982
+3,giorno peggiore %,2024,-2.7239964484276458
+3,leva media,2024,3.3689334554979706
+3,dopo le spese %,2016-2020,150.92366531408751
+3,prima di spese e interessi %,2016-2020,160.5321757438578
+3,conto rifatto senza spese %,2016-2020,162.20318244212598
+3,annuo dopo le spese %,2016-2020,20.25223445275015
+3,sharpe,2016-2020,1.1905366947586065
+3,spese (punti),2016-2020,2.5608146310321813
+3,interessi pagati (punti),2016-2020,-9.004366905944025
+3,interessi incassati (punti),2016-2020,7.796293052482461
+3,discesa %,2016-2020,-12.804204417911635
+3,mesi in guadagno su 100,2016-2020,61.66666666666667
+3,ordini,2016-2020,2676
+3,operazioni intere (aperte nel periodo),2016-2020,318
+3,"media per operazione prima, dal file (punti base)",2016-2020,30.318219847356747
+3,"media per operazione dopo, dal file (punti base)",2016-2020,28.48602059023098
+3,guadagno lordo diviso operazioni (punti base),2016-2020,32.28206283773173
+3,guadagno netto diviso operazioni (punti base),2016-2020,31.096877779714827
+3,differenza doppia %,2016-2020,147.9386851463574
+3,giorno peggiore %,2016-2020,-3.368804709879325
+3,leva media,2016-2020,2.692527098954295
+3,dopo le spese %,2021-2024,8.367625066971907
+3,prima di spese e interessi %,2021-2024,17.83922630330803
+3,conto rifatto senza spese %,2021-2024,18.109309827100795
+3,annuo dopo le spese %,2021-2024,2.0312685646114215
+3,sharpe,2021-2024,0.20659713748928568
+3,spese (punti),2021-2024,2.4581184833895193
+3,interessi pagati (punti),2021-2024,-9.442910524832083
+3,interessi incassati (punti),2021-2024,3.5262029922800107
+3,discesa %,2021-2024,-22.48673160966399
+3,mesi in guadagno su 100,2021-2024,47.91666666666667
+3,ordini,2021-2024,2385
+3,operazioni intere (aperte nel periodo),2021-2024,312
+3,"media per operazione prima, dal file (punti base)",2021-2024,9.375824399832394
+3,"media per operazione dopo, dal file (punti base)",2021-2024,7.1390861378153785
+3,guadagno lordo diviso operazioni (punti base),2021-2024,6.822909591605597
+3,guadagno netto diviso operazioni (punti base),2021-2024,4.138670483932008
+3,differenza doppia %,2021-2024,7.041515931756659
+3,giorno peggiore %,2021-2024,-4.9160172953528924
+3,leva media,2021-2024,2.8053374984915376
+3,dopo le spese %,2021-2022,3.7646351283500135
+3,prima di spese e interessi %,2021-2022,7.9193510421545765
+3,conto rifatto senza spese %,2021-2022,8.146259629317743
+3,annuo dopo le spese %,2021-2022,1.8649277859411395
+3,sharpe,2021-2022,0.19510229613355728
+3,spese (punti),2021-2022,1.213797513500197
+3,interessi pagati (punti),2021-2022,-4.070888726883669
+3,interessi incassati (punti),2021-2022,1.3625194737549748
+3,discesa %,2021-2022,-17.29270301876592
+3,mesi in guadagno su 100,2021-2022,45.83333333333333
+3,ordini,2021-2022,1185
+3,operazioni intere (aperte nel periodo),2021-2022,134
+3,"media per operazione prima, dal file (punti base)",2021-2022,13.347516080912731
+3,"media per operazione dopo, dal file (punti base)",2021-2022,11.595151863047432
+3,guadagno lordo diviso operazioni (punti base),2021-2022,7.610775526039675
+3,guadagno netto diviso operazioni (punti base),2021-2022,4.683785401689756
+3,differenza doppia %,2021-2022,3.1187560574793327
+3,giorno peggiore %,2021-2022,-3.5530160074191297
+3,leva media,2021-2022,2.78888007743155
+3,dopo le spese %,2023-2024,4.435991060854261
+3,prima di spese e interessi %,2023-2024,9.191933759200355
+3,conto rifatto senza spese %,2023-2024,9.212570302414779
+3,annuo dopo le spese %,2023-2024,2.1982022584848826
+3,sharpe,2023-2024,0.21875178046660182
+3,spese (punti),2023-2024,1.244320969889322
+3,interessi pagati (punti),2023-2024,-5.372021797948413
+3,interessi incassati (punti),2023-2024,2.1636835185250356
+3,discesa %,2023-2024,-16.537306839767552
+3,mesi in guadagno su 100,2023-2024,50.0
+3,ordini,2023-2024,1200
+3,operazioni intere (aperte nel periodo),2023-2024,178
+3,"media per operazione prima, dal file (punti base)",2023-2024,6.385899201715738
+3,"media per operazione dopo, dal file (punti base)",2023-2024,3.7845198053373124
+3,guadagno lordo diviso operazioni (punti base),2023-2024,6.229797034222637
+3,guadagno netto diviso operazioni (punti base),2023-2024,3.728303073934603
+3,differenza doppia %,2023-2024,3.804118692132641
+3,giorno peggiore %,2023-2024,-4.9160172953528924
+3,leva media,2023-2024,2.8218266294186924
+3,dopo le spese %,2016-2024,171.92001683187664
+3,prima di spese e interessi %,2016-2024,207.0091001677374
+3,conto rifatto senza spese %,2016-2024,209.68636912708783
+3,annuo dopo le spese %,2016-2024,11.777372924880304
+3,sharpe,2016-2024,0.7674669062695839
+3,spese (punti),2016-2024,5.0189331144217
+3,interessi pagati (punti),2016-2024,-18.447277430776108
+3,interessi incassati (punti),2016-2024,11.322496044762472
+3,discesa %,2016-2024,-22.486731609663757
+3,mesi in guadagno su 100,2016-2024,55.55555555555556
+3,ordini,2016-2024,5061
+3,operazioni intere (aperte nel periodo),2016-2024,630
+3,"media per operazione prima, dal file (punti base)",2016-2024,19.946747816201828
+3,"media per operazione dopo, dal file (punti base)",2016-2024,17.914205432844206
+3,guadagno lordo diviso operazioni (punti base),2016-2024,19.673720277745453
+3,guadagno netto diviso operazioni (punti base),2016-2024,17.746146547517622
+3,differenza doppia %,2016-2024,165.39732716192907
+3,giorno peggiore %,2016-2024,-4.9160172953528924
+3,leva media,2016-2024,2.7427026148443616
+3,giorno peggiore data,2023-11-14,-4.9160172953528924
+3,leva massima,,5.195048172698945
+3,leva massima quando apre,,4.995491331251622
+3,10 giorni migliori: somma (punti),2016-2024,51.7991819450464
+3,somma di tutti i giorni (punti),2016-2024,111.80072324936117
+3,composto senza i 10 giorni migliori %,2016-2024,64.24493189167751
+3,coppia netto (punti) 2016-2024,EURUSD,44.668482748817176
+3,coppia netto (punti) 2016-2024,GBPUSD,16.87901074381579
+3,coppia netto (punti) 2016-2024,USDSEK,15.000490145834924
+3,coppia netto (punti) 2016-2024,USDNOK,12.201055276366896
+3,coppia netto (punti) 2016-2024,EURAUD,7.482998205876974
+3,coppia netto (punti) 2016-2024,EURCAD,16.931590250839868
+3,coppia netto (punti) 2016-2024,EURJPY,-9.035594975077803
+3,coppia netto (punti) 2016-2024,EURNZD,7.672690852887176
+3,10 giorni migliori: somma (punti),2021-2024,35.03497230747568
+3,somma di tutti i giorni (punti),2021-2024,12.912651909867934
+3,composto senza i 10 giorni migliori %,2021-2024,-23.17881389458044
+3,coppia netto (punti) 2021-2024,EURUSD,14.398878413048294
+3,coppia netto (punti) 2021-2024,GBPUSD,6.509214256050079
+3,coppia netto (punti) 2021-2024,USDSEK,2.7066843140718126
+3,coppia netto (punti) 2021-2024,USDNOK,3.856051636497916
+3,coppia netto (punti) 2021-2024,EURAUD,-2.3233317480232185
+3,coppia netto (punti) 2021-2024,EURCAD,1.516197416616181
+3,coppia netto (punti) 2021-2024,EURJPY,-11.807590209426403
+3,coppia netto (punti) 2021-2024,EURNZD,-1.943452168966792
+3,"valuta, prezzo (punti) 2016-2024",EUR,95.7526690732032
+3,"valuta, prezzo (punti) 2021-2024",EUR,20.967781319787353
+3,"valuta, prezzo (punti) 2016-2024",GBP,17.479921688954892
+3,"valuta, prezzo (punti) 2021-2024",GBP,6.89571456559441
+3,"valuta, prezzo (punti) 2016-2024",SEK,15.056822633225636
+3,"valuta, prezzo (punti) 2021-2024",SEK,2.571162381785595
+3,"valuta, prezzo (punti) 2016-2024",NOK,12.883406328392025
+3,"valuta, prezzo (punti) 2021-2024",NOK,3.944394439924745
+3,"valuta, prezzo (punti) 2016-2024",AUD,-1.7926657925156495
+3,"valuta, prezzo (punti) 2021-2024",AUD,-2.8141209728831087
+3,"valuta, prezzo (punti) 2016-2024",CAD,-0.020729968028917328
+3,"valuta, prezzo (punti) 2021-2024",CAD,0.05202042391250529
+3,"valuta, prezzo (punti) 2016-2024",JPY,-14.293106267824646
+3,"valuta, prezzo (punti) 2021-2024",JPY,-11.37339836129401
+3,"valuta, prezzo (punti) 2016-2024",NZD,-4.3526343169018915
+3,"valuta, prezzo (punti) 2021-2024",NZD,-2.3374158158271356
+3,giorni con almeno una coppia senza prezzo 8:05,2016,1
+3,coppie-giorno senza prezzo 8:05,2016,8
+3,giorni con almeno una coppia senza prezzo 8:05,2017,1
+3,coppie-giorno senza prezzo 8:05,2017,1
+3,giorni con almeno una coppia senza prezzo 8:05,2018,0
+3,coppie-giorno senza prezzo 8:05,2018,0
+3,giorni con almeno una coppia senza prezzo 8:05,2019,1
+3,coppie-giorno senza prezzo 8:05,2019,5
+3,giorni con almeno una coppia senza prezzo 8:05,2020,1
+3,coppie-giorno senza prezzo 8:05,2020,8
+3,giorni con almeno una coppia senza prezzo 8:05,2021,1
+3,coppie-giorno senza prezzo 8:05,2021,8
+3,giorni con almeno una coppia senza prezzo 8:05,2022,0
+3,coppie-giorno senza prezzo 8:05,2022,0
+3,giorni con almeno una coppia senza prezzo 8:05,2023,1
+3,coppie-giorno senza prezzo 8:05,2023,2
+3,giorni con almeno una coppia senza prezzo 8:05,2024,1
+3,coppie-giorno senza prezzo 8:05,2024,1
+3,ordini eseguiti dopo le 8:05,2016-2024,0
+3,giorno da ricordare %,2016-06-24,7.7461210467094865
+3,giorno da ricordare %,2016-10-07,-0.9352338792625869
+3,giorno da ricordare %,2016-11-09,0.6314099695912789
+3,giorno da ricordare %,2019-01-03,-0.025827122937238656
+3,giorno da ricordare %,2024-08-02,2.381750087901957
+3,giorno da ricordare %,2024-08-05,0.4958493639303896
+3,giorno da ricordare %,2024-08-06,-1.1829339415266094
+3,5 agosto 2024: quota in conto,EURUSD,-0.07975121938236611
+3,5 agosto 2024: netto (punti),EURUSD,-0.02914599591291
+3,5 agosto 2024: quota in conto,GBPUSD,-0.030488326851789854
+3,5 agosto 2024: netto (punti),GBPUSD,0.006742944967582305
+3,5 agosto 2024: quota in conto,USDSEK,0.017440862334782876
+3,5 agosto 2024: netto (punti),USDSEK,-0.002606133865994788
+3,5 agosto 2024: quota in conto,USDNOK,0.016560282432014118
+3,5 agosto 2024: netto (punti),USDNOK,0.01160730240722184
+3,5 agosto 2024: quota in conto,EURAUD,0.945884876551343
+3,5 agosto 2024: netto (punti),EURAUD,0.546093149543339
+3,5 agosto 2024: quota in conto,EURCAD,1.2733349203042257
+3,5 agosto 2024: netto (punti),EURCAD,0.08556950279974491
+3,5 agosto 2024: quota in conto,EURJPY,0.3837902273729756
+3,5 agosto 2024: netto (punti),EURJPY,-0.4840223927173393
+3,5 agosto 2024: quota in conto,EURNZD,0.5912854285985125
+3,5 agosto 2024: netto (punti),EURNZD,0.3616109867087429
+3,peggior momento dentro un giorno % (approssimato),2022-03-29,-5.338409498375673
+3,prezzo al posto del flusso,2016,-2.275458955172893
+3,prezzo al posto del flusso,2017,0.5261026694724613
+3,prezzo al posto del flusso,2018,-4.480285063791167
+3,prezzo al posto del flusso,2019,-10.82182550131926
+3,prezzo al posto del flusso,2020,-9.864165375046174
+3,prezzo al posto del flusso,2021,-3.4102465988455677
+3,prezzo al posto del flusso,2022,-5.788457809261893
+3,prezzo al posto del flusso,2023,-3.5740132436775207
+3,prezzo al posto del flusso,2024,-0.9016176994689373
+3,prezzo al posto del flusso,annuo 2016-2024,-4.585882486877246
+3,prezzo al posto del flusso,annuo 2021-2024,-3.4373111646987753
+3,prezzo al posto del flusso,sharpe 2016-2024,-0.5562531691758636
+3,prezzo al posto del flusso,sharpe 2021-2024,-0.4076382483894479
+3,"prezzo al posto del flusso, verso opposto",2016,0.8172434006236351
+3,"prezzo al posto del flusso, verso opposto",2017,-4.349964542593221
+3,"prezzo al posto del flusso, verso opposto",2018,-0.1151458014716944
+3,"prezzo al posto del flusso, verso opposto",2019,8.84682906504004
+3,"prezzo al posto del flusso, verso opposto",2020,5.46619514375557
+3,"prezzo al posto del flusso, verso opposto",2021,0.6411566478527142
+3,"prezzo al posto del flusso, verso opposto",2022,0.5936663310168289
+3,"prezzo al posto del flusso, verso opposto",2023,1.69893298769912
+3,"prezzo al posto del flusso, verso opposto",2024,-2.869101846981692
+3,"prezzo al posto del flusso, verso opposto",annuo 2016-2024,1.1254314219459216
+3,"prezzo al posto del flusso, verso opposto",annuo 2021-2024,0.0011557211818002955
+3,"prezzo al posto del flusso, verso opposto",sharpe 2016-2024,0.18202094512727288
+3,"prezzo al posto del flusso, verso opposto",sharpe 2021-2024,0.03871212713002367
+1,esame 2016-2024,sharpe,0.9340635667883714
+1,esame 2016-2024,t_robusto,2.7997946411835994
+1,esame 2016-2024,probabilita,0.9955640227077613
+1,esame 2016-2024,rendimento_annuo,0.1421311097980964
+1,esame 2016-2024,esito,"esame intero: no (anni in perdita 2021, 2023; t robusto 2.80 sotto 3)"
+1,esame 2016-2024,motivi,"anni in perdita 2021, 2023 | t robusto 2.80 sotto 3"
+1,giudizio 2021-2024,sharpe,0.5456847955448347
+1,giudizio 2021-2024,t_robusto,1.090844767981134
+1,giudizio 2021-2024,probabilita,0.8632816276625024
+1,giudizio 2021-2024,rendimento_annuo,0.07240432025623522
+1,giudizio 2021-2024,esito,False
+1,giudizio 2021-2024,motivi,"anni in perdita 2021, 2023 | probabilità 0,86 sotto 0,95"
+1,esame 2016-2024,discesa_max,-0.1712173573253517
+1,esame 2016-2024,giorni_efficaci,2336
+2,esame 2016-2024,sharpe,0.9243754100445641
+2,esame 2016-2024,t_robusto,2.7523089023945695
+2,esame 2016-2024,probabilita,0.9948495468654952
+2,esame 2016-2024,rendimento_annuo,0.13731833729355425
+2,esame 2016-2024,esito,"esame intero: no (anni in perdita 2021, 2023; t robusto 2.75 sotto 3)"
+2,esame 2016-2024,motivi,"anni in perdita 2021, 2023 | t robusto 2.75 sotto 3"
+2,giudizio 2021-2024,sharpe,0.3395243110446159
+2,giudizio 2021-2024,t_robusto,0.678722077890455
+2,giudizio 2021-2024,probabilita,0.7521942145216299
+2,giudizio 2021-2024,rendimento_annuo,0.039481458497332644
+2,giudizio 2021-2024,esito,False
+2,giudizio 2021-2024,motivi,"anni in perdita 2021, 2023 | probabilità 0,75 sotto 0,95"
+2,esame 2016-2024,discesa_max,-0.20019130400707819
+2,esame 2016-2024,giorni_efficaci,2305
+3,esame 2016-2024,sharpe,0.7674669062695839
+3,esame 2016-2024,t_robusto,2.300432013259515
+3,esame 2016-2024,probabilita,0.9818481519526399
+3,esame 2016-2024,rendimento_annuo,0.11777372924880303
+3,esame 2016-2024,esito,"esame intero: no (anni in perdita 2021, 2023; t robusto 2.30 sotto 3)"
+3,esame 2016-2024,motivi,"anni in perdita 2021, 2023 | t robusto 2.30 sotto 3"
+3,giudizio 2021-2024,sharpe,0.20659713748928568
+3,giudizio 2021-2024,t_robusto,0.4129955761091931
+3,giudizio 2021-2024,probabilita,0.6603321393416368
+3,giudizio 2021-2024,rendimento_annuo,0.020312685646114215
+3,giudizio 2021-2024,esito,False
+3,giudizio 2021-2024,motivi,"anni in perdita 2021, 2023 | probabilità 0,66 sotto 0,95"
+3,esame 2016-2024,discesa_max,-0.22486731609663757
+3,esame 2016-2024,giorni_efficaci,2336
+2,gamba sola atlantico,2016,6.3925346272099
+2,gamba sola atlantico,2017,20.862389794724855
+2,gamba sola atlantico,2018,14.483746131767239
+2,gamba sola atlantico,2019,7.695000351713621
+2,gamba sola atlantico,2020,5.901960766982306
+2,gamba sola atlantico,2021,-5.611456931317537
+2,gamba sola atlantico,2022,12.739104027252957
+2,gamba sola atlantico,2023,-5.752287974523762
+2,gamba sola atlantico,2024,22.003651390344125
+2,gamba sola atlantico,annuo 2016-2024,8.343302627974559
+2,gamba sola atlantico,annuo 2021-2024,5.179345392616108
+2,gamba sola atlantico,sharpe 2016-2024,0.7717209794248061
+2,gamba sola atlantico,sharpe 2021-2024,0.4868443611888121
+2,gamba sola incroci,2016,8.497853584581417
+2,gamba sola incroci,2017,12.498487866798168
+2,gamba sola incroci,2018,-0.8481785440826339
+2,gamba sola incroci,2019,-0.6843844590191828
+2,gamba sola incroci,2020,14.428542437811554
+2,gamba sola incroci,2021,-0.5430420570082584
+2,gamba sola incroci,2022,-3.814327072046475
+2,gamba sola incroci,2023,-1.7781350531070328
+2,gamba sola incroci,2024,-8.060458808708947
+2,gamba sola incroci,annuo 2016-2024,1.9374715193558822
+2,gamba sola incroci,annuo 2021-2024,-3.5951846547590205
+2,gamba sola incroci,sharpe 2016-2024,0.3001831957795407
+2,gamba sola incroci,sharpe 2021-2024,-0.5098575692389526
+2,gamba sola cina,2016,3.498416315878816
+2,gamba sola cina,2017,1.356487496563119
+2,gamba sola cina,2018,5.677246554319626
+2,gamba sola cina,2019,-2.628070551471262
+2,gamba sola cina,2020,9.049695938909963
+2,gamba sola cina,2021,1.5796644103639013
+2,gamba sola cina,2022,6.764974867250717
+2,gamba sola cina,2023,0.5061931528422825
+2,gamba sola cina,2024,-1.4109110742994257
+2,gamba sola cina,annuo 2016-2024,2.6506945801327175
+2,gamba sola cina,annuo 2021-2024,1.8173604846873026
+2,gamba sola cina,sharpe 2016-2024,0.5851643204775273
+2,gamba sola cina,sharpe 2021-2024,0.38682375457924295
+1,"peso imparato, somma delle finestre (x1000)",2016 Europa,97.5466175576516
+1,peso imparato (x1000),2016 Europa 5,8.456329187204895
+1,peso imparato (x1000),2016 Europa 10,11.146926379779153
+1,peso imparato (x1000),2016 Europa 21,17.46596316296232
+1,peso imparato (x1000),2016 Europa 42,29.441827236879714
+1,peso imparato (x1000),2016 Europa 63,20.655009180378308
+1,peso imparato (x1000),2016 Europa 126,10.380562410447217
+1,"peso imparato, somma delle finestre (x1000)",2016 America,-70.81979744651497
+1,peso imparato (x1000),2016 America 5,-1.2872093676141403
+1,peso imparato (x1000),2016 America 10,-3.416839473014617
+1,peso imparato (x1000),2016 America 21,-9.672155289384342
+1,peso imparato (x1000),2016 America 42,-17.37945500071385
+1,peso imparato (x1000),2016 America 63,-17.099302637706927
+1,peso imparato (x1000),2016 America 126,-21.964835678081098
+1,"peso imparato, somma delle finestre (x1000)",2016 Cina,-67.54789641376493
+1,peso imparato (x1000),2016 Cina 5,-7.712287710155897
+1,peso imparato (x1000),2016 Cina 10,-12.875321402503396
+1,peso imparato (x1000),2016 Cina 21,-18.875773273175444
+1,peso imparato (x1000),2016 Cina 42,-13.482841945336007
+1,peso imparato (x1000),2016 Cina 63,-11.11039301550479
+1,peso imparato (x1000),2016 Cina 126,-3.4912790670894003
+1,"peso imparato, somma delle finestre (x1000)",2017 Europa,95.15055623509714
+1,peso imparato (x1000),2017 Europa 5,7.096046193191308
+1,peso imparato (x1000),2017 Europa 10,9.674763806724457
+1,peso imparato (x1000),2017 Europa 21,17.121099650638477
+1,peso imparato (x1000),2017 Europa 42,28.848297939141265
+1,peso imparato (x1000),2017 Europa 63,20.965967778343074
+1,peso imparato (x1000),2017 Europa 126,11.444380867058571
+1,"peso imparato, somma delle finestre (x1000)",2017 America,-67.84725805719435
+1,peso imparato (x1000),2017 America 5,-0.4408204508087007
+1,peso imparato (x1000),2017 America 10,-2.2713897684127247
+1,peso imparato (x1000),2017 America 21,-8.399150705753527
+1,peso imparato (x1000),2017 America 42,-16.876848246003373
+1,peso imparato (x1000),2017 America 63,-17.690393579861393
+1,peso imparato (x1000),2017 America 126,-22.168655306354633
+1,"peso imparato, somma delle finestre (x1000)",2017 Cina,-70.91632654469592
+1,peso imparato (x1000),2017 Cina 5,-8.513105775173614
+1,peso imparato (x1000),2017 Cina 10,-13.9472376003687
+1,peso imparato (x1000),2017 Cina 21,-19.77052520241477
+1,peso imparato (x1000),2017 Cina 42,-13.991751133490352
+1,peso imparato (x1000),2017 Cina 63,-11.394944491259345
+1,peso imparato (x1000),2017 Cina 126,-3.2987623419891294
+1,"peso imparato, somma delle finestre (x1000)",2018 Europa,104.48968892307315
+1,peso imparato (x1000),2018 Europa 5,8.450929316533438
+1,peso imparato (x1000),2018 Europa 10,11.11185174476782
+1,peso imparato (x1000),2018 Europa 21,18.93348040580288
+1,peso imparato (x1000),2018 Europa 42,31.374946566193067
+1,peso imparato (x1000),2018 Europa 63,22.00052843565118
+1,peso imparato (x1000),2018 Europa 126,12.617952454124758
+1,"peso imparato, somma delle finestre (x1000)",2018 America,-70.35041018095798
+1,peso imparato (x1000),2018 America 5,-1.5542638307953385
+1,peso imparato (x1000),2018 America 10,-3.507688026827857
+1,peso imparato (x1000),2018 America 21,-8.891379150055993
+1,peso imparato (x1000),2018 America 42,-16.693752524479237
+1,peso imparato (x1000),2018 America 63,-18.95445684228416
+1,peso imparato (x1000),2018 America 126,-20.748869806515387
+1,"peso imparato, somma delle finestre (x1000)",2018 Cina,-70.7316116940015
+1,peso imparato (x1000),2018 Cina 5,-9.130421700842575
+1,peso imparato (x1000),2018 Cina 10,-14.34314679450651
+1,peso imparato (x1000),2018 Cina 21,-19.500780806247782
+1,peso imparato (x1000),2018 Cina 42,-13.014577531253762
+1,peso imparato (x1000),2018 Cina 63,-9.964947130948476
+1,peso imparato (x1000),2018 Cina 126,-4.777737730202385
+1,"peso imparato, somma delle finestre (x1000)",2019 Europa,103.56468247918939
+1,peso imparato (x1000),2019 Europa 5,7.610034305330319
+1,peso imparato (x1000),2019 Europa 10,10.520424411407229
+1,peso imparato (x1000),2019 Europa 21,19.11472355940705
+1,peso imparato (x1000),2019 Europa 42,32.70194642190703
+1,peso imparato (x1000),2019 Europa 63,20.08462633623658
+1,peso imparato (x1000),2019 Europa 126,13.532927444901187
+1,"peso imparato, somma delle finestre (x1000)",2019 America,-69.91548862626054
+1,peso imparato (x1000),2019 America 5,-1.2349891783257423
+1,peso imparato (x1000),2019 America 10,-3.2413460070009
+1,peso imparato (x1000),2019 America 21,-8.882526851094358
+1,peso imparato (x1000),2019 America 42,-17.5355871534389
+1,peso imparato (x1000),2019 America 63,-17.921322227904746
+1,peso imparato (x1000),2019 America 126,-21.099717208495886
+1,"peso imparato, somma delle finestre (x1000)",2019 Cina,-74.04140840361687
+1,peso imparato (x1000),2019 Cina 5,-8.84144414845911
+1,peso imparato (x1000),2019 Cina 10,-13.684622120646495
+1,peso imparato (x1000),2019 Cina 21,-19.383265126818124
+1,peso imparato (x1000),2019 Cina 42,-13.255081788608916
+1,peso imparato (x1000),2019 Cina 63,-11.163493330575681
+1,peso imparato (x1000),2019 Cina 126,-7.713501888508522
+1,"peso imparato, somma delle finestre (x1000)",2020 Europa,101.47986737339782
+1,peso imparato (x1000),2020 Europa 5,7.56744368917808
+1,peso imparato (x1000),2020 Europa 10,10.40961216025075
+1,peso imparato (x1000),2020 Europa 21,19.451464937927263
+1,peso imparato (x1000),2020 Europa 42,31.816010864849247
+1,peso imparato (x1000),2020 Europa 63,19.883563071225463
+1,peso imparato (x1000),2020 Europa 126,12.351772649967026
+1,"peso imparato, somma delle finestre (x1000)",2020 America,-67.69737870496473
+1,peso imparato (x1000),2020 America 5,-1.6275734489288989
+1,peso imparato (x1000),2020 America 10,-3.6195476283384025
+1,peso imparato (x1000),2020 America 21,-8.919879267113231
+1,peso imparato (x1000),2020 America 42,-16.751455388789964
+1,peso imparato (x1000),2020 America 63,-17.21247750484769
+1,peso imparato (x1000),2020 America 126,-19.566445466946544
+1,"peso imparato, somma delle finestre (x1000)",2020 Cina,-73.93528744037114
+1,peso imparato (x1000),2020 Cina 5,-8.942045578359965
+1,peso imparato (x1000),2020 Cina 10,-13.77879177495615
+1,peso imparato (x1000),2020 Cina 21,-19.960493007934165
+1,peso imparato (x1000),2020 Cina 42,-12.170688018360297
+1,peso imparato (x1000),2020 Cina 63,-10.386144215930663
+1,peso imparato (x1000),2020 Cina 126,-8.697124844829906
+1,"peso imparato, somma delle finestre (x1000)",2021 Europa,96.55173817445005
+1,peso imparato (x1000),2021 Europa 5,8.072531688095246
+1,peso imparato (x1000),2021 Europa 10,10.771545387479488
+1,peso imparato (x1000),2021 Europa 21,19.428972639208055
+1,peso imparato (x1000),2021 Europa 42,30.056378521163108
+1,peso imparato (x1000),2021 Europa 63,15.957218988039267
+1,peso imparato (x1000),2021 Europa 126,12.265090950464879
+1,"peso imparato, somma delle finestre (x1000)",2021 America,-68.28841648000805
+1,peso imparato (x1000),2021 America 5,-0.24181647374913526
+1,peso imparato (x1000),2021 America 10,-1.1680316730326767
+1,peso imparato (x1000),2021 America 21,-7.145345895488688
+1,peso imparato (x1000),2021 America 42,-17.26722228813565
+1,peso imparato (x1000),2021 America 63,-19.739790552928607
+1,peso imparato (x1000),2021 America 126,-22.7262095966733
+1,"peso imparato, somma delle finestre (x1000)",2021 Cina,-86.23742999049357
+1,peso imparato (x1000),2021 Cina 5,-10.366360313633336
+1,peso imparato (x1000),2021 Cina 10,-15.498654626289085
+1,peso imparato (x1000),2021 Cina 21,-22.10945949250909
+1,peso imparato (x1000),2021 Cina 42,-15.460967572355484
+1,peso imparato (x1000),2021 Cina 63,-13.379098186884423
+1,peso imparato (x1000),2021 Cina 126,-9.422889798822156
+1,"peso imparato, somma delle finestre (x1000)",2022 Europa,89.03815582713061
+1,peso imparato (x1000),2022 Europa 5,8.342280836268086
+1,peso imparato (x1000),2022 Europa 10,10.508221302929908
+1,peso imparato (x1000),2022 Europa 21,18.418049161124653
+1,peso imparato (x1000),2022 Europa 42,29.789512195443297
+1,peso imparato (x1000),2022 Europa 63,14.703732369111359
+1,peso imparato (x1000),2022 Europa 126,7.276359962253282
+1,"peso imparato, somma delle finestre (x1000)",2022 America,-70.94175432121685
+1,peso imparato (x1000),2022 America 5,0.016376498392081006
+1,peso imparato (x1000),2022 America 10,-0.7856331101208273
+1,peso imparato (x1000),2022 America 21,-7.418180931329459
+1,peso imparato (x1000),2022 America 42,-19.320857912563643
+1,peso imparato (x1000),2022 America 63,-21.79026422458194
+1,peso imparato (x1000),2022 America 126,-21.643194641013075
+1,"peso imparato, somma delle finestre (x1000)",2022 Cina,-83.33689135841242
+1,peso imparato (x1000),2022 Cina 5,-9.321788105221694
+1,peso imparato (x1000),2022 Cina 10,-13.774690382761452
+1,peso imparato (x1000),2022 Cina 21,-20.172416549150064
+1,peso imparato (x1000),2022 Cina 42,-15.589541966167765
+1,peso imparato (x1000),2022 Cina 63,-14.56042699339909
+1,peso imparato (x1000),2022 Cina 126,-9.918027361712365
+1,"peso imparato, somma delle finestre (x1000)",2023 Europa,87.98478609488544
+1,peso imparato (x1000),2023 Europa 5,8.031766886059298
+1,peso imparato (x1000),2023 Europa 10,10.364670607289
+1,peso imparato (x1000),2023 Europa 21,18.78286930215337
+1,peso imparato (x1000),2023 Europa 42,29.37897903968206
+1,peso imparato (x1000),2023 Europa 63,14.094537111744463
+1,peso imparato (x1000),2023 Europa 126,7.331963147957257
+1,"peso imparato, somma delle finestre (x1000)",2023 America,-80.42049226599957
+1,peso imparato (x1000),2023 America 5,-1.4698401328230264
+1,peso imparato (x1000),2023 America 10,-2.8773590120333816
+1,peso imparato (x1000),2023 America 21,-9.169252760188828
+1,peso imparato (x1000),2023 America 42,-19.71093402474626
+1,peso imparato (x1000),2023 America 63,-23.02787231441906
+1,peso imparato (x1000),2023 America 126,-24.165234021789004
+1,"peso imparato, somma delle finestre (x1000)",2023 Cina,-86.73980023735801
+1,peso imparato (x1000),2023 Cina 5,-9.607426913840214
+1,peso imparato (x1000),2023 Cina 10,-13.675075087329681
+1,peso imparato (x1000),2023 Cina 21,-18.655735192475536
+1,peso imparato (x1000),2023 Cina 42,-15.4362140012176
+1,peso imparato (x1000),2023 Cina 63,-17.65893265431232
+1,peso imparato (x1000),2023 Cina 126,-11.706416388182669
+1,"peso imparato, somma delle finestre (x1000)",2024 Europa,83.56662539865437
+1,peso imparato (x1000),2024 Europa 5,7.027177620266874
+1,peso imparato (x1000),2024 Europa 10,9.311541201612277
+1,peso imparato (x1000),2024 Europa 21,17.905265162211936
+1,peso imparato (x1000),2024 Europa 42,28.932692492374976
+1,peso imparato (x1000),2024 Europa 63,13.07839328850587
+1,peso imparato (x1000),2024 Europa 126,7.311555633682443
+1,"peso imparato, somma delle finestre (x1000)",2024 America,-77.32154679655146
+1,peso imparato (x1000),2024 America 5,-0.7649828835965967
+1,peso imparato (x1000),2024 America 10,-2.210896147769689
+1,peso imparato (x1000),2024 America 21,-8.8296823605354
+1,peso imparato (x1000),2024 America 42,-19.947875512952603
+1,peso imparato (x1000),2024 America 63,-23.14637095986171
+1,peso imparato (x1000),2024 America 126,-22.421738931835453
+1,"peso imparato, somma delle finestre (x1000)",2024 Cina,-84.40184826280236
+1,peso imparato (x1000),2024 Cina 5,-9.12470078932221
+1,peso imparato (x1000),2024 Cina 10,-12.92187454578025
+1,peso imparato (x1000),2024 Cina 21,-17.705074447424476
+1,peso imparato (x1000),2024 Cina 42,-14.771398352604312
+1,peso imparato (x1000),2024 Cina 63,-17.891762464487392
+1,peso imparato (x1000),2024 Cina 126,-11.987037663183738

@@ -2,3 +2,8 @@ versione,annuo,discesa,sharpe_oltre_contanti,annuo_spy,discesa_spy,mesi_in_guada
 A,0.3116,-0.2437,1.257,0.1441,-0.3372,0.731,si,si,si,0.963,0.995,4.39,,"esame intero: passa"
 B,0.2975,-0.3372,1.026,0.1441,-0.3372,0.676,no,si,no,0.843,0.994,3.61,2022,"esame intero: no (1 anni in perdita (2022), al massimo 0)"
 C,0.2541,-0.2451,0.997,0.1441,-0.3372,0.685,si,no,si,0.816,0.782,3.55,2022,"esame intero: passa"
+"A apertura 2025-2026",0.1541,-0.2374,0.558,0.1364,-0.1876,0.652,,,,,,,,"non passa"
+"A apertura, ore vere 9:35 e 15:50",0.1727,-0.2433,0.619,0.1364,-0.1876,0.696,,,,,,,,"informazione"
+"A apertura, spese doppie",0.1217,-0.2415,0.438,0.1364,-0.1876,0.652,,,,,,,,"informazione"
+"A apertura, un giorno di ritardo",0.1146,-0.1890,0.424,0.1364,-0.1876,0.609,,,,,,,2026,"informazione"
+"A apertura, fino all'11/12/2026",0.1459,-0.2374,0.529,0.1114,-0.1876,0.625,,,,,,,,"informazione"

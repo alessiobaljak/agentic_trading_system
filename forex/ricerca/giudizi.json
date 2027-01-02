@@ -49,5 +49,38 @@
   "impronte": {
    "ricette.py": "a0b46d20fc962ed1"
   }
+ },
+ "84": {
+  "ricette": [
+   1,
+   2,
+   3
+  ],
+  "salvate_in": "c6d08bcc",
+  "il": "2027-01-02T17:14Z",
+  "impronte": {
+   "ricette.py": "33c6597ca2518acb",
+   "motore84.py": "627d3dcbfa954610",
+   "segnale84.py": "71d7c511ffe266ae",
+   "base.py": "a5ef7bdd0e7b96cd"
+  }
+ },
+ "87": {
+  "ricette": [
+   1,
+   2,
+   3
+  ],
+  "salvate_in": "2120798c",
+  "il": "2027-01-02T17:48Z",
+  "impronte": {
+   "ricette.py": "3e3873ac25ecdb4d",
+   "impara.py": "959570ab372ba976",
+   "segnali.py": "6d51c8d30a75e3e7",
+   "flussi.py": "531ec5e577ea5acc",
+   "base.py": "016afe7a6d7efbfb",
+   "prezzi.py": "e947771f6ec03a1a",
+   "motore.py": "ca49998eda9474db"
+  }
  }
 }

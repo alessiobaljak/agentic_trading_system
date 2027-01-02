@@ -40,7 +40,8 @@
   116,
   153,
   176,
-  224
+  224,
+  350
  ],
  "promosse_semplici": [
   {
@@ -58,7 +59,6 @@
    "cosa": "Tiene lo SPY dai 5 giorni di borsa prima di una festa ai 5 dopo; contanti il resto del tempo.",
    "da_sapere": "I numeri sono veri, ma è la migliore di 556 versioni e prima del 2016 l'effetto non c'era: può essere fortuna.",
    "dove": [
-    "demo 2",
     "tolta dal paper il 31/12/2026"
    ]
   },
@@ -130,6 +130,13 @@
    "nome": "Le strategie del paper in un conto solo",
    "cosa": "Undici strategie della borsa sullo stesso conto: otto sempre, con un ottavo ciascuna, e tre di pochi giorni aggiunte con un terzo solo nei loro giorni.",
    "da_sapere": "Nel 2016-2024 ha passato 7 condizioni su 8: il 2025-2026 è stato aperto per decisione del proprietario. Il vantaggio sullo SPY non si distingue ancora dal caso, e nel 2008 la stessa costruzione sarebbe scesa del 48%.",
+   "dove": []
+  },
+  {
+   "numero": 350,
+   "nome": "La notte con il modello, con più soldi quando c'è paura",
+   "cosa": "Gli stessi 25 titoli comprati e 25 venduti ogni sera della notte con il modello, ma con più soldi quando il VIX è sopra il suo valore tipico: da una volta a 1,9 volte.",
+   "da_sapere": "In perdita nel 2018 (−2,9%). È soprattutto più leva: una somma fissa di 1,44 volte avrebbe reso uguale scendendo meno, e senza il 2020 e il 2021 rende poco più della borsa. Con 0,01% di spesa in più per ordine il 2025-2026 scende da 18,1% a 12,4% l'anno. Con soldi veri le aste chiedono 30.000 $.",
    "dove": [
     "paper"
    ]
@@ -153,31 +160,27 @@
   {
    "posto": "Conto demo 2 (Alpaca)",
    "tipo": "demo",
-   "cosa": "Le feste di borsa, una parte da 10.000 $ a leva 2 dal 22 dicembre 2026. Le altre quattro le ha tolte il proprietario: la 56 il 23 dicembre, la 50, la 88 e la 96 il 31. Il resto del conto non si usa.",
-   "prove": [
-    20
-   ],
-   "capitale": 10000,
-   "parti": 1,
-   "fonte": "stock/demo2/README.md e stock/STATO.md (17, 18, 23 e 31 dicembre 2026)",
-   "nomi": {
-    "20": "Le feste di borsa"
-   }
+   "cosa": "Nessuna strategia accesa. Le cinque di prima le ha tolte il proprietario: la 56 il 23 dicembre, la 50, la 88 e la 96 il 31, le feste (20) il 2 gennaio 2027. Il posto è libero per una strategia nuova.",
+   "prove": [],
+   "capitale": 0,
+   "parti": 0,
+   "fonte": "stock/demo2/README.md e stock/STATO.md (17, 18, 23 e 31 dicembre 2026, 2 gennaio 2027)",
+   "nomi": {}
   },
   {
    "posto": "Paper a tavolino",
    "tipo": "paper",
-   "cosa": "Solo calcoli, nessun soldo: si seguono giorno per giorno. Le altre le ha tolte il proprietario il 31 dicembre 2026.",
+   "cosa": "Solo calcoli, nessun soldo: si segue giorno per giorno. Le altre le ha tolte il proprietario il 31 dicembre 2026 e il 2 gennaio 2027.",
    "prove": [
     176,
-    224
+    350
    ],
    "capitale": null,
    "parti": null,
    "fonte": "stock/paper/README.md",
    "nomi": {
     "176": "La notte fra azioni con il modello",
-    "224": "Le strategie del paper in un conto solo"
+    "350": "La notte con il modello, con più soldi quando c'è paura"
    }
   }
  ],
@@ -257,6 +260,13 @@
    "annuo": 0.153,
    "spy_annuo": 0.1383,
    "discesa": -0.327,
+   "spy_discesa": -0.3372
+  },
+  {
+   "pagina": "224",
+   "annuo": 0.202,
+   "spy_annuo": 0.1453,
+   "discesa": -0.1819,
    "spy_discesa": -0.3372
   },
   {
@@ -16846,11 +16856,11 @@
    "numero": 346,
    "nome": "Le quattro strategie accese in un conto solo",
    "esito": "no",
-   "perche": "E (39,3% contro 13,7% l'anno e discesa −13%, ma perde nel 2018: −1,1%)",
+   "perche": "D (39,3% contro 13,7% l'anno, in perdita solo il 2018, −1,1%; nel 2025-2026 manca una condizione su quattro, per un soffio)",
    "motivi": [
     {
-     "lettera": "E",
-     "frase": "Perde soldi in qualche anno"
+     "lettera": "D",
+     "frase": "Rende come o poco più della borsa, ma non abbastanza da escludere la fortuna"
     }
    ],
    "con_numeri": false,
@@ -16875,7 +16885,7 @@
     "2025": null,
     "2026": null
    },
-   "parola_2025_26": "non aperto",
+   "parola_2025_26": "meglio della borsa (24,0% contro 13,6% l'anno, discesa 14,4% contro 18,8%)",
    "promossa": false,
    "chiuso": null,
    "capitale": {
@@ -17025,8 +17035,8 @@
   {
    "numero": 350,
    "nome": "La notte con il modello con più soldi quando la borsa è agitata",
-   "esito": "no",
-   "perche": "E (34,1% contro 13,6% l'anno, ma perde nel 2018 e il vantaggio sulla semplice leva viene dal 2020-2021)",
+   "esito": "no (promossa)",
+   "perche": "E (34,1% contro 13,6% l'anno; in perdita solo il 2018, −2,9%: rispetta la base del proprietario, nessun anno in perdita dal 2021; è soprattutto più leva)",
    "motivi": [
     {
      "lettera": "E",
@@ -17055,8 +17065,8 @@
     "2025": null,
     "2026": null
    },
-   "parola_2025_26": "non aperto",
-   "promossa": false,
+   "parola_2025_26": "meglio della borsa (18,1% contro 11,9% l'anno, discesa 9,5% contro 18,8%)",
+   "promossa": true,
    "chiuso": null,
    "capitale": {
     "iniziale": 10000.0,
@@ -18056,9 +18066,101 @@
   {
    "numero": 374,
    "nome": "Le strategie di fondi usate insieme, eseguibili con 10.000 $",
-   "esito": "in corso",
-   "perche": "in calcolo",
+   "esito": "no",
+   "perche": "D (31,2% contro 14,4% l'anno senza anni in perdita, ma nel 2025-2026 scende più della borsa)",
+   "motivi": [
+    {
+     "lettera": "D",
+     "frase": "Rende come o poco più della borsa, ma non abbastanza da escludere la fortuna"
+    }
+   ],
+   "con_numeri": false,
+   "riga_tabella": null,
+   "versione": null,
+   "sharpe": null,
+   "annuo": null,
+   "discesa": null,
+   "giorni_guadagno": null,
+   "giorni_n": null,
+   "giorni_nota": null,
+   "anni": {
+    "2016": null,
+    "2017": null,
+    "2018": null,
+    "2019": null,
+    "2020": null,
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null,
+    "2026": null
+   },
+   "parola_2025_26": "rende di più ma scende di più (15,4% contro 13,6% l'anno, discesa 23,7% contro 18,8%)",
+   "promossa": false,
+   "chiuso": null,
+   "capitale": {
+    "iniziale": 10000.0,
+    "finale": null,
+    "profitto": null,
+    "dal": null,
+    "al": null
+   }
+  },
+  {
+   "numero": 375,
+   "nome": "Misura: quanto costa davvero comprare e vendere i fondi che usiamo",
+   "esito": "—",
+   "perche": "misura: su SPY, QQQ e titoli di Stato il costo vero è da 7 a 11 volte più basso di quello usato nei conti",
    "motivi": [],
+   "con_numeri": false,
+   "riga_tabella": null,
+   "versione": null,
+   "sharpe": null,
+   "annuo": null,
+   "discesa": null,
+   "giorni_guadagno": null,
+   "giorni_n": null,
+   "giorni_nota": null,
+   "anni": {
+    "2016": null,
+    "2017": null,
+    "2018": null,
+    "2019": null,
+    "2020": null,
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null,
+    "2026": null
+   },
+   "parola_2025_26": null,
+   "promossa": false,
+   "chiuso": null,
+   "capitale": {
+    "iniziale": 10000.0,
+    "finale": null,
+    "profitto": null,
+    "dal": null,
+    "al": null
+   }
+  },
+  {
+   "numero": 376,
+   "nome": "Le prove su SPY e Nasdaq che comprano e vendono spesso, rifatte con le spese vere",
+   "esito": "no",
+   "perche": "B, E (con le spese vere migliorano fino a 20 punti l'anno, ma nessuna batte la borsa: il guadagno prima delle spese era troppo piccolo)",
+   "motivi": [
+    {
+     "lettera": "B",
+     "frase": "Non c'è proprio un vantaggio"
+    },
+    {
+     "lettera": "E",
+     "frase": "Perde soldi in qualche anno"
+    }
+   ],
    "con_numeri": false,
    "riga_tabella": null,
    "versione": null,

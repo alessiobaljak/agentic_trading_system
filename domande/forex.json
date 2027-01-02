@@ -1,7 +1,27 @@
 {
  "nota": "Le domande della sessione «trading forex» per il proprietario, mostrate in dashboard («Domande per te»). Regole in domande/README.md. La tiene la sessione del forex.",
- "aggiornato": "2027-01-02T11:02:14Z",
+ "aggiornato": "2027-01-02T18:19:04Z",
  "domande": [
+  {
+   "id": "soldi-dei-fondi",
+   "titolo": "Apriamo il 2025-2026 per la strategia che segue i soldi dei fondi?",
+   "del": "2027-01-02",
+   "testo": "È la prima trovata cercando nei dati che guadagna davvero anche sugli anni che chi cercava non aveva visto. Ogni giorno guarda quanto entra ed esce dai fondi quotati su Europa, America e Cina, e si mette su 11 coppie. Le mancano tre condizioni, quindi serve il tuo sì.",
+   "punti": [
+    "Guadagno 14,2% l'anno dal 2016 al 2024, e 7,2% l'anno sui soli anni mai visti (2021-2024). Perdita massima 17%.",
+    "In perdita il 2021 (−3,2%) e il 2023 (−5,1%). Forza del risultato 2,80: ne servirebbe 3. Probabilità che non sia fortuna, sugli anni mai visti, 86%: ne servirebbe 95.",
+    "Il revisore ha rifatto il conto da zero: i numeri sono veri e non c'è nessuno sguardo nel futuro.",
+    "A favore: non somiglia per niente a quella sul dollaro-yen. Metà soldi ciascuna: 11,5% l'anno, perdita massima 9%, in perdita solo il 2023 (−1,8%). Le ho accostate dopo aver visto i risultati, quindi vale come indizio.",
+    "Contro: due mesi del 2022 fanno 25 punti dei 32 guadagnati sugli anni mai visti.",
+    "Contro: non si può sapere se i dati dei fondi pubblicati oggi sono quelli di allora. Da stasera li registriamo ogni giorno per scoprirlo."
+   ],
+   "consiglio": "Aprirla, una volta sola e col criterio già scritto. Se non passa si chiude. Se passa, prima del conto finto decidi tu se accettare due anni in perdita su nove.",
+   "seNo": "Il 2025-2026 resta chiuso, la strategia resta da parte e continuiamo solo a registrare i dati dei fondi.",
+   "opzioni": [
+    "Apri il 2025-2026",
+    "Lasciala chiusa"
+   ]
+  },
   {
    "id": "scadenze-giapponesi",
    "titolo": "Apriamo il 2025-2026 per il dollaro-yen nei giorni delle scadenze giapponesi?",

@@ -41,5 +41,5 @@ Solo dopo esame e PASS del revisore, 2025-2026 una volta sola con lo stesso prog
 ## Ricette congelate
 Le salva la sessione principale dopo la ricerca, prima del giudizio.
 
-## Aggiunta del 2 gennaio 2027, 16:30 UTC: la base del proprietario (prima del giudizio)
+## Aggiunta del 2 gennaio 2027, 16:08 UTC: la base del proprietario (prima del giudizio)
 Il proprietario: «ti ho detto di non perdere negli ultimi 6 anni meglio ancora se dal 2018 , per cui se dal 2021 ad oggi zero anni in rosso [...] questa è la base di partenza». Quindi nell'esame gli anni che bocciano sono quelli **dal 2021**; un anno in perdita fra il 2016 e il 2020 si scrive accanto e non boccia (a parità di tutto il resto è meglio chi non perde dal 2018). Il resto dell'esame non cambia. Lo applica `stock/ricerca/giudizio.py`.

@@ -108,5 +108,5 @@ Alberi 400.000 × 480: 200 giri 81 s, quindi circa 60 s a 150; rete 15 passate 1
 * 40 giri a due per volta: circa 5-7 ore. Il procedimento vero, quello senza D e il resto: circa 1 ora.
 * **Totale 6-8 ore**; con 20 giri circa 4.
 
-## Aggiunta del 2 gennaio 2027, 16:30 UTC: la base del proprietario (prima del giudizio)
+## Aggiunta del 2 gennaio 2027, 16:08 UTC: la base del proprietario (prima del giudizio)
 Il proprietario: «ti ho detto di non perdere negli ultimi 6 anni meglio ancora se dal 2018 , per cui se dal 2021 ad oggi zero anni in rosso [...] questa è la base di partenza». Quindi nell'esame gli anni che bocciano sono quelli **dal 2021**; un anno in perdita fra il 2016 e il 2020 si scrive accanto e non boccia (a parità di tutto il resto è meglio chi non perde dal 2018). Il resto dell'esame non cambia. Lo applica `stock/ricerca/giudizio.py`.

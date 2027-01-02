@@ -387,6 +387,17 @@
    "spese": 0.0,
    "borsa": null,
    "cambi": []
+  },
+  "350-notte-paura": {
+   "partenza": "2027-01-04",
+   "giorni": {},
+   "posizioni": {
+    "lunghi": 25.0,
+    "corti": 25.0
+   },
+   "spese": 0.0,
+   "borsa": null,
+   "cambi": []
   }
  },
  "borsa": {

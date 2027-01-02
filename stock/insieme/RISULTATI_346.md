@@ -1,6 +1,6 @@
 # Prova 346: le quattro accese in un conto solo (1° gennaio 2027; solo fino al 31/12/2024)
 
-**La versione fissata (A) non passa**: cadono le condizioni 2 (migliore da sola), 6 (2018 in perdita) e 7 (controlli). B e C non passano. **Il 2025-2026 non si apre. Non si propone niente** (le parti uguali vere non passano 5 e 6).
+**La versione fissata (A) non passa**: cadono le condizioni 2 (migliore da sola), 6 (2018 in perdita) e 7 (controlli). B e C non passano. **Il 2025-2026 non si apriva. Aperto il 2/1/2027 con la base nuova del proprietario e la revisione: A non passa (Sharpe 1,02 contro 1,03 chiesto; sezione in fondo).**
 Periodo 2/1/2018 - 31/12/2024, 10.000 $. Regole `REGOLE_346.md` con la Nota della sessione, letture `AMBIGUITA_346.md`, parità superate tutte (`risultati_346/parita.csv`). Nessun revisore. 32 versioni di conti insieme provate in tutto; l'esame ne conta 3 (4 per le parti uguali).
 La prima esecuzione si era fermata sulla parità della notte, scritta male (confrontava due notti diverse): corretta dalla sessione prima di ogni rendimento combinato.
 
@@ -84,3 +84,44 @@ Le due righe senza anni in perdita sono state viste **dopo** il risultato: scegl
 
 ## File
 `calcolo_346.py` (`parita | versioni | caso`), `varianti_346.csv`, `risultati_346/` (`lettura.json`, `lettura_un_centesimo.json`, `info.json`, `caso.json`, `serie.csv.gz`, `serie_un_centesimo.csv.gz`, `per_anno.csv`, `parita.csv`).
+
+## Apertura del 2025-2026 (2 gennaio 2027, una volta sola; `apertura_346.py`)
+
+**A non passa: cade una condizione su quattro, di pochissimo.** Il guadagno rispetto alle oscillazioni è 1,02, ne servivano 1,03 (metà di 2,07 del 2018-2024). Le altre tre sono vere. Sostituisce «Il 2025-2026 non si apre» in cima. Nessuna regola o peso cambiato; nessun revisore su questa apertura.
+Periodo 2/1/2025 - 30/11/2026 (479 giorni), 10.000 $. La lettura è quella della sezione 8 e della seconda nota; si apre per la base del proprietario del 2/1/2027, decisa conoscendo il 2018-2024.
+
+**Parità, prima del calcolo**: con i file prolungati il 2018-2024 cambia solo 17-31/12/2024 (finestra di Natale delle feste; A 39,0% l'anno invece di 39,3%); VIX e notte identiche. Sul 2025-2026 conto224 e VIX ridanno le serie dell'apertura della 224 (scarto zero), feste (leva 1) e VIX quelle delle loro prove (0,9997-1,000, scarto massimo 0,18 punti), la notte quella salvata della 176 (1,000, 0,20 punti).
+
+| Condizione | A | con 0,01% in più per lato sulla notte |
+|---|---|---|
+| Più dello SPY con discesa non peggiore | 24,0% / -14,4% contro 13,6% / -18,8%: sì | 18,7% / -15,0%: sì |
+| Più delle parti uguali vere | 24,0% contro 15,7%: sì | 18,7% contro 14,5%: sì |
+| 2025 e 2026 in guadagno oltre gli interessi | +28,6% e +8,7%: sì | +23,1% e +4,5%: sì |
+| Sharpe oltre i contanti almeno 1,03 | 1,02: **no** | 0,79: **no** |
+
+| | l'anno | discesa | Sharpe | mesi su 100 | mese peggiore | 2025 | 2026 (a novembre) | 10.000 $ diventano |
+|---|---|---|---|---|---|---|---|---|
+| **A** | 24,0% | -14,4% | 1,02 | 70 | -6,0% | 33,9 | 12,5 | 15.057 $ |
+| A, +0,01% sulla notte | 18,7% | -15,0% | 0,79 | 65 | -6,4% | 28,2 | 8,1 | 13.855 $ |
+| parti uguali vere | 15,7% | -10,0% | 0,96 | 70 | -2,0% | 20,0 | 9,9 | 13.191 $ |
+| parti uguali teoriche | 20,2% | -9,7% | 1,23 | 74 | -2,1% | 23,8 | 14,5 | 14.180 $ |
+| notte (migliore del 2018-2024) | 15,5% | -8,2% | 0,92 | 65 | -5,3% | 21,5 | 8,3 | 13.157 $ |
+| notte, +0,01% | 10,6% | -8,8% | 0,56 | 65 | -5,6% | 16,3 | 4,1 | 12.106 $ |
+| conto224 | 17,5% | -15,4% | 0,83 | 61 | -3,7% | 23,2 | 10,3 | 13.597 $ |
+| vix | 12,7% | -17,2% | 0,57 | 70 | -6,0% | 7,5 | 16,7 | 12.543 $ |
+| feste a leva 2 | 23,2% | -17,9% | 1,02 | 70 | -2,7% | 36,7 | 8,8 | 14.873 $ |
+| SPY | 13,6% | -18,8% | 0,59 | 61 | -5,6% | 17,7 | 8,3 | 12.751 $ |
+
+Fino all'11/12/2026 (accanto, senza decidere):
+| | l'anno | discesa | Sharpe | 2025 | 2026 |
+|---|---|---|---|---|---|
+| A | 22,4% | -14,4% | 0,95 | 33,9 | 10,5 |
+| A, +0,01% | 17,2% | -15,0% | 0,72 | 28,2 | 6,1 |
+| parti uguali vere | 14,8% | -10,0% | 0,90 | 20,0 | 8,9 |
+| SPY | 11,1% | -18,8% | 0,46 | 17,7 | 4,2 |
+
+* La notte in casa comincia il 10/1/2025 (la tavola della 176): i primi giorni di gennaio A è senza notte. In dicembre 2026 la 88 e la 153 dentro conto224 non comprano i titoli di Stato (nei dati tagliati il mese sembra finito prima).
+* Come ha lavorato A: comprato di notte 45% e venduto 44% in titoli; di notte in media 1,60 volte il conto, massimo 1,87; commissione della notte 9,3 punti l'anno, debito 1,4, spese dei fondi 0,5; margine sempre bastato.
+* Senza il centesimo contro con: 5,3 punti l'anno di differenza. Il risultato dipende dalle spese della notte.
+* **Cosa regge**: due anni in guadagno, più dello SPY con discesa più piccola, più delle parti uguali vere, anche con il centesimo in più. **Cosa non regge**: il guadagno rispetto alle oscillazioni si è dimezzato; le parti uguali teoriche fanno meglio su quel metro; feste a leva 2 da sole hanno reso quasi come A.
+* Con 10.000 $ veri non si esegue (le aste chiedono 30.000 $). Il periodo era già visto dalle quattro da sole: non è una conferma. Serie `risultati_346/apertura/serie.csv.gz`, `apertura.json`, `parita_pezzi.csv`.

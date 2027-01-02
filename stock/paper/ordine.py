@@ -13,9 +13,10 @@ TOLTE = {"197-dieci", "197-dieci-spese", "197-dieci-netta", "197-dieci-netta-spe
 FERMATE = {"60-V1", "60-V5", "61-V1", "61-V2", "35-IBS-QQQ", "QQQ", "20-vigilia", "50-VIX9D", "56-incertezza", "13-notte", "13-notte+1pb", "13-notte+2pb", "13-notte-L2", "88-IEF-fine-mese", "96-volatilità", "116-DIX-GEX", "153-SPY-IEF"}
 ULTIMA_RIGA = "2026-12-30"
 # Linee spente prima della loro prima riga. Vuoto: il conto insieme 224 e' rimasto spento un'ora il 31/12/2026, poi «Ok solo queste 4» (il proprietario): 176, 224, le feste e il VIX.
-MAI_PARTITE: set[str] = set()
+# 2/1/2027, «Perché chiedi ancora di spegnerle se ti ho già detto la regola! Fallo se queste perdono dal 2021 a oggi» (il proprietario, chat, 2/1/2027): il conto insieme (2022 −10,3%) si spegne prima del suo primo rendimento (era atteso il 4/1).
+MAI_PARTITE: set[str] = {"224-insieme"}
 CONFRONTI = {"SPY", "SPY-apertura", "QQQ", "SPY-insieme", "224-parti-uguali"}      # le parti uguali della 224 sono un termine di paragone, non una strategia
-PROVA: dict[str, int] = {"224-insieme": 224}                                # linea nuova -> numero della prova
+PROVA: dict[str, int] = {"224-insieme": 224, "350-notte-paura": 350}                                # linea nuova -> numero della prova
 
 
 class FuoriOrdine(Exception):

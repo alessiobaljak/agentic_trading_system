@@ -1,0 +1,23 @@
+scritta_il,tipo,famiglia,che cosa,versioni,anno,sharpe,t,discesa,mesi,2016,2017,2018,2019,2020
+2027-01-02,tentativi,"flussi del proprio paese, classifica fra valute","otto finestre da 1 a 250 giorni, tre gruppi di valute, dodici ritardi (r1)",288,,,,,,,,,,
+2027-01-02,tentativi,"flussi del proprio paese, altre misure","in rapporto all'oscillazione, giorni su meno giorni giu', insieme al valore del fondo, per classifica o contro dollaro (r2, r5, r6, r8)",191,,,,,,,,,,
+2027-01-02,tentativi,"fondi con e senza copertura, fondi a leva sulle valute","HEWJ-EWJ, HEZU-EZU, HEFA-EFA, EUO-ULE, YCS-YCL, CROC (r2)",36,,,,,,,,,,
+2027-01-02,tentativi,fondi europei uno per uno e insieme,"chi compra America, Giappone, mondo, paesi; con e senza copertura (r2, r12, r14)",76,,,,,,,,,,
+2027-01-02,tentativi,grandi gruppi di fondi,"estero, emergenti, titoli americani, oro, Cina, casa; su tutte le valute o rischiose contro sicure (r2, r9, r14)",216,,,,,,,,,,
+2027-01-02,tentativi,banca centrale norvegese,"clienti per tipo, sette finestre, corona contro euro, dollaro e svedese (r3, r23)",938,,,,,,,,,,
+2027-01-02,tentativi,ore del giorno,"a che ora si incassa il segnale; solo di giorno o anche di notte (r4, r19, r49)",310,,,,,,,,,,
+2027-01-02,tentativi,curva della risposta,quanto si muove la valuta fino a 400 giorni dopo un flusso (r7),32,,,,,,,,,,
+2027-01-02,tentativi,soldi fra le due sponde dell'Atlantico,"quali fondi, finestre, tagli, panieri di valute, depurati dal prezzo, accordo col prezzo (r10, r13, r17, r18, r20, r25, r26, r41)",277,,,,,,,,,,
+2027-01-02,tentativi,Europa contro altri paesi,"incroci dell'euro, 28 coppie con la differenza dei flussi, flussi propri (r14, r15, r16, r27, r50)",205,,,,,,,,,,
+2027-01-02,tentativi,ricerca automatica larga,"40 gruppi di fondi x 3 finestre x 28 bersagli; poi scelta sul passato e prova dopo, 10 casi (r21, r34)",3370,,,,,,,,,,
+2027-01-02,tentativi,altre fonti accanto ai flussi,"borse relative, fine mese, ritorno lento, interessi, posizioni, titoli a due anni (r24, r30)",97,,,,,,,,,,
+2027-01-02,tentativi,Cina e folla che compra azioni lontane,"contro le valute delle materie prime, fondo per fondo, valuta per valuta, gruppi larghi (r31, r36, r48)",102,,,,,,,,,,
+2027-01-02,tentativi,mettere insieme le gambe,"pesi, finestre, tagli, blocco europeo, legami fra coppie (r29, r32, r35, r46)",102,,,,,,,,,,
+2027-01-02,tentativi,"programma che impara, una valuta alla volta","tutti i gruppi di fondi, sette valute, quattro freni (r22)",56,,,,,,,,,,
+2027-01-02,tentativi,"programma che impara, tutte le coppie insieme","lineare e ad alberi, freno, orizzonte, gruppi, memoria, finestre, gruppi in piu', fondi uno per uno, flussi in dollari, entrate e uscite separate (r51, r52, r53, r56, r59, r60, r65)",140,,,,,,,,,,
+2027-01-02,tentativi,conti con tutte le spese,"grandezza delle posizioni, pesi delle gambe, soglia (r11, r28, r33, r37, r38, r54)",57,,,,,,,,,,
+2027-01-02,tentativi,sensibilita' delle ricette congelate,"ritardi, spese, finestre, taglio, una coppia tolta alla volta, prezzo al posto del flusso (r42, sensibilita.csv)",95,,,,,,,,,,
+2027-01-02,tentativi,giorni con flussi enormi,"28 gruppi di fondi x 14 bersagli, soglia 2 o 3, tenuta 1-10 giorni; poi entrate nei fondi sull'oro e yen, 27 varianti (r61, r64)",3163,,,,,,,,,,
+2027-01-02,ricetta,"ricetta 1, imparata","undici coppie, tre gruppi di fondi, segni e pesi imparati ogni anno dai soli anni finiti",1,20.124,1.223,2.731,-14.176,65.0,20.852,40.0,21.585,9.497,10.808
+2027-01-02,ricetta,"ricetta 2, tre gambe","atlantico, incroci dell'euro, Cina; segni e pesi scritti a mano",1,22.23,1.359,2.931,-12.127,60.0,19.491,38.467,19.291,4.221,32.321
+2027-01-02,ricetta,"ricetta 3, due gambe",la 2 senza la Cina,1,20.252,1.191,2.652,-12.804,61.667,16.901,40.167,14.585,7.872,23.891

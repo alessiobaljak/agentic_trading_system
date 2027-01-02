@@ -1,6 +1,6 @@
 # Prova 374: le strategie a tempo, intere, in un conto solo (2 gennaio 2027; solo fino al 31/12/2024)
 
-**La versione fissata (A) passa le tre condizioni sul 2016-2024. Sul 2000-2015, identica, va male: discesa -62% e sette anni in rosso.** Nessun revisore. 2025-2026 non aperto.
+**La versione fissata (A) passa le tre condizioni sul 2016-2024. Sul 2000-2015, identica, va male: discesa -62% e sette anni in rosso.** Revisore: PASS sui numeri. **2025-2026 aperto dopo: A non passa** (discesa -23,7% contro -18,8%; sezione in fondo).
 Regole `REGOLE_374.md`, letture `AMBIGUITA_374.md`, parità superata per tutte le 11 (`risultati_374/parita.csv`). Esame con 3 versioni; in tutto 35 versioni di conti insieme su queste strategie.
 
 ## Versioni e confronti, 4/1/2016 - 31/12/2024, 10.000 $
@@ -94,3 +94,45 @@ Spese doppie: 3,4% / -64,9%. Un giorno di ritardo: 8,1% / -70,6%. Senza le chius
 
 ## File
 `calcolo_374.py` (`parita | versioni | caso N M | scorri N M | passato | riassunto_caso`), `varianti_374.csv`, `risultati_374/` (`versioni.json`, `caso.json`, `passato.json`, `serie.csv.gz`, `serie_sole.csv.gz`, `serie_2000_2015.csv.gz`, `per_anno.csv`, `per_anno_2000_2015.csv`, `parita.csv`).
+
+## Apertura del 2025-2026 (2 gennaio 2027, una volta sola; `apertura_374.py`)
+
+**A non passa: cade la discesa.** Rende più dello SPY e nessun anno è in perdita, ma scende di più: -23,7% contro -18,8%. Sostituisce la riga «2025-2026 non aperto» in cima. Nessuna regola o peso cambiato, nessun ritocco; nessun revisore su questa apertura.
+Periodo 2/1/2025 - 30/11/2026 (479 giorni), 10.000 $, file di `ricerca/dati/p224/`.
+
+**Parità, prima del calcolo**: fino al 2024 A, SPY e le quattro sole identiche alle salvate (scarto 1e-16). Con i dati fino all'11/12/2026 cambiano solo 17-31/12/2024 (finestra di Natale della 20): A 2016-2024 30,7% l'anno invece di 31,2%, discesa uguale. Le quattro da sole rifanno le loro serie 2025-2026 salvate (correlazione 0,9997-1,000, scarto massimo 0,18 punti l'anno).
+
+| Condizione (sezione 8) | Numero | Esito |
+|---|---|---|
+| Nessuno dei due anni in perdita (netto) | 2025 +12,7%, 2026 +16,5% | sì |
+| Più dello SPY degli stessi giorni | 15,4% contro 13,6% l'anno | sì |
+| Discesa non peggiore | -23,7% contro -18,8% (entrambe 19/2/2025 - 8/4/2025) | **no** |
+
+| | l'anno | discesa | mesi su 100 | 2025 | 2026 (a novembre) | 10.000 $ diventano |
+|---|---|---|---|---|---|---|
+| **A** | 15,4% | -23,7% | 65 | 12,7 | 16,5 | 13.132 $ |
+| SPY | 13,6% | -18,8% | 61 | 17,7 | 8,3 | 12.751 $ |
+| A, ordini alle 9:35 e 15:50 (SPY e QQQ; IEF non in casa) | 17,3% | -24,3% | 70 | 14,2 | 18,6 | 13.536 $ |
+| A, spese doppie | 12,2% | -24,2% | 65 | 9,4 | 13,7 | 12.440 $ |
+| A, un giorno di ritardo | 11,5% | -18,9% | 61 | 27,2 | **-3,4** | 12.289 $ |
+| 20 da sola | 14,5% | -8,3% | 74 | 20,6 | 7,3 | 12.935 $ |
+| VIX da sola | 12,7% | -17,2% | 70 | 7,5 | 16,7 | 12.543 $ |
+| 35 da sola | 5,8% | -6,9% | 70 | 1,7 | 9,5 | 11.133 $ |
+| 88 da sola | 4,0% | -2,1% | 70 | 5,9 | 1,7 | 10.776 $ |
+| 224, stessi giorni | 17,5% | -15,4% | 61 | 23,2 | 10,3 | 13.597 $ |
+
+* Oltre gli interessi (composto) A fa 8,3% nel 2025 e 12,6% nel 2026. Sharpe oltre i contanti: A 0,56, SPY 0,59.
+* Fino all'11/12/2026: A 14,6% l'anno, -23,7%; SPY 11,1%, -18,8%; 2026 di A +15,5%, SPY +4,2%. La 88 è tenuta spenta in dicembre (nei dati tagliati il mese sembra finito prima).
+* Finestra di Natale 2024: nel 2025 pesa una seduta (2/1). Senza, A fa 15,6% l'anno e 13,1% nel 2025.
+* Come ha lavorato: in mercato 93 giorni su 100; di notte in media 1,28 volte il conto, massimo 1,96; spese 2,9 punti l'anno, debito 2,6, interessi incassati 0,3; circa 137 ordini l'anno; margine sempre bastato.
+
+Mese per mese (%):
+| | gen | feb | mar | apr | mag | giu | lug | ago | set | ott | nov | dic |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| A 2025 | 1,7 | -3,7 | -5,4 | -3,4 | 2,3 | 6,6 | 4,0 | 3,7 | 3,8 | -0,5 | 0,7 | 3,0 |
+| SPY 2025 | 2,7 | -1,3 | -5,6 | -0,9 | 6,3 | 5,1 | 2,3 | 2,1 | 3,6 | 2,4 | 0,2 | 0,1 |
+| A 2026 | 0,5 | -2,4 | -6,1 | 11,5 | 6,6 | 2,2 | -1,2 | 2,7 | -2,2 | 0,7 | 4,1 | |
+| SPY 2026 | 1,5 | -0,9 | -4,9 | 10,5 | 5,3 | -1,0 | 0,0 | 2,7 | -0,3 | -0,9 | -3,0 | |
+
+**Cosa regge**: due anni in guadagno e più dello SPY anche fuori dal periodo di scelta, anche agli orari veri. **Cosa non regge**: la discesa; il vantaggio (1,8 punti l'anno) è piccolo, sparisce con spese doppie o un giorno di ritardo (che porta il 2026 in perdita) ed è molto sotto quello del 2016-2024; la 224 negli stessi giorni ha fatto meglio su guadagno e discesa.
+Il periodo era già visto dalle singole e da chi ha scritto le regole: non è una conferma. Serie: `risultati_374/apertura/serie.csv.gz`, `apertura.json`.

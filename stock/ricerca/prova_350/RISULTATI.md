@@ -79,3 +79,44 @@ Nessuna che cambi il risultato. Non verificato: che il conto con le aste si apra
 
 ## Fatti per la scheda
 Nessun fatto nuovo sul mercato: la prova usa dati già descritti.
+
+## Apertura del 2025-2026 (2 gennaio 2027, una volta sola, solo V0)
+**Passa il criterio scritto nelle note di `REGOLE.md`: 4 condizioni su 4.** Autorizzata in `../aperture.json` (voce 350, revisione `../../revisioni/2027-01-02-prova-350.md`). Codice: `apertura.py`, che usa il conto di `conto.py`. 482 notti, dal 10 gennaio 2025 al 10 dicembre 2026, 10.000 $.
+
+| Condizione | V0 | Confronto | Esito |
+|---|---|---|---|
+| Più dello SPY degli stessi giorni (l'anno) | 18,05% | 11,85% | sì |
+| Discesa non peggiore | −9,5% | −18,8% | sì |
+| 2025 in guadagno | +28,2% | SPY +19,1% | sì |
+| 2026 in guadagno (all'10/12) | +7,15% | SPY +4,0% | sì |
+
+Accanto, senza decidere:
+| Riga | L'anno | Discesa | 2025 | 2026 | 2025 / 2026 oltre gli interessi | Mesi in guadagno su 100 (23 mesi) | Con 0,01% in più per lato: l'anno / discesa / 2026 oltre gli interessi |
+|---|---|---|---|---|---|---|---|
+| **V0** | 18,05% | −9,5% | 28,2 | 7,15 | 23,2 / 3,4 | 61 | 12,37% / −10,4% / **−1,2** |
+| Originale | 14,50% | −8,2% | 21,2 | 6,95 | 16,5 / 3,2 | 70 | 9,54% / −8,9% / −0,9 |
+| Somma fissa 1,10 | 15,08% | −9,1% | 23,1 | 6,2 | 18,4 / 2,6 | 74 | 9,55% / −9,9% / −2,0 |
+| SPY | 11,85% | −18,8% | 19,1 | 4,0 | 14,5 / 0,4 | 61 | |
+
+Con 0,01% in più per lato la V0 resta sopra lo SPY di poco (12,37% contro 11,85%) e nel 2026 rende meno dei buoni del Tesoro (il conto resta in guadagno: +2,4%).
+Somma della notte: `m` medio 1,11 nel 2025 e 1,10 nel 2026; sopra 1 nel 44% delle notti; lordo massimo 181%; nessuna notte ridotta, nessun debito; commissioni circa 1.060 $ l'anno.
+Ottobre 2025 fa +13,1% (originale +12,5%); aprile 2025 +6,5% (originale +2,4%, SPY −0,45%).
+
+Mese per mese (%, V0 / originale / somma fissa / SPY):
+| Mese | 2025 | 2026 |
+|---|---|---|
+| gennaio (dal 10 nel 2025) | 1,81 / 1,69 / 1,80 / 2,98 | 4,81 / 4,65 / 5,27 / 1,79 |
+| febbraio | 3,62 / 3,38 / 3,98 / −2,34 | −1,62 / −1,29 / −1,77 / −1,30 |
+| marzo | −1,03 / −1,37 / −1,81 / −3,62 | −1,17 / −1,37 / −1,54 / −4,28 |
+| aprile | 6,54 / 2,38 / 2,78 / −0,45 | −0,37 / 0,26 / 0,10 / 9,98 |
+| maggio | −0,24 / 0,23 / 0,41 / 6,13 | 3,15 / 3,13 / 3,57 / 5,26 |
+| giugno | 1,05 / 0,83 / 0,96 / 4,52 | 1,16 / 0,87 / 1,21 / −1,43 |
+| luglio | 0,99 / 0,99 / 0,98 / 0,66 | 1,79 / 1,21 / 1,10 / 1,60 |
+| agosto | −0,54 / −0,54 / −0,69 / 2,98 | 3,74 / 3,74 / 3,11 / 0,54 |
+| settembre | 0,30 / 0,30 / 0,33 / 4,69 | −0,10 / −0,10 / 0,05 / 0,54 |
+| ottobre | 13,10 / 12,52 / 13,99 / 2,23 | −4,84 / −4,82 / −5,46 / −1,56 |
+| novembre | −0,40 / −1,11 / −1,22 / −0,45 | 2,78 / 2,87 / 3,31 / −1,74 |
+| dicembre (2026 fino al 10) | 0,73 / 0,73 / 0,34 / 0,72 | −1,97 / −2,01 / −2,38 / −4,57 |
+
+**Parità prima dell'apertura** (`parita_apertura.json`), con `m` = 1: rifà l'originale con commissione salvato dalla prova 194 (a 30.000 $, come quella) e l'originale senza commissione della prova 176 (10.000 $, senza e con 0,01%), differenza massima 1e-16 in ogni notte.
+**Letture e limiti**: la tavola del periodo chiuso comincia il 10/1/2025 (mancano 5 notti di inizio gennaio); la notte dell'11/12/2026 non ha l'apertura successiva ed è tolta; contanti al buono del Tesoro vero del 2025-2026 (`chiuso_fred_DTB3.csv`; con il tasso fermo a fine 2024, come nelle aperture della 176, 18,22%: stesso esito); VIX di sviluppo più `chiuso_g1_yahoo_VIX.csv` (uguali sui 4.427 giorni comuni), sempre quello della seduta prima; 3 posizioni senza prezzo d'apertura contate a rendimento zero. Il 2025-2026 di questa famiglia era già stato guardato molte volte: non è una conferma pulita.
