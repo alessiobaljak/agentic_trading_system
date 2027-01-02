@@ -7,9 +7,9 @@
 1 EUR: 44/44 simboli; cedole 669, scarti {'senza storia': 7}; resa mediana 0.0232, massima 0.1396
 2-3 EUR p95: giorni 146, periodi 57, quota primavera 82.2, minimo per anno 12 [18, 12, 18, 17, 14, 13, 19, 18, 17]
 2-3 EUR p90: giorni 255, periodi 87, quota primavera 70.6, minimo per anno 23 [28, 23, 29, 27, 31, 30, 37, 23, 27]
-4 A: entrate tentate 183, mancate 17; per anno % {2016: 0.0, 2017: 0.0, 2018: 0.0, 2019: 0.0, 2020: 0.0, 2021: 0.0, 2022: 0.0, 2023: 50.0, 2024: 0.0}; peggiore per valuta e anno 57.1 ('EUR', np.int32(2023))
-4 B: entrate tentate 283, mancate 16; per anno % {2016: 0.0, 2017: 0.0, 2018: 0.0, 2019: 0.0, 2020: 0.0, 2021: 0.0, 2022: 0.0, 2023: 41.0, 2024: 0.0}; peggiore per valuta e anno 42.1 ('CHF', np.int32(2023))
-4 C: entrate tentate 107, mancate 5; per anno % {2016: 0.0, 2017: 0.0, 2018: 0.0, 2019: 0.0, 2020: 0.0, 2021: 0.0, 2022: 0.0, 2023: 33.3, 2024: 0.0}; peggiore per valuta e anno 40.0 ('SEK', np.int32(2023))
+4 A: entrate tentate 172, mancate 5; per anno % {2016: 0.0, 2017: 0.0, 2018: 0.0, 2019: 0.0, 2020: 0.0, 2021: 0.0, 2022: 0.0, 2023: 21.7, 2024: 0.0}; peggiore per valuta e anno 55.6 ('SEK', np.int32(2023))
+4 B: entrate tentate 272, mancate 5; per anno % {2016: 0.0, 2017: 0.0, 2018: 0.0, 2019: 0.0, 2020: 0.0, 2021: 0.0, 2022: 0.0, 2023: 17.9, 2024: 0.0}; peggiore per valuta e anno 41.7 ('SEK', np.int32(2023))
+4 C: entrate tentate 104, mancate 2; per anno % {2016: 0.0, 2017: 0.0, 2018: 0.0, 2019: 0.0, 2020: 0.0, 2021: 0.0, 2022: 0.0, 2023: 16.7, 2024: 0.0}; peggiore per valuta e anno 40.0 ('SEK', np.int32(2023))
 5 Svizzera NESN.SW: stacco 2019-04-15 (Monday), paga 2019-04-17 (Wednesday), segnale True, ora 15:00 UTC, primo prezzo 2019-04-17 15:00:00
 5 Svezia VOLV-B.ST: stacco 2019-04-04 (Thursday), paga 2019-04-10 (Wednesday), segnale True, ora 15:00 UTC, primo prezzo 2019-04-10 15:00:00
 5 Germania SIE.DE: stacco 2019-01-31 (Thursday), paga 2019-02-04 (Monday), segnale True, ora 16:00 UTC, primo prezzo 2019-02-04 16:00:00

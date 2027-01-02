@@ -2,3 +2,7 @@ ora_utc,versione,percentile,giorni_di_tenuta,commit,rendimenti_calcolati,esito
 2027-01-02T10:23,A,95,1,a987d5c3,no,fermata prima dei rendimenti: controllo 4 fallito (2023: 50.0% di entrate mancate contro 35% al massimo)
 2027-01-02T10:23,B,90,1,a987d5c3,no,fermata prima dei rendimenti con la A (controllo 4; nella B 2023: 41.0%)
 2027-01-02T10:23,C,95,5,a987d5c3,no,fermata prima dei rendimenti con la A (controllo 4; nella C 2023: 33.3%)
+2027-01-02T10:36,A,95,1,641cc625,sì,"esame intero: no (anni in perdita 2017, 2019, 2020, 2021, 2024; t robusto 1.27 sotto 3); rendimento annuo 0.02222; Sharpe 0.444; operazioni 167"
+2027-01-02T10:36,B,90,1,641cc625,sì,"esame intero: no (anni in perdita 2017, 2019, 2020, 2021, 2024; t robusto 1.28 sotto 3); rendimento annuo 0.03503; Sharpe 0.450; operazioni 267"
+2027-01-02T10:36,C,95,5,641cc625,sì,"esame intero: no (anni in perdita 2017, 2020, 2021; t robusto 0.62 sotto 3; probabilità 0.60 sotto 0,80); rendimento annuo 0.01454; Sharpe 0.207; operazioni 102"
+2027-01-02T10:37,A_coppie,95,1,641cc625,sì,"lettura in più: la regola A su 21 coppie, una per una, 1 volta il conto (per_coppia.csv)"

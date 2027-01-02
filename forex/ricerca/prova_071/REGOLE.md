@@ -52,6 +52,6 @@ Conteggio sui soli rapporti, senza prezzi: in A circa **160 cambi di posizione l
 ## Parenti (solo il nome e la domanda diversa)
 La 23, la 25 e la 65 (posizioni dei grandi operatori, contro la folla): lì si va **contro** il totale degli speculatori quando è affollato; qui si **segue** il cambiamento di quattro settimane di una categoria precisa, i gestori di fondi.
 
-## Aggiunta della sessione principale (2 gennaio 2027, 10:37 UTC, prima di ogni prezzo e di ogni rendimento)
+## Aggiunta della sessione principale (2 gennaio 2027, 10:34 UTC, prima di ogni prezzo e di ogni rendimento)
 Il controllo 3 si contraddiceva con la regola delle settimane di festa (pubblicazione il lunedì alle 15:30, entrata il martedì alle 11:00: 19,5 ore). **L'entrata resta quella scritta.** Il controllo 3 diventa: nessun ordine prima della pubblicazione prevista, feste comprese, e almeno 40 ore dopo il venerdì ordinario delle 15:30.
 Chiusure: (1) ritardi del 2023, si resta chiusi anche per il rapporto del 21 marzo, come dice la scheda del forex; (2) 5 dicembre 2018 (lutto nazionale, uffici federali chiusi): vale come festa, entrata martedì 11 dicembre; (3) coppie da sole: nella probabilità contano tutte le 48, anche quelle a zero; (4) una posizione che resta dallo stesso lato non si tocca: la quantità si rimisura solo quando si riapre.
