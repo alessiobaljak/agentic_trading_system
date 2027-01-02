@@ -1,7 +1,27 @@
 {
  "nota": "Le domande della sessione «trading stock» per il proprietario, mostrate in dashboard («Domande per te»). Regole in domande/README.md. La tiene la sessione delle azioni.",
- "aggiornato": "2027-01-02T16:42:35Z",
+ "aggiornato": "2027-01-02T16:44:37Z",
  "domande": [
+  {
+   "id": "conti-insieme-paper",
+   "titolo": "Metto nel paper i due conti insieme, anche se nel 2025-2026 hanno mancato una condizione?",
+   "del": "2027-01-02",
+   "testo": "Tutti e due rispettano la tua base: nessun anno in rosso dal 2021 a oggi e più guadagno della borsa. Ma le regole scritte prima chiedevano una cosa in più, e non l'hanno passata.",
+   "punti": [
+    "Solo fondi, da 10.000 $: 15,4% l'anno contro 13,6% della borsa nel 2025-2026. Condizione mancata: è sceso del 23,7%, la borsa del 18,8%.",
+    "Le quattro in un conto solo: 24,0% contro 13,6%, sceso del 14,4%. Condizione mancata per un soffio: guadagno rispetto agli alti e bassi 1,02 invece di 1,03.",
+    "A favore: nel paper i soldi sono finti e i giorni nuovi sono il giudice più onesto.",
+    "Contro: è un'eccezione a una regola scritta prima. Il secondo conto usa anche le due strategie appena spente, e con soldi veri chiede 30.000 $."
+   ],
+   "consiglio": "Sì, tutti e due nel paper, e nessuno dei due sul demo per ora.",
+   "seNo": "Restano fuori, e i risultati restano in Archivio.",
+   "opzioni": [
+    "Sì, metti nel paper tutti e due i conti insieme",
+    "Solo le quattro in un conto solo",
+    "Solo il conto di soli fondi da 10.000 $",
+    "No, nessuno dei due"
+   ]
+  },
   {
    "id": "regole-capitale-2",
    "titolo": "Approvi le regole sul capitale delle azioni, corrette?",

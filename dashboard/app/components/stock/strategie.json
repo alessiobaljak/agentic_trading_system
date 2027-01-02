@@ -16844,11 +16844,11 @@
    "numero": 346,
    "nome": "Le quattro strategie accese in un conto solo",
    "esito": "no",
-   "perche": "E (39,3% contro 13,7% l'anno e discesa −13%, ma perde nel 2018: −1,1%)",
+   "perche": "D (39,3% contro 13,7% l'anno, in perdita solo il 2018, −1,1%; nel 2025-2026 manca una condizione su quattro, per un soffio)",
    "motivi": [
     {
-     "lettera": "E",
-     "frase": "Perde soldi in qualche anno"
+     "lettera": "D",
+     "frase": "Rende come o poco più della borsa, ma non abbastanza da escludere la fortuna"
     }
    ],
    "con_numeri": false,
@@ -16873,7 +16873,7 @@
     "2025": null,
     "2026": null
    },
-   "parola_2025_26": "non aperto",
+   "parola_2025_26": "meglio della borsa (24,0% contro 13,6% l'anno, discesa 14,4% contro 18,8%)",
    "promossa": false,
    "chiuso": null,
    "capitale": {
@@ -18054,9 +18054,14 @@
   {
    "numero": 374,
    "nome": "Le strategie di fondi usate insieme, eseguibili con 10.000 $",
-   "esito": "in corso",
-   "perche": "in calcolo",
-   "motivi": [],
+   "esito": "no",
+   "perche": "D (31,2% contro 14,4% l'anno senza anni in perdita, ma nel 2025-2026 scende più della borsa)",
+   "motivi": [
+    {
+     "lettera": "D",
+     "frase": "Rende come o poco più della borsa, ma non abbastanza da escludere la fortuna"
+    }
+   ],
    "con_numeri": false,
    "riga_tabella": null,
    "versione": null,
@@ -18079,7 +18084,7 @@
     "2025": null,
     "2026": null
    },
-   "parola_2025_26": "non aperto",
+   "parola_2025_26": "rende di più ma scende di più (15,4% contro 13,6% l'anno, discesa 23,7% contro 18,8%)",
    "promossa": false,
    "chiuso": null,
    "capitale": {
