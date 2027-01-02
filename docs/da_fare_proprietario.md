@@ -27,7 +27,7 @@ Nessuna data. Il bot compra il lunedì: per partire un lunedì tutto dev'essere 
 6. **Conto non vuoto alla prima accensione**: il bot non compra e non tocca quelle posizioni. **Conto spento con posizioni aperte**: solo ordini di chiusura.
 7. **Nessuno stop per singola moneta**: proteggono lo stop del 35% sul conto e il pulsante.
 8. **Chiusura rifiutata da Binance** sotto il minimo: il bot riprova ogni minuto e avvisa, e non riapre finché il conto non è vuoto.
-9. **Capitale oltre 1.000 USDT**: si cresce un passo alla volta. Stima del 27 dicembre: i nostri ordini cominciano a pesare davvero solo sopra i 250.000 USDT.
+9. **Quanto mettere, quando partirà**: decidi tu, 1.000, 2.000 o 10.000; il bot fa le stesse cose (deciso il 2 gennaio). Stima del 27 dicembre: i nostri ordini cominciano a pesare sul prezzo solo sopra i 250.000 USDT.
 Il testo intero è in `docs/conto_vero.md`, punto 4.
 
 ## Altre cose
