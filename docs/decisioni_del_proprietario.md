@@ -556,6 +556,15 @@ Poi: «deve fare una revisione degli agenti e capire se manca qualcosa per perme
 **1° gennaio 2027, 12:33 UTC (tutte le aree).** «Fai tutte e 5, per i guadagni non ho mai detto ogni gg ma ogni mese si o almeno ogni anno questo sempre». Le cinque aggiunte: (1) una scheda dei fatti per ogni area, per chi cerca e chi calcola, mai i risultati; (2) il blocco dei risultati delle altre prove anche per chi calcola; (3) i dati mai usati scaricati quando la macchina è ferma; (4) il revisore sugli strumenti del forex; (5) una pagina con le soglie per i soldi veri, da approvare insieme. Non si aggiungono: i risultati a scout e ricercatore, un bibliotecario, un agente del rischio, più giri degli scout.
 L'obiettivo nelle regole passa da «ogni giorno» a «ogni mese quando si può, ogni anno sempre».
 
+## 2 gennaio 2027: soglie approvate, niente regole sul valore di partenza, Vercel
+* Dalla dashboard, 06:31-06:35 UTC. Sui cinque semafori prima dei soldi veri (`docs/soglie_soldi_veri.md`): «**Sì, approvo**».
+* Sulle nove regole del conto vero: «Non capisco il punto 9 sopra i mille si cresce un passo alla volta … **io vorrei che non ci fossero regole fisse sul valore di partenza .. se decido di mettere 1000-2000 o 10k per il bot non deve cambiare**». Il punto 9 è tolto; il codice
+  usa già tutto il saldo dal 3 dicembre (`bot/portafoglio/conto_vero.py`, `CAPITALE_MASSIMO`), con il solo minimo di 500 USDT. Le altre otto regole restano.
+* Sulle quattro idee a cui mancano uno o due criteri (352, 349, 363, 364): «Sì, lasciale da parte».
+* Su F5 e «Comprare i crolli» sullo stesso conto (357): «**Si misurala** però mi hai fatto anche venire in idee, **se ci sono strategie che richiedono più di 1000 per funzionare dovremmo saperlo** e la domanda è non è che ci sono strategie scartate in passato perché 1000 usdt non era
+  abbastanza» (refusi corretti): si misura a tavolino ogni lunedì; la domanda sul capitale è in `audits/reports/2027-01-02-CAPITALE.md`.
+* In chat, 08:25 UTC: «Un'altra regola generale è ogni quanto pubblicare o come pubblicare su Vercel, non so se c'è ma nel caso creala o non so se serve un agente ma **l'obiettivo è evitare che saturiamo Vercel**» (refusi corretti): `REGOLE_COMUNI.md` sezione 7, nessun agente: lo fa un lavoro di GitHub.
+
 ## L'elenco breve com'era in CLAUDE.md fino al 1° gennaio 2027
 Copiato parola per parola quando `CLAUDE.md` è stato ridotto alle sole regole (quel file arriva da solo anche a chi cerca e a chi calcola, e diceva quali strategie erano andate bene). Le decisioni intere sono sopra, con la loro data.
 

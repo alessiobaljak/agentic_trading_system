@@ -1,6 +1,6 @@
 {
  "nota": "Le domande della sessione crypto per il proprietario, mostrate in dashboard («Domande per te»). Regole in domande/README.md.",
- "aggiornato": "2027-01-01T23:30:00Z",
+ "aggiornato": "2027-01-02T08:40:00Z",
  "domande": [
   {
    "id": "leva-conto-vero",
@@ -23,69 +23,6 @@
    "quandoVuoi": false
   },
   {
-   "id": "soglie-approvate",
-   "titolo": "Approvi i cinque semafori prima dei soldi veri?",
-   "del": "2027-01-01",
-   "testo": "Sono cinque controlli scritti prima. Il conto vero può partire solo se sono tutti verdi, e comunque solo quando lo dici tu. Servono a non decidere d'istinto, né io né tu, dopo una settimana buona o una cattiva. Oggi due sono verdi, uno si misura fra fine gennaio e inizio febbraio, uno è appena fuori e uno è da completare.",
-   "punti": [
-    "Il passato è solido: ogni anno in guadagno e mai una caduta oltre il 32%. Oggi: verde al 200%, rosso al 300%.",
-    "Il conto finto fa quello che dice il calcolo: in 28 giorni al massimo 1 punto peggio. Si misura fra il 26 gennaio e il 1° febbraio.",
-    "Gli ordini funzionano: almeno 9 su 10 al prezzo voluto, spese vicine a quelle previste. Oggi: gli ordini sì (95 su 100), le spese appena sopra.",
-    "Le monete si possono comprare tutte: al massimo il 3% manca. Oggi: verde, non ne manca nessuna.",
-    "C'è un freno: il conto vende tutto da solo a −35%, e nei casi gravi aspetta il tuo sì per ripartire. Una parte è ancora da scrivere nel codice."
-   ],
-   "consiglio": "Sì: sono severi ma si possono rispettare.",
-   "seNo": "il confronto del lunedì continua senza poter dire né sì né no.",
-   "opzioni": [
-    "Sì, approvo",
-    "No, ne vorrei cambiare uno"
-   ],
-   "quandoVuoi": false
-  },
-  {
-   "id": "nove-scelte",
-   "titolo": "Vanno bene le nove regole per i casi limite del conto vero?",
-   "del": "2026-12-25",
-   "testo": "Serve prima di accendere il conto vero, che resta spento finché non lo chiedi. Le regole sono già nel codice.",
-   "punti": [
-    "Un prelievo non chiude niente: lo stop scende della stessa cifra.",
-    "Se spegni e riaccendi a metà settimana, compra subito.",
-    "Se il bot è bloccato nell'ora della decisione, finisce di comprare appena si sblocca.",
-    "Se i movimenti di Binance non si leggono dopo un calo del saldo, si trattano come un prelievo, con un messaggio.",
-    "Se F5 non riesce a decidere, si tengono le posizioni della settimana prima, protette dallo stop.",
-    "Se alla prima accensione il conto non è vuoto, il bot non compra e non tocca quelle posizioni.",
-    "Nessuno stop per singola moneta: proteggono lo stop del 35% sul conto e il pulsante.",
-    "Se Binance rifiuta una chiusura troppo piccola, il bot riprova ogni minuto e avvisa.",
-    "Sopra i 1.000 USDT si cresce un passo alla volta."
-   ],
-   "consiglio": "Ok a tutte.",
-   "seNo": "il conto vero non parte finché non sono decise.",
-   "opzioni": [
-    "Ok a tutte e nove le regole del conto vero"
-   ],
-   "quandoVuoi": true
-  },
-  {
-   "id": "idee-quasi",
-   "titolo": "Lasciamo da parte queste quattro idee a cui mancano uno o due criteri?",
-   "del": "2027-01-01",
-   "testo": "Sul 2021-2024 guadagnano, ma non passano l'esame. Per regola te lo chiedo prima di metterle da parte.",
-   "punti": [
-    "Ordine fermo sul contratto a tre mesi: in guadagno tutti gli anni, ma solo 1,8% l'anno con 32 casi.",
-    "Monete che entrano ed escono dai portafogli di Binance: +79% in quattro anni, ma perde il 3,9% nel 2024. Accanto a F5 non aiuta.",
-    "Ordine d'acquisto sotto il numero tondo: +508% in quattro anni, ma nel 2022 perde il 53% e comprare a un prezzo qualunque rende lo stesso.",
-    "Dollari digitali che entrano in Binance come segnale per Bitcoin ed Ether: +104% in quattro anni, ma nel 2022 perde il 48% e tenere Bitcoin ed Ether fermi rende di più."
-   ],
-   "consiglio": "Sì, tutte e quattro: la prima rende troppo poco, le altre perdono in un anno e la regola è nessun anno in perdita.",
-   "seNo": "Restano da parte e il 2025-2026 resta chiuso.",
-   "opzioni": [
-    "Sì, lasciale da parte",
-    "Apri il 2025-2026 per la prima",
-    "Apri il 2025-2026 per la seconda"
-   ],
-   "quandoVuoi": true
-  },
-  {
    "id": "coinbase-quasi",
    "titolo": "Riprovo l'idea di Coinbase con una protezione sulle monete vendute?",
    "del": "2027-01-01",
@@ -101,26 +38,6 @@
    "opzioni": [
     "Sì, riprovala con la protezione",
     "Apri il 2025-2026 così com'è",
-    "Lasciala da parte"
-   ],
-   "quandoVuoi": true
-  },
-  {
-   "id": "insieme-quasi",
-   "titolo": "F5 e «Comprare i crolli» sullo stesso conto: che cosa ne faccio?",
-   "del": "2027-01-01",
-   "testo": "Insieme guadagnano di più di F5 da sola con la stessa discesa, ma manca un criterio su otto, per 0,29 punti. Il revisore conferma i numeri.",
-   "punti": [
-    "2021-2024, conto da 1.000: 313% l'anno con discesa 36%, contro 226% e 38% di F5 da sola. Di più in tutti e quattro gli anni.",
-    "Il criterio che manca: senza i dieci giorni migliori dei crolli scende 0,29 punti più di F5.",
-    "Con 1.000 USDT i crolli non si possono coprire con il Bitcoin: ne servono da 1.500 a 3.600, secondo il prezzo del Bitcoin.",
-    "Il bot oggi non sa tenere due strategie sullo stesso conto: andrebbe scritto."
-   ],
-   "consiglio": "Misurarla ogni lunedì a tavolino, sui giorni nuovi, senza aprire il 2025-2026: le due strategie quel periodo l'hanno già visto, quindi direbbe poco.",
-   "seNo": "La misuro a tavolino e basta: nessun conto cambia.",
-   "opzioni": [
-    "Misurala ogni lunedì a tavolino",
-    "Apri il 2025-2026",
     "Lasciala da parte"
    ],
    "quandoVuoi": true
@@ -167,6 +84,34 @@
  "daFareTitolo": "Prima di accendere il conto vero, quando lo decidi tu",
  "risposte": [
   {
+   "id": "soglie-approvate",
+   "titolo": "Approvi i cinque semafori prima dei soldi veri?",
+   "risposta": "Sì, approvo",
+   "del": "2027-01-02",
+   "fatto": "I cinque semafori sono in vigore per i soldi veri. Da scrivere nel codice: le regole di spegnimento della pagina delle soglie."
+  },
+  {
+   "id": "nove-scelte",
+   "titolo": "Vanno bene le nove regole per i casi limite del conto vero?",
+   "risposta": "Non capisco il punto 9 sopra i mille si cresce un passo alla volta … io vorrei che non ci fossero regole fisse sul valore di partenza .. se decido di mettere 1000-2000 o 10k per il bot non deve cambiare",
+   "del": "2027-01-02",
+   "fatto": "Tolto il punto 9: era rimasto nella domanda, nel bot non c'era già più dal 3 dicembre. Il bot usa tutto il saldo che trova e fa le stesse cose con 1.000, 2.000 o 10.000. Resta solo il minimo di 500 USDT, sotto il quale gli ordini di Binance sono troppo piccoli. Le altre otto regole restano come scritte."
+  },
+  {
+   "id": "insieme-quasi",
+   "titolo": "F5 e «Comprare i crolli» sullo stesso conto: che cosa ne faccio?",
+   "risposta": "Si misurala però mi hai fatto anche venire in idee, se ci sono strategie che richiudono più di 1000 per funzionare dovremmo saperlo e la domanda è non che che ci sono strategie scartate in passsto perché 1000 usdt non era abbastanza",
+   "del": "2027-01-02",
+   "fatto": "Si misura ogni lunedì a tavolino, da lunedì 4 gennaio. La tua domanda è al calcolo: le prove scartate rifatte con 10.000 e 100.000 USDT, e il capitale minimo di ogni strategia in corso."
+  },
+  {
+   "id": "idee-quasi",
+   "titolo": "Lasciamo da parte queste quattro idee a cui mancano uno o due criteri?",
+   "risposta": "Sì, lasciale da parte",
+   "del": "2027-01-02",
+   "fatto": "Le quattro idee sono da parte nel registro, il loro 2025-2026 resta chiuso."
+  },
+  {
    "id": "soglie-soldi-veri",
    "titolo": "Vanno bene le soglie per passare ai soldi veri?",
    "risposta": "Spiegami cosa sono e cosa servono ?",
@@ -207,31 +152,6 @@
    "del": "2026-12-31",
    "fatto": "Tolto quello che avevo preparato. Il sito si aggiorna da solo, a volte con qualche ora di ritardo.",
    "id": "ramo-dashboard"
-  },
-  {
-   "titolo": "Un anno in perdita si accetta anche per le crypto?",
-   "risposta": "Per quanto riguarda gli anni metti per ora nessuno in perdita.",
-   "del": "2026-12-31",
-   "fatto": "Nessun anno in perdita per le crypto e per le azioni, dalle prove nuove. Le strategie già nel paper restano accese."
-  },
-  {
-   "titolo": "Che cosa facciamo con i due conti demo?",
-   "risposta": "Tieni i demo solo come prova degli ordini, fuori dalla classifica.",
-   "del": "2026-12-30",
-   "fatto": "Fatto: la classifica e il grafico a confronto usano solo i conti con i prezzi veri di Binance. I demo restano accesi, sotto, con i loro pulsanti.",
-   "id": "demo"
-  },
-  {
-   "titolo": "Aprire il 2025-2026 per F5 con le sorelle?",
-   "risposta": "Se una strategia passa 2021-2024 apri in auto, non chiudere.",
-   "del": "2026-12-30",
-   "fatto": "Aperto la sera stessa: non passa. F5 da sola +81% l'anno, con le sorelle +44%. Si chiude. Da ora chi passa si apre senza chiedere."
-  },
-  {
-   "titolo": "Le strategie con gli ordini sotto il prezzo restano nel paper?",
-   "risposta": "Se ordini sotto non hanno passato toglile, ma questa idea mi piaceva, cercane altre così.",
-   "del": "2026-12-29",
-   "fatto": "Tolte dal paper e dalla dashboard, lo storico resta salvato. La ricerca di altre idee con ordini in attesa continua."
   }
  ]
 }
