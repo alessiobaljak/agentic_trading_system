@@ -1498,6 +1498,9 @@ Rapporto `audits/reports/2027-01-01-REVISIONE_AGENTI.md`. Rimandate apposta (un 
 * quanto consumano gli agenti delle tre sessioni: un conto il lunedì, prima di aumentare i giri dello scout;
 * la prova della fuga una volta al mese: la prima (1° gennaio) dice che le pagine dei fatti sono pulite, ma una sessione già aperta passa ai suoi agenti la versione di `CLAUDE.md` che aveva in memoria: dopo ogni riassunto si ricontrolla.
 
+### P87 — Prima di aprire il periodo chiuso della 357 (1° gennaio 2027)
+Solo se il proprietario dice di aprire: il programma `research/insieme/prova_357_chiuso.py` non avvisa se mancano candele orarie di F5 (togliendole a 10 monete fra le più tenute A va da 313% a 263% l'anno senza nessun messaggio). Da fare prima: contare il peso senza ore e il funding stimato e fermarsi sopra una soglia scritta prima; aggiungere le colonne al minuto e a 20 posizioni; consenso esplicito del proprietario scritto nel programma, non un ritocco al controllo.
+
 ### P86 — Il blocco delle prove indipendenti ferma due comandi innocui di chi scrive le idee (1° gennaio 2027)
 Visto stasera: tre comandi di uno scout fermati senza motivo. Cause, in `.claude/hooks/prove_indipendenti.py`: `_LARGHE` prende per il comando `find` anche il metodo Python `.find(`; `_UN_FILE_DI_CODICE` non riconosce `grep "a\|b" file.py` perché si ferma alla barra. Correzione pronta: `(?<![.\w])` davanti a `find` e, prima del controllo, togliere la stringa cercata dopo `grep`. I nomi vietati si cercherebbero sempre in tutto il testo, quindi non si apre niente. Non fatta: allenta una protezione voluta dal proprietario, serve il suo sì. Intanto i conteggi fermati li fa chi verifica le regole.
 

@@ -1,6 +1,6 @@
 {
  "nota": "Le domande della sessione crypto per il proprietario, mostrate in dashboard («Domande per te»). Regole in domande/README.md.",
- "aggiornato": "2027-01-01T22:25:00Z",
+ "aggiornato": "2027-01-01T23:30:00Z",
  "domande": [
   {
    "id": "leva-conto-vero",
@@ -101,6 +101,26 @@
    "opzioni": [
     "Sì, riprovala con la protezione",
     "Apri il 2025-2026 così com'è",
+    "Lasciala da parte"
+   ],
+   "quandoVuoi": true
+  },
+  {
+   "id": "insieme-quasi",
+   "titolo": "F5 e «Comprare i crolli» sullo stesso conto: che cosa ne faccio?",
+   "del": "2027-01-01",
+   "testo": "Insieme guadagnano di più di F5 da sola con la stessa discesa, ma manca un criterio su otto, per 0,29 punti. Il revisore conferma i numeri.",
+   "punti": [
+    "2021-2024, conto da 1.000: 313% l'anno con discesa 36%, contro 226% e 38% di F5 da sola. Di più in tutti e quattro gli anni.",
+    "Il criterio che manca: senza i dieci giorni migliori dei crolli scende 0,29 punti più di F5.",
+    "Con 1.000 USDT i crolli non si possono coprire con il Bitcoin: ne servono da 1.500 a 3.600, secondo il prezzo del Bitcoin.",
+    "Il bot oggi non sa tenere due strategie sullo stesso conto: andrebbe scritto."
+   ],
+   "consiglio": "Misurarla ogni lunedì a tavolino, sui giorni nuovi, senza aprire il 2025-2026: le due strategie quel periodo l'hanno già visto, quindi direbbe poco.",
+   "seNo": "La misuro a tavolino e basta: nessun conto cambia.",
+   "opzioni": [
+    "Misurala ogni lunedì a tavolino",
+    "Apri il 2025-2026",
     "Lasciala da parte"
    ],
    "quandoVuoi": true
