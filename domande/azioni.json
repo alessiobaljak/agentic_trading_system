@@ -1,7 +1,25 @@
 {
  "nota": "Le domande della sessione «trading stock» per il proprietario, mostrate in dashboard («Domande per te»). Regole in domande/README.md. La tiene la sessione delle azioni.",
- "aggiornato": "2027-01-02T10:43:48Z",
+ "aggiornato": "2027-01-02T15:28:09Z",
  "domande": [
+  {
+   "id": "quattro-accese",
+   "titolo": "Spengo le quattro strategie con un anno in perdita, o le lascio accese?",
+   "del": "2027-01-02",
+   "testo": "Le vedi ancora perché il 31 dicembre hai scelto di tenerle. Ognuna ha un solo anno in perdita dal 2016.",
+   "punti": [
+    "A favore di tenerle: rendono tutte più della borsa e scendono meno, e sono soldi finti.",
+    "Contro: nessuna rispetta la tua regola «ogni anno in guadagno».",
+    "Se le spegni, le azioni restano senza strategie accese finché una nuova non passa tutti gli esami.",
+    "Per spegnere la regola sul VIX serve anche un comando tuo sulla macchina."
+   ],
+   "consiglio": "Tenerle accese: i soldi sono finti e ci fanno vedere come si comportano dal vivo.",
+   "seNo": "Restano accese, come hai deciso il 31 dicembre.",
+   "opzioni": [
+    "Lascia accese le quattro strategie",
+    "Spegni tutte e quattro le strategie"
+   ]
+  },
   {
    "id": "regole-capitale-2",
    "titolo": "Approvi le regole sul capitale delle azioni, corrette?",
