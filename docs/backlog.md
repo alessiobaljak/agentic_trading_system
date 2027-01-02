@@ -1499,6 +1499,10 @@ Rapporto `audits/reports/2027-01-01-REVISIONE_AGENTI.md`. Rimandate apposta (un 
 * quanto consumano gli agenti delle tre sessioni: un conto il lunedì, prima di aumentare i giri dello scout;
 * la prova della fuga una volta al mese: la prima (1° gennaio) dice che le pagine dei fatti sono pulite, ma una sessione già aperta passa ai suoi agenti la versione di `CLAUDE.md` che aveva in memoria: dopo ogni riassunto si ricontrolla.
 
+### P90 — Interesse aperto e rapporti di tutte le monete (2 gennaio 2027)
+I dati delle posizioni furono scaricati solo per le monete entrate fra le 100 più scambiate, nei 30 giorni prima: fuori dalle prime 100 «il dato c'è» vuol dire spesso «sta per entrarci» (nel 2022 51% contro 5% entro 30 giorni; conteggio con `lettori.posizioni`). Oggi la regola è: usarli solo fra le prime 100 (`METODO_PROVE.md`, parte 3 punto 10).
+Per usarli su 150 o 200 monete servono circa 200-250 mila file giornalieri dell'archivio pubblico (stima: 1.100 giorni per le monete vive dal dicembre 2021). Non fatto adesso: nessuna prova in corso li usa oltre le prime 100. Si fa quando una ricerca nei dati li chiede. Lo stesso controllo («con quale elenco fu scaricato?») vale per ogni dato vecchio prima di darlo a un modello.
+
 ### P89 — Dal controllo sul capitale (2 gennaio 2027, `audits/reports/2027-01-02-CAPITALE.md`)
 Nessuna strategia è stata scartata per i 1.000 USDT. Restano tre cose, nessuna urgente: (1) **«Comprare i crolli» prima dei soldi veri**: sotto 937 USDT, o con il Bitcoin sopra 100.000, un conto da 1.000 non riesce a comprare la copertura; servono 2.000, e va misurato il minuto peggiore senza copertura (19 maggio 2021);
 (2) **monete di tendenza** con tutte le monete invece di dieci a sorte: servono 5.000 USDT; un conto paper in più accanto, quando la misura in avanti ha abbastanza casi; (3) **idea 314, opzioni sul Bitcoin**: messa da parte anche per il capitale, ma manca soprattutto il dato (niente prezzi prima del 21 novembre 2024).
