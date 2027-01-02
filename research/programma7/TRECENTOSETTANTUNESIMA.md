@@ -52,5 +52,15 @@ Il ricambio di ogni giorno costa decine di punti l'anno e il vantaggio lordo è 
 ## Adottata dalla sessione principale (2 gennaio 2027, prima di ogni calcolo)
 Regole com'erano, nessun cambio.
 
-## Chiuso prima del calcolo
-Lo riempie la sessione principale dopo la verifica.
+## Chiuso prima del calcolo (sessione principale, 2 gennaio 2027, dopo la verifica di strategy-researcher; nessun rendimento calcolato)
+1. **Osservazioni**: 181 chiusure, 180 rendimenti (da d−179 a d), 179 coppie: da prevedere da d−178 a d, predittori da d−179 a d−1. La penalità resta 180.
+2. **Scala**: media e scarto tipo (campionario) sui 179 valori di stima, applicati anche ai rendimenti di d. Intercetta esclusa. Rendimenti semplici da chiusura a chiusura, senza togliere il mercato.
+3. **Le 15 più scambiate**: le prime 15 delle 100 per mediana del volume dei 30 giorni fino a d compreso, Bitcoin ed Ether inclusi; chi non ha la finestra intera si toglie senza sostituto.
+4. **Dato mancante**: una chiusura vale solo se quel giorno il volume è sopra zero, per la moneta da prevedere e per i predittori.
+5. **B**: si fa la media delle **quote** volute da A nelle ultime 5 decisioni, oggi compresa, con zero dove la moneta non era scelta; non si riscala (il conto può essere investito meno del 100%).
+6. **B, inizio e monete uscite**: le quote di A del 28-31 dicembre 2020 solo come preparazione; un giorno non valido vale zero; una moneta non più ammessa tiene la quota media finché scambia.
+7. **Giorno valido**: monete dell'universo con la previsione calcolabile; sotto 30 si chiude tutto e si resta in contanti.
+8. **2018-2020**: dal primo lunedì con almeno 30 monete. Informa.
+9. **Controllo a caso**: 200 estrazioni giornaliere, seme 371; per B la stessa media a 5 giorni; netto e lordo.
+10. **Ricambio**: valore degli ordini del giorno (acquisti più vendite) diviso il conto.
+11. Minuti: scarico autorizzato solo per i dieci giorni peggiori di una versione che passa, solo 2021-2024. I casi contati si rifanno nel calcolo.
