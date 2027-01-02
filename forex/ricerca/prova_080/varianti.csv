@@ -1,0 +1,63 @@
+tipo,nome,file,versioni,che cosa varia,esito negli anni di ricerca 2016-2020 (Sharpe netto dopo tutte le spese salvo scritto)
+famiglia,1 ora fissa,f1_ore.py,50012,"48 coppie, entrata ogni mezz'ora, 9 durate, orologi di New York, Londra e Tokyo, comprare o vendere","il lordo c'è (euro giù la mattina europea e su la sera, yen su di sera) ma vale quanto la spesa: al massimo t netto 2,4, come i segni tirati a sorte"
+famiglia,1b valute ora per ora,f1b_valute.py,240,media oraria di dieci valute contro le altre,solo descrizione
+famiglia,2 orario imparato,f2_orario.py,18,orario per coppia imparato dagli anni prima con le spese,"sempre in perdita, da -0,2 a -1,9"
+famiglia,3 seguito o ritorno,f3_seguito.py,5184,"ora, movimento da 30 minuti a 1 giorno, durata, soglia, tre gruppi","quasi tutto torna indietro, il più forte è alle 11:00 di New York, cioè il cambio di Londra"
+famiglia,4 cambio di Londra,f4_cambio_londra.py e f4b_minuti.py,9144,"finestra del segnale, minuto d'entrata, uscita, gruppo, soglia","fino a 1,28, il ritorno parte alle 16:02:30, uguale per chi compra e chi vende"
+famiglia,5 ogni 5 minuti,f5_ogni5.py,6831,"ora, movimento di 10, 30 e 120 minuti, tre durate, tre orologi","in cima sempre le 16:00 di Londra (t lordo 6,7)"
+famiglia,6 cambio di Londra per valuta,f6_valute_fix.py,648,"movimento proprio, relativo o del dollaro, uscita, soglia","fino a 1,24"
+famiglia,7 regressione per tratto,f7_regressione.py,342,"13 segnali insieme, ogni ora e durata, imparata anno per anno","al massimo 0,65 (16:00-18:00)"
+famiglia,8 banche centrali,f8_eventi.py,200,"otto banche, prima e dopo la riunione","niente di stabile dopo, dollaro giù prima della banca centrale americana 5 anni su 5"
+famiglia,9 cambio di Tokyo e percorso medio,f9_tokyo.py,36,"ore attorno alle 9:55, giorni di pagamento","dollaro-yen su prima e giù dopo, 2-4 punti base"
+famiglia,"10 borsa, oro, petrolio al minuto",f10_altri.py,44730,"quattro segnali, 18 valute e coppie, ora, durata","niente: i casi oltre t 3 sono tanti quanti ne fa il caso, nessuno oltre 4"
+famiglia,"11 cambio di Londra, condizioni",f11_fix_condizioni.py,45,"giorno, fine mese, ampiezza, agitazione, valuta","guadagna quasi in ogni sottogruppo, più su sterlina e franco"
+famiglia,12 emergenti e scandinave,f12_emergenti.py,18600,"15 coppie, ora, durata, con o contro la tendenza","al massimo 0,49 e con anni in perdita"
+famiglia,13 abitudini dei pezzi della giornata,f13_abitudini.py,18576,"pezzo, memoria da 5 a 250 giorni, soglia, verso","fino a 1,1 ma quasi tutto dal 2020"
+famiglia,14 ogni minuto,f14_minuto.py,11211,"minuto del giorno, movimento di 3, 10 e 30 minuti, tre durate",solo le 15:57-16:01 di Londra oltre t 7
+famiglia,"15 cambio di Londra, coppia per coppia",f15_fix_coppie.py,675,"45 coppie, tre soglie, cinque uscite","lordo positivo su 43 coppie su 45 (soglia 1,5, uscita alle 9:00)"
+famiglia,16 forma del ritorno,f16_forma.py,70,"pendenza per anno, ampiezza, finestra, uscita","pendenza fra -0,16 e -0,30 in tutti e cinque gli anni, lineare, nel 2013-2014 quasi non c'era"
+famiglia,17 quote ottime,f17_fix_ottimo.py,96,"gruppi, pendenza, avversione al rischio, uscita","fino a 1,7: le gambe opposte si annullano e non pagano"
+famiglia,18 pendenze a ogni quarto d'ora,f18_pendenze.py,2304,"ora, lunghezza del movimento, durata","31 casi oltre t 4: quasi tutti al cambio di Londra, pochi alle 17:45 e alle 20:30"
+famiglia,19 stadi,f19_stadi.py,30,"entrate 16:02, 17:45, 20:30","da 1,55 a 1,8"
+famiglia,20 aggiunte,f20_aggiunte.py,31,"pesi, abitudini, giornata, ritardo, pendenza, avversione","poco o niente in più, ritardo di un minuto oltre le 16:02: da 1,55 a 0,93"
+famiglia,21 minuto d'entrata,f21_minuto_entrata.py,53,"entrata 15:55-16:03, uscita 7:00-15:00, covarianza, tetto",altopiano fra le 15:59 e le 16:02 e fra le 7:00 e le 11:00
+famiglia,22 scansione automatica,f22_scansione.py,1505,"ogni quarto d'ora, 5 lunghezze, 4 durate, pendenza imparata solo dagli anni prima","prima la finestra di Londra con 1,34, fuori da lì il meglio con leva vera è 0,80 (17:45)"
+famiglia,23 lati,f23_lati.py,20,"chi compra contro chi vende, per gruppo",uguali: non è un difetto del prezzo di vendita
+famiglia,24 il dollaro attorno ai cambi,f24_dollaro.py,32,senza segnale,"al massimo 1,5 punti base, t 2"
+famiglia,25 giorni di pagamento giapponesi,f25_pagamenti.py,31,ore e coppie con lo yen,"fino a 0,95 con 2 punti base netti e il 2018 a zero"
+famiglia,26 molti segnali insieme,f26_molti_segnali.py,376,"10 segnali, ogni mezz'ora, due freni, quote ottime","prima ancora la finestra di Londra (1,07), peggio del segnale da solo"
+famiglia,27 natura del movimento,f27_natura.py,45,"parte spiegata da borsa e oro, regolarità, giorno, valuta","la parte spiegata dalla borsa non torna, il resto sì"
+famiglia,28 segnale pulito,f28_segnale_pulito.py,32,"senza borsa, solo minuti concordi","come il segnale semplice (1,3-1,8)"
+famiglia,29 gruppi di coppie,f29_gruppi.py,5580,"sei gruppi, ogni quarto d'ora, 3 lunghezze, 4 durate","vince il cambio di Londra per Europa (1,24), yen (1,14) e Oceania (0,97), per le scandinave le 4:30 con 1,0 e poca leva"
+famiglia,30 stadi imparati,f30_stadi_imparati.py,36,pendenze imparate per stadio,"1,1-1,8, non meglio di uno stadio solo"
+famiglia,31 secondo stadio,f31_secondo_stadio.py,72,ora della seconda decisione,"0,4-1,8, non meglio"
+famiglia,32 affinamenti,f32_affinare.py,25,"pendenza per coppia, tagli, rischio recente, gruppi","0,8-1,97"
+famiglia,33 flussi ripetuti,f33_flussi_ripetuti.py,70,"la stessa finestra nei giorni prima, che cosa annuncia la finestra",c'è (t 4-6) ma vale meno di mezzo punto base
+famiglia,"34 solo abitudini, quote ottime",f34_abitudini_ottime.py,1060,tutti i tratti della giornata,"niente: al massimo 0,44"
+famiglia,35 ricerca su segnali mescolati,f35_mescolati.py,6320,quattro volte la famiglia 22 intera più 300 volte il solo cambio di Londra,"il meglio fra quelli con leva vera: 0,62 0,63 0,12 0,51 (segnali veri 1,34)"
+famiglia,36 notizie americane,f36_notizie.py,255,"sorpresa e prima reazione, ore, tipo di dato",niente oltre il rumore
+famiglia,37 fine settimana e fine mese,f37_fine_settimana.py,33,"salto, venerdì, settimana, borsa del mese","il salto niente, la borsa del mese muove il dollaro all'ultimo giorno"
+famiglia,38-40 fine del mese,f38_fine_mese.py f39_fine_mese_profilo.py f40_fine_mese_valute.py,170,"giorno, ora d'uscita, segnale, valuta","dollaro contro la borsa a T-2 e T-1 (+12 e +13 punti base), rovescio dopo l'ultimo cambio (-20, t -4,4, cinque anni su cinque)"
+famiglia,41 insieme,f41_insieme.py,18,"scala, giorni e avversione","1,9-2,4"
+famiglia,42 altre coperture,f42_coperture.py,75,"settimana, giorno, trimestre, oro, petrolio, metà mese",niente di usabile
+famiglia,43 tenuta,f43_tenuta.py,24,"spese, giorni migliori tolti, mescolati",regge anche a spese triple
+famiglia,44 aggiunte alla ricetta insieme,f44_aggiunte.py,25,"pendenza di partenza, per coppia, borsa di 5 giorni, tetti","tutte fra 2,0 e 2,3"
+famiglia,45 ritardi,f45_ritardo.py,33,"minuto del segnale e della decisione, uscita",vedi RISULTATI.md
+famiglia,46 solo fine mese,f46_solo_mese.py,37,"un giorno alla volta, tetto, segno della borsa tirato a sorte","1,5, con il segno a sorte al massimo 0,44 in 30"
+famiglia,47 vicini delle ricette finali,f47_finali.py,45,"avversione, tetti, prudenza, covarianza",nessun vicino cambia il quadro
+famiglia,48-49 dettagli e tetto per valuta,f48_dettagli.py f49_tetti.py,60,"tetto per singola valuta, rischio di salto",il tetto a 3 volte il conto costa da 8 a 10 punti l'anno ed è stato tenuto per prudenza
+famiglia,50 borsa nei giorni normali,f50_borsa_giorni.py,27,"quanti giorni di borsa, prima e dopo il cambio","dopo una borsa in salita il dollaro scende verso le 16:00 (t 4,9): conferma il motivo, troppo piccolo da solo"
+famiglia,51 ritorno dopo Tokyo,f51_tokyo_ritorno.py,135,finestre attorno alle 9:55,niente
+famiglia,52 niente futuro e mescolati finali,f52_niente_futuro.py,352,"dati tagliati, 150 e 200 mescolamenti delle ricette",vedi RISULTATI.md
+famiglia,53-54 spesa alle 16:01 e prudenza,f53_spesa_alle_16.py f54_prudenza.py,26,"spesa per 3 alle 16:01, prudenza delle quote",la ricetta insieme regge
+famiglia,55-57 vigilie,f55_prima_eventi.py f56_profilo_eventi.py f57_con_eventi.py,130,"12 eventi, ore, attese","solo la vigilia della banca centrale americana aggiunge (da 2,21 a 2,34)"
+famiglia,58 fine mese con borsa a sorte,f58_fine_mese_mescolata.py,2000,la ricerca dei tre giorni migliori del mese rifatta con il segno della borsa tirato a sorte,"t dell'insieme 4,78 vero, a sorte 2,98 in media, 4,70 al massimo, mai come il vero in 2000"
+famiglia,59 alberi che imparano,f59_alberi.py,40,"un modello ad alberi con 15 segnali, ogni ora, durata di 4 e 16 ore, imparato sugli anni prima","ritrova solo il cambio di Londra (0,25 e 0,12 netti), peggio della regola semplice, nelle altre ore perde"
+famiglia,60-61 prezzi mancanti e lotti interi,f60_buchi.py f61_lotti.py,18,"10 e 30 prezzi su 100 tolti a caso, ordini a 1.000, 2.000 e 5.000 unità","il programma regge, i lotti non cambiano niente"
+famiglia,62 corone e cambi dell'est all'alba,f62_alba_scandinave.py,258,"ora, lunghezza, durata",solo un vicino su tre è in guadagno: caso
+famiglia,63 calendario senza segnale,f63_calendario.py,406,"giorno del mese e del mese di borsa per valuta, di notte e di giorno, e i titoli americani come segnale","i giorni che spiccano sono ancora i tre di fine mese, i titoli americani niente"
+famiglia,64 rotture dell'intervallo,f64_rotture.py,486,"intervallo della notte, di Londra o della mattina, protezione, obiettivo, ora d'uscita, tre gruppi, con la rottura o contro","tutte in perdita dopo le spese, il lordo è meno di 2 punti base"
+famiglia,65 protezioni e obiettivi sulla notte,f65_protezioni.py,39,"protezione e obiettivo per tutto il conto o per ogni posizione, guardati ogni 5 minuti","da 0,06 a 1,73 contro 1,56 di chi aspetta la mattina: non aggiungono niente di sicuro, non usati"
+ricetta,1 cambio di Londra + fine mese + vigilia della banca centrale americana,ricette.py 1,1,congelata,"Sharpe 2,34, t 5,2, 48,1 punti l'anno, discesa 8,9, anni 50,6 50,2 28,9 28,9 88,9"
+ricetta,2 solo cambio di Londra,ricette.py 2,1,congelata,"Sharpe 1,53, t 3,4, 22,2 punti l'anno, discesa 13,2, anni 11,0 16,2 13,2 21,1 53,7"
+ricetta,3 solo fine mese,ricette.py 3,1,congelata,"Sharpe 1,77, t 3,9, 20,2 punti l'anno, discesa 8,5, anni 40,8 29,8 4,5 15,1 13,9"

@@ -144,5 +144,7 @@ Guadagno atteso = guadagno se riesce × probabilità di passare l'esame. **Sono 
 | 138 | Volume delle opzioni, poi un movimento contrario | ogni giorno | chi si copre; Czech, Della Corte e altri, Banca d'Inghilterra 2022 | 2-4%, 0,03 | non si può provare: l'archivio pubblico delle opzioni non risponde, costo non verificato |
 | 139 | Ricerca nei dati dentro la giornata, tutte le coppie | in giornata | da trovare; richiesta del proprietario, 2 gennaio 2027 | da trovare (si cercano almeno 10%) | prova 80 |
 | 140 | Ricerca nei dati con tutti i dati giornalieri insieme | a settimana | da trovare; richiesta del proprietario, 2 gennaio 2027 | da trovare (si cercano almeno 10%) | prova 81 |
+| 141 | Ricerca nei dati sulle candele da 1 a 4 ore, tutte le coppie, da poche ore a due settimane | in giornata e a settimana | da trovare; richiesta del proprietario, 2 gennaio 2027 | da trovare (si cercano almeno 10%) | prova 82 |
+| 142 | Ricerca nei dati sulle valute emergenti e scandinave, prezzo e interessi insieme | a settimana | da trovare; richiesta del proprietario, 2 gennaio 2027 | da trovare (si cercano almeno 10%) | prova 83 |
 
 Il numero 46 non si usa: le regole scritte da un cercatore facevano la stessa domanda della 53 (la direzione degli ultimi 12 mesi, coppia per coppia), che la contiene tutta (2 gennaio 2027).

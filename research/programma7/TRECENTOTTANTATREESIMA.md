@@ -33,4 +33,15 @@ L'esame in vigore su tutto il 2021-2024. In più, sul 2023-2024 da solo: i due a
 Punto 12 del metodo.
 
 ## Ricette congelate
-Le scrive la sessione principale dopo la ricerca, prima del giudizio.
+Scritte dalla sessione principale il 2 gennaio 2027 alle 15:30 UTC, dopo la ricerca e **prima di leggere il 2023-2024**. Il programma è `trecentottantatreesima.py`, salvato insieme a questo testo: il giudizio lo usa così com'è. Ogni numero delle ricette è in `RICETTE` e `_CONTO`; la descrizione intera è nella parte 3 di `RISULTATI_TRECENTOTTANTATREESIMA.md`.
+
+Comune a tutte e tre: le 150 monete più scambiate nei 30 giorni chiusi prima; decisione all'apertura dell'ora con le candele già chiuse; ordini a mercato; metà valore comprato e metà venduto, corretto per quanto ogni lato segue il mercato; peso inverso al ballo della moneta, mai oltre il 12% del lato; leva ridotta quando il ballo orario mediano supera l'1,5%; vantaggio a chi è già dentro; ritocchi solo oltre 2 punti del conto; una venduta che sale del 30% si ricompra e resta ferma 24 ore.
+* **A**: alberi di decisione a 8 e a 24 ore (pesi 1,5 e 0,5), due copie ciascuno, riallenati il 1° gennaio, aprile, luglio e ottobre su tutto il passato già noto; decisione ogni ora; 12 monete per lato; leva 3.
+* **B**: gli stessi modelli; decisione ogni 4 ore; 15 monete per lato; leva 2,5.
+* **C**: formula di sei segnali, senza modelli; decisione ogni 4 ore; 20 monete per lato; leva 3.
+
+**Prima del giudizio**: le settimane fino a dicembre 2022 devono essere uguali a `ricerca_settimane_*.csv`. Dove il 2023-2024 cambia i dati di prima (monete che tornano, universo) la differenza si spiega prima di andare avanti; se non si spiega ci si ferma.
+
+**Chi va avanti** (cambiato adesso, prima di leggere il 2023-2024): ogni ricetta che passa il suo esame va avanti da sola, con la sua revisione e il suo 2025-2026 una volta sola. Il motivo: il t di una ricetta scende anche per i mesi molto buoni, e sceglierne una sola con il t manderebbe indietro quella che fa crescere di più il conto.
+
+**Controlli che informano e non bloccano**, sul 2023-2024 e sui due anni separati: prezzi veri due minuti dopo l'ora con uno scatto intero di scarto; scarto 0,10%; un'ora dopo; mai oltre lo 0,5% del volume del giorno; senza i cinque giorni migliori; solo le 50 monete più scambiate; conto da 10.000. Le cifre composte sono solo aritmetica: accanto si scrive sempre la somma dei giorni e la riga con il tetto dello 0,5%.
