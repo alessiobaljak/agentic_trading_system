@@ -7,7 +7,7 @@ Guadagno atteso = guadagno se riesce × probabilità di passare l'esame. **Sono 
 | 1 | Scadenze giapponesi prima delle 9:55 di Tokyo | in giornata | gli importatori giapponesi; Ito, Yamada 2017; Bessho, Sugimoto, Suzuki 2023 | 7%, 0,10 | prova 1 |
 | 2 | Valute di economie gemelle che tornano | a settimana | chi deve scambiare subito; Robot Wealth, idea nostra | 7%, 0,08 | prova 2 |
 | 3 | Differenza dei tassi con freno sulla paura | a settimana | chi si assicura contro i crolli; Koijen e altri 2018 | 5-10%, 0,04 | prova 4 |
-| 4 | Deriva dopo le giornate forti, combinata fra valute | a settimana | chi si copre in ritardo; Menkhoff e altri 2012 | 0-8%, 0,04 | da scrivere |
+| 4 | Deriva dopo le giornate forti, combinata fra valute | a settimana | chi si copre in ritardo; Menkhoff e altri 2012 | 0-8%, 0,04 | prova 56 |
 | 5 | Fine mese: coperture dei fondi prima delle 16:00 di Londra | a eventi | i fondi azionari che si riequilibrano; Melvin, Prins 2015 | 1-3%, 0,05 | prova 30 |
 | 6 | Dollaro venduto nei giorni della banca centrale americana | a eventi | chi teme la decisione; Mueller, Tahbaz-Salehi, Vedolin 2017 | 3%, 0,03 | prova 28 |
 | 7 | Dollaro intorno ai cambi di riferimento | ogni giorno | chi scambia al riferimento; Krohn, Mueller, Whelan 2024; Breedon, Ranaldo 2013 | 15% a 3 volte il conto, 0,06 | prova 3 |
@@ -29,10 +29,10 @@ Guadagno atteso = guadagno se riesce × probabilità di passare l'esame. **Sono 
 | 23 | Finta rottura del massimo o del minimo di ieri | in giornata | chi ha la protezione lì; Raschke, Connors 1995 | 5%, 0,06 | prova 40 |
 | 24 | Candela forte dopo un dato britannico o americano, seguita fino a sera | in giornata | chi reagisce tardi; Evans, Lyons 2005; contro: Andersen, Bollerslev 2003 | 15%, 0,10 | prova 12 |
 | 25 | Cifra tonda passata, si segue | in giornata | le protezioni a catena; Osler 2003 | 4%, 0,05 | da scrivere |
-| 26 | Rottura della fascia asiatica a Londra | in giornata | chi vende il primo movimento; forum e video | 5%, 0,04 | da scrivere |
-| 27 | Rottura della prima mezz'ora di Londra o New York | in giornata | chi fornisce liquidità; Crabel 1990, Fisher 2002 | 5%, 0,04 | da scrivere |
+| 26 | Rottura della fascia asiatica a Londra | in giornata | chi vende il primo movimento; forum e video | 5%, 0,04 | prova 47 |
+| 27 | Rottura della prima mezz'ora di Londra o New York | in giornata | chi fornisce liquidità; Crabel 1990, Fisher 2002 | 5%, 0,04 | prova 50 |
 | 28 | Giornata stretta e poi rottura | in giornata | ordini accumulati; Crabel 1990 | 9%, 0,06 | prova 14 |
-| 29 | Medie mobili in giornata | in giornata | Neely, Weller 2003 non trovano guadagno dopo le spese | 0-2%, 0,02 | da scrivere |
+| 29 | Medie mobili in giornata | in giornata | Neely, Weller 2003 non trovano guadagno dopo le spese | 0-2%, 0,02 | prova 44 |
 | 30 | Posizioni dei grandi operatori sui contratti a termine | a settimana | chi è affollato dalla stessa parte; Tornell, Yuan 2012, dato mai usato | 3-8%, 0,07 | prove 23 e 25: chiusa |
 | 31 | Tendenza fra valute, ogni mese | al mese | chi reagisce lentamente; Menkhoff, Sarno, Schmeling, Schrimpf 2012 | 4%, 0,04 | dentro la prova 27 |
 | 32 | Rottura del canale di 55 candele, 1-4 ore | a settimana | chi frena il movimento e chi ha la protezione oltre; Faith 2007, Osler 2003 | 2-3%, 0,07 | prova 15 |
@@ -41,11 +41,11 @@ Guadagno atteso = guadagno se riesce × probabilità di passare l'esame. **Sono 
 | 35 | Valuta più forte contro più debole a Londra | in giornata | chi resiste troppo presto; Evans, Lyons 2002 | 2%, 0,05 | prova 18 |
 | 36 | Tre schermi: tendenza del giorno, ritorno a ore | a settimana | chi vende il ritorno; Elder 1993 | 2%, 0,07 | prova 41 |
 | 37 | Ritorno dentro le bande quando la tendenza è debole, 1-4 ore | in giornata | chi ha fretta; Bollinger 2001, LeBaron | 15% se l'ipotesi è vera, 0,03 | prova 19 |
-| 38 | Indicatore di forza a 2 candele nel verso della tendenza | a settimana | chi vende il ritorno; Connors, Alvarez 2009 | 2%, 0,06 | da scrivere |
-| 39 | Incrocio di medie sulle 4 ore | a settimana | chi frena la tendenza; Schulmeister 2008 | 0-2%, 0,04 | da scrivere |
+| 38 | Indicatore di forza a 2 candele nel verso della tendenza | a settimana | chi vende il ritorno; Connors, Alvarez 2009 | 2%, 0,06 | prova 59 |
+| 39 | Incrocio di medie sulle 4 ore | a settimana | chi frena la tendenza; Schulmeister 2008 | 0-2%, 0,04 | prova 44 |
 | 40 | Rottura della prima candela di 4 ore di New York | in giornata | chi è dal lato sbagliato; video | 1%, 0,04 | da scrivere |
-| 41 | Candela che ingloba la precedente, su un livello e con la tendenza | a settimana | chi è intrappolato; Nison 1991 | 1%, 0,04 | da scrivere |
-| 42 | Candela interna rotta nel verso della tendenza | a settimana | ordini di protezione; forum e video | 1%, 0,04 | da scrivere |
+| 41 | Candela che ingloba la precedente, su un livello e con la tendenza | a settimana | chi è intrappolato; Nison 1991 | 1%, 0,04 | prova 44 |
+| 42 | Candela interna rotta nel verso della tendenza | a settimana | ordini di protezione; forum e video | 1%, 0,04 | prova 44 |
 | 43 | Dopo la decisione di una banca centrale la valuta continua | a eventi | chi deve aspettare comitati e limiti; International Journal of Central Banking, vol. 14 | 6%, 0,07 | prova 21 |
 | 44 | Interessi fra valute solo di giorno, senza la notte | in giornata | chi si copre di giorno; Krohn, Mueller, Whelan 2018 | 3%, 0,05 | da scrivere, controllare se è un doppione della prova 3 |
 | 45 | Petrolio e oro che guidano corona norvegese, dollaro canadese e australiano | ogni giorno | chi reagisce tardi; Ferraro, Rogoff, Rossi 2015 | 1%, 0,02 | prova 38 |
@@ -69,12 +69,12 @@ Guadagno atteso = guadagno se riesce × probabilità di passare l'esame. **Sono 
 | 63 | Interessi tripli del mercoledì sulla lira | a settimana | nessuno: il prezzo si aggiusta alla chiusura; idea nostra | probabile guadagno finto, 0,01 | da scrivere, in fondo |
 | 64 | Quello che le valute fanno mentre New York dorme torna indietro di giorno | in giornata | chi ha dovuto cambiare fuori orario; Della Corte, Kosowski, Wang 2015-2016 | da -4% a +6%, 0,07 | prova 32 |
 | 65 | Il movimento che le altre valute non spiegano torna indietro | ogni giorno | chi aveva fretta di convertire; Avellaneda e Lee 2010, Nagel 2012 | 2-7%, 0,08 | prova 33 |
-| 66 | Uscita a Londra dalla fascia di prezzo della notte di Tokyo | in giornata | protezioni ai bordi; video, autore e data non letti | 0-4%, 0,04 | da scrivere, controllare i doppioni con le prove a candele |
+| 66 | Uscita a Londra dalla fascia di prezzo della notte di Tokyo | in giornata | protezioni ai bordi; video, autore e data non letti | 0-4%, 0,04 | prova 47 |
 | 67 | Dollaro prima di un cambio dei tassi americani | a eventi | chi si copre tardi; Karnaukh 2022 | 1-2%, 0,03 | da scrivere |
 | 68 | Rientro dei capitali giapponesi a marzo e stagione dei dividendi | a eventi | chi rimpatria; commenti di mercato | sotto 1%, 0,02 | da scrivere, in fondo |
 | 69 | Petrolio e borsa a un minuto che anticipano di un'ora corona norvegese, dollaro canadese e yen | in giornata | chi aggiorna tardi; nessuno studio solido | 5%, 0,02 | da scrivere |
-| 70 | Venerdì pomeriggio contro il movimento della settimana, 48 coppie | a settimana | chi chiude prima del fine settimana; idea nostra | 3%, 0,03 | da scrivere |
-| 71 | Tendenza giornaliera su più durate, 48 coppie | ogni giorno | chi si copre; Moskowitz, Ooi, Pedersen 2012 | 6%, 0,02 | da scrivere, controllare i doppioni |
+| 70 | Venerdì pomeriggio contro il movimento della settimana, 48 coppie | a settimana | chi chiude prima del fine settimana; idea nostra | 3%, 0,03 | prova 54 |
+| 71 | Tendenza giornaliera su più durate, 48 coppie | ogni giorno | chi si copre; Moskowitz, Ooi, Pedersen 2012 | 6%, 0,02 | prova 53 |
 | 72 | Dopo un crollo della borsa americana, vendere gli incroci dello yen a Tokyo | a eventi | piccoli risparmiatori giapponesi costretti a chiudere; idea nostra | 3%, 0,02 | da scrivere |
 | 73 | Giorni delle tasse degli esportatori per fiorino, zloty e corona ceca | a eventi | chi deve comprare valuta di casa; idea nostra | 2%, 0,02 | da scrivere, in fondo |
 | 74 | Attrazione verso le opzioni in scadenza alle 10:00 di New York | in giornata | chi copre le opzioni | non si può provare: manca lo storico delle scadenze, costo non verificato | ferma per il dato |
@@ -85,7 +85,11 @@ Guadagno atteso = guadagno se riesce × probabilità di passare l'esame. **Sono 
 | 79 | Acquisti settimanali di titoli esteri dei giapponesi, poi lo yen | a settimana | fondi lenti; Ministero delle finanze giapponese | 0-2%, 0,02 | da scrivere |
 | 80 | Dopo una scossa di petrolio o oro si segue la coppia legata rimasta ferma | in giornata | chi converte senza guardare la materia prima; Chen e Rogoff 2003, Ferraro, Rogoff, Rossi 2015 | 4,5%, 0,08 | prova 38 |
 | 81 | Il vuoto fra tre candele di 1 o 4 ore, al ritorno | in giornata | ordini grossi non finiti; video e comunità | 4%, 0,05 | prova 39 |
-| 82 | Scossa della borsa americana, yen e franco in ritardo | in giornata | chi si copre tardi; idea nostra, dato SPXUSD mai usato | 3%, 0,06 | da scrivere |
-| 83 | Cambio fissato ogni mattina dalla Cina che guida australiano e neozelandese | in giornata | chi reagisce tardi; idea nostra, dato non verificato | 3%, 0,05 | da scrivere |
+| 82 | Scossa della borsa americana, yen e franco in ritardo | in giornata | chi si copre tardi; idea nostra, dato SPXUSD mai usato | 3%, 0,06 | prova 51 |
+| 83 | Cambio fissato ogni mattina dalla Cina che guida australiano e neozelandese | in giornata | chi reagisce tardi; idea nostra, dato non verificato | 3%, 0,05 | prova 52 |
 | 84 | Festa in Giappone, il movimento dello yen torna indietro | a eventi | chi converte con pochi scambi; idea nostra | 1-2%, 0,05 | da scrivere |
-| 85 | Mesi e giorni che si ripetono | a eventi | flussi di calendario; Keloharju, Linnainmaa, Nyberg 2016 | 1-3%, 0,03 | da scrivere |
+| 85 | Mesi e giorni che si ripetono | a eventi | flussi di calendario; Keloharju, Linnainmaa, Nyberg 2016 | 1-3%, 0,03 | prova 55 |
+| 86 | Sistema HLHB, medie 5 e 10 con l'indicatore di forza a 1 ora | in giornata | chi va contro la tendenza; Huck, Babypips | 0-3%, 0,02 | coperta dalla prova 44 |
+| 87 | Giorno di schianto di Larry Williams | ogni giorno | chi vende sulla chiusura sotto il minimo; video | 0-3%, 0,02 | da scrivere |
+| 88 | Contro il movimento oltre l'ampiezza normale del giorno | in giornata | chi insegue; comunità di TradingView | 0-4%, 0,03 | da scrivere, vicina alle prove 19 e 26 |
+| 89 | Campo del lunedì rotto nella settimana | a settimana | ordini oltre il livello; video | 0-3%, 0,02 | da scrivere |
