@@ -381,6 +381,7 @@ proprietario del 21 dicembre: rendere più della borsa senza scendere di più, i
 | 361 | La regola sul VIX con una misura più precisa dei movimenti della borsa | no | C (16,5% contro 15,4% l'anno della borsa, ma meno dell'originale; 2022 in perdita) | non aperto |
 | 362 | Comprare le società appena dopo che hanno venduto azioni nuove | in corso | in calcolo | non aperto |
 | 365 | Un programma che inventa da solo le formule e ne unisce molte | in corso | in calcolo | non aperto |
+| 368 | Un modello che impara quali azioni si muovono insieme e chi si muove prima | in corso | in calcolo | non aperto |
 
 
 ## I numeri della versione migliore di ogni prova (2016-2024)
