@@ -29,11 +29,14 @@ def giorni_efficaci(v: np.ndarray, ritardi: int = RITARDI) -> int:
 def soglia_versioni(sharpe_versioni: list, giorni: int = 2340) -> float:
     """Lo Sharpe annuo che la migliore di N versioni senza nessun valore avrebbe per caso (0 con una versione sola).
     Come crypto e azioni, la dispersione si misura sulle versioni con il t fra -3 e +3: le perdite sicure (per esempio le coppie con le spese più
-    alte) non sono caso. Se ne restano meno di due vale la dispersione del puro caso, radice di 260/giorni. N conta sempre tutte le versioni."""
+    alte) non sono caso. Se ne restano meno di due vale la dispersione del puro caso, radice di 260/giorni. N conta sempre tutte le versioni.
+    Dal 2 gennaio 2027 (revisore, prova 1 B): se a uscire è una versione con il t sopra +3 la dispersione non scende sotto quella del puro caso, altrimenti la
+    versione migliore cancellerebbe da sola la correzione che la riguarda."""
     n = len(sharpe_versioni)
     if n < 2: return 0.0
     dentro = [v for v in sharpe_versioni if abs(v) * math.sqrt(giorni / GIORNI) <= SOGLIA_T]
-    sd = float(np.std(dentro, ddof=1)) if len(dentro) >= 2 else math.sqrt(GIORNI / giorni)
+    caso = math.sqrt(GIORNI / giorni); sd = float(np.std(dentro, ddof=1)) if len(dentro) >= 2 else caso
+    if any(v * math.sqrt(giorni / GIORNI) > SOGLIA_T for v in sharpe_versioni): sd = max(sd, caso)
     g, q = 0.5772156649, stats.norm.ppf
     return sd * float((1 - g) * q(1 - 1 / n) + g * q(1 - 1 / (n * math.e)))
 
