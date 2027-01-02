@@ -32,3 +32,6 @@ Esame e confronti
 21. "Rende piu' dello SPY con discesa non peggiore": rendimento annuo composto e discesa piu' grande, contanti compresi, sugli stessi giorni dal 4 gennaio 2016 al 31 dicembre 2024.
 22. Segnale rimescolato: 100 giri; per ogni caso un'altra societa' a caso fra quelle che alla seduta prima hanno prezzo e scambi richiesti e settore ammesso e noto (intestazioni lette, `sec_sic.csv`, altrimenti scheda della societa' sul sito della SEC; senza settore = fuori, cosi' escono i fondi). Seme 356.
 23. "Farmaci" = settori 2833-2836 e 8731.
+
+## Aggiunta il 2 gennaio 2027 alle 06:50 (UTC), dopo la lettura dei 20 casi, nessun rendimento calcolato
+24. Controllo a mano: "programma nuovo di azioni ordinarie" = il deposito apre davvero un programma. Non contano: un'offerta con sottoscrittori che cita soltanto un programma, e un accordo vecchio rimesso in un prospetto nuovo (il file delle regole, nei 10 casi del conteggio, non conta fra i buoni INN, "un accordo del 2017 rimesso in un prospetto nuovo"). L'altra lettura possibile (nuovo = la definizione meccanica dei 365 giorni) e' scritta in `RISULTATI.md` con il suo numero.

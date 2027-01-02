@@ -1,16 +1,13 @@
 Scarico dalla SEC (prova 356). Una richiesta ogni 2 secondi, un solo processo alla volta.
 
-1. Depositi 424B5. Avviare o riprendere (salta quello che c'e' gia'):
+1. Depositi 424B5: **finito** il 2 gennaio 2027 alle 06:47 (`SCARICO FINITO letti 10000 falliti 0`). Per riprenderlo, se servisse:
 
     setsid nohup python3 /home/user/agentic_trading_system/stock/ricerca/prova_356/scarico.py >> /home/user/agentic_trading_system/stock/ricerca/dati/p356/scarico.log 2>&1 &
 
-   Diario: `stock/ricerca/dati/p356/scarico.log` (ore UTC). Finito quando ha la riga `SCARICO FINITO letti N falliti K` (se K non e' quasi zero, rilanciare).
-   Avviato il 1 gennaio 2027 alle 22:22: candidati 9.729 (circa 5 ore e mezza), poi i depositi dei 365 giorni prima.
-
-2. Settori per il segnale rimescolato (parte da solo quando il passo 1 lascia il blocco; circa 5.300 richieste, 3 ore):
+2. Settori per il segnale rimescolato (in corso dalle 06:47 del 2 gennaio, 3.919 richieste, circa 2 ore e un quarto). Serve solo se si decide di calcolare i rendimenti. Per riprenderlo:
 
     setsid nohup python3 /home/user/agentic_trading_system/stock/ricerca/prova_356/poi.py >> /home/user/agentic_trading_system/stock/ricerca/dati/p356/settori.log 2>&1 &
 
    Diario: `stock/ricerca/dati/p356/settori.log`. Finito con `SETTORI FINITI N`.
 
-3. Dopo: `python3 .../prova_356/casi.py` (conteggi e 20 casi in `dati/p356/venti.txt`), lettura a mano, e solo se i minimi ci sono `python3 .../prova_356/prova.py`.
+3. Conteggi e 20 casi: `casi.py`. Rendimenti: `prova.py`, non eseguito (controllo a mano non passato, vedi `RISULTATI.md`).
