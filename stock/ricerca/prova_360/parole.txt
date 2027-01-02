@@ -1,0 +1,45 @@
+1|Agric|agriculture;agricultural;animal feed;corn;crop;crops;farm;farms;farmland;fishing;livestock;wheat
+2|Food|food product;food products;food processing;dairy;meat;sugar;snack food;packaged food
+3|Soda|soft drink;soft drinks;beverage;beverages;sweetened beverage;bottled water
+4|Beer|beer;wine;distilled spirits;alcoholic beverage;alcoholic beverages;brewery;distillery
+5|Smoke|tobacco;cigarette;cigarettes;cigar;cigars;nicotine;vaping
+6|Toys|toy;toys;sporting goods;recreational equipment;boat;boats;firearm accessories
+7|Fun|motion picture;motion pictures;entertainment;casino;gaming;gambling;amusement park;broadcast entertainment
+8|Books|publisher;publishers;publishing;newspaper;newspapers;periodical;periodicals;printing
+9|Hshld|household appliance;household appliances;furniture;consumer goods;housewares;cosmetics
+10|Clths|apparel;clothing;garment;garments;footwear
+11|Hlth|health care provider;health care providers;hospital;hospitals;nursing facility;nursing facilities;medical services;home health
+12|MedEq|medical device;medical devices;medical equipment;surgical;prosthetic;prosthetics
+13|Drugs|drug;drugs;pharmaceutical;pharmaceuticals;biologic;biologics;vaccine;vaccines;biotechnology;prescription
+14|Chems|chemical;chemicals;fertilizer;fertilizers;pesticide;pesticides
+15|Rubbr|rubber;plastic;plastics;tire;tires
+16|Txtls|textile;textiles;cotton;yarn;fabric
+17|BldMt|building materials;cement;concrete;lumber;timber;glass
+18|Cnstr|construction contractor;construction contractors;homebuilder;homebuilders;highway construction;construction project;construction projects
+19|Steel|steel;iron;aluminum;metal works;foundry;smelter
+20|FabPr|fabricated metal;metal products;machine shop;forging;stamping
+21|Mach|machinery;machine tool;machine tools;industrial equipment;farm equipment;construction equipment
+22|ElcEq|electrical equipment;transformer;transformers;battery;batteries;lighting
+23|Autos|automobile;automobiles;automotive;motor vehicle;motor vehicles;truck manufacturer;vehicle manufacturer;vehicle manufacturers
+24|Aero|aircraft;aerospace;aviation;airframe;jet engine
+25|Ships|shipbuilding;shipyard;shipyards;railroad equipment;rail car;rail cars;vessel construction
+26|Guns|air force;ammunition;armed force;armed forces;army;gun;guns;marine corps;military;missile;missiles;national guard;navy;ordnance;space vehicle;space vehicles;tanks;weapon;weapons
+27|Gold|gold;silver;precious metal;precious metals
+28|Mines|mining;mine;mines;minerals;mineral;copper;uranium;rare earth
+29|Coal|coal;lignite
+30|Oil|oil;natural gas;petroleum;pipeline;pipelines;drilling;refinery;refineries;offshore leasing
+31|Util|electric utility;electric utilities;public utility;public utilities;electricity;power plant;power plants;transmission line;water utility
+32|Telcm|telecommunications;broadband;wireless;cable operator;cable operators;telephone;spectrum;satellite communications
+35|Hardw|computer;computers;computer hardware;server;servers;data storage
+36|Softw|software;internet;online platform;online platforms;information technology;data processing;cloud computing
+37|Chips|semiconductor;semiconductors;microelectronics;integrated circuit;integrated circuits;electronic component;electronic components
+38|LabEq|laboratory equipment;scientific instrument;scientific instruments;measuring instruments;sensor;sensors
+39|Paper|paper products;pulp;paperboard;paper mill
+40|Boxes|packaging;container;containers
+41|Trans|transportation;airline;airlines;railroad;railroads;trucking;motor carrier;motor carriers;shipping;maritime
+43|Rtail|retailer;retailers;retail store;retail stores;retail sales
+44|Meals|restaurant;restaurants;hotel;hotels;motel;motels;lodging
+45|Banks|bank;banks;banking;depository institution;depository institutions;credit union;credit unions;lender;lenders;mortgage
+46|Insur|insurance;insurer;insurers;reinsurance
+47|RlEst|real estate;real property;landlord;landlords
+48|Fin|broker dealer;broker dealers;broker-dealer;broker-dealers;closed end;closed-end;commodity broker;commodity brokers;financial services firm;financial services firms;investment bank;investment banks;investment firm;investment firms;investment management;investment trust;investment trusts;mutual fund;mutual funds;reit;reits;security broker;security brokers;unit trust;unit trusts
