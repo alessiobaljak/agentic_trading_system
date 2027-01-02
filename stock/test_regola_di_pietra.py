@@ -38,6 +38,6 @@ def test_le_tolte_dal_proprietario_non_scrivono_piu_e_restano_nello_storico():
     pagine = dict(re.findall(r"^  paper\('([^']+)', '([^']+)'", t, flags=re.M)); tolte = set(re.findall(r"'(\w+)'", re.search(r"const TOLTE = \[(.*?)\]", t).group(1)))
     senza_pagina = {"QQQ", "13-notte+1pb", "13-notte+2pb"}
     assert {pagine[p] for p in tolte} == {l.replace("à", "a") for l in (O.FERMATE | O.MAI_PARTITE) - senza_pagina}
-    assert set(pagine) - tolte == {"176"} and O.MAI_PARTITE == {"224-insieme"}           # «Fallo se queste perdono dal 2021 a oggi» (2/1/2027): restano la notte con il modello qui e il VIX sul demo
+    assert set(pagine) - tolte == {"176", "350"} and O.MAI_PARTITE == {"224-insieme"}           # «Fallo se queste perdono dal 2021 a oggi» (2/1/2027): restano la notte con il modello qui e il VIX sul demo; entra la 350
     spente = set(re.findall(r"'(\w+)'", re.search(r"const SPENTE_DEMO = \[(.*?)\]", t).group(1)))
     assert spente == {"demo20", "demo50", "demo96"} and "!SPENTE_DEMO.includes(s.pagina)" in t

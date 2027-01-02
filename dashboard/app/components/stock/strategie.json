@@ -40,7 +40,8 @@
   116,
   153,
   176,
-  224
+  224,
+  350
  ],
  "promosse_semplici": [
   {
@@ -130,6 +131,15 @@
    "cosa": "Undici strategie della borsa sullo stesso conto: otto sempre, con un ottavo ciascuna, e tre di pochi giorni aggiunte con un terzo solo nei loro giorni.",
    "da_sapere": "Nel 2016-2024 ha passato 7 condizioni su 8: il 2025-2026 è stato aperto per decisione del proprietario. Il vantaggio sullo SPY non si distingue ancora dal caso, e nel 2008 la stessa costruzione sarebbe scesa del 48%.",
    "dove": []
+  },
+  {
+   "numero": 350,
+   "nome": "La notte con il modello, con più soldi quando c'è paura",
+   "cosa": "Gli stessi 25 titoli comprati e 25 venduti ogni sera della notte con il modello, ma con più soldi quando il VIX è sopra il suo valore tipico: da una volta a 1,9 volte.",
+   "da_sapere": "In perdita nel 2018 (−2,9%). È soprattutto più leva: una somma fissa di 1,44 volte avrebbe reso uguale scendendo meno, e senza il 2020 e il 2021 rende poco più della borsa. Con 0,01% di spesa in più per ordine il 2025-2026 scende da 18,1% a 12,4% l'anno. Con soldi veri le aste chiedono 30.000 $.",
+   "dove": [
+    "paper"
+   ]
   }
  ],
  "dove_sono_i_soldi": [
@@ -162,13 +172,15 @@
    "tipo": "paper",
    "cosa": "Solo calcoli, nessun soldo: si segue giorno per giorno. Le altre le ha tolte il proprietario il 31 dicembre 2026 e il 2 gennaio 2027.",
    "prove": [
-    176
+    176,
+    350
    ],
    "capitale": null,
    "parti": null,
    "fonte": "stock/paper/README.md",
    "nomi": {
-    "176": "La notte fra azioni con il modello"
+    "176": "La notte fra azioni con il modello",
+    "350": "La notte con il modello, con più soldi quando c'è paura"
    }
   }
  ],
@@ -17054,7 +17066,7 @@
     "2026": null
    },
    "parola_2025_26": "meglio della borsa (18,1% contro 11,9% l'anno, discesa 9,5% contro 18,8%)",
-   "promossa": false,
+   "promossa": true,
    "chiuso": null,
    "capitale": {
     "iniziale": 10000.0,

@@ -186,6 +186,14 @@ def pagina(notti: pd.DataFrame) -> pd.DataFrame:
     return pd.DataFrame(R)
 
 
+def paura(W, dopo):
+    """La prova 350 (stessi titoli, piu' somma quando il VIX e' alto): file suoi, un errore li' non tocca la 176."""
+    try:
+        from stock.paper import notte_350
+        notte_350.main(W, dopo)
+    except Exception as e: print("notte con piu' somma (350) NON aggiornata:", type(e).__name__, str(e)[:300])          # noqa: BLE001
+
+
 def main(adesso=None):
     adesso = adesso or datetime.now(NY)
     try: n = fotografa(adesso); print("non prestabili salvati:", n) if n else None
@@ -193,10 +201,10 @@ def main(adesso=None):
     fatte = set(pd.to_datetime(pd.read_csv(F_NOTTI).chiusura)) if F_NOTTI.exists() else set(); cal = calendario(_limite(adesso)).index; da_fare = [g for g in cal[:-1] if g >= INIZIO and g not in fatte]
     if cal[-1].date() == adesso.date() and (adesso.hour, adesso.minute) < (10, 5): da_fare = [g for g in da_fare if g != cal[-2]]          # l'asta d'apertura di oggi non e' ancora nei dati gratuiti
     if not F_PAGINA.exists(): pagina(pd.DataFrame(columns=["linea", "chiusura"])).to_csv(F_PAGINA, index=False)
-    if not da_fare: print("notte T5: nessuna notte nuova"); return
-    f = decidi(da_fare, adesso); r = righe(f); ordine.controlla(r.linea)
+    if not da_fare: print("notte T5: nessuna notte nuova"); paura(None, None); return
+    W = []; f = decidi(da_fare, adesso, tavola=W); r = righe(f); ordine.controlla(r.linea)
     r.to_csv(F_NOTTI, mode="a", header=not F_NOTTI.exists(), index=False, float_format="%.8f"); f[["g", "linea", "sim", "lato", "previsione", "P1", "ch", "y"]].to_csv(F_TITOLI, mode="a", header=not F_TITOLI.exists(), index=False, float_format="%.6f")
-    pagina(pd.read_csv(F_NOTTI)).to_csv(F_PAGINA, index=False); print(r.to_string())
+    pagina(pd.read_csv(F_NOTTI)).to_csv(F_PAGINA, index=False); print(r.to_string()); paura(W[0], f.drop_duplicates("g").set_index("g").dopo.to_dict())
 
 
 def controllo(g):

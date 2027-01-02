@@ -16,7 +16,7 @@ ULTIMA_RIGA = "2026-12-30"
 # 2/1/2027, «Perché chiedi ancora di spegnerle se ti ho già detto la regola! Fallo se queste perdono dal 2021 a oggi» (il proprietario, chat, 2/1/2027): il conto insieme (2022 −10,3%) si spegne prima del suo primo rendimento (era atteso il 4/1).
 MAI_PARTITE: set[str] = {"224-insieme"}
 CONFRONTI = {"SPY", "SPY-apertura", "QQQ", "SPY-insieme", "224-parti-uguali"}      # le parti uguali della 224 sono un termine di paragone, non una strategia
-PROVA: dict[str, int] = {"224-insieme": 224}                                # linea nuova -> numero della prova
+PROVA: dict[str, int] = {"224-insieme": 224, "350-notte-paura": 350}                                # linea nuova -> numero della prova
 
 
 class FuoriOrdine(Exception):
