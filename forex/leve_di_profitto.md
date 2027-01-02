@@ -112,6 +112,12 @@ Guadagno atteso = guadagno se riesce × probabilità di passare l'esame. **Sono 
 | 106 | Voti a sorpresa nella banca d'Inghilterra, sterlina nei giorni dopo | a eventi | chi guarda solo il tasso; idea nostra dal calendario | 0-1%, 0,03 | da scrivere |
 | 107 | Sorprese dei dati cinesi, dollaro australiano e neozelandese il giorno dopo | a eventi | chi reagisce tardi; idea nostra dal calendario | 0-2%, 0,04 | da scrivere |
 | 108 | Previsto contro dato precedente, posizione prima dell'uscita | a eventi | chi aspetta il dato; idea nostra | 0-1%, 0,03 | da scrivere |
-| 109 | Griglia di ordini di notte su australiano, neozelandese e canadese | in giornata | chi ha fretta di notte; programmi per MetaTrader, nessuna fonte seria | 0-3% con rischio di azzerare il conto, 0,02 | da scrivere, in fondo; controllare i doppioni (griglia, scala, mezza posizione) |
+| 109 | Griglia di ordini di notte su australiano, neozelandese e canadese | in giornata | chi ha fretta di notte; programmi per MetaTrader, conti pubblici su mql5.com con discese fino al 66% | 0-3% con rischio di azzerare il conto, 0,02 | da scrivere, in fondo; controllare i doppioni (griglia, scala, mezza posizione) |
+| 110 | Contro la folla degli speculatori dopo una notizia fallita | a eventi | chi è affollato ed esce tardi; Shapiro in Schwager 2020 | 4-7%, 0,10 | prova 65 |
+| 111 | Ordini in attesa contro i movimenti a gradini di prezzo | in giornata, ordini in attesa | chi ha fretta; Golub, Glattfelder, Olsen 2017 | 1-5%, 0,07 | prova 66 |
+| 112 | Contro i piccoli risparmiatori giapponesi affollati | a settimana | chi è costretto a chiudere; borsa di Tokyo, Click 365 | 2-5%, 0,06 | da scrivere, manca la storia delle posizioni (gratis c'è solo la settimana in corso) |
+| 113 | Rottura del campo dei primi giorni del mese | al mese | ordini di protezione appena oltre; Fisher, «The Logical Trader» | 1-4%, 0,04 | da scrivere, vicina alla prova 50 |
+| 114 | Rettangoli di settimane rotti sul giornaliero | ogni giorno | chi si adegua tardi; Brandt | 1-3%, 0,03 | da scrivere, vicina alla prova 15 |
+| 115 | Salto del prezzo al cambio della data di regolamento del mercoledì | a settimana | nessuno di chiaro; idea nostra | sotto le spese, 0,01 | da scrivere, in fondo |
 
 Il numero 46 non si usa: le regole scritte da un cercatore facevano la stessa domanda della 53 (la direzione degli ultimi 12 mesi, coppia per coppia), che la contiene tutta (2 gennaio 2027).
