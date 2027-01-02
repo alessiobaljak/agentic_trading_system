@@ -1,0 +1,618 @@
+{
+ "gruppo": {
+  "A": {
+   "scritta": "esame intero: no (netto non positivo; anni in perdita 2016, 2017, 2018, 2019, 2023, 2024; t robusto -1.42 sotto 3; probabilit\u00e0 0.04 sotto 0,80)",
+   "sharpe": -0.4732801853295044,
+   "t_robusto": -1.4186264980016603,
+   "probabilita": 0.03579358225412819,
+   "rendimento_annuo": -0.03137747997542584,
+   "discesa_max": -0.27054014553012407,
+   "per_anno": {
+    "2016": -0.1112360050401715,
+    "2017": -0.06267270620788978,
+    "2018": 0.0,
+    "2019": -0.035910162383689936,
+    "2020": 0.050623897318163635,
+    "2021": 0.0027880443104983943,
+    "2022": 0.07060074050995802,
+    "2023": -0.049264887425890413,
+    "2024": -0.12810266891707056
+   },
+   "anni_in_perdita": [
+    2016,
+    2017,
+    2018,
+    2019,
+    2023,
+    2024
+   ],
+   "mesi_in_guadagno": 14.814814814814813,
+   "giorni_efficaci": 2336,
+   "guadagno_totale": -0.24906202966041857,
+   "anni_fermi": [
+    2018
+   ],
+   "venerdi_con_segnale": 78,
+   "operazioni": 78,
+   "settimane_in_posizione": 78,
+   "somme_sul_conto": {
+    "lordo": -0.14606045119669134,
+    "differenza": -0.019932898259571653,
+    "scarto": -0.004679084895206694,
+    "tassi": -0.06758750000000001,
+    "margine": -0.034124999999999996,
+    "netto": -0.27238493435146965
+   },
+   "a_settimana_lordo": -0.0018725698871370684,
+   "a_settimana_netto": -0.0034921145429675595,
+   "a_operazione_lordo": -0.0012483799247580453,
+   "a_operazione_netto": -0.002328076361978373,
+   "notti_pagate": -0.10171250000000001,
+   "notti_incassate": 0.0,
+   "quota_media_effettiva": 1.5,
+   "uscite_non_alle_13": 0,
+   "ordini_in_ora_forte": 0,
+   "leva_massima": 3.0000000000000004,
+   "perdita_dentro_il_giorno": -0.030551980595672767,
+   "giorno_di_quella_perdita": "2023-09-21",
+   "giorno_peggiore_serale": -0.025594017597843632,
+   "quando": "2020-08-19",
+   "giorni_speciali": {
+    "2016-10-07": 0.0,
+    "2019-01-03": 0.0,
+    "2024-08-05": 0.0
+   },
+   "mesi_con_movimento": 45,
+   "mesi_in_guadagno_numero": 16,
+   "per_coppia_somma": {
+    "EURCHF": -0.09928349066167655,
+    "USDCHF": -0.16923088322011717
+   },
+   "per_coppia_anno": {
+    "EURCHF": {
+     "2016": -0.029111751517408885,
+     "2017": -0.04205947265706383,
+     "2018": 0.0,
+     "2019": 0.0022587790058364184,
+     "2020": -0.023599935303262903,
+     "2021": -0.0024876234843172113,
+     "2022": 0.05861401558946527,
+     "2023": -0.01615773017365793,
+     "2024": -0.04673977212126746
+    },
+    "USDCHF": {
+     "2016": -0.087152581960908,
+     "2017": -0.021006452703747056,
+     "2018": 0.0,
+     "2019": -0.03793115762184353,
+     "2020": 0.07753224638729571,
+     "2021": 0.005814818867095814,
+     "2022": 0.012038763876773682,
+     "2023": -0.03129952395621258,
+     "2024": -0.08722699610857121
+    }
+   },
+   "somma_serie": -0.26851437388179333,
+   "cinque_mesi_migliori_somma": 0.21032167456930417,
+   "somma_mesi": -0.26990049470131683,
+   "differenza_doppia": {
+    "scritta": "esame intero: no (netto non positivo; anni in perdita 2016, 2017, 2018, 2019, 2023, 2024; t robusto -1.52 sotto 3; probabilit\u00e0 0.03 sotto 0,80)",
+    "sharpe": -0.5078696991965489,
+    "t_robusto": -1.5223063106070036,
+    "probabilita": 0.027368335355153907,
+    "rendimento_annuo": -0.03353884941053431,
+    "discesa_max": -0.28468041374138564,
+    "anni_in_perdita": [
+     2016,
+     2017,
+     2018,
+     2019,
+     2023,
+     2024
+    ]
+   }
+  },
+  "B": {
+   "scritta": "esame intero: no (netto non positivo; anni in perdita 2016, 2017, 2021, 2022, 2023, 2024; t robusto -1.30 sotto 3; probabilit\u00e0 0.05 sotto 0,80)",
+   "sharpe": -0.43387239054344545,
+   "t_robusto": -1.300504202489979,
+   "probabilita": 0.04546576153944458,
+   "rendimento_annuo": -0.03699496466393082,
+   "discesa_max": -0.3112447971756901,
+   "per_anno": {
+    "2016": -0.18579806453589098,
+    "2017": -0.006524102545179211,
+    "2018": 0.00356945930664887,
+    "2019": 0.023337407967543466,
+    "2020": 0.02892912055996688,
+    "2021": -0.004791204686556916,
+    "2022": -0.004927333038634463,
+    "2023": -0.04767753015623977,
+    "2024": -0.1158730170237896
+   },
+   "anni_in_perdita": [
+    2016,
+    2017,
+    2021,
+    2022,
+    2023,
+    2024
+   ],
+   "mesi_in_guadagno": 23.14814814814815,
+   "giorni_efficaci": 2336,
+   "guadagno_totale": -0.28729650263440376,
+   "anni_fermi": [],
+   "venerdi_con_segnale": 138,
+   "operazioni": 102,
+   "settimane_in_posizione": 138,
+   "somme_sul_conto": {
+    "lordo": -0.11976197856318821,
+    "differenza": -0.026096193883129948,
+    "scarto": -0.0061223237071230075,
+    "tassi": -0.10995625,
+    "margine": -0.060375,
+    "netto": -0.32231174615344116
+   },
+   "a_settimana_lordo": -0.0008678404243709291,
+   "a_settimana_netto": -0.002335592363430733,
+   "a_operazione_lordo": -0.0007827580298247595,
+   "a_operazione_netto": -0.002106612719957132,
+   "notti_pagate": -0.17033125000000002,
+   "notti_incassate": 0.0,
+   "quota_media_effettiva": 1.5,
+   "uscite_non_alle_13": 0,
+   "ordini_in_ora_forte": 0,
+   "leva_massima": 3.0000000000000004,
+   "perdita_dentro_il_giorno": -0.059745165759639174,
+   "giorno_di_quella_perdita": "2022-09-22",
+   "giorno_peggiore_serale": -0.03073711210571417,
+   "quando": "2022-09-22",
+   "giorni_speciali": {
+    "2016-10-07": 0.0,
+    "2019-01-03": 0.0,
+    "2024-08-05": 0.0
+   },
+   "mesi_con_movimento": 67,
+   "mesi_in_guadagno_numero": 25,
+   "per_coppia_somma": {
+    "EURCHF": -0.15162748885013333,
+    "USDCHF": -0.15859436826113227
+   },
+   "per_coppia_anno": {
+    "EURCHF": {
+     "2016": -0.08747802446971016,
+     "2017": -0.05092319379448033,
+     "2018": 0.0010782916827295134,
+     "2019": 0.026587719408578615,
+     "2020": -0.0230864248257666,
+     "2021": 0.010623608805791836,
+     "2022": 0.04618790508268603,
+     "2023": -0.02334023126242164,
+     "2024": -0.05127713947754059
+    },
+    "USDCHF": {
+     "2016": -0.11431177575024684,
+     "2017": 0.04700262249619108,
+     "2018": 0.002769697557291852,
+     "2019": -0.0018598917227379693,
+     "2020": 0.05775177561580266,
+     "2021": -0.014265492222279384,
+     "2022": -0.046250293680058015,
+     "2023": -0.02153734687055682,
+     "2024": -0.06789366368453885
+    }
+   },
+   "somma_serie": -0.3102218571112677,
+   "cinque_mesi_migliori_somma": 0.21959502973445,
+   "somma_mesi": -0.3141105866674576,
+   "differenza_doppia": {
+    "scritta": "esame intero: no (netto non positivo; anni in perdita 2016, 2017, 2021, 2022, 2023, 2024; t robusto -1.41 sotto 3; probabilit\u00e0 0.03 sotto 0,80)",
+    "sharpe": -0.47019722679303255,
+    "t_robusto": -1.409385530795238,
+    "probabilita": 0.03470604439359091,
+    "rendimento_annuo": -0.03980727034136111,
+    "discesa_max": -0.32744803939511,
+    "anni_in_perdita": [
+     2016,
+     2017,
+     2021,
+     2022,
+     2023,
+     2024
+    ]
+   }
+  },
+  "C": {
+   "scritta": "esame intero: no (netto non positivo; anni in perdita 2016, 2017, 2018, 2019, 2023, 2024; t robusto -0.57 sotto 3; probabilit\u00e0 0.17 sotto 0,80)",
+   "sharpe": -0.18958606333119996,
+   "t_robusto": -0.5682718639619638,
+   "probabilita": 0.1686769028145177,
+   "rendimento_annuo": -0.010939508211042281,
+   "discesa_max": -0.20913803983136037,
+   "per_anno": {
+    "2016": -0.1112360050401715,
+    "2017": -0.06267270620788978,
+    "2018": 0.0,
+    "2019": -0.035910162383689936,
+    "2020": 0.050623897318163635,
+    "2021": 0.0027880443104983943,
+    "2022": 0.07060074050995802,
+    "2023": 0.0,
+    "2024": 0.0
+   },
+   "anni_in_perdita": [
+    2016,
+    2017,
+    2018,
+    2019,
+    2023,
+    2024
+   ],
+   "mesi_in_guadagno": 10.185185185185185,
+   "giorni_efficaci": 2336,
+   "guadagno_totale": -0.09410224654804877,
+   "anni_fermi": [
+    2018,
+    2023,
+    2024
+   ],
+   "venerdi_con_segnale": 53,
+   "operazioni": 42,
+   "settimane_in_posizione": 53,
+   "somme_sul_conto": {
+    "lordo": -0.029507094542539372,
+    "differenza": -0.011002791914836604,
+    "scarto": -0.0025203846718042902,
+    "tassi": -0.025040625,
+    "margine": -0.0231875,
+    "netto": -0.09125839612918026
+   },
+   "a_settimana_lordo": -0.0005567376328781013,
+   "a_settimana_netto": -0.0017218565307392502,
+   "a_operazione_lordo": -0.00046836658004030713,
+   "a_operazione_netto": -0.0014485459703044482,
+   "notti_pagate": -0.04822812500000001,
+   "notti_incassate": 0.0,
+   "quota_media_effettiva": 1.5,
+   "uscite_non_alle_13": 0,
+   "ordini_in_ora_forte": 0,
+   "leva_massima": 3.0000000000000004,
+   "perdita_dentro_il_giorno": -0.02932329299857228,
+   "giorno_di_quella_perdita": "2020-03-10",
+   "giorno_peggiore_serale": -0.025594017597843632,
+   "quando": "2020-08-19",
+   "giorni_speciali": {
+    "2016-10-07": 0.0,
+    "2019-01-03": 0.0,
+    "2024-08-05": 0.0
+   },
+   "mesi_con_movimento": 27,
+   "mesi_in_guadagno_numero": 11,
+   "per_coppia_somma": {
+    "EURCHF": -0.03638598836675115,
+    "USDCHF": -0.050704363155333394
+   },
+   "per_coppia_anno": {
+    "EURCHF": {
+     "2016": -0.029111751517408885,
+     "2017": -0.04205947265706383,
+     "2018": 0.0,
+     "2019": 0.0022587790058364184,
+     "2020": -0.023599935303262903,
+     "2021": -0.0024876234843172113,
+     "2022": 0.05861401558946527,
+     "2023": 0.0,
+     "2024": 0.0
+    },
+    "USDCHF": {
+     "2016": -0.087152581960908,
+     "2017": -0.021006452703747056,
+     "2018": 0.0,
+     "2019": -0.03793115762184353,
+     "2020": 0.07753224638729571,
+     "2021": 0.005814818867095814,
+     "2022": 0.012038763876773682,
+     "2023": 0.0,
+     "2024": 0.0
+    }
+   },
+   "somma_serie": -0.08709035152208378,
+   "cinque_mesi_migliori_somma": 0.1911843362768948,
+   "somma_mesi": -0.08807466039369116,
+   "differenza_doppia": {
+    "scritta": "esame intero: no (netto non positivo; anni in perdita 2016, 2017, 2018, 2019, 2023, 2024; t robusto -0.64 sotto 3; probabilit\u00e0 0.15 sotto 0,80)",
+    "sharpe": -0.213377205696492,
+    "t_robusto": -0.6395842620367648,
+    "probabilita": 0.14750891117000614,
+    "rendimento_annuo": -0.012154302462367927,
+    "discesa_max": -0.21220098933431553,
+    "anni_in_perdita": [
+     2016,
+     2017,
+     2018,
+     2019,
+     2023,
+     2024
+    ]
+   }
+  }
+ },
+ "singole": {
+  "EURCHF": {
+   "scritta": "esame intero: no (netto non positivo; anni in perdita 2016, 2017, 2018, 2020, 2021, 2023, 2024; t robusto -1.06 sotto 3; probabilit\u00e0 0.01 sotto 0,80)",
+   "sharpe": -0.3525905596985116,
+   "t_robusto": -1.056867214048487,
+   "probabilita": 0.006391262828828358,
+   "rendimento_annuo": -0.007516637669353177,
+   "discesa_max": -0.07633322432001721,
+   "anni_in_perdita": [
+    2016,
+    2017,
+    2018,
+    2020,
+    2021,
+    2023,
+    2024
+   ],
+   "mesi_in_guadagno": 15.74074074074074,
+   "guadagno_totale": -0.06554255628672823,
+   "operazioni": 39,
+   "settimane_in_posizione": 78,
+   "somme_sul_conto": {
+    "lordo": -0.033636796947868704,
+    "differenza": -0.00652514883971422,
+    "scarto": -0.0015590881861064177,
+    "tassi": -0.013405555555555554,
+    "margine": -0.011375,
+    "netto": -0.0665015895292449
+   },
+   "a_settimana_lordo": -0.0004312409865111372,
+   "a_settimana_netto": -0.0008525844811441654,
+   "a_operazione_lordo": -0.0008624819730222744,
+   "a_operazione_netto": -0.0017051689622883308,
+   "notti_pagate": -0.024780555555555556,
+   "notti_incassate": 0.0,
+   "quota_media_effettiva": 1.0,
+   "uscite_non_alle_13": 0,
+   "ordini_in_ora_forte": 0
+  },
+  "USDCHF": {
+   "scritta": "esame intero: no (netto non positivo; anni in perdita 2016, 2017, 2018, 2019, 2023, 2024; t robusto -1.20 sotto 3; probabilit\u00e0 0.00 sotto 0,80)",
+   "sharpe": -0.40046344537481204,
+   "t_robusto": -1.2003630675859034,
+   "probabilita": 0.004092980666309156,
+   "rendimento_annuo": -0.013132860896318155,
+   "discesa_max": -0.12263525044884449,
+   "anni_in_perdita": [
+    2016,
+    2017,
+    2018,
+    2019,
+    2023,
+    2024
+   ],
+   "mesi_in_guadagno": 17.59259259259259,
+   "guadagno_totale": -0.11199273309098723,
+   "operazioni": 39,
+   "settimane_in_posizione": 78,
+   "somme_sul_conto": {
+    "lordo": -0.06373683718325884,
+    "differenza": -0.006763450000000217,
+    "scarto": -0.0015603017440313787,
+    "tassi": -0.03165277777777778,
+    "margine": -0.011375,
+    "netto": -0.11508836670506821
+   },
+   "a_settimana_lordo": -0.0008171389382469082,
+   "a_settimana_netto": -0.0014754918808342079,
+   "a_operazione_lordo": -0.0016342778764938165,
+   "a_operazione_netto": -0.0029509837616684157,
+   "notti_pagate": -0.04302777777777779,
+   "notti_incassate": 0.0,
+   "quota_media_effettiva": 1.0,
+   "uscite_non_alle_13": 0,
+   "ordini_in_ora_forte": 0
+  },
+  "GBPCHF": {
+   "scritta": "esame intero: no (netto non positivo; anni in perdita 2017, 2018, 2019, 2023, 2024; t robusto -0.17 sotto 3; probabilit\u00e0 0.08 sotto 0,80)",
+   "sharpe": -0.06181607834966453,
+   "t_robusto": -0.16515957690086763,
+   "probabilita": 0.07716242854121881,
+   "rendimento_annuo": -0.0034661481183841936,
+   "discesa_max": -0.11628005256283214,
+   "anni_in_perdita": [
+    2017,
+    2018,
+    2019,
+    2023,
+    2024
+   ],
+   "mesi_in_guadagno": 17.59259259259259,
+   "guadagno_totale": -0.03071452647260775,
+   "operazioni": 39,
+   "settimane_in_posizione": 78,
+   "somme_sul_conto": {
+    "lordo": 0.026265732520731437,
+    "differenza": -0.008804780292065231,
+    "scarto": -0.0015567832240853299,
+    "tassi": -0.02856527777777778,
+    "margine": -0.011375,
+    "netto": -0.02403610877319691
+   },
+   "a_settimana_lordo": 0.0003367401605221979,
+   "a_settimana_netto": -0.00030815524068201165,
+   "a_operazione_lordo": 0.0006734803210443959,
+   "a_operazione_netto": -0.0006163104813640232,
+   "notti_pagate": -0.03994027777777778,
+   "notti_incassate": 0.0,
+   "quota_media_effettiva": 0.9999999999999998,
+   "uscite_non_alle_13": 0,
+   "ordini_in_ora_forte": 0
+  },
+  "AUDCHF": {
+   "scritta": "esame intero: no (netto non positivo; anni in perdita 2016, 2017, 2018, 2019, 2020, 2022; t robusto -0.65 sotto 3; probabilit\u00e0 0.03 sotto 0,80)",
+   "sharpe": -0.24064764650256817,
+   "t_robusto": -0.6481354692826611,
+   "probabilita": 0.026805309410046014,
+   "rendimento_annuo": -0.011212379962501684,
+   "discesa_max": -0.16208386697353927,
+   "anni_in_perdita": [
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2022
+   ],
+   "mesi_in_guadagno": 16.666666666666664,
+   "guadagno_totale": -0.0963452817690964,
+   "operazioni": 39,
+   "settimane_in_posizione": 78,
+   "somme_sul_conto": {
+    "lordo": -0.04249571018466066,
+    "differenza": -0.012435007715049564,
+    "scarto": -0.001559678948804178,
+    "tassi": -0.029040277777777776,
+    "margine": -0.011375,
+    "netto": -0.09690567462629217
+   },
+   "a_settimana_lordo": -0.0005448167972392392,
+   "a_settimana_netto": -0.0012423804439268226,
+   "a_operazione_lordo": -0.0010896335944784784,
+   "a_operazione_netto": -0.002484760887853645,
+   "notti_pagate": -0.04041527777777778,
+   "notti_incassate": 0.0,
+   "quota_media_effettiva": 1.0,
+   "uscite_non_alle_13": 0,
+   "ordini_in_ora_forte": 0
+  },
+  "CADCHF": {
+   "scritta": "esame intero: no (netto non positivo; anni in perdita 2016, 2018, 2019, 2022, 2024; t robusto -0.44 sotto 3; probabilit\u00e0 0.03 sotto 0,80)",
+   "sharpe": -0.149623092893772,
+   "t_robusto": -0.43602509807363987,
+   "probabilita": 0.03402125175888695,
+   "rendimento_annuo": -0.00622522663245495,
+   "discesa_max": -0.10034103555050289,
+   "anni_in_perdita": [
+    2016,
+    2018,
+    2019,
+    2022,
+    2024
+   ],
+   "mesi_in_guadagno": 16.666666666666664,
+   "guadagno_totale": -0.05456116657419452,
+   "operazioni": 39,
+   "settimane_in_posizione": 78,
+   "somme_sul_conto": {
+    "lordo": 0.0026055588745146244,
+    "differenza": -0.01160785752667874,
+    "scarto": -0.001557841775292173,
+    "tassi": -0.030097222222222227,
+    "margine": -0.011375,
+    "netto": -0.05203236264967851
+   },
+   "a_settimana_lordo": 3.3404600955315696e-05,
+   "a_settimana_netto": -0.0006670815724317757,
+   "a_operazione_lordo": 6.680920191063085e-05,
+   "a_operazione_netto": -0.0013341631448635517,
+   "notti_pagate": -0.041472222222222216,
+   "notti_incassate": 0.0,
+   "quota_media_effettiva": 1.0,
+   "uscite_non_alle_13": 0,
+   "ordini_in_ora_forte": 0
+  },
+  "NZDCHF": {
+   "scritta": "esame intero: no (anni in perdita 2016, 2018, 2019; t robusto 0.65 sotto 3; probabilit\u00e0 0.22 sotto 0,80)",
+   "sharpe": 0.21818186052188038,
+   "t_robusto": 0.6539859016158697,
+   "probabilita": 0.21608746669440781,
+   "rendimento_annuo": 0.008182886579439108,
+   "discesa_max": -0.09546314245280507,
+   "anni_in_perdita": [
+    2016,
+    2018,
+    2019
+   ],
+   "mesi_in_guadagno": 22.22222222222222,
+   "guadagno_totale": 0.07596820961196382,
+   "operazioni": 39,
+   "settimane_in_posizione": 78,
+   "somme_sul_conto": {
+    "lordo": 0.14328748071502553,
+    "differenza": -0.014513874359136479,
+    "scarto": -0.0015523306288684176,
+    "tassi": -0.03803472222222223,
+    "margine": -0.011375,
+    "netto": 0.07781155350479842
+   },
+   "a_settimana_lordo": 0.0018370189835259683,
+   "a_settimana_netto": 0.0009975840192922873,
+   "a_operazione_lordo": 0.0036740379670519366,
+   "a_operazione_netto": 0.0019951680385845746,
+   "notti_pagate": -0.04940972222222223,
+   "notti_incassate": 0.0,
+   "quota_media_effettiva": 1.0000000000000004,
+   "uscite_non_alle_13": 0,
+   "ordini_in_ora_forte": 0
+  },
+  "CHFJPY": {
+   "scritta": "esame intero: no (anni in perdita 2018, 2019; t robusto 1.71 sotto 3; probabilit\u00e0 0.60 sotto 0,80)",
+   "sharpe": 0.5712068203064061,
+   "t_robusto": 1.7121552015996147,
+   "probabilita": 0.602281594835898,
+   "rendimento_annuo": 0.023621733049076887,
+   "discesa_max": -0.07931251523284144,
+   "anni_in_perdita": [
+    2018,
+    2019
+   ],
+   "mesi_in_guadagno": 27.77777777777778,
+   "guadagno_totale": 0.23338735081381023,
+   "operazioni": 39,
+   "settimane_in_posizione": 78,
+   "somme_sul_conto": {
+    "lordo": 0.23268399795468445,
+    "differenza": -0.007471457307884666,
+    "scarto": -0.0015570943728570256,
+    "tassi": 0.0007236111111111137,
+    "margine": -0.011375,
+    "netto": 0.21300405738505387
+   },
+   "a_settimana_lordo": 0.002983128178906211,
+   "a_settimana_netto": 0.002730821248526332,
+   "a_operazione_lordo": 0.005966256357812422,
+   "a_operazione_netto": 0.005461642497052663,
+   "notti_pagate": -0.014330555555555551,
+   "notti_incassate": 0.003679166666666667,
+   "quota_media_effettiva": 1.0,
+   "uscite_non_alle_13": 0,
+   "ordini_in_ora_forte": 0
+  }
+ },
+ "movimento": {
+  "gruppo_media": -0.0006841486362635268,
+  "gruppo_mediana": -2.4716991382789377e-05,
+  "gruppo_favorevoli": 0.5,
+  "gruppo_n": 156,
+  "per_coppia": {
+   "AUDCHF": -0.0006471637415834831,
+   "CADCHF": -6.0036321345364624e-05,
+   "CHFJPY": 0.0030652558992391435,
+   "EURCHF": -0.00044803261531375,
+   "GBPCHF": 0.00029947229975834923,
+   "NZDCHF": 0.0017631551521564376,
+   "USDCHF": -0.0009202646572133034
+  },
+  "gruppo_per_anno": {
+   "2016": -0.0039657275309833056,
+   "2017": -0.0017568701993285584,
+   "2019": -0.0035267074395928613,
+   "2020": 0.001108014107418409,
+   "2021": 0.0006955901933730635,
+   "2022": 0.003312521435563265,
+   "2023": -0.0005618936389028134,
+   "2024": -0.002579055544907761
+  }
+ }
+}
