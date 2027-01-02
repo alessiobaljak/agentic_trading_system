@@ -49,12 +49,12 @@ L'archivio pubblico di FXCM dà vendita **e** acquisto minuto per minuto (`../se
 | USDJPY, agosto 2018 | 0,22 | 0,15 | 0,47 |
 
 Differenza e commissione vanno prese dallo stesso intermediario: **la tabella resta**, al massimo un po' prudente (molto su dollaro-yen). Non è confrontata sugli incroci, che la copia pubblica di Dukascopy non ha. Le prove 1-41 rifatte con le spese di prezzo al 40% coprono comunque anche il caso FXCM: nessuna passa tranne la B della 1.
-2. **La prova 1 con i prezzi di FXCM al minuto esatto di ogni ordine** (`prova_uno_fxcm.py`, `prova_uno_fxcm.csv`; 1.232 operazioni su 1.248 con il prezzo di FXCM), 5 volte il conto, 2016-2024:
+2. **La prova 1 con i prezzi di FXCM al minuto esatto di ogni ordine, rifatta e corretta dal revisore** (`../../revisioni/2027-01-02-prova-001-B.md`, PASS). Il mio primo conto (`prova_uno_fxcm.py`, +8,8% l'anno, t 2,98) partiva dalle operazioni salvate e saltava 19 scadenze del 2023 in cui a HistData mancava il prezzo ma a FXCM no: **il numero giusto è +7,9% l'anno, t 2,64**. Versione B, 5 volte il conto, tutte le 643 scadenze con un prezzo:
 
-| Scarto per ordine | Versione A (fissata) | Versione B |
-|---|---|---|
-| 0,002% (quello delle prove) | +3,2% l'anno, in perdita 2016 e 2018, t 1,44 | **+8,8%, in perdita solo il 2018 (−3,0%), t 2,98, probabilità 1,00, discesa 7,6%** |
-| 0,001% | +4,0%, in perdita 2018, t 1,77 | +10,5%, in perdita 2018 (−1,5%), t 3,50 |
-| nessuno | +4,8%, in perdita 2018, t 2,10 | +12,2%, nessun anno in perdita, t 4,02 |
+| Scarto per ordine | L'anno | Anni in perdita | t |
+|---|---|---|---|
+| 0,002% (quello delle prove) | **+7,9%** | 2018 (−3,0%) | **2,64** |
+| 0,001% | +9,7% | 2018 | 3,17 |
+| nessuno | +11,4% | nessuno | 3,69 |
 
-Per anno, B con lo scarto delle prove: +7,6, +15,7, −3,0, +8,0, +16,0, +5,6, +11,7, +7,9, +10,8%; 63 mesi in guadagno su 100. **Non passa l'esame**: manca un anno (il 2018) e il t è a un soffio. La B era una delle tre versioni scritte prima del calcolo, ma la versione che doveva decidere era la A; è stata guardata tre volte con spese diverse. Va al revisore.
+Per anno con lo scarto delle prove: +7,5, +15,6, −3,0, +8,0, +15,9, +5,6, +11,6, +0,8, +10,8%. **Non passa l'esame**: mancano un anno e il t. La versione che doveva decidere era la A (+3,2%, in perdita 2016 e 2018, t 1,44). Già con le spese corrette di stamattina la B dava +8,5%: era stata scartata per la verifica sul 2000-2015, anni che il proprietario ha detto di non usare. La scelta se aprire il 2025-2026 è sua (`domande/forex.json`, `scadenze-giapponesi`).

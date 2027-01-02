@@ -20,3 +20,10 @@
 19. **Coppia o giorno che manca nel periodo nuovo e calcolo che va avanti**: `dati.minuti` con più anni usa quelli che trova; l'uscita scivola al primo prezzo dopo, anche di giorni (apertura 028). Togliere apposta un file e il giorno di una decisione, guardare saltate e durata massima.
 20. **Permesso che controlla la presenza e non il senso**: una risposta «no» vale come sì, un PASS su un'altra cosa vale come PASS su questa (`vault.eccezione`, `segna_apertura`). Provare sempre la risposta contraria e il rapporto sbagliato (`apertura_028_blocco`).
 21. **Una fonte che si ferma per una sola colonna** (tassi, `ffill`): pesa di più dove quella colonna sceglie le posizioni. Guardare l'ultimo giorno di ogni valuta.
+22. **Conto rifatto con una fonte nuova partendo dalle operazioni vecchie**: eredita i giorni saltati per i buchi della prima fonte (prova 1, 19 giorni del 2023, da +7,9 a +0,8%). Ripartire sempre dal calendario della regola (`p001_conti`).
+23. **«Apertura del minuto» vuol dire due cose**: HistData è il primo scambio dopo l'ora, FXCM è la chiusura del minuto prima (prezzo in vigore all'ora). Nei minuti che saltano fanno fino a 17 punti base. Controllo `p001_etichette`.
+24. **Prezzo che dura uno o due secondi** (cambi di riferimento: Tokyo 9:55, forse Londra 16:00 e Francoforte 14:15): uno scarto fisso non lo vede. Misurare il ritardo da 0 a 60 secondi sugli scambi veri (`p001_scambi`).
+25. **Soglia delle versioni che sparisce**: `esame.soglia_versioni` toglie dalla dispersione chi ha t semplice oltre 3, anche in guadagno; restano versioni simili e la soglia va a zero. Confrontare con la dispersione del puro caso.
+26. **Due fonti che sono la stessa**: dal 2019 gli scambi di HistData sono quelli di Dukascopy. Una conferma fra loro non vale; FXCM è indipendente. I suoi due prezzi a volte sono rovesciati (11% dei casi alle 9:55): mettere un minimo.
+27. **Dati cinesi delle 10:00 di Pechino = 11:00 di Tokyo** (fra il 13 e il 21): mancano fra le ore con la spesa per 3.
+28. **Giorni senza prezzi riempiti con la spesa media**: il 25 dicembre la differenza vera può essere 10 volte la tabella; contare a parte i giorni di ripiego.
