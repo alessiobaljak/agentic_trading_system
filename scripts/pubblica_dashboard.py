@@ -5,11 +5,12 @@ Ignored Build Step). Tre sessioni e la macchina fanno 300-400 salvataggi al gior
 
 Come funziona, su un ramo solo:
 * in `dashboard/vercel.json` le pubblicazioni sono **spente** (`git.deploymentEnabled: false`): un salvataggio normale non arriva a Vercel;
-* `.github/workflows/pubblica_dashboard.yml` lancia questo programma ogni due ore fra le 05:35 e le 21:35 UTC, e a mano per le urgenze. Se `dashboard/` è cambiata dall'ultima
+* `.github/workflows/pubblica_dashboard.yml` lancia questo programma quando finiscono i test di un salvataggio (gli orari di GitHub da soli saltano: il 1° gennaio un lavoro «ogni due ore» è
+  partito tre volte), e a mano per le urgenze. Da solo pubblica **al massimo ogni ``PAUSA_MIN`` minuti, fra le ``ORE`` UTC**; a mano subito. Se `dashboard/` è cambiata dall'ultima
   pubblicazione riuscita salva un commit con l'interruttore acceso, aspetta che Vercel lo prenda e ne salva subito un altro con l'interruttore spento;
 * **tetto**: mai più di ``TETTO`` pubblicazioni di questo lavoro in 24 ore, urgenze comprese, e niente se in tutto sono già ``LIMITE``. Se Vercel rifiuta, ci riprova il giro dopo: la pubblicazione porta sempre online tutto quello rimasto fermo.
 
-Uso (lo fa GitHub): python3 -m scripts.pubblica_dashboard [--prova]   (--prova: dice che cosa farebbe e non tocca niente)."""
+Uso (lo fa GitHub): python3 -m scripts.pubblica_dashboard [--da-solo] [--prova]   (--da-solo: rispetta pausa e ore, e con --prova dice solo se è ora; --prova non tocca niente)."""
 from __future__ import annotations
 
 import argparse
@@ -25,6 +26,7 @@ RADICE = Path(__file__).resolve().parents[1]
 VERCEL = RADICE / "dashboard" / "vercel.json"
 REPO, RAMO = "alessiobaljak/agentic_trading_system", "claude/brave-albattani-1b12fv"
 TETTO, LIMITE, TITOLO = 20, 80, "dashboard: pubblicazione"
+PAUSA_MIN, ORE = 115, range(5, 22)
 FUORI = (":(exclude)dashboard/vercel.json", ":(exclude)dashboard/app/data/agenti.json")      # da soli non meritano una pubblicazione: l'elenco degli agenti la pagina lo completa da sé
 
 
@@ -52,6 +54,15 @@ def nelle_ultime_24_ore(pubblicazioni: list, adesso: datetime) -> int:
 
 def di_questo_lavoro(pubblicazioni: list) -> list:
     return [p for p in pubblicazioni if git("log", "-1", "--format=%s", p["sha"], ok=False).stdout.startswith(TITOLO)]
+
+
+def e_ora(pubblicazioni: list, adesso: datetime) -> str:
+    """"" = da solo può pubblicare; altrimenti il motivo per cui aspetta (ore di notte, o pausa dall'ultima, riuscita o no)."""
+    if adesso.hour not in ORE:
+        return f"di notte no: si pubblica fra le {ORE[0]:02d}:00 e le {ORE[-1]:02d}:59 UTC"
+    ultima = max((datetime.fromisoformat(p["created_at"].replace("Z", "+00:00")) for p in pubblicazioni), default=None)
+    minuti = (adesso - ultima).total_seconds() / 60 if ultima else 1e9
+    return "" if minuti >= PAUSA_MIN else f"l'ultima è di {minuti:.0f} minuti fa, se ne aspettano {PAUSA_MIN}"
 
 
 def decidi(cambiata: bool, fatte: int, in_tutto: int = 0) -> str:
@@ -112,8 +123,17 @@ def esito(sha: str, attesa_s: int, finale: bool) -> tuple:
 def main() -> int:
     p = argparse.ArgumentParser()
     p.add_argument("--prova", action="store_true")
+    p.add_argument("--da-solo", action="store_true")
     a = p.parse_args()
     tutte = api("deployments?environment=Production&per_page=100")
+    if a.da_solo:
+        aspetta = e_ora(tutte, datetime.now(timezone.utc))
+        if os.getenv("GITHUB_OUTPUT"):
+            with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as h:
+                h.write(f"ora={'no' if aspetta else 'si'}\n")
+        if aspetta or a.prova:
+            print(aspetta or "è ora")
+            return 0
     sha = ultima_riuscita(tutte)
     adesso = datetime.now(timezone.utc)
     in_tutto = nelle_ultime_24_ore(tutte, adesso)
