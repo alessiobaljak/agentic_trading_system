@@ -1,0 +1,162 @@
+{
+ "V0": {
+  "misure": {
+   "giorni": 2241,
+   "annuo_somma": 0.14473019359726533,
+   "annuo_composto": 0.1444652837413405,
+   "volatilita": 0.13954172881938395,
+   "sharpe": 1.037182173546073,
+   "discesa_max": -0.229100640669211,
+   "asimmetria": -0.4877333254252439,
+   "curtosi": 7.7967468106432065,
+   "giorni_in_guadagno": 0.537260151717983,
+   "media_per_notte": 0.0005743261650685132
+  },
+  "giorni": 2241,
+  "giorni_efficaci": 2760,
+  "t_dell_esame": 3.432490266750005,
+  "t_giorni_veri": 3.0929699574733602,
+  "probabilita_senza_sconto_giorni_veri": 0.9987913789696959,
+  "sconto": {
+   "versioni": 3,
+   "probabilita": 0.9963572487866464,
+   "probabilita_senza": 0.9996195613627591
+  },
+  "prob_battere_spy": 0.7721548429415009,
+  "giudizio": {
+   "passa": false,
+   "motivi": [
+    "1 anni in perdita (2022), al massimo 0"
+   ],
+   "anni_in_perdita": [
+    2022
+   ],
+   "scritta": "esame intero: no (1 anni in perdita (2022), al massimo 0)"
+  },
+  "anni_composto_in_perdita": [
+   2018,
+   2022
+  ]
+ },
+ "V1": {
+  "misure": {
+   "giorni": 2241,
+   "annuo_somma": 0.10429467627823065,
+   "annuo_composto": 0.09713911597168212,
+   "volatilita": 0.1515942918760154,
+   "sharpe": 0.6879855104539838,
+   "discesa_max": -0.24140811781043536,
+   "asimmetria": -1.1125326610932533,
+   "curtosi": 18.69361642852505,
+   "giorni_in_guadagno": 0.5345827755466309,
+   "media_per_notte": 0.0004138677630088518
+  },
+  "giorni": 2241,
+  "giorni_efficaci": 2853,
+  "t_dell_esame": 2.314887592476895,
+  "t_giorni_veri": 2.05163429268737,
+  "probabilita_senza_sconto_giorni_veri": 0.9770086988540759,
+  "sconto": {
+   "versioni": 3,
+   "probabilita": 0.9503686960133259,
+   "probabilita_senza": 0.9878299529980289
+  },
+  "prob_battere_spy": 0.39239649173979363,
+  "giudizio": {
+   "passa": false,
+   "motivi": [
+    "t robusto 2.31 sotto 3",
+    "2 anni in perdita (2018, 2022), al massimo 0"
+   ],
+   "anni_in_perdita": [
+    2018,
+    2022
+   ],
+   "scritta": "esame intero: no (t robusto 2.31 sotto 3; 2 anni in perdita (2018, 2022), al massimo 0)"
+  },
+  "anni_composto_in_perdita": [
+   2018,
+   2022
+  ]
+ },
+ "V2": {
+  "misure": {
+   "giorni": 2241,
+   "annuo_somma": 0.12185164329666222,
+   "annuo_composto": 0.11891132607076704,
+   "volatilita": 0.13746232647941595,
+   "sharpe": 0.8864366435330824,
+   "discesa_max": -0.2781132413346199,
+   "asimmetria": -0.5239883849608273,
+   "curtosi": 8.168803769736876,
+   "giorni_in_guadagno": 0.5314591700133868,
+   "media_per_notte": 0.0004835382670502469
+  },
+  "giorni": 2241,
+  "giorni_efficaci": 2568,
+  "t_dell_esame": 2.8297296145577997,
+  "t_giorni_veri": 2.643433311505479,
+  "probabilita_senza_sconto_giorni_veri": 0.9953110865477351,
+  "sconto": {
+   "versioni": 3,
+   "probabilita": 0.9876874525567434,
+   "probabilita_senza": 0.9972915406439162
+  },
+  "prob_battere_spy": 0.6200819645053636,
+  "giudizio": {
+   "passa": false,
+   "motivi": [
+    "t robusto 2.83 sotto 3",
+    "2 anni in perdita (2018, 2022), al massimo 0"
+   ],
+   "anni_in_perdita": [
+    2018,
+    2022
+   ],
+   "scritta": "esame intero: no (t robusto 2.83 sotto 3; 2 anni in perdita (2018, 2022), al massimo 0)"
+  },
+  "anni_composto_in_perdita": [
+   2018,
+   2022
+  ]
+ },
+ "originale": {
+  "misure": {
+   "giorni": 2241,
+   "annuo_somma": 0.15844681929178708,
+   "annuo_composto": 0.1612290623780932,
+   "volatilita": 0.13351228551044095,
+   "sharpe": 1.186758347263827,
+   "discesa_max": -0.16630615488893585,
+   "asimmetria": -0.35935913429334876,
+   "curtosi": 8.077560702899511,
+   "giorni_in_guadagno": 0.5220883534136547,
+   "media_per_notte": 0.0006287572194118535
+  },
+  "giorni": 2241,
+  "giorni_efficaci": 2997,
+  "t_dell_esame": 4.092657448793088,
+  "t_giorni_veri": 3.539019478437557,
+  "probabilita_senza_sconto_giorni_veri": 0.9997445225592202,
+  "sconto": {
+   "versioni": 3,
+   "probabilita": 0.9991095797310758,
+   "probabilita_senza": 0.9999707507992437
+  },
+  "prob_battere_spy": 0.881949120123392,
+  "giudizio": {
+   "passa": false,
+   "motivi": [
+    "1 anni in perdita (2018), al massimo 0"
+   ],
+   "anni_in_perdita": [
+    2018
+   ],
+   "scritta": "esame intero: no (1 anni in perdita (2018), al massimo 0)"
+  },
+  "anni_composto_in_perdita": [
+   2018,
+   2022
+  ]
+ }
+}
