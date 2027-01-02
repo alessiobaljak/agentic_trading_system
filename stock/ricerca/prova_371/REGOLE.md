@@ -71,5 +71,5 @@ Si apre solo dopo lettura, esame e PASS del revisore, con lo stesso codice e la 
 Lordo che se ne va in spese (il portafoglio si rigira quasi ogni giorno); il ritorno del residuo che avviene di notte, prima della nostra asta; una perdita in un anno di rotazioni violente (2020, 2021); B che
 funziona e A no (il guadagno sta nella dispersione, che 10.000 $ non comprano); le cinque reti che non si somigliano (allora è rumore).
 
-## Aggiunta del 2 gennaio 2027, 16:30 UTC: la base del proprietario (prima del giudizio)
+## Aggiunta del 2 gennaio 2027, 16:08 UTC: la base del proprietario (prima del giudizio)
 Il proprietario: «ti ho detto di non perdere negli ultimi 6 anni meglio ancora se dal 2018 , per cui se dal 2021 ad oggi zero anni in rosso [...] questa è la base di partenza». Quindi nell'esame gli anni che bocciano sono quelli **dal 2021**; un anno in perdita fra il 2016 e il 2020 si scrive accanto e non boccia (a parità di tutto il resto è meglio chi non perde dal 2018). Il resto dell'esame non cambia. Lo applica `stock/ricerca/giudizio.py`.
