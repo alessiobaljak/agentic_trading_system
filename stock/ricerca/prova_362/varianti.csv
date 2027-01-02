@@ -1,0 +1,19 @@
+ora_utc,versione,tipo,casi,operazioni,annuo,discesa,sharpe,mesi_su_cento,spy_annuo,spy_discesa,esito
+2027-01-02 12:11,A,versione,1412,953,0.0017,-0.5843,0.103,54.6,0.1441,-0.3372,"esame intero: no (netto non positivo; t robusto -0.00 sotto 3; probabilita' con lo sconto per 2 versioni 0.44 sotto 0,80; 5 anni in perdita (2017, 2018, 2020, 2021, 2022), al massimo 0)"
+2027-01-02 12:11,A,"informazione: senza i 10 migliori",,948,-0.0721,-0.6948,-0.333,53.7,0.1441,-0.3372,non decide
+2027-01-02 12:11,A,"informazione: scarto 0,05% sulle azioni",,953,-0.0180,-0.6016,-0.002,52.8,0.1441,-0.3372,non decide
+2027-01-02 12:11,A,"informazione: prestito zero",,953,0.0210,-0.5655,0.205,55.6,0.1441,-0.3372,non decide
+2027-01-02 12:11,A,"informazione: prestito cinque volte",,953,-0.0583,-0.6267,-0.226,50.0,0.1441,-0.3372,non decide
+2027-01-02 12:11,A,"informazione: debito compensato",,953,0.0018,-0.5841,0.103,54.6,0.1441,-0.3372,non decide
+2027-01-02 12:11,A,"informazione: con i 4 casi di serie sbagliata",,954,0.0028,-0.5821,0.109,55.6,0.1441,-0.3372,non decide
+2027-01-02 12:11,A,"informazione: contanti a zero",,953,-0.0058,-0.5856,0.063,52.8,0.1441,-0.3372,non decide
+2027-01-02 12:11,B,versione,350,342,0.0277,-0.3426,0.289,60.2,0.1441,-0.3372,"esame intero: no (t robusto 0.29 sotto 3; probabilita' con lo sconto per 2 versioni 0.57 sotto 0,80; 4 anni in perdita (2017, 2018, 2021, 2024), al massimo 0)"
+2027-01-02 12:11,B,"informazione: senza i 10 migliori",,333,-0.0394,-0.5006,-0.340,57.4,0.1441,-0.3372,non decide
+2027-01-02 12:11,B,"informazione: scarto 0,05% sulle azioni",,342,0.0205,-0.3553,0.229,56.5,0.1441,-0.3372,non decide
+2027-01-02 12:11,B,"informazione: prestito zero",,342,0.0349,-0.3290,0.347,60.2,0.1441,-0.3372,non decide
+2027-01-02 12:11,B,"informazione: prestito cinque volte",,342,0.0026,-0.3884,0.081,56.5,0.1441,-0.3372,non decide
+2027-01-02 12:11,B,"informazione: debito compensato",,342,0.0277,-0.3427,0.289,60.2,0.1441,-0.3372,non decide
+2027-01-02 12:11,B,"informazione: con i 4 casi di serie sbagliata",,342,0.0277,-0.3426,0.289,60.2,0.1441,-0.3372,non decide
+2027-01-02 12:11,B,"informazione: contanti a zero",,342,0.0112,-0.3424,0.153,49.1,0.1441,-0.3372,non decide
+2027-01-02 12:18,A,"informazione: senza il doppione CUK 2020 (aggiunta dopo i rendimenti)",1411,952,-0.0042,-0.5821,0.070,55.6,0.1441,-0.3372,non decide
+2027-01-02 12:18,B,"informazione: senza il doppione CUK 2020 (aggiunta dopo i rendimenti)",349,341,0.0222,-0.3388,0.247,60.2,0.1441,-0.3372,non decide
