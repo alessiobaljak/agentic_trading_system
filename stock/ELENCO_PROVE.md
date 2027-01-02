@@ -379,7 +379,7 @@ proprietario del 21 dicembre: rendere più della borsa senza scendere di più, i
 | 359 | Comprare le azioni appena nate prima che i fondi indice debbano farlo | no | B (−8,9% contro 14,4% l'anno) | non aperto |
 | 360 | Seguire i voti dei senatori sulle leggi che toccano un settore | in corso | in coda (casi da contare) | non aperto |
 | 361 | La regola sul VIX con una misura più precisa dei movimenti della borsa | no | C (16,5% contro 15,4% l'anno della borsa, ma meno dell'originale; 2022 in perdita) | non aperto |
-| 362 | Comprare le società appena dopo che hanno venduto azioni nuove | in corso | in calcolo | non aperto |
+| 362 | Comprare le società appena dopo che hanno venduto azioni nuove | no | B, E (0,2% contro 14,4% l'anno: dopo la vendita di azioni nuove il titolo non risale) | non aperto |
 | 363 | Comprare molto in basso le azioni appena crollate, e vendere al recupero | no | B (0,9% contro 14,6% l'anno; discesa −56,3%) | non aperto |
 | 364 | Vendere in alto le fiammate dei titoli più nervosi | no | C, E (0,1% contro 14,8% l'anno; discesa −97,7%, quasi tutta da un titolo solo, GameStop nel 2021) | non aperto |
 | 365 | Un programma che inventa da solo le formule e ne unisce molte | in corso | in calcolo | non aperto |
@@ -387,8 +387,10 @@ proprietario del 21 dicembre: rendere più della borsa senza scendere di più, i
 | 367 | Comprare chi apre molto giù e poi risale al minimo di ieri | in corso | in coda (ferma, serve il sì del proprietario) | non aperto |
 | 368 | Un modello che impara quali azioni si muovono insieme e chi si muove prima | in corso | in calcolo | non aperto |
 | 369 | Tutti gli indicatori tecnici messi insieme a uno, due e tre | no | B, E (2,3% contro 14,4% l'anno: su 42.800 regole, le migliori di ieri domani rendono come il caso) | non aperto |
-| 370 | Una rete che guarda il disegno del grafico e sceglie le azioni | in corso | in calcolo | non aperto |
+| 370 | Una rete che guarda il disegno del grafico e sceglie le azioni | in corso | in coda | non aperto |
 | 371 | Una rete che impara quando un titolo staccato dai suoi simili torna | in corso | in coda | non aperto |
+| 372 | Ricerca libera nei dati: minuti, aste, notti e primi giorni | in corso | in calcolo | non aperto |
+| 373 | Ricerca libera nei dati: tutti i dati del giorno insieme | in corso | in coda | non aperto |
 
 
 ## I numeri della versione migliore di ogni prova (2016-2024)

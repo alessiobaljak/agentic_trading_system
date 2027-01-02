@@ -17,6 +17,10 @@ non ancora calcolate il 31 dicembre 2026; le strategie già nel paper, compreso 
 
 Controlli nel codice: `ricerca/vault.py` (l'apertura), `paper/ordine.py` (il paper rifiuta una linea nuova senza il 2025-2026 passato), `test_regola_di_pietra.py`, `tests/test_prove_indipendenti.py` (le regole dalla 212).
 
+**La ricerca nei dati** (2 gennaio 2027, `REGOLE_COMUNI.md` sezione 4 «Trovare, non indovinare»; il proprietario: «l'obiettivo è trovare, non andare a indovinare ma a trovare»). Dentro il periodo di sviluppo ci sono due pezzi: **anni di ricerca 2016-2020**, dove chi cerca guarda tutto e prova quanto vuole
+(`ricerca/anni_di_ricerca.py`), e **anni di giudizio 2021-2024**, che chi cerca non legge mai: le ricette congelate e salvate le calcola un altro ricercatore, una volta sola (`ricerca/dati_di_giudizio.py`, che si apre solo se le ricette sono in git). Per passare: l'esame di sempre su tutto il 2016-2024 e, sul 2021-2024 da solo, ogni anno in
+guadagno e probabilità da 0,95. Poi revisore, 2025-2026 una volta sola, paper, come per tutte. Controllo: `test_anni_di_ricerca.py`.
+
 **Com'era fino al 29 dicembre 2026, detto onestamente**: gli incarichi della sessione allo scout e ai ricercatori contenevano lezioni e risultati di altre prove (l'ultimo il 28 dicembre, prove 206-209); la 210 è nata
 guardando i risultati della 143; sul 2025-2026 il 17 dicembre si è aperto per tutte le prove fino alla 85, anche bocciate; dal 26 al 28 dicembre sono entrate nel paper, come «misure», le linee 197 e 208, che non avevano
 fatto questo percorso: il proprietario le ha fatte togliere il 29 dicembre («Si rimuovile»). Le altre strategie già nel paper restano finché il proprietario non decide.

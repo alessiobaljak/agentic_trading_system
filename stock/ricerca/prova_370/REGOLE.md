@@ -44,3 +44,10 @@ In un anno di forte calo la A è coperta quando lo SPY è sotto la media a 200 e
 4. Esame intero (`ricerca/giudizio.py`): nessun anno 2016-2024 in perdita oltre gli interessi, t robusto da 3, probabilità da 0,80.
 **Per passare il 2025-2026** (stesso codice, modelli del 2025 e 2026 addestrati solo sul prima): netto positivo, più dello SPY con discesa non peggiore.
 **La fa fallire**: un punto qui sopra; punteggio che non ordina i rendimenti (il decimo alto non meglio del basso); guadagno tutto nel 2016-2019 o in un anno solo.
+
+## Cambi decisi dalla sessione prima di ogni rendimento (2 gennaio 2027, 12:30 UTC)
+Il ricercatore ha misurato il tempo: 27 modelli (nove anni per tre semi) chiedono almeno 110 ore. Nessun rendimento è stato calcolato. Quindi:
+* **tre modelli invece di nove**, istruiti con quello che c'era prima del 1/1/2016, del 1/1/2019 e del 1/1/2022; ognuno decide fino al modello dopo. È più vicino allo studio, che istruisce una volta sola e poi decide per 19 anni;
+* **un solo seme** (il numero 1);
+* nel 2016 vale la storia che c'è (almeno 39 barre), dal 2017 l'anno di storia come scritto sopra; prima decisione il 4 marzo 2016.
+Tutto il resto non cambia. L'addestramento parte quando i processori si liberano; prima si misura di nuovo il tempo.
