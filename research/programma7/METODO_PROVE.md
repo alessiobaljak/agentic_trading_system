@@ -109,6 +109,8 @@ Chi calcola legge anche `research/programma7/CHI_CALCOLA.md` (errori di programm
 60. **Conto severo**: scarto 0,10% per lato su ogni ordine a mercato, in entrata e in uscita; gli ordini limite si riempiono solo se il prezzo passa il livello di almeno 0,10%. Il funding resta quello vero.
 61. **Il regolamento del 1° gennaio 2025 alle 00:00** è già periodo chiuso: non si conta.
 62. **I valori vicini** (10% e 20% sopra e sotto il numero scelto) li prova il revisore. La «sensibilità alle versioni vicine» nel rapporto di chi calcola è il confronto fra le versioni della prova, non altri calcoli.
+63. **Anche con 10.000 USDT** (il proprietario, 2 gennaio 2027: «se ci sono strategie che richiedono più di 1000 per funzionare dovremmo saperlo»): l'esame si fa sul conto da 1.000; accanto si riporta ogni versione con 10.000 (netto, anni, voto, ordini saltati). Se con 10.000 passa e con 1.000 no, si scrive in cima al rapporto.
+64. **Gruppi sovrapposti** (tenuta di più settimane): peso voluto = somma dei gruppi aperti sul conto del momento, si scambia la differenza netta; all'avvio i gruppi che mancano restano in contanti; un gruppo tiene le sue monete fino alla scadenza. **Lati separati** = contributo di ogni lato dentro lo stesso conto, non due conti.
 
 ## 3. I dati
 ### Già in casa: si leggono con `research/src/lettori.py`, che si ferma da solo al 31 dicembre 2024 (mai aprire `research/data` a mano)
