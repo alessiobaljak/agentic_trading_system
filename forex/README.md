@@ -149,6 +149,7 @@ risultati delle altre, nemmeno di crypto e azioni; vede prima il **2016-2024** (
 * **Gli strumenti sono stati rivisti** il 1° gennaio 2027 (`revisioni/`): ora, prezzi, interessi, dollari ed esame giusti sul 2016-2024; un segnale a caso fa zero prima delle spese e le perde dopo. Oltre la fine delle tabelle `spese.notte` e `spese.differenza` si fermano con un errore.
 * Gli interessi si contano su 360 giorni per tutte le valute; le notti del 25 dicembre e del 1° gennaio non si contano (insieme, 0,9% in più del vero).
 * Dati nuovi di una prova: `ricerca/dati/pNNN/`, mai nel repository.
+* **La differenza alle 16:00 di Londra** (2 gennaio 2027, `ricerca/controllo_spese/cambio_di_londra.py`): fra le 15:55 e le 16:10 non si allarga rispetto alla media dell'ora che usa la tabella. FXCM 2023, 25 coppie, alle 16:01: 1,00 volte la media dell'ora, 1,08 negli ultimi tre giorni del mese (al massimo 1,28, franco contro australiano e neozelandese); Dukascopy agosto 2018 e aprile 2023, 4 coppie: 0,94 e 0,91. La nostra tabella resta sopra tutte e due le fonti su ogni coppia guardata.
 
 ## L'esame
 Guadagno netto positivo dopo tutte le spese; **nessun anno del 2016-2024 in perdita**; t robusto da 3; probabilità che non sia fortuna da 0,80, contando solo le versioni di questa prova (la dispersione si misura sulle versioni con il t fra −3 e +3, come crypto e azioni). Il calcolo copre tutto il 2016-2024. Lo fa `ricerca/esame.py`, che scrive «esame intero: passa» oppure «esame intero: no» con il motivo.
