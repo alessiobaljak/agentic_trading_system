@@ -123,7 +123,7 @@ Stesso codice, gli stessi aggiornamenti mensili dei pesi, dal 1° gennaio 2025 a
 6. Tre operazioni a mano, con almeno un acquisto, una vendita e una notturna sullo yen: ora, minuto vuoto, prezzi, spese.
 7. Nessun istante di decisione o di entrata cade in una finestra con la spesa per 3, tranne le riunioni delle banche centrali.
 
-## Modifica del controllo 15.1 (2 gennaio 2027, 17:56 di Greenwich, prima di ogni rendimento)
+## Modifica del controllo 15.1 (2 gennaio 2027, 17:55 di Greenwich, prima di ogni rendimento)
 La scrive la sessione principale, dopo che chi calcola si è fermato al controllo 15.1 **senza aver calcolato nessun rendimento**. È una scelta fatta dopo aver visto il controllo, e va detta nel rapporto.
 * **Che cosa è successo**: la metà «il minuto più agitato deve cadere all'apertura della borsa» misura un'altra cosa. Nella borsa americana i minuti di chiusura sono spesso più agitati dell'apertura; a Hong Kong e Sydney la serie è quella del contratto a termine, che apre alle 9:15 e alle 9:50. Il legame al minuto della borsa americana è invece massimo a ritardo zero in ogni anno e parte dell'anno.
 * **Che cosa vale adesso**: l'orologio di una guida si giudica solo con l'altra metà, già scritta prima: in ogni anno, e separato fra estate, inverno e settimane fra i due cambi d'ora, il legame al minuto con la coppia più vicina deve essere massimo a ritardo zero o un minuto. Nessuna soglia nuova. La guida che non ci riesce in un anno vale zero in quell'anno, e si scrive; se non ci riesce la borsa americana ci si ferma.
