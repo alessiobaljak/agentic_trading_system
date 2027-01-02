@@ -1,10 +1,10 @@
 # Stato sistema (snapshot)
-_Generato: 2027-01-02 08:53 UTC_
+_Generato: 2027-01-02 08:57 UTC_
 - macchina: non letta qui (lo stato lo fa GitHub): disco, memoria e orologio sono nella risposta «stato» della macchina
 
 ## Il bot (un solo processo: paper, demo e conto vero)
 - stato: **running** (🟢 online)
-- ultimo heartbeat: 2027-01-02 08:53 UTC
+- ultimo heartbeat: 2027-01-02 08:57 UTC
 - DRY_RUN: True
 
 ## Paper F5 (strategie nuove, eseguito dal bot)
@@ -112,14 +112,14 @@ G1, gli ordini:
 
 Valore a fine giornata in USDT (ultimo valore scritto nel giorno; l'ultima riga è in corso):
 
-| giorno | f5 | f5t | f5tc | f5tb | f5tl | g1 | g1t | g1tm | g11 | g1n |
-|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-28 | 996.80 | 1,031.87 | 1,032.59 | 1,031.87 | 1,008.70 | 1,001.52 | 1,037.41 | 1,009.74 | 995.12 | 1,002.45 |
-| 2026-12-29 | 1,046.78 | 1,086.58 | 1,085.24 | 1,086.58 | 1,074.70 | 1,045.65 | 1,098.77 | 1,059.91 | 1,019.53 | 1,046.12 |
-| 2026-12-30 | 1,069.48 | 1,142.62 | 1,144.58 | 1,142.62 | 1,127.79 | 1,061.11 | 1,092.79 | 1,065.93 | 1,025.54 | 1,060.95 |
-| 2026-12-31 | 1,066.99 | 1,128.46 | 1,131.35 | 1,128.46 | 1,114.27 | 1,078.70 | 1,055.54 | 1,066.00 | 1,038.61 | 1,074.45 |
-| 2027-01-01 | 1,036.59 | 1,121.60 | 1,124.61 | 1,121.60 | 1,075.39 | 1,061.08 | 1,009.93 | 1,043.63 | 1,019.73 | 1,052.69 |
-| 2027-01-02 | 1,044.12 | 1,125.15 | 1,127.31 | 1,125.15 | 1,081.97 | 1,052.52 | 979.11 | 1,031.03 | 1,008.27 | 1,042.53 |
+| giorno | f5 | f5t | f5tc | f5tb | f5tl | g1 | g1t | g1tm | g11 | g1n | crolli |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-28 | 996.80 | 1,031.87 | 1,032.59 | 1,031.87 | 1,008.70 | 1,001.52 | 1,037.41 | 1,009.74 | 995.12 | 1,002.45 | — |
+| 2026-12-29 | 1,046.78 | 1,086.58 | 1,085.24 | 1,086.58 | 1,074.70 | 1,045.65 | 1,098.77 | 1,059.91 | 1,019.53 | 1,046.12 | — |
+| 2026-12-30 | 1,069.48 | 1,142.62 | 1,144.58 | 1,142.62 | 1,127.79 | 1,061.11 | 1,092.79 | 1,065.93 | 1,025.54 | 1,060.95 | — |
+| 2026-12-31 | 1,066.99 | 1,128.46 | 1,131.35 | 1,128.46 | 1,114.27 | 1,078.70 | 1,055.54 | 1,066.00 | 1,038.61 | 1,074.45 | — |
+| 2027-01-01 | 1,036.59 | 1,121.60 | 1,124.61 | 1,121.60 | 1,075.39 | 1,061.08 | 1,009.93 | 1,043.63 | 1,019.73 | 1,052.69 | 1,000.00 |
+| 2027-01-02 | 1,044.12 | 1,125.15 | 1,127.31 | 1,125.15 | 1,081.97 | 1,052.52 | 979.11 | 1,031.03 | 1,008.27 | 1,042.53 | 1,000.00 |
 
 ## G1: il demo contro il paper, giorno per giorno
 Equity a fine giorno (l'ultimo valore scritto). Dal 6 novembre il demo lavora come un conto ridotto (280 USDT, dall'8 novembre 1.000), senza gli eventi; le fasi di prima sono in /demo_binance/fasi; con i minimi di Binance la differenza con il paper oscilla di più (prova 148). Gli ultimi 14 giorni: i 41 prima sono nelle risposte «stato» di prima e su Firebase.
@@ -173,7 +173,7 @@ Funding e spese veri, in % dell'equity del giorno (funding: + incassato; spese: 
 - non letto: manca la chiave del conto demo (BINANCE_DEMO_API_KEY nel .env; c'è solo sulla macchina)
 
 ## G1 oggi, moneta per moneta: paper e demo (sola lettura)
-Letto il 2027-01-02 08:53 UTC. In % del conto, paper/demo; + comprato, − venduto. Paper G1: `/paper_g1/posizioni` (l'ultimo ribilancio, ai prezzi di allora); demo: `positionRisk`, valore della posizione ai prezzi di adesso sull'equity del conto ridotto (1,059.05 USDT). La differenza mescola esecuzione e movimento dei prezzi dal ribilancio (problema 87): lo scarto di esecuzione allo stesso prezzo è il confronto del bot, nella sezione del demo.
+Letto il 2027-01-02 08:58 UTC. In % del conto, paper/demo; + comprato, − venduto. Paper G1: `/paper_g1/posizioni` (l'ultimo ribilancio, ai prezzi di allora); demo: `positionRisk`, valore della posizione ai prezzi di adesso sull'equity del conto ridotto (1,059.05 USDT). La differenza mescola esecuzione e movimento dei prezzi dal ribilancio (problema 87): lo scarto di esecuzione allo stesso prezzo è il confronto del bot, nella sezione del demo.
 - demo: non letto: manca la chiave del conto demo (c'è solo sulla macchina)
 - ETHFIUSDT -10.26/— · ASTERUSDT -9.93/— · SKYUSDT -9.13/— · VVVUSDT -8.25/— · AVAXUSDT +7.84/— · ELSAUSDT -7.66/—
 - LITUSDT -7.44/— · PROMUSDT -7.43/— · 1000SHIBUSDT +7.16/— · ADAUSDT +7.16/— · ZROUSDT -7.04/— · SUIUSDT +6.79/—
@@ -213,13 +213,13 @@ _Nessuna coppia ha passato in questo run._
 
 | Criterio che ferma | Casi | Quota |
 |---|---|---|
+| pf_ex_top | 3 | 0.2% |
+| regime | 22 | 1.7% |
 | recovery | 64 | 4.8% |
 | holdout | 1 | 0.1% |
-| total_return | 1207 | 91.4% |
-| trades | 6 | 0.5% |
-| pf_ex_top | 3 | 0.2% |
 | consistency | 17 | 1.3% |
-| regime | 22 | 1.7% |
+| trades | 6 | 0.5% |
+| total_return | 1207 | 91.4% |
 
 - quasi-passaggi (un solo criterio, di poco): **1** — sono i semi delle mutazioni del run successivo
 
@@ -227,12 +227,12 @@ _Nessuna coppia ha passato in questo run._
 
 | Criterio che ferma | Casi | Quota |
 |---|---|---|
+| pf_ex_top | 242 | 0.7% |
+| regime | 2815 | 8.3% |
 | recovery | 2737 | 8.1% |
+| consistency | 589 | 1.7% |
 | holdout | 153 | 0.5% |
 | total_return | 26463 | 78.0% |
-| regime | 2815 | 8.3% |
-| pf_ex_top | 242 | 0.7% |
-| consistency | 589 | 1.7% |
 | trades | 936 | 2.8% |
 
 - quasi-passaggi (un solo criterio, di poco): **40** — sono i semi delle mutazioni del run successivo
