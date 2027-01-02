@@ -17411,9 +17411,14 @@
   {
    "numero": 359,
    "nome": "Comprare le azioni appena nate prima che i fondi indice debbano farlo",
-   "esito": "in corso",
-   "perche": "in calcolo",
-   "motivi": [],
+   "esito": "no",
+   "perche": "B (−8,9% contro 14,4% l'anno)",
+   "motivi": [
+    {
+     "lettera": "B",
+     "frase": "Non c'è proprio un vantaggio"
+    }
+   ],
    "con_numeri": false,
    "riga_tabella": null,
    "versione": null,

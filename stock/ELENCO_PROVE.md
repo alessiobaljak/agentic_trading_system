@@ -376,7 +376,7 @@ proprietario del 21 dicembre: rendere più della borsa senza scendere di più, i
 | 356 | Vendere le società che vendono azioni nuove in borsa un po' alla volta | in corso | in calcolo (scarico dei documenti) | non aperto |
 | 357 | Vendere le società che arrivano in borsa dal mercato fuori borsa | no | E (2020 in perdita; 13,1% contro 14,4% l'anno) | non aperto |
 | 358 | Vendere quando un fondo consegna le azioni ai suoi soci, che poi le vendono | no | B (−3,2% contro 14,4% l'anno) | non aperto |
-| 359 | Comprare le azioni appena nate prima che i fondi indice debbano farlo | in corso | in calcolo | non aperto |
+| 359 | Comprare le azioni appena nate prima che i fondi indice debbano farlo | no | B (−8,9% contro 14,4% l'anno) | non aperto |
 
 
 ## I numeri della versione migliore di ogni prova (2016-2024)
