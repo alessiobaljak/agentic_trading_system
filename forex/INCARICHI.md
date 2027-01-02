@@ -5,6 +5,8 @@ risultati delle altre, nemmeno di crypto e azioni; vede prima il **2016-2024** (
 
 Si copiano così come sono e si cambiano solo le parti fra parentesi quadre. **Non si aggiunge mai**: risultati, lezioni, «questo tipo di idea perde», preferenze, idee nate da altre prove, file di stato. Unica aggiunta ammessa: un'idea del proprietario, con le sue parole.
 
+**Gli anni** (il proprietario, 2 gennaio 2027: «Focalizziamoci sul periodo 2016 e 2024 chi è che ti ha detto di andare così nel passato?»): una strategia si giudica sul **2016-2024** e poi sul 2025-2026. Niente verifiche sugli anni prima del 2016, se non le chiede lui; il 2015 serve solo da storia per i segnali.
+
 ## Chi cerca (strategy-scout-forex)
 > Area **forex** del repository /home/user/agentic_trading_system. Rispondi in italiano. Giro delle [HH:MM] UTC del [giorno]. Segui `.claude/agents/strategy-scout-forex.md`.
 > Cerca idee nuove con un perché forte, da ogni fonte, di ogni tipo (in giornata, ogni giorno, a settimana, a eventi, con ordini in attesa), in ordine di guadagno atteso. Di `forex/` leggi solo `README.md`, `VAULT.md`, `INCARICHI.md` e, uno alla volta, i file `.py` di `forex/ricerca/`.
