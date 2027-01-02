@@ -1,0 +1,4 @@
+ora_utc,versione,entrata_giorni,commit_regole,stato,rendimento_annuo,sharpe,t_robusto,probabilita,discesa,anni_in_perdita,esame,nota
+2027-01-02T11:28:34+00:00,A,5,0eebed9d,eseguita,0.01463,0.27167,0.8143,0.66264,-0.15232,2016 2018 2021 2023,"esame intero: no (anni in perdita 2016, 2018, 2021, 2023; t robusto 0.81 sotto 3; probabilità 0.66 sotto 0,80)",
+2027-01-02T11:28:34+00:00,B,10,0eebed9d,eseguita,0.01954,0.28539,0.85543,0.67852,-0.24527,2016 2018 2021 2023,"esame intero: no (anni in perdita 2016, 2018, 2021, 2023; t robusto 0.86 sotto 3; probabilità 0.68 sotto 0,80)",
+2027-01-02T11:28:34+00:00,C,10,0eebed9d,eseguita,-0.00292,0.01428,0.04281,0.36408,-0.26757,2017 2018 2021 2023 2024,"esame intero: no (netto non positivo; anni in perdita 2017, 2018, 2021, 2023, 2024; t robusto 0.04 sotto 3; probabilità 0.36 sotto 0,80)",
