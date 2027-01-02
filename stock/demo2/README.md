@@ -105,7 +105,7 @@ Per fermare gli ordini: `sudo touch /var/lib/trading-stock-demo2/FERMO`. Un camb
   segue solo i suoi ordini: dopo ogni giro le quote volute delle parti di un simbolo si scalano perché la somma sia la posizione vera, e la
   differenza si paga al prezzo eseguito. Una parte investe al massimo 2 volte il suo valore (10.000 $ più il suo guadagno, meno le sue perdite e gli interessi). I
   dividendi entrano nel conto vero ma non nelle parti (e i contanti delle parti non prendono interessi): a leva 2 una parte sempre nello SPY
-  misura circa 2,4 punti l'anno meno del modello (stima della revisione del 21/12, Medio 3); il conto intero li ha.
+  misura circa 2,4 punti l'anno meno del modello (stima della revisione del 21/12, Medio 3). **Corretto il 2/1/2027**: il conto demo di Alpaca non paga le cedole, quindi non le ha nemmeno il conto intero.
 * **Partenza**: come il paper, dal **18/12/2026** (prima di quel giorno tutte a zero): la 20 compra alle 15:40 del 18/12 (finestra di Natale,
   sotto); la 50 alla chiusura del 18/12 usa il segnale del 17/12; la 56 alla prima decisione (venerdì 18/12); la 88 alla prima finestra (entrata alla chiusura del 28/12, uscita alla chiusura del 31/12);
   la 96 alla prima decisione (chiusura del 18/12), eseguita il 21/12.

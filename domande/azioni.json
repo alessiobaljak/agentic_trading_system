@@ -1,6 +1,6 @@
 {
  "nota": "Le domande della sessione «trading stock» per il proprietario, mostrate in dashboard («Domande per te»). Regole in domande/README.md. La tiene la sessione delle azioni.",
- "aggiornato": "2027-01-02T06:46:49Z",
+ "aggiornato": "2027-01-02T06:52:56Z",
  "domande": [
   {
    "id": "regole-capitale",
@@ -24,19 +24,20 @@
   },
   {
    "id": "feste-soldi-fermi",
-   "titolo": "Sul demo delle feste, metto i soldi fermi in titoli di Stato a brevissima scadenza?",
+   "titolo": "Sul demo delle feste, metto i soldi fermi in un fondo che rende come i titoli di Stato a breve?",
    "del": "2027-01-02",
-   "testo": "Le feste stanno fuori dalla borsa 64 giorni su 100, e in quei giorni i soldi sul conto demo non rendono niente. Li terrei in un fondo di titoli di Stato americani a pochi mesi, e lo venderei quando arriva la festa.",
+   "testo": "Le feste stanno fuori dalla borsa 64 giorni su 100, e in quei giorni i soldi non rendono niente. Li terrei nel fondo BOXX e lo venderei quando arriva la festa. Corretto il 2 gennaio: prima parlavo di titoli di Stato, ma il conto demo non paga le cedole e non avrebbero reso niente. BOXX mette gli interessi nel prezzo.",
    "punti": [
-    "Calcolo 2016-2026: 18,3% l'anno invece di 16,8% (la borsa 13,8%).",
+    "BOXX ha reso 5,0% nel 2023, 5,2% nel 2024, 4,3% nel 2025 e 3,9% nel 2026: come i titoli di Stato a 3 mesi.",
+    "Calcolo 2016-2026 con quel rendimento: 18,3% l'anno invece di 16,8% (la borsa 13,8%). Il fondo esiste da fine 2022: prima è un'ipotesi.",
     "Mesi in guadagno: 66 su 100 invece di 53 (la borsa 69).",
     "Discesa peggiore uguale: −27,5%. Il 2022 resta in perdita: −7,9% invece di −8,9%.",
-    "Le regole delle feste non cambiano. Soldi finti."
+    "Il fondo usa opzioni sulla borsa americana per avere un rendimento fisso: il rischio è piccolo ma non zero. Soldi finti."
    ],
-   "consiglio": "Sì: rende di più e il rischio resta quasi uguale.",
+   "consiglio": "Sì: rende di più e il rischio cambia poco.",
    "seNo": "Le feste continuano come oggi, con i soldi fermi che non rendono.",
    "opzioni": [
-    "Sì, metti i soldi fermi delle feste in titoli di Stato",
+    "Sì, metti i soldi fermi delle feste nel fondo BOXX",
     "No, lascia fermi i soldi delle feste"
    ]
   }
