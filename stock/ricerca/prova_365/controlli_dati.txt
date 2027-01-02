@@ -1,0 +1,75 @@
+fondo nato mancanti% | decennio: giorni vol0 max=min aperturaUgualeChiusuraPrima barreStorte | fuori
+EWA 1999-01-04 0.00 1999: 2767 1 32 226 0 2010: 2516 0 0 52 0 2020: 1258 0 0 30 0 | salto fattore oltre 20% 0, rendimento giorno oltre 30% 0
+EWC 1999-01-04 0.00 1999: 2767 23 123 276 0 2010: 2516 0 0 93 0 2020: 1258 0 0 38 0 | salto fattore oltre 20% 1, rendimento giorno oltre 30% 0
+EWD 1999-01-04 0.00 1999: 2767 24 154 174 0 2010: 2516 0 0 45 0 2020: 1258 0 0 8 0 | salto fattore oltre 20% 1, rendimento giorno oltre 30% 0
+EWG 1999-01-04 0.00 1999: 2767 0 0 133 0 2010: 2516 0 0 62 0 2020: 1258 0 0 19 0 | salto fattore oltre 20% 0, rendimento giorno oltre 30% 0
+EWH 1999-01-04 0.00 1999: 2767 0 0 184 0 2010: 2516 0 0 67 0 2020: 1258 0 0 28 0 | salto fattore oltre 20% 0, rendimento giorno oltre 30% 0
+EWI 1999-01-04 0.00 1999: 2767 18 95 168 0 2010: 2516 0 0 68 0 2020: 1258 0 0 25 0 | salto fattore oltre 20% 0, rendimento giorno oltre 30% 0
+EWJ 1999-01-04 0.00 1999: 2767 0 0 196 0 2010: 2516 0 0 85 0 2020: 1258 0 0 14 0 | salto fattore oltre 20% 0, rendimento giorno oltre 30% 0
+EWK 1999-01-04 0.00 1999: 2767 122 379 332 0 2010: 2516 0 0 86 0 2020: 1258 0 17 31 0 | salto fattore oltre 20% 0, rendimento giorno oltre 30% 0
+EWL 1999-01-04 0.00 1999: 2767 3 34 183 0 2010: 2516 0 0 46 0 2020: 1258 0 0 15 0 | salto fattore oltre 20% 0, rendimento giorno oltre 30% 0
+EWM 1999-01-04 0.00 1999: 2767 1 30 393 0 2010: 2516 0 0 125 0 2020: 1258 0 0 49 0 | salto fattore oltre 20% 1, rendimento giorno oltre 30% 0
+EWN 1999-01-04 0.00 1999: 2767 33 136 197 0 2010: 2516 0 0 57 0 2020: 1258 0 0 18 0 | salto fattore oltre 20% 0, rendimento giorno oltre 30% 0
+EWO 1999-01-04 0.00 1999: 2767 77 317 346 0 2010: 2516 0 0 75 0 2020: 1258 0 0 27 0 | salto fattore oltre 20% 0, rendimento giorno oltre 30% 0
+EWP 1999-01-04 0.00 1999: 2767 30 124 130 0 2010: 2516 0 0 46 0 2020: 1258 0 0 22 0 | salto fattore oltre 20% 0, rendimento giorno oltre 30% 0
+EWQ 1999-01-04 0.00 1999: 2767 0 14 120 0 2010: 2516 0 0 43 0 2020: 1258 0 0 20 0 | salto fattore oltre 20% 0, rendimento giorno oltre 30% 0
+EWS 1999-01-04 0.00 1999: 2767 0 1 312 0 2010: 2516 0 0 116 0 2020: 1258 0 0 37 0 | salto fattore oltre 20% 0, rendimento giorno oltre 30% 0
+EWU 1999-01-04 0.00 1999: 2767 0 2 175 0 2010: 2516 0 0 72 0 2020: 1258 0 0 23 0 | salto fattore oltre 20% 0, rendimento giorno oltre 30% 0
+EWW 1999-01-04 0.00 1999: 2767 1 8 179 0 2010: 2516 0 0 47 0 2020: 1258 0 0 31 0 | salto fattore oltre 20% 0, rendimento giorno oltre 30% 0
+XLB 1999-01-04 0.00 1999: 2767 0 1 134 0 2010: 2516 0 0 66 0 2020: 1258 0 0 15 0 | salto fattore oltre 20% 0, rendimento giorno oltre 30% 0
+XLE 1999-01-04 0.00 1999: 2767 0 0 105 0 2010: 2516 0 0 30 0 2020: 1258 0 0 12 0 | salto fattore oltre 20% 0, rendimento giorno oltre 30% 0
+XLF 1999-01-04 0.00 1999: 2767 0 0 132 0 2010: 2516 0 0 116 0 2020: 1258 0 0 22 0 | salto fattore oltre 20% 0, rendimento giorno oltre 30% 0
+XLI 1999-01-04 0.00 1999: 2767 1 1 135 0 2010: 2516 0 0 52 0 2020: 1258 0 0 9 0 | salto fattore oltre 20% 0, rendimento giorno oltre 30% 0
+XLK 1999-01-04 0.00 1999: 2767 0 0 122 0 2010: 2516 0 0 81 0 2020: 1258 0 0 7 0 | salto fattore oltre 20% 0, rendimento giorno oltre 30% 0
+XLP 1999-01-04 0.00 1999: 2767 0 0 187 0 2010: 2516 0 0 99 0 2020: 1258 0 0 26 0 | salto fattore oltre 20% 0, rendimento giorno oltre 30% 0
+XLU 1999-01-04 0.00 1999: 2767 0 0 145 0 2010: 2516 0 0 99 0 2020: 1258 0 0 30 0 | salto fattore oltre 20% 0, rendimento giorno oltre 30% 0
+XLV 1999-01-04 0.00 1999: 2767 0 0 157 0 2010: 2516 0 0 78 0 2020: 1258 0 0 21 0 | salto fattore oltre 20% 0, rendimento giorno oltre 30% 0
+XLY 1999-01-04 0.00 1999: 2767 0 0 142 0 2010: 2516 0 0 53 0 2020: 1258 0 0 9 0 | salto fattore oltre 20% 0, rendimento giorno oltre 30% 0
+IYZ 2000-05-26 0.00 1999: 2414 1 6 120 0 2010: 2516 0 0 104 0 2020: 1258 0 0 52 0 | salto fattore oltre 20% 0, rendimento giorno oltre 30% 0
+IYR 2000-06-19 0.00 1999: 2399 5 13 111 0 2010: 2516 0 0 67 0 2020: 1258 0 0 16 0 | salto fattore oltre 20% 0, rendimento giorno oltre 30% 0
+IBB 2001-02-12 0.00 1999: 2235 0 0 87 0 2010: 2516 0 0 56 0 2020: 1258 0 0 16 0 | salto fattore oltre 20% 0, rendimento giorno oltre 30% 0
+OIH 2001-02-26 0.00 1999: 2226 0 0 36 0 2010: 2516 0 0 45 0 2020: 1258 0 0 9 0 | salto fattore oltre 20% 0, rendimento giorno oltre 30% 1
+SOXX 2001-07-13 0.00 1999: 2130 0 0 52 0 2010: 2516 0 0 27 0 2020: 1258 0 0 4 0 | salto fattore oltre 20% 0, rendimento giorno oltre 30% 0
+IGV 2001-07-17 0.00 1999: 2128 7 20 72 0 2010: 2516 0 0 47 0 2020: 1258 0 0 7 0 | salto fattore oltre 20% 0, rendimento giorno oltre 30% 0
+IYT 2004-01-02 0.00 1999: 1511 0 8 25 0 2010: 2516 0 0 38 0 2020: 1258 0 0 10 0 | salto fattore oltre 20% 0, rendimento giorno oltre 30% 0
+VNQ 2004-09-29 0.00 1999: 1325 0 0 57 0 2010: 2516 0 0 65 0 2020: 1258 0 0 18 0 | salto fattore oltre 20% 0, rendimento giorno oltre 30% 0
+KBE 2005-11-15 0.00 1999: 1039 0 0 18 0 2010: 2516 0 0 66 0 2020: 1258 0 0 19 0 | salto fattore oltre 20% 0, rendimento giorno oltre 30% 0
+KIE 2005-11-15 0.00 1999: 1039 9 26 27 0 2010: 2516 0 0 65 0 2020: 1258 0 0 31 0 | salto fattore oltre 20% 0, rendimento giorno oltre 30% 0
+XBI 2006-02-06 0.00 1999: 984 0 1 23 0 2010: 2516 0 0 36 0 2020: 1258 0 0 16 0 | salto fattore oltre 20% 0, rendimento giorno oltre 30% 0
+XHB 2006-02-06 0.00 1999: 984 0 0 28 0 2010: 2516 0 0 93 0 2020: 1258 0 0 8 0 | salto fattore oltre 20% 0, rendimento giorno oltre 30% 0
+IHI 2006-05-05 0.00 1999: 922 0 0 18 0 2010: 2516 0 0 38 0 2020: 1258 0 0 29 0 | salto fattore oltre 20% 0, rendimento giorno oltre 30% 0
+ITA 2006-05-05 0.00 1999: 922 0 0 19 0 2010: 2516 0 0 42 0 2020: 1258 0 0 22 0 | salto fattore oltre 20% 0, rendimento giorno oltre 30% 0
+ITB 2006-05-05 0.00 1999: 922 0 1 25 0 2010: 2516 0 0 97 0 2020: 1258 0 0 14 0 | salto fattore oltre 20% 0, rendimento giorno oltre 30% 0
+GDX 2006-05-22 0.00 1999: 911 0 0 14 0 2010: 2516 0 0 47 0 2020: 1258 0 0 16 0 | salto fattore oltre 20% 0, rendimento giorno oltre 30% 0
+KRE 2006-06-22 0.00 1999: 889 0 0 20 0 2010: 2516 0 0 75 0 2020: 1258 0 0 16 0 | salto fattore oltre 20% 0, rendimento giorno oltre 30% 0
+XME 2006-06-22 0.00 1999: 889 1 1 11 0 2010: 2516 0 0 65 0 2020: 1258 0 0 18 0 | salto fattore oltre 20% 0, rendimento giorno oltre 30% 0
+XOP 2006-06-22 0.00 1999: 889 1 1 12 0 2010: 2516 0 0 47 0 2020: 1258 0 0 10 0 | salto fattore oltre 20% 0, rendimento giorno oltre 30% 1
+XRT 2006-06-22 0.00 1999: 889 2 3 22 0 2010: 2516 0 0 52 0 2020: 1258 0 0 10 0 | salto fattore oltre 20% 0, rendimento giorno oltre 30% 0
+DIA 1999-01-04 0.00 1999: 2767 0 0 42 0 2010: 2516 0 0 22 0 2020: 1258 0 0 5 0 | salto fattore oltre 20% 0, rendimento giorno oltre 30% 0
+IWM 2000-05-26 0.00 1999: 2414 0 0 63 0 2010: 2516 0 0 31 0 2020: 1258 0 0 5 0 | salto fattore oltre 20% 0, rendimento giorno oltre 30% 0
+SPY 1999-01-04 0.00 1999: 2767 0 0 29 0 2010: 2516 0 0 32 0 2020: 1258 0 0 4 0 | salto fattore oltre 20% 0, rendimento giorno oltre 30% 0
+QQQ 1999-03-10 0.00 1999: 2722 0 0 46 0 2010: 2516 0 0 33 0 2020: 1258 0 0 2 0 | salto fattore oltre 20% 0, rendimento giorno oltre 30% 0
+IEF 2002-07-30 0.00 1999: 1871 0 0 45 0 2010: 2516 0 0 40 0 2020: 1258 0 0 22 0 | salto fattore oltre 20% 0, rendimento giorno oltre 30% 0
+TLT 2002-07-30 0.00 1999: 1871 0 0 29 0 2010: 2516 0 0 14 0 2020: 1258 0 0 5 0 | salto fattore oltre 20% 0, rendimento giorno oltre 30% 0
+RSP 2003-05-01 0.00 1999: 1681 0 1 40 0 2010: 2516 0 0 65 0 2020: 1258 0 0 11 0 | salto fattore oltre 20% 0, rendimento giorno oltre 30% 0
+GLD 2004-11-18 0.00 1999: 1289 0 0 17 0 2010: 2516 0 0 18 0 2020: 1258 0 0 4 0 | salto fattore oltre 20% 0, rendimento giorno oltre 30% 0
+HYG 2007-04-11 0.00 1999: 689 0 0 19 0 2010: 2516 0 0 114 0 2020: 1258 0 0 42 0 | salto fattore oltre 20% 0, rendimento giorno oltre 30% 0
+DBC 2007-01-03 0.00 1999: 756 0 0 27 0 2010: 2516 0 0 101 0 2020: 1258 0 0 39 0 | salto fattore oltre 20% 0, rendimento giorno oltre 30% 0
+
+azioni: mesi fissati 105 dal 2016-04-29, titoli per mese min/mediana/max 300/300/300, mesi sotto 250: 0; diversi 639; giorni rettificati 98
+per anno: {2016: 358, 2017: 377, 2018: 379, 2019: 388, 2020: 387, 2021: 380, 2022: 366, 2023: 366, 2024: 365}
+10 casi a caso (mese fissato, serie, nome, chiusura grezza, mediana dollari in milioni, posto, societa):
+  2016-05-31 GLW~2467 Corning Incorporated 20.89 172 201 24741.0
+  2016-06-30 MDLZ~3565 Mondelez International, Inc. Class A Com 45.51 317 85 1103982.0
+  2017-05-31 BCR~692 ? 307.43 153 254 9892.0
+  2017-10-31 CFG~1175 Citizens Financial Group, Inc. 38.01 155 238 759944.0
+  2018-07-31 FCX~2138 Freeport-McMoran Inc. 16.50 281 136 831259.0
+  2019-06-28 AFL~145 Aflac Inc. 54.81 174 255 4977.0
+  2019-07-31 COF~1363 Capital One Financial 92.42 181 246 927628.0
+  2021-02-26 SPGI~5187 S&P Global Inc. 329.36 612 96 64040.0
+  2021-11-30 TT~5625 Trane Technologies plc 186.65 227 293 1466258.0
+  2022-09-30 HUM~2771 Humana Inc. 485.19 383 142 49071.0
+giorni-titolo di un membro con rendimento oltre 70% (logaritmo): 4 su 654052
+serie di membri finite prima del 2024-12-31: 91
+fondi da togliere (oltre 2% mancanti): []
+versione C si calcola: True
