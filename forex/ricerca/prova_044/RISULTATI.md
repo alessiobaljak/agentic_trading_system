@@ -171,3 +171,9 @@ Nessuna che cambi l'esito.
 
 ## Letture delle regole scelte
 Tutte in `AMBIGUITA.md` (26 letture e la tabella delle spese).
+
+## Aggiunta della sessione principale (2 gennaio 2027), dopo i risultati: le regole senza anni in perdita
+Domanda non prevista dalle regole, fatta guardando tutti e nove gli anni: **non decide**. Programma `nove_anni.py`, tabella `nove_anni.csv` (candele di un giorno e di 4 ore, gruppo delle 28).
+* **8 regole su 23.826** sono in guadagno in ognuno dei nove anni. Sono otto varianti della stessa idea, su candele di un giorno: quando il canale di 20 settimane, un indicatore di tendenza e la forza della tendenza (ADX sopra 25) dicono tutti la stessa cosa, si va **contro**. La migliore (con la pendenza di 100 giorni): +5,4, +8,9, +7,2, +3,4, +0,2, +0,5, +1,9, +1,0, +17,2% dal 2016 al 2024; t 2,51.
+* **Per caso** (60 rotazioni dei segnali): in media 0,65 regole così, al massimo 5; almeno una in 18 rotazioni su 60; con un t di almeno 2,51 in 5 su 60. Otto insieme non escono mai, ma sono quasi la stessa regola: contano come una.
+* **Contro l'idea**: sulle altre 20 coppie la stessa regola perde in 8 anni su 9 (t −1,59), e dal 2020 al 2023 sulle 28 guadagna quasi niente. Non era fra le scelte perché il t sul 2016-2020 era 1,76, sotto la soglia di 2,0 scritta prima. Le mancano il t da 3 e la probabilità contando tutte le regole provate.
