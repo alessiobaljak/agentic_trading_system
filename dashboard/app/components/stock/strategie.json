@@ -120,7 +120,7 @@
    "numero": 176,
    "nome": "La notte fra azioni con il modello",
    "cosa": "Ogni sera un modello sceglie 25 azioni da comprare e 25 da vendere allo scoperto fra le 1.500 più scambiate, all'asta di chiusura; tutto chiuso all'asta d'apertura.",
-   "da_sapere": "Vale solo con le aste di borsa, che in Alpaca chiedono 30.000 $ e 0,4 centesimi per azione: con queste spese il 2025-2026 fa 12,4% l'anno contro 11,9% dello SPY, e senza il 2020 e il 2021 rende meno dello SPY.",
+   "da_sapere": "In perdita nel 2018 (−5,8%) con le commissioni vere. Vale solo con le aste di borsa, che in Alpaca chiedono 30.000 $ e 0,4 centesimi per azione: con queste spese il 2025-2026 fa 12,4% l'anno contro 11,9% dello SPY, e senza il 2020 e il 2021 rende meno dello SPY.",
    "dove": [
     "paper"
    ]
@@ -191,7 +191,7 @@
   },
   {
    "pagina": "20",
-   "annuo": 0.1187,
+   "annuo": 0.1157,
    "spy_annuo": 0.1383,
    "discesa": -0.132,
    "spy_discesa": -0.3372

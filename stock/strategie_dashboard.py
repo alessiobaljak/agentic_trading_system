@@ -81,7 +81,7 @@ PROMOSSE_SEMPLICI = {
 # punto è una correzione del revisore, non un avviso: si prende quello sugli anni negativi.
 DA_SAPERE = {
     224: "Nel 2016-2024 ha passato 7 condizioni su 8: il 2025-2026 è stato aperto per decisione del proprietario. Il vantaggio sullo SPY non si distingue ancora dal caso, e nel 2008 la stessa costruzione sarebbe scesa del 48%.",
-    176: "Vale solo con le aste di borsa, che in Alpaca chiedono 30.000 $ e 0,4 centesimi per azione: con queste spese il 2025-2026 fa 12,4% l'anno contro 11,9% dello SPY, e senza il 2020 e il 2021 rende meno dello SPY.",
+    176: "In perdita nel 2018 (−5,8%) con le commissioni vere. Vale solo con le aste di borsa, che in Alpaca chiedono 30.000 $ e 0,4 centesimi per azione: con queste spese il 2025-2026 fa 12,4% l'anno contro 11,9% dello SPY, e senza il 2020 e il 2021 rende meno dello SPY.",
     13: "Tolti gli interessi dei contanti, il 2019 e il 2023 sono negativi; i costi sono quelli misurati fino al 2024.",
     20: "I numeri sono veri, ma è la migliore di 556 versioni e prima del 2016 l'effetto non c'era: può essere fortuna.",
     50: "Batte la borsa di un soffio nel 2016-2024 (0,742 contro 0,734); il 2026 è solo +0,4%.",

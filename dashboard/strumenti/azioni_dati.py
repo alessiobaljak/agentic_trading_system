@@ -135,8 +135,9 @@ def serie_passate() -> dict[str, dict[str, float]]:
         "153-SPY-IEF": unisci(leggi("prova_153/risultati/rendimenti_giornalieri.csv", "V1_sul_conto"), leggi("prova_153/risultati/chiuso_2025_2026_P.csv", "x")),
         "demo1": unisci(leggi("prova_034/risultati/serie_nette.csv.gz", "B premio|R=10|positivo|lungo_o_fuori"), leggi(f"prova_034/{ch}", "netto")),
     }
-    v2 = "V2 tutti 25, corti possibili"         # la notte con il modello: il guadagno di una notte sta sul giorno della chiusura in cui si compra; oltre gli interessi, come la 13
-    fuori["176-notte"] = {**leggi("prova_176/risultati/serie_v2_sviluppo.csv", v2), **leggi("prova_176/risultati/serie_v2_chiuso.csv", v2)}
+    # la notte con il modello: il guadagno di una notte sta sul giorno della chiusura in cui si compra. Dal 2 gennaio 2027 con la commissione di 0,0043 $ per azione per lato
+    # e gli interessi su metà conto (la serie di prima era senza commissione: il 2022 segnava +26% invece di +9%); la scrive stock/paper/confronto_spy.py
+    fuori["176-notte"] = {**leggi("../paper/passato_176.csv", "rendimento"), "2026-12-11": 0.0}
     for v in ("V1", "V5"):
         fuori[f"60-{v}"] = unisci(leggi("prova_060/risultati/rendimenti_giornalieri.csv", v), leggi(f"prova_060/risultati/chiuso_{v}.csv", "netto"))
     for v, col in (("V1", "V1_252_lunghe_e_corte_r4_insieme"), ("V2", "V2_126_lunghe_e_corte_r4_insieme")):
