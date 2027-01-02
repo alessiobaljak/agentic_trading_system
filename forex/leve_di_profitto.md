@@ -28,7 +28,7 @@ Guadagno atteso = guadagno se riesce × probabilità di passare l'esame. **Sono 
 | 22 | Uscita dal movimento normale per quell'ora, candele di 30 minuti | in giornata | chi deve scambiare tardi; Zarattini, Aziz, Barbon 2024 | 10%, 0,07 | prova 10 |
 | 23 | Finta rottura del massimo o del minimo di ieri | in giornata | chi ha la protezione lì; Raschke, Connors 1995 | 5%, 0,06 | prova 40 |
 | 24 | Candela forte dopo un dato britannico o americano, seguita fino a sera | in giornata | chi reagisce tardi; Evans, Lyons 2005; contro: Andersen, Bollerslev 2003 | 15%, 0,10 | prova 12 |
-| 25 | Cifra tonda passata, si segue | in giornata | le protezioni a catena; Osler 2003 | 4%, 0,05 | da scrivere |
+| 25 | Cifra tonda passata, si segue | in giornata | le protezioni a catena; Osler 2003 | 4%, 0,05 | prova 57 |
 | 26 | Rottura della fascia asiatica a Londra | in giornata | chi vende il primo movimento; forum e video | 5%, 0,04 | prova 47 |
 | 27 | Rottura della prima mezz'ora di Londra o New York | in giornata | chi fornisce liquidità; Crabel 1990, Fisher 2002 | 5%, 0,04 | prova 50 |
 | 28 | Giornata stretta e poi rottura | in giornata | ordini accumulati; Crabel 1990 | 9%, 0,06 | prova 14 |
@@ -80,7 +80,7 @@ Guadagno atteso = guadagno se riesce × probabilità di passare l'esame. **Sono 
 | 74 | Attrazione verso le opzioni in scadenza alle 10:00 di New York | in giornata | chi copre le opzioni | non si può provare: manca lo storico delle scadenze, costo non verificato | ferma per il dato |
 | 75 | La valuta mossa con pochi scambi torna indietro il giorno dopo | ogni giorno | chi converte quando scambiano in pochi; Cespa, Gargano, Riddiough, Sarno 2022 | da -4% a +4%, 0,05 | prova 36, ferma: manca un volume giusto (serve una registrazione, costo non verificato) |
 | 76 | Tendenza del dollaro e della differenza dei tassi | al mese | fondi e imprese lenti; Zhang 2022 | 2%, 0,02 | prova 37 |
-| 77 | Cifra tonda superata, si segue, 48 coppie | in giornata | protezioni raccolte lì; Osler 2005 | da -2% a +2%, 0,02 | da scrivere |
+| 77 | Cifra tonda superata, si segue, 48 coppie | in giornata | protezioni raccolte lì; Osler 2005 | da -2% a +2%, 0,02 | prova 57 |
 | 78 | Yen in giornata: la prima parte del giorno continua | in giornata | chi si copre tardi; Seeck | 1-3%, 0,03 | da scrivere |
 | 79 | Acquisti settimanali di titoli esteri dei giapponesi, poi lo yen | a settimana | fondi lenti; Ministero delle finanze giapponese | 0-2%, 0,02 | da scrivere |
 | 80 | Dopo una scossa di petrolio o oro si segue la coppia legata rimasta ferma | in giornata | chi converte senza guardare la materia prima; Chen e Rogoff 2003, Ferraro, Rogoff, Rossi 2015 | 4,5%, 0,08 | prova 38 |
@@ -93,3 +93,7 @@ Guadagno atteso = guadagno se riesce × probabilità di passare l'esame. **Sono 
 | 87 | Giorno di schianto di Larry Williams | ogni giorno | chi vende sulla chiusura sotto il minimo; video | 0-3%, 0,02 | da scrivere |
 | 88 | Contro il movimento oltre l'ampiezza normale del giorno | in giornata | chi insegue; comunità di TradingView | 0-4%, 0,03 | da scrivere, vicina alle prove 19 e 26 |
 | 89 | Campo del lunedì rotto nella settimana | a settimana | ordini oltre il livello; video | 0-3%, 0,02 | da scrivere |
+| 90 | La valuta del paese con la borsa salita di più in dodici mesi | al mese | soldi che seguono la borsa forte; Turkington e Yazdani 2020 | 2,4%, 0,03 | prova 45 |
+| 91 | Coppie che tornano alla media scelte da una prova statistica, 48 coppie | ogni giorno | chi spinge lontano un cambio ancorato; raccolta quant-trading | 3%, 0,02 | da scrivere, vicina alla prova 2 |
+| 92 | Petrolio e valore giusto di corona norvegese e dollaro canadese | ogni giorno | esportatori che convertono; raccolta quant-trading, «Oil Money» | 3%, 0,02 | da scrivere, vicina alla prova 38 |
+| 93 | Valute che salgono quando esplode la paura, per chi ha molti crediti esteri | a eventi | chi deve coprirsi; Liao e Zhang 2025 | 2%, 0,02 | da scrivere, manca il dato sui crediti esteri |
