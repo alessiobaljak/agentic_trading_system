@@ -392,7 +392,7 @@ proprietario del 21 dicembre: rendere più della borsa senza scendere di più, i
 | 372 | Ricerca libera nei dati: minuti, aste, notti e primi giorni | in corso | in calcolo | non aperto |
 | 373 | Ricerca libera nei dati: tutti i dati del giorno insieme | in corso | in calcolo | non aperto |
 | 374 | Le strategie di fondi usate insieme, eseguibili con 10.000 $ | in corso | in calcolo | non aperto |
-| 375 | Misura: quanto costa davvero comprare e vendere i fondi che usiamo | in corso | in calcolo | non aperto |
+| 375 | Misura: quanto costa davvero comprare e vendere i fondi che usiamo | — | misura: su SPY, QQQ e titoli di Stato il costo vero è da 7 a 11 volte più basso di quello usato nei conti | — |
 
 
 ## I numeri della versione migliore di ogni prova (2016-2024)
