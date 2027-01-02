@@ -383,7 +383,7 @@ proprietario del 21 dicembre: rendere più della borsa senza scendere di più, i
 | 363 | Comprare molto in basso le azioni appena crollate, e vendere al recupero | no | B (0,9% contro 14,6% l'anno; discesa −56,3%) | non aperto |
 | 364 | Vendere in alto le fiammate dei titoli più nervosi | no | C, E (0,1% contro 14,8% l'anno; discesa −97,7%, quasi tutta da un titolo solo, GameStop nel 2021) | non aperto |
 | 365 | Un programma che inventa da solo le formule e ne unisce molte | in corso | in calcolo | non aperto |
-| 366 | Comprare nel panico della mattina le azioni salite troppo in fretta | in corso | in calcolo | non aperto |
+| 366 | Comprare nel panico della mattina le azioni salite troppo in fretta | no | C, E (8,4% contro 14,4% l'anno; cinque anni in perdita, pochi casi) | non aperto |
 | 367 | Comprare chi apre molto giù e poi risale al minimo di ieri | in corso | in coda (ferma, serve il sì del proprietario) | non aperto |
 | 368 | Un modello che impara quali azioni si muovono insieme e chi si muove prima | in corso | in calcolo | non aperto |
 | 369 | Tutti gli indicatori tecnici messi insieme a uno, due e tre | no | B, E (2,3% contro 14,4% l'anno: su 42.800 regole, le migliori di ieri domani rendono come il caso) | non aperto |

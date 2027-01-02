@@ -460,3 +460,12 @@ Errori: `stock/ricerca/dati/p365/tmp/errori.txt`. Finito quando l'ultima riga de
 - 11:41:41 giro 7 fondi generazione 13/25: 3093 formule nuove in 26 s, totale 39699
 - 11:42:07 giro 7 fondi generazione 14/25: 3095 formule nuove in 26 s, totale 42794
 - 11:42:31 giro 7 fondi generazione 15/25: 3096 formule nuove in 24 s, totale 45890
+- 11:43:05 giro 7 fondi generazione 16/25: 3098 formule nuove in 34 s, totale 48988
+- 11:43:35 giro 7 fondi generazione 17/25: 3093 formule nuove in 30 s, totale 52081
+- 11:44:01 giro 7 fondi generazione 18/25: 3091 formule nuove in 26 s, totale 55172
+- 11:44:26 giro 7 fondi generazione 19/25: 3097 formule nuove in 25 s, totale 58269
+- 11:44:54 giro 7 fondi generazione 20/25: 3084 formule nuove in 28 s, totale 61353
+- 11:45:32 giro 7 fondi generazione 21/25: 3091 formule nuove in 38 s, totale 64444
+- 11:46:05 giro 7 fondi generazione 22/25: 3086 formule nuove in 33 s, totale 67530
+- 11:46:38 giro 7 fondi generazione 23/25: 3093 formule nuove in 33 s, totale 70623
+- 11:47:08 giro 7 fondi generazione 24/25: 3093 formule nuove in 30 s, totale 73716

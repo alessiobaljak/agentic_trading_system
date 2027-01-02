@@ -1,0 +1,14 @@
+ora_utc,versione,descrizione,operazioni,rendimento_anno,discesa,sharpe_oltre_contanti,nota
+2027-01-02 11:45,A,L=70% obiettivo=0.15,202,0.0841,-0.3611,0.410,versione dichiarata
+2027-01-02 11:45,B,L=70% obiettivo=None,202,-0.1127,-0.7460,-0.492,versione dichiarata
+2027-01-02 11:45,C,L=80% obiettivo=0.15,682,0.0714,-0.6959,0.318,versione dichiarata
+2027-01-02 11:45,A,scarto 0.50%,202,0.0213,-0.4698,0.112,solo informazione
+2027-01-02 11:45,A,passa L di 1%,184,0.0366,-0.4772,0.187,solo informazione
+2027-01-02 11:45,A,senza le 10 migliori,192,0.0322,-0.4500,0.164,solo informazione
+2027-01-02 11:45,B,scarto 0.50%,201,-0.1579,-0.8164,-0.717,solo informazione
+2027-01-02 11:45,B,passa L di 1%,184,-0.1584,-0.8509,-0.738,solo informazione
+2027-01-02 11:45,B,senza le 10 migliori,191,-0.1949,-0.8726,-1.043,solo informazione
+2027-01-02 11:45,C,scarto 0.50%,681,-0.0920,-0.8031,-0.173,solo informazione
+2027-01-02 11:45,C,passa L di 1%,624,0.0158,-0.7470,0.154,solo informazione
+2027-01-02 11:45,C,senza le 10 migliori,672,0.0067,-0.7305,0.128,solo informazione
+2027-01-02 11:45,A,segnale rimescolato 200 giri seme 366,,,,,criterio 1 passa 0 volte su 200
