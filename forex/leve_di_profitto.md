@@ -142,5 +142,7 @@ Guadagno atteso = guadagno se riesce × probabilità di passare l'esame. **Sono 
 | 136 | Valute che cadono a strappi, comprate | al mese | premio per il crollo; Lemperière e altri, biblioteca di QuantConnect | 1%, 0,01 | da scrivere, in fondo |
 | 137 | Prima di un cambio dei tassi atteso, la valuta della banca | a eventi | chi si adegua a decisione uscita; Borisenko e Pozdeev 2017 | 3-7%, 0,10 | prova 78 (le attese gratuite finiscono ad aprile 2025) |
 | 138 | Volume delle opzioni, poi un movimento contrario | ogni giorno | chi si copre; Czech, Della Corte e altri, Banca d'Inghilterra 2022 | 2-4%, 0,03 | non si può provare: l'archivio pubblico delle opzioni non risponde, costo non verificato |
+| 139 | Ricerca nei dati dentro la giornata, tutte le coppie | in giornata | da trovare; richiesta del proprietario, 2 gennaio 2027 | da trovare (si cercano almeno 10%) | prova 80 |
+| 140 | Ricerca nei dati con tutti i dati giornalieri insieme | a settimana | da trovare; richiesta del proprietario, 2 gennaio 2027 | da trovare (si cercano almeno 10%) | prova 81 |
 
 Il numero 46 non si usa: le regole scritte da un cercatore facevano la stessa domanda della 53 (la direzione degli ultimi 12 mesi, coppia per coppia), che la contiene tutta (2 gennaio 2027).

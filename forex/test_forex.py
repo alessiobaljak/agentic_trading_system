@@ -231,3 +231,25 @@ def test_la_versione_migliore_non_cancella_la_correzione_per_le_versioni():
     alto = 3.2 / (2340 / 260) ** 0.5
     assert soglia_versioni([0.45, 0.47, alto]) >= soglia_versioni([5.0, 5.0, 5.0]) > 0.2      # due versioni quasi uguali e una molto buona
     assert soglia_versioni([0.45, 0.47, -alto]) < 0.05                                        # le perdite sicure restano fuori come prima
+
+
+def test_chi_cerca_nei_dati_si_ferma_al_2020(monkeypatch):
+    """REGOLE_COMUNI.md sezione 4, 2 gennaio 2027: il 2021-2024 sono gli anni di giudizio; si aprono solo con le ricette congelate in giudizi.json."""
+    import importlib
+    from forex.ricerca import anni_di_ricerca as ar
+    assert str(ar.FINE.date()) == "2020-12-31" and max(ar.ANNI) == 2020 and ar.calendario()[-1] == ar.FINE
+    with pytest.raises(ar.AnniDiGiudizio): ar.minuti("EURUSD", [2021])
+    with pytest.raises(ar.AnniDiGiudizio): ar.altri_minuti("XAUUSD", range(2019, 2022))
+    g = pd.DataFrame({"x": range(3)}, index=pd.to_datetime(["2020-12-31 23:59", "2021-01-01 00:00", "2024-05-01 00:00"])); assert list(ar.taglia(g).x) == [0]
+    assert list(ar.taglia(g.rename_axis("t").reset_index(), "t").x) == [0] and ar.tassi().index.max() <= ar.FINE
+    monkeypatch.setenv("FOREX_GIUDIZIO", "999")
+    with pytest.raises(LookupError): importlib.reload(ar)
+    monkeypatch.delenv("FOREX_GIUDIZIO"); importlib.reload(ar)
+
+
+def test_il_giudizio_guarda_solo_gli_anni_mai_letti():
+    from forex.ricerca.esame import giudizio
+    cal = dati.calendario(); r = np.random.default_rng(3); x = pd.Series(r.normal(0.0008, 0.004, len(cal)), index=cal)
+    a = giudizio(x); y = x.copy(); y[y.index < "2021-01-01"] = -0.01
+    assert a["passa"] and giudizio(y)["probabilita"] == a["probabilita"] and set(a["per_anno"]) == {2021, 2022, 2023, 2024}
+    z = x.copy(); z[z.index.year == 2022] -= 0.002; assert not giudizio(z)["passa"] and "2022" in giudizio(z)["motivi"][0]

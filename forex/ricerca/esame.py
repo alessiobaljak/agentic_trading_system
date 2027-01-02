@@ -76,3 +76,16 @@ def esame(x: pd.Series, sharpe_versioni: list, periodo_di_sviluppo: bool = True,
             "rendimento_annuo": float(conto[-1] ** (GIORNI / len(v)) - 1) if conto[-1] > 0 else -1.0,
             "discesa_max": float((conto / np.maximum(1, np.maximum.accumulate(conto)) - 1).min()), "per_anno": {int(a): float(c) for a, c in comp.items()}, "anni_in_perdita": neg,
             "mesi_in_guadagno": mesi_in_guadagno(x)}
+
+
+def giudizio(x: pd.Series, inizio: str = "2021-01-01", soglia: float = 0.95) -> dict:
+    """La ricerca nei dati (REGOLE_COMUNI.md sezione 4, 2 gennaio 2027): sugli anni di giudizio da soli, 2021-2024, ogni anno in guadagno e probabilità da 0,95 sulla
+    sola serie della ricetta. Si aggiunge all'esame intero sul 2016-2024, non lo sostituisce. x = la serie intera, un numero per ogni giorno di calendario()."""
+    controlla_serie(x); x = x.sort_index()[inizio:]; cal = calendario(); cal = cal[cal >= inizio]
+    if not x.index.equals(cal) or x.isna().any(): raise ValueError("serve un numero per ogni giorno di calendario() degli anni di giudizio")
+    v = x.to_numpy(float); sh = sharpe(v); n = giorni_efficaci(v); r = sh / math.sqrt(GIORNI)
+    den = math.sqrt(max(1e-12, 1 - float(stats.skew(v)) * r + (float(stats.kurtosis(v)) + 2) / 4 * r * r)); p = float(stats.norm.cdf(r * math.sqrt(n - 1) / den))
+    somma = x.groupby(x.index.year).sum(); comp = (1 + x).groupby(x.index.year).prod() - 1; neg = [int(a) for a in somma.index if not (somma[a] > 0 and comp[a] > 0)]
+    motivi = (["anni in perdita " + ", ".join(map(str, neg))] if neg else []) + ([f"probabilità {p:.2f} sotto {soglia:.2f}".replace(".", ",")] if p < soglia else [])
+    return {"passa": not motivi, "motivi": motivi, "probabilita": p, "sharpe": sh, "t_robusto": sh * math.sqrt(n / GIORNI), "per_anno": {int(a): float(c) for a, c in comp.items()},
+            "rendimento_annuo": float(np.prod(1 + v) ** (GIORNI / len(v)) - 1)}

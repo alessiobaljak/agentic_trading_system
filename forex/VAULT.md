@@ -16,3 +16,5 @@ risultati delle altre, nemmeno di crypto e azioni; vede prima il **2016-2024** (
 7. **L'eccezione** (il proprietario, 2 gennaio 2027): se a una prova manca un criterio dell'esame, solo lui può farla aprire, una prova alla volta. Il codice (`vault.eccezione`) vuole la sua risposta con le sue parole in `domande/forex.json`, «eccezione del proprietario» nella riga del registro e il PASS del revisore.
 
 Una cosa non si cancella: chi scrive sa a grandi linee com'è andato il mondo nel 2016-2026. La conferma più pulita resta il paper, sui giorni che nessuno ha visto.
+
+**La ricerca nei dati** (2 gennaio 2027, `REGOLE_COMUNI.md` sezione 4): chi cerca legge solo il 2016-2020 (`ricerca/anni_di_ricerca.py`); il 2021-2024 si apre una volta sola, per un altro ricercatore, quando le ricette sono congelate e salvate e la sessione principale ha scritto la prova in `ricerca/giudizi.json`. Poi revisore e 2025-2026 come per tutte.
