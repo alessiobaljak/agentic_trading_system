@@ -53,5 +53,13 @@ b stimato su 90 giorni è rumore; il premio si paga proprio nei crolli (2022), e
 ## Adottata dalla sessione principale (2 gennaio 2027, prima di ogni calcolo)
 Regole com'erano, nessun cambio.
 
-## Chiuso prima del calcolo
-Lo riempie la sessione principale dopo la verifica.
+## Chiuso prima del calcolo (sessione principale, 2 gennaio 2027, dopo la verifica di strategy-researcher; nessun rendimento calcolato)
+1. **Universo di I(d)**: quello del giorno d (le 100 per mediana del volume dei 30 giorni d−30..d−1, con le esclusioni del metodo); sotto le 100 quelle che ci sono.
+2. **Universo di m(d)**: lo stesso insieme giornaliero di I(d) (qui non vale il punto 18 alla lettera).
+3. **Rendimento**: chiusura su chiusura, semplice, senza funding, con candela e volume sopra zero in d−1 e d. I rendimenti nulli si escludono solo da I(d). Nessun taglio dei valori estremi.
+4. **Media e regressione**: media di I su d−30..d−1, tutti e 30, logaritmo naturale; regressione ordinaria con intercetta sui 90 giorni dal lunedì−90 alla domenica; tutti i 90 rendimenti (91 chiusure).
+5. **Chi entra**: universo del lunedì, poi solo le monete con b calcolabile; un quinto di queste per lato, per difetto, almeno 5. I casi contati si rifanno.
+6. **Somiglianza**: correlazione dei ranghi fra b (con il segno) e volume mediano di 30 giorni, e fra b e volatilità (metodo, punto 19), media sui 208 lunedì, per A e per C.
+7. **B**: gruppi sovrapposti come al punto 64 del metodo. **C**: I e L identiche ad A, regressione r = a + b·L.
+8. **Controllo a caso**: 200 estrazioni, seme 378, fra le monete con b calcolabile, per ogni versione. 2018-2020: si fanno, informano, da 20 monete con b calcolabile.
+9. Accanto, lo stesso conto con **10.000 USDT** (metodo, punto 63). Minuti: scarico autorizzato solo per i dieci giorni peggiori di una versione che passa.

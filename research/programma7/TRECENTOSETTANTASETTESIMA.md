@@ -50,5 +50,13 @@ L'effetto non passa dalle azioni alle monete; il lato venduto preso in una fiamm
 ## Adottata dalla sessione principale (2 gennaio 2027, prima di ogni calcolo)
 Regole com'erano, nessun cambio.
 
-## Chiuso prima del calcolo
-Lo riempie la sessione principale dopo la verifica.
+## Chiuso prima del calcolo (sessione principale, 2 gennaio 2027, dopo la verifica di strategy-researcher; nessun rendimento calcolato)
+1. **A, ogni lunedì**: peso voluto = somma dei quattro gruppi, un quarto del conto del momento ciascuno; si ordina la differenza netta; un gruppo conserva le sue monete per 4 lunedì anche se escono dalle 100.
+2. **A, avvio**: il 4, 11 e 18 gennaio 2021 ci sono 1, 2 e 3 gruppi, il resto in contanti; nessun gruppo con lunedì del 2020.
+3. **Correlazione** di Pearson fra rendimenti semplici (chiusura su chiusura) e k; rendimenti tutti uguali: la moneta si salta.
+4. **Quinto** per difetto fra le 100 con il segnale calcolabile, Bitcoin ed Ether compresi, almeno 5 per lato, senza sostitute.
+5. **C, settimane**: chiusura di domenica sulla domenica prima, meno 1, valida se tutte e due hanno volume; ultime 52 settimane con k = distanza vera; almeno 26 valide, anche non di fila.
+6. **C, casi contati**: vale la regola delle 26 settimane; i conteggi si rifanno.
+7. **Controllo a caso**: in A si estrae ogni lunedì il solo gruppo nuovo, i quattro si sovrappongono come nel conto vero; 200 estrazioni, seme 377; netto e lordo.
+8. **Lati separati**: contributo di ogni lato dentro lo stesso conto.
+9. Accanto, lo stesso conto con **10.000 USDT** (metodo, punto 63). Minuti: scarico autorizzato solo per i dieci giorni peggiori di una versione che passa.

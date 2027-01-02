@@ -1,0 +1,86 @@
+{
+ "A_F5_300": {
+  "settimane_con_ritocco": 7,
+  "differenza_logaritmica_totale": 0.0407303502509248,
+  "settimana_che_pesa_di_piu": "2021-02-08",
+  "sua_differenza": 0.14741181478254173,
+  "differenza_senza_quella": -0.10668146453161692
+ },
+ "A_F5_200": {
+  "settimane_con_ritocco": 6,
+  "differenza_logaritmica_totale": -0.04474913513288929,
+  "settimana_che_pesa_di_piu": "2021-01-04",
+  "sua_differenza": -0.06386840062600149,
+  "differenza_senza_quella": 0.0191192654931122
+ },
+ "B_F5_300": {
+  "settimane_con_ritocco": 7,
+  "differenza_logaritmica_totale": 0.06341616467089525,
+  "settimana_che_pesa_di_piu": "2021-02-08",
+  "sua_differenza": 0.14778412810057295,
+  "differenza_senza_quella": -0.0843679634296777
+ },
+ "B_F5_200": {
+  "settimane_con_ritocco": 6,
+  "differenza_logaritmica_totale": -0.024388725038476732,
+  "settimana_che_pesa_di_piu": "2021-01-04",
+  "sua_differenza": -0.05367235545879753,
+  "differenza_senza_quella": 0.0292836304203208
+ },
+ "C_F5_300": {
+  "settimane_con_ritocco": 153,
+  "differenza_logaritmica_totale": 0.09073120630468164,
+  "settimana_che_pesa_di_piu": "2021-02-08",
+  "sua_differenza": 0.16938702363344407,
+  "differenza_senza_quella": -0.07865581732876244
+ },
+ "C_F5_200": {
+  "settimane_con_ritocco": 139,
+  "differenza_logaritmica_totale": -0.08322522692400179,
+  "settimana_che_pesa_di_piu": "2021-01-04",
+  "sua_differenza": -0.06844070601056265,
+  "differenza_senza_quella": -0.01478452091343914
+ },
+ "A_F5TB_300": {
+  "settimane_con_ritocco": 5,
+  "differenza_logaritmica_totale": 0.0918832287885781,
+  "settimana_che_pesa_di_piu": "2021-02-08",
+  "sua_differenza": 0.1466423739688701,
+  "differenza_senza_quella": -0.054759145180291985
+ },
+ "A_F5TB_200": {
+  "settimane_con_ritocco": 4,
+  "differenza_logaritmica_totale": 0.0047467338178059934,
+  "settimana_che_pesa_di_piu": "2021-01-04",
+  "sua_differenza": -0.03480539760722331,
+  "differenza_senza_quella": 0.0395521314250293
+ },
+ "B_F5TB_300": {
+  "settimane_con_ritocco": 5,
+  "differenza_logaritmica_totale": 0.09451693355251659,
+  "settimana_che_pesa_di_piu": "2021-02-08",
+  "sua_differenza": 0.14771223388472904,
+  "differenza_senza_quella": -0.05319530033221245
+ },
+ "B_F5TB_200": {
+  "settimane_con_ritocco": 4,
+  "differenza_logaritmica_totale": 0.01148929054562083,
+  "settimana_che_pesa_di_piu": "2021-01-04",
+  "sua_differenza": -0.034020560308853094,
+  "differenza_senza_quella": 0.04550985085447393
+ },
+ "C_F5TB_300": {
+  "settimane_con_ritocco": 151,
+  "differenza_logaritmica_totale": -0.020654260947949837,
+  "settimana_che_pesa_di_piu": "2021-02-08",
+  "sua_differenza": 0.16972032241934917,
+  "differenza_senza_quella": -0.190374583367299
+ },
+ "C_F5TB_200": {
+  "settimane_con_ritocco": 144,
+  "differenza_logaritmica_totale": -0.08057529991162662,
+  "settimana_che_pesa_di_piu": "2021-02-08",
+  "sua_differenza": 0.04289235732124019,
+  "differenza_senza_quella": -0.12346765723286682
+ }
+}

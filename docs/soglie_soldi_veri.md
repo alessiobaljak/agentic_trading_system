@@ -1,6 +1,6 @@
 # Le soglie per passare ai soldi veri
 
-**Stato: PROPOSTA del 1° gennaio 2027, da approvare dal proprietario** (richiesta: «Fai tutte e 5»). Il conto vero resta spento finché non lo dice lui.
+**Stato: APPROVATE dal proprietario il 2 gennaio 2027** («Sì, approvo», dashboard, 06:31 UTC; richiesta del 1° gennaio: «Fai tutte e 5»). Resta aperta la scelta della leva (sezione 1). Il conto vero resta spento finché non lo dice lui.
 Il metro è il suo: in guadagno **ogni mese quando si può, ogni anno sempre**.
 Il confronto del lunedì non ha mai dato un sì o un no perché nessuna soglia era approvata. Le soglie vecchie sono del 9 novembre, scritte per il 200% (`gate2/THRESHOLDS.md`, `allocazione/REGOLE.md`).
 **Quelle segnate «cambiata» le ho riscritte dopo aver visto i numeri: va saputo.**

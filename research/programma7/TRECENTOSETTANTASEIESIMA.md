@@ -50,5 +50,14 @@ Le settimane in cui grandi e piccole crollano o salgono insieme per più giorni;
 ## Adottata dalla sessione principale (2 gennaio 2027, prima di ogni calcolo)
 Regole com'erano, nessun cambio.
 
-## Chiuso prima del calcolo
-Lo riempie la sessione principale dopo la verifica.
+## Chiuso prima del calcolo (sessione principale, 2 gennaio 2027, dopo la verifica di strategy-researcher; nessun rendimento calcolato)
+1. **G nel passato**: le 5 grandi sono quelle di ciascun giorno (G(t) usa la classifica fino a t−1), una serie sola. S = scarto tipo campionario di G(d−91)…G(d−2), tutti e 90. Soglia stretta, senza togliere la media.
+2. **Grande senza rendimento**: G è la media di quelle che ce l'hanno; la quota di una moneta non operabile resta in contanti.
+3. **Piccole con meno di 100 monete**: la metà con il volume più basso, per difetto.
+4. **Stesso verso il giorno dopo**: chi esce si chiude, chi entra si apre, chi resta torna al peso uguale sul conto del momento; spese sulla differenza.
+5. **C, 7 giorni**: per ogni grande chiusura di domenica diviso chiusura della domenica prima, meno 1, poi media semplice; con G = 0 si resta fuori.
+6. **C, classifica** fino alla domenica compresa, per grandi e piccole.
+7. **Lati separati**: contributo di ogni lato nello stesso conto.
+8. **Controllo a caso**: 200 scorrimenti circolari diversi della serie degli stati, seme 376; le monete sono quelle del giorno d'arrivo.
+9. **2018-2020**: si fanno, informano; fuori finché non ci sono i 90 giorni di G.
+10. Accanto, lo stesso conto con **10.000 USDT** (metodo, punto 63). Minuti: scarico autorizzato solo per i dieci giorni peggiori di una versione che passa.

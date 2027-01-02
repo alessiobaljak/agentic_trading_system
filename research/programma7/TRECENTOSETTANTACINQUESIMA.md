@@ -51,5 +51,13 @@ Il rimbalzo violento delle monete lontanissime dal massimo (il lato venduto è f
 ## Adottata dalla sessione principale (2 gennaio 2027, prima di ogni calcolo)
 Regole com'erano, nessun cambio.
 
-## Chiuso prima del calcolo
-Lo riempie la sessione principale dopo la verifica.
+## Chiuso prima del calcolo (sessione principale, 2 gennaio 2027, dopo la verifica di strategy-researcher; nessun rendimento calcolato)
+1. **180 giorni dopo le 100**: si prendono le 100 del metodo, poi si tolgono quelle con meno di 180 giorni, senza sostituti.
+2. **Giorni e massimo**: contano i giorni con volume sopra zero dal 1° gennaio 2020 alla domenica compresa; il massimo è la chiusura più alta fra gli ultimi 364 giorni di calendario con volume sopra zero. Un giorno mancante non fa saltare la moneta.
+3. **B, ogni lunedì**: peso voluto = somma dei quattro gruppi (un quarto ciascuno), sul conto di quel lunedì; si scambia la differenza netta.
+4. **B, avvio**: un gruppo solo e il resto in contanti (25%, 50%, 75%, 100%); una moneta uscita dall'universo resta nel suo gruppo fino alla scadenza; se sparisce la quota resta in contanti.
+5. **C**: vendita di Bitcoin pari alla somma delle comprate davvero, in giù a 0,001; un ordine solo, netto.
+6. **Lati separati**: contributo di ogni lato dentro lo stesso conto, secondo il segno della posizione netta; la somma dà il totale.
+7. **Monete appena quotate**: solo A, solo lato venduto: con il filtro dei 180 giorni e senza (massimo sui giorni che ci sono, almeno 30); è un controllo, non una versione.
+8. **Controllo a caso** su tutte e tre, seme 375; in B ogni gruppo estratto dura 4 settimane; in C si estraggono solo le comprate; netto e lordo.
+9. Accanto, lo stesso conto con **10.000 USDT** (metodo, punto 63). Minuti: scarico autorizzato solo per i dieci giorni peggiori di una versione che passa.
