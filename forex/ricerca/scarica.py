@@ -101,6 +101,7 @@ def differenze(coppia: str, anno: int, mese: int, prova: int | None = None) -> N
     t = ora_vera(pd.to_datetime(d["t"].str[:15], format="%Y%m%d %H%M%S"))
     d = pd.DataFrame({"s": ((d["ask"] - d["bid"]) / (d["ask"] + d["bid"]) * 2).to_numpy(), "neg": (d["ask"] < d["bid"]).to_numpy()}, index=t)
     d = d[d.index.notna()].sort_index()
+    if anno <= 2009: d["s"] = d["s"].abs()                             # fino ad aprile 2009 la fonte scambia le due colonne (prova 42, 2 gennaio 2027)
     m = d["s"].groupby(d.index.floor("min")).median()                  # un valore al minuto: non pesa di più il minuto con tanti aggiornamenti
     ny = m.index.tz_localize("UTC").tz_convert("America/New_York")
     g = m.groupby([ny.dayofweek, ny.hour])
