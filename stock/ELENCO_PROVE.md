@@ -367,7 +367,7 @@ proprietario del 21 dicembre: rendere più della borsa senza scendere di più, i
 | 347 | Comprare la società madre o la figlia quotata che resta indietro e vendere l'altra | no | E (4,8% contro 14,6% l'anno, discesa −48%: lo scarto spesso si allarga invece di rientrare) | non aperto |
 | 348 | La notte con il modello coperta con la borsa al posto dei titoli venduti | no | C, E (16,2% l'anno contro 23,2% dell'originale: i titoli venduti valgono più della loro commissione) | non aperto |
 | 349 | Comprare i titoli da 25 dollari appena nati prima che li debbano comprare i fondi | no | A (0,2% contro 14,4% l'anno: il piccolo guadagno se lo mangiano le spese) | non aperto |
-| 350 | La notte con il modello con più soldi quando la borsa è agitata | no | E (34,1% contro 13,6% l'anno, ma perde nel 2018 e il vantaggio sulla semplice leva viene dal 2020-2021) | non aperto |
+| 350 | La notte con il modello con più soldi quando la borsa è agitata | no (promossa) | E (34,1% contro 13,6% l'anno; in perdita solo il 2018, −2,9%: rispetta la base del proprietario, nessun anno in perdita dal 2021; è soprattutto più leva) | meglio della borsa (18,1% contro 11,9% l'anno, discesa 9,5% contro 18,8%) |
 | 351 | Comprare la sera chi crolla senza notizie della società e vendere al mattino | no | B (−18,4% contro 14,7% l'anno: il prezzo la mattina dopo non torna su) | non aperto |
 | 352 | Vendere la società quando il suo socio chiude l'accordo | no | F (57 casi in nove anni, ne servivano 60) | non aperto |
 | 353 | Comprare le azioni dove le macchine cancellano poche proposte | no | B (−9,8% contro 14,8% l'anno) | non aperto |
