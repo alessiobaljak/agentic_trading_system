@@ -383,7 +383,7 @@ proprietario del 21 dicembre: rendere più della borsa senza scendere di più, i
 | 363 | Comprare molto in basso le azioni appena crollate, e vendere al recupero | no | B (0,9% contro 14,6% l'anno; discesa −56,3%) | non aperto |
 | 364 | Vendere in alto le fiammate dei titoli più nervosi | in corso | in calcolo | non aperto |
 | 365 | Un programma che inventa da solo le formule e ne unisce molte | in corso | in calcolo | non aperto |
-| 366 | Comprare nel panico della mattina le azioni salite troppo in fretta | in corso | in coda | non aperto |
+| 366 | Comprare nel panico della mattina le azioni salite troppo in fretta | in corso | in calcolo | non aperto |
 | 367 | Comprare chi apre molto giù e poi risale al minimo di ieri | in corso | in coda | non aperto |
 | 368 | Un modello che impara quali azioni si muovono insieme e chi si muove prima | in corso | in calcolo | non aperto |
 
