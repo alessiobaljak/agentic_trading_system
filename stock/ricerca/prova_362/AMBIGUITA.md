@@ -43,6 +43,13 @@ Copertine in `stock/ricerca/dati/p362/tmp/copertine.txt`. **Sbagliati 0 su 10** 
 20. **SPY**: rendimento totale di Yahoo (`ricerca/dati/SPY.csv`), stessi giorni dal 4 gennaio 2016 al 31 dicembre 2024.
 21. **Segnale rimescolato**: la società a caso si sceglie fra le serie con una società, chiusura di almeno 5 $ e mediana di almeno 2 milioni con le sedute prima dello stesso giorno del primo prospetto; entrata e uscita uguali. Per le società a caso non ci sono le aste: nei 1.000 giri si usano le chiusure delle barre, e si scrive accanto la versione vera calcolata allo stesso modo.
 
+## Dopo lo scarico, 2 gennaio 2027 ore 11:52 (ora universale), prima di ogni rendimento
+22. **Casi** (solo conteggi): 1.416, di 795 società; per anno 2016-2024: 129, 178, 171, 151, 239, 225, 78, 114, 131 (media 157, minimo 78): i minimi ci sono.
+23. **Controllo della serie di prezzi** (prezzo scritto in copertina contro le chiusure della serie, 3% di scarto): torna in 1.372 casi, non trovato in 38, non torna in 6. Di questi 6, due sono errori di lettura del controllo (REKR, AQST); **4 hanno la serie di un'altra società o di un altro titolo**: CADE tre volte nel 2018 (il legame dà alla vecchia Cadence Bancorporation la serie oggi chiamata CADE, che allora era BancorpSouth) e CUK 2022 (l'offerta è di Carnival, simbolo CCL). Questi 4 casi si tolgono (serie di prezzi sbagliata, restano 1.412); accanto, come informazione, il risultato tenendoli. Il legame comune non è corretto da questa prova: va segnalato.
+24. **Secondo controllo a mano**: 10 casi presi a caso da tutti gli anni (seme 362, `dati/p362/tmp/dieci_tutti.txt`): sbagliati 0 su 10.
+25. **Le due probabilità**: la prima è quella dello Sharpe sopra lo SPY (`esame`, `probabilita_di_battere_lo_spy`); la seconda è la serie differenza (strategia meno SPY) con lo sconto per le 2 versioni (`esame` sulla differenza). Tutte e due anche con i giorni efficaci mai sopra i giorni veri.
+26. **Quote di IWM**: parte intera di (quote dell'azione × chiusura prima) / chiusura prima di IWM.
+
 ## Dove sta ogni costo di `stock/README.md` (nel calcolo `conto.py`)
 | costo | valore | dove |
 |---|---|---|

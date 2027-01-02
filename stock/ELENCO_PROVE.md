@@ -388,6 +388,7 @@ proprietario del 21 dicembre: rendere più della borsa senza scendere di più, i
 | 368 | Un modello che impara quali azioni si muovono insieme e chi si muove prima | in corso | in calcolo | non aperto |
 | 369 | Tutti gli indicatori tecnici messi insieme a uno, due e tre | no | B, E (2,3% contro 14,4% l'anno: su 42.800 regole, le migliori di ieri domani rendono come il caso) | non aperto |
 | 370 | Una rete che guarda il disegno del grafico e sceglie le azioni | in corso | in calcolo | non aperto |
+| 371 | Una rete che impara quando un titolo staccato dai suoi simili torna | in corso | in coda | non aperto |
 
 
 ## I numeri della versione migliore di ogni prova (2016-2024)

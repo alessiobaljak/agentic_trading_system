@@ -1,0 +1,14 @@
+# Fonti guardate il 2 gennaio 2027 (indirizzo | cosa dice | regole precise | doppione | in coda o scritta)
+- https://arxiv.org/abs/2106.04028 (Guijarro-Ordonez, Pelger, Zanotti) | rete sui residui, arbitraggio ogni giorno | sì | no | scritta (371)
+- https://arxiv.org/html/2510.11616v1 (Epstein, Wang, Choi, Pelger 2025) | fattori ad attenzione, netto di spese | sì | no | scritta (371, versione C)
+- https://arxiv.org/pdf/2611.34209 | fattori con grafo dei legami, stessa famiglia (solo titolo, non letto) | non controllato | della 371 | no
+- https://github.com/dwbutson/DLSASeqGrad | copia della rete con spese nella stima (visto solo nella ricerca) | sì | della 371 | no
+- https://github.com/mounirfrhn/deep-learning-stat-arbitrage | copia con dati gratuiti, incompleta (solo ricerca) | sì | della 371 | no
+- https://github.com/matthewyeomys/gp-alpha | formule trovate da un programma | sì | sì (parente 365) | no
+- https://github.com/rubylian1012/alpha101_us_equities | formule di Kakushadze sull'S&P 500 | sì | sì (famiglia delle formule) | no
+- https://arxiv.org/pdf/2507.04481 | notizie della notte e rendimento di notte | in parte | manca il dato storico delle notizie | no
+- https://public.econ.duke.edu/~boller/Papers/MS_2025.pdf | SPY in giornata dai fattori a 30 minuti | non letto (errore 503) | no | no: molti giri al giorno, spese alte (non verificato)
+- https://www.youtube.com/watch?v=MCOiVEBjFnA | regole su QQQ (non aperto, solo descrizione) | non verificato | probabile | no
+- https://www.youtube.com/watch?v=0RRXFUA-72M | 152 uscite su 17.768 titoli (solo descrizione) | non verificato | sono uscite, non idee | no
+- https://www.youtube.com/watch?v=0oXYXUA3Gjg e https://www.youtube.com/watch?v=nOaUYSwo-1M | arbitraggio statistico e coppie, senza regole | no | sì (33, 93) | no
+- Cercati nel registro e mai usati, senza uno studio abbastanza forte: domande per lavoratori stranieri (H-1B), marchi depositati, ricambio annuale dei fondi a dividendo (SCHD: circa un caso l'anno) | no | no | no

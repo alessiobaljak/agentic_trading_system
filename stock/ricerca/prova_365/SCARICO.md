@@ -469,3 +469,23 @@ Errori: `stock/ricerca/dati/p365/tmp/errori.txt`. Finito quando l'ultima riga de
 - 11:46:05 giro 7 fondi generazione 22/25: 3086 formule nuove in 33 s, totale 67530
 - 11:46:38 giro 7 fondi generazione 23/25: 3093 formule nuove in 33 s, totale 70623
 - 11:47:08 giro 7 fondi generazione 24/25: 3093 formule nuove in 30 s, totale 73716
+- 11:47:34 giro 7 fondi generazione 25/25: 3087 formule nuove in 26 s, totale 76803
+- 11:47:39 giro 7 fondi: formule valutate 76951, rimaste 28
+- 11:47:47 giro 7 az1 generazione 1/8: 1163 formule nuove in 9 s, totale 1163
+- 11:47:59 giro 7 az1 generazione 2/8: 1077 formule nuove in 12 s, totale 2240
+- 11:48:09 giro 7 az1 generazione 3/8: 1089 formule nuove in 10 s, totale 3329
+- 11:48:19 giro 7 az1 generazione 4/8: 1095 formule nuove in 10 s, totale 4424
+- 11:48:29 giro 7 az1 generazione 5/8: 1101 formule nuove in 10 s, totale 5525
+- 11:48:41 giro 7 az1 generazione 6/8: 1086 formule nuove in 12 s, totale 6611
+- 11:48:51 giro 7 az1 generazione 7/8: 1094 formule nuove in 9 s, totale 7705
+- 11:49:03 giro 7 az1 generazione 8/8: 1095 formule nuove in 12 s, totale 8800
+- 11:49:06 giro 7 az1: formule valutate 8993, rimaste 19
+- 11:49:46 giro 7 az2 generazione 1/8: 1176 formule nuove in 40 s, totale 1176
+- 11:50:26 giro 7 az2 generazione 2/8: 1072 formule nuove in 40 s, totale 2248
+- 11:51:14 giro 7 az2 generazione 3/8: 1089 formule nuove in 48 s, totale 3337
+- 11:51:49 giro 7 az2 generazione 4/8: 1095 formule nuove in 35 s, totale 4432
+- 11:52:24 giro 7 az2 generazione 5/8: 1088 formule nuove in 35 s, totale 5520
+- 11:53:07 giro 7 az2 generazione 6/8: 1100 formule nuove in 43 s, totale 6620
+- 11:53:31 giro 7 az2 generazione 7/8: 1099 formule nuove in 24 s, totale 7719
+- 11:53:59 giro 7 az2 generazione 8/8: 1108 formule nuove in 28 s, totale 8827
+- 11:54:09 giro 7 az2: formule valutate 9028, rimaste 26
