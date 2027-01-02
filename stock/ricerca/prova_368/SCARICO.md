@@ -66,3 +66,5 @@
 12:33:33 UTC   giro 4 partito (insieme: 1)
 13:02:48 UTC   giro 4 finito in 29 minuti
 13:02:48 UTC   giro 5 partito (insieme: 1)
+13:42:34 UTC   giro 5 finito in 39 minuti
+13:42:34 UTC   giro 6 partito (insieme: 1)
