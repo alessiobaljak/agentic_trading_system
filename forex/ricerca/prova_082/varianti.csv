@@ -1,0 +1,29 @@
+famiglia,che_cosa,versioni,anni,esito
+orari,"finestre fisse del giorno (ora d'entrata x durata x coppia, anche per giorno della settimana), scelte anche anno per anno col solo passato",136272,2013-2020,"niente: scelte col passato rendono da -1,45 a 0,05 di Sharpe negli anni dopo"
+ritorno_e_seguito,"dopo un movimento di 1-240 ore si segue o si contrasta, tenuta 1-240 ore, per ora e gruppo",20692,2013-2020,"effetti veri ma quasi sempre sotto la spesa; il piu' chiaro e' il seguito dei grandi movimenti col dollaro"
+catalogo,"35 segnali x 4 soglie x 24 ore x 9 durate x 9 gruppi, due versi; 23.272 temi",443898,2013-2020,"il tema migliore e' il seguito sulle 7 coppie col dollaro"
+modelli_alberi,"alberi che imparano dal 2013, riallenati ogni anno, principali e emergenti, 2-24 ore, varie soglie",36,2016-2020,"legame vero fuori campione 0,02-0,05 ma sotto la spesa; guadagno solo nei giorni di crisi"
+modelli_rette,"rette con penalita' fra valute, per fascia, per ora, con borsa oro e petrolio",31,2016-2020,"Sharpe prima delle spese sotto 1,2: niente dopo"
+legami_in_ritardo,"una valuta, la borsa, l'oro o il petrolio anticipano un'altra",326560,2013-2020,"non distinguibile dai segnali mescolati; due idee guardate da vicino (corona dietro australiano, neozelandese contro borsa)"
+dollaro_continua,"gamba A: durata, soglia, tenuta, ore, filtri, forma delle quote, altre coppie scelte col passato",290,2013-2020,"gamba A"
+incroci_ritorno_lento,"gamba B: 20-180 giorni, gruppi, giorno della settimana",102,2013-2020,"gamba B"
+estremi_e_notte,"ritorno dopo movimenti estremi e dopo movimenti notturni",222,2013-2020,"niente dopo le spese"
+tendenza_lenta_e_interesse,"tendenza a 20-120 giorni, differenza dei tassi, tutte e due insieme",18,2013-2020,"niente: quasi sempre in perdita"
+titoli_a_due_anni,"variazione della differenza dei rendimenti",40,2015-2020,niente
+posizioni_grandi_operatori,"livello e cambio delle posizioni, 1-2 settimane",18,2015-2020,niente
+sorprese_dei_dati,"previsto contro pubblicato, tenuta 12-120 ore",60,2013-2020,niente
+riunioni,"seguito del movimento dopo le banche centrali",12,2016-2020,niente
+ordini_in_attesa,"ordini a limite contro un movimento, esecuzione prudente",1262,2013-2020,niente
+ricerca_larga,"15 gruppi x 5 durate x 4 soglie x 4 fasce x 5 filtri x 5 tenute x 2 versi, conto ora per ora",57830,2013-2020,"la piu' ricca e' il seguito sulle 7 col dollaro; nel complesso non meglio dei segnali mescolati"
+mercato_calmo,"gamba E: ritorno del dollaro nella calma",32,2013-2020,"gamba E, debole"
+corona_dietro_australiano,"gamba D: chi guida e chi segue, durate, soglie, ore",296,2013-2020,"gamba D"
+neozelandese_contro_borsa,"ritorno nelle ore asiatiche dopo grandi movimenti della borsa",78,2016-2020,"non congelata: non si distingue dal caso"
+strappo_nella_calma,"gamba G: emergenti, lira da sola, altri gruppi",104,2013-2020,"gamba G"
+segnali_classici,"26 fra oscillatori, medie, canali e forme di candela su 1, 2, 4 e 24 ore",12000,2013-2020,"niente: 5 buone contro 8 e 10 con i segnali mescolati"
+calendario_tondi_rotture,"numeri tondi, salto della domenica, giorno del mese, rottura della notte",2280,2013-2020,"il dollaro sale a 4-3 giorni dalla fine del mese (t 2,5), troppo poco: non congelata"
+miscele,"gambe messe insieme, pesi, tetti, attesa degli ordini",95,2013-2020,"tre ricette"
+segnali_mescolati,"stessa ricerca larga su segnali spostati nel tempo, 6 volte (piu' 8 cataloghi, 2 classici, 300 spostamenti per gamba)",346980,2013-2020,"le cinque regole migliori insieme danno da 1,97 a 2,66 di Sharpe sul 2016-2020, quelle vere 2,40"
+famiglie_col_passato,"189 famiglie del catalogo, 15 regole scelte ogni anno col solo passato",189,2016-2020,"oltre 0,5 di Sharpe: vere 14, mescolate (8 volte) da 0 a 5; la prima e' la gamba A nel mercato mosso, 1,07"
+ricetta_1,"A + 0,8 G + 0,4 B",1,2016-2020,"30,6 punti l'anno; anni 42,4 16,7 36,1 14,2 46,5; discesa 12,6; t robusto 3,93"
+ricetta_2,"A + 0,8 G + 0,4 B + 0,4 D + 0,25 E",1,2016-2020,"35,6 punti l'anno; anni 58,3 9,0 33,8 28,6 53,9; discesa 11,0; t robusto 4,40"
+ricetta_3,"A + 0,8 G",1,2016-2020,"30,0 punti l'anno; anni 32,1 16,4 33,2 17,3 54,4; discesa 13,4; t robusto 3,63"

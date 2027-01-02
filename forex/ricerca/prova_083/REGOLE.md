@@ -34,4 +34,20 @@ L'esame del forex su tutto il 2016-2024: guadagno netto positivo, nessun anno in
 Stesso programma: guadagno netto positivo, Sharpe almeno la metà di quello del 2021-2024, discesa non oltre 1,5 volte.
 
 ## Ricette congelate
-Le scrive la sessione principale dopo la ricerca, prima del giudizio.
+Congelate il 2 gennaio 2027, prima che qualcuno legga il 2021-2024. Valgono per intero le regole scritte in testa a `ricette.py`, che non usa altri file della cartella e non si cambia più. Comando: `FOREX_GIUDIZIO=83 PYTHONPATH=. python3 -m forex.ricerca.prova_083.ricette N`.
+
+1. **Ricetta 1**: A + B + D + E nello stesso conto.
+2. **Ricetta 2**: A + B + D.
+3. **Ricetta 3**: A + B + C + D + E, con un terzo di rischio in più.
+
+Valute contro dollaro, ordini a mercato alle 9:00 di New York, con dati noti la sera prima.
+* **A, dopo la banca centrale americana**: dal giorno dopo la riunione si compra dollaro per sette giorni; nel resto del tempo una piccola quota opposta.
+* **B, sorprese di crescita fuori dagli Stati Uniti**: uscito meno previsto, sommato su 20-90 giorni; il peso raddoppia se il prezzo è d'accordo.
+* **C, gestori contro fondi a leva**: si seguono i gestori quando i due gruppi si spostano in versi opposti.
+* **D, fine mese**: dal quartultimo all'ultimo giorno si comprano le valute europee se la borsa americana è salita nel mese, si vendono se è scesa.
+* **E, ritorno**: dall'ultimo giorno del mese al sesto del mese dopo, il contrario di D.
+* **Panieri**: A, B, C su corona svedese e norvegese, zloty, rand, peso e Singapore; D, E su corona danese, svedese e norvegese e zloty. Pesi inversi alla volatilità, al massimo 5 volte il conto.
+
+Il numero di ricette contate nell'esame è 3.
+
+**Imprecisioni note del rapporto della ricerca, non corrette nei file** (dette da chi ha cercato; non toccano `ricette.py`): in `varianti.csv` manca la riga di `ricerca_79` (528 versioni); in `RISULTATI.md` le famiglie sono 36 e le versioni circa 66.600, e di E torna indietro circa metà della spinta, non un terzo; in `AMBIGUITA.md` la tenuta massima è 58 giorni di scambio, non 33.

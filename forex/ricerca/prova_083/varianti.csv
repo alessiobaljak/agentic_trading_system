@@ -1,0 +1,42 @@
+ora_utc_2_gennaio_2027,famiglia,programma,versioni,anni,la_migliore,esito
+14:12,terreno: ogni coppia tenuta ferma nei due versi,ricerca_01,96,2016-2020,nessuna,scartata: dopo spese e interessi nessuna coppia ferma vale
+14:12,"tendenza del prezzo, 8 orizzonti per 6 gruppi",ricerca_02,48,2016-2020,"Sharpe netto 0,39 (emergenti, 250 giorni)",scartata
+14:13,"ritorno alla media, coppie e coppie sintetiche",ricerca_03,85,2016-2020,"Sharpe netto 0,36 (rand, 250 giorni)",scartata: margine dell'intermediario e differenza mangiano il ritorno dell'Europa centrale
+14:14,segnali di solo prezzo sui cambi BCE dal 1999,ricerca_04,350,"1999-2020, prima delle spese","ritorno fra zloty, fiorino e corona ceca",scartata: dove il segno e' sempre lo stesso il guadagno e' piu' piccolo delle spese
+14:14,"borsa, oro, petrolio, rendimenti, borse dei paesi, posizioni sul peso come segnali",ricerca_05,85,"2016-2020, prima delle spese","Sharpe 0,7 di media",scartata: nessuno regge gli anni
+14:15,"calendario: giorno del mese, mese, giorno della settimana",ricerca_06 - ricerca_09,3530,"1999-2020, prima delle spese",Europa centrale a inizio mese,scartata con le spese
+14:16,profilo dentro il mese imparato solo dal passato,ricerca_10 - ricerca_12,260,2004-2020,"Sharpe 1,0-1,2 prima delle spese in tre pezzi su tre",scartata: negativa dopo le spese in tutte le forme
+14:19,modello lineare e ad alberi riallenato ogni anno su prezzi e calendario,ricerca_13,3,"2007-2020, prima delle spese","Sharpe -0,10",scartata
+14:20,indici delle sorprese economiche per area e tipo,ricerca_14,54,"2008-2020, prima delle spese","Sharpe 0,85 (crescita dell'area euro)",TENUTA: motivo B
+14:20,"sorprese messe insieme, memorie, forme, panieri","ricerca_15, 16, 18, 20",186,2008-2020 e 2016-2020,"Sharpe 1,07 prima delle spese, 0,7-0,9 dopo",TENUTA: somma semplice della crescita fuori dagli Stati Uniti
+14:20,giorni attorno a otto appuntamenti fissi,ricerca_17,1496,"2007-2020, prima delle spese",dollaro forte dopo la Federal Reserve,TENUTA: motivo A
+14:22,pezzi sul conto lungo 2008-2020 con le spese,ricerca_19,29,2008-2020,"Sharpe netto 0,68 (sorprese)",serve a scegliere
+14:23,"ciclo fra una riunione della Fed e l'altra: finestre, ore, condizioni, trimestre","ricerca_21, 22, 24, 29, 32, 61, 65, 66",190,1999-2020,"Sharpe netto 0,88 sul 2008-2020; stesso segno sul 1999-2006, non guardato quando la finestra e' stata scelta",TENUTA: dal giorno dopo a otto giorni dopo
+14:24,"lira, rand e peso: tendenza, un verso solo, caduta","ricerca_23, ricerca_41",110,2003-2020,"Sharpe netto 1,13 (lira gia' in caduta)",scartata: con l'interesse della lira piu' caro di 20 punti quasi sparisce
+14:25,"somma di sorprese, Fed, conferma del prezzo, panieri","ricerca_25, 26, 36",113,2008-2020 e 2016-2020,"Sharpe netto 1,2 sul 2008-2020",TENUTA
+14:27,"rand, peso e lira dentro il mese; finestre imparate ogni anno","ricerca_27, 28, 31",120,1999-2020,"Sharpe netto 0,68 (rand contro australiano, primi nove giorni)",scartata: fuori dal campione zero dopo le spese
+14:28,tutti gli altri appuntamenti del calendario economico,ricerca_30,42496,"2007-2020, prima delle spese",rand a meta' mese,scartata: e' l'effetto del mese e la sua forma cambia nel 2014
+14:30,altre banche centrali; Europa centrale a cavallo del mese; mesi dell'anno; fine anno,"ricerca_33, 34, 35, 51",330,1999-2020,nessuna stabile dopo le spese,scartata
+14:32,date fisse del calendario e finestre dell'anno imparate dal passato,"ricerca_37, ricerca_38",12159,1999-2020,"Sharpe netto 0,11 fuori dal campione",scartata
+14:33,pesi dei singoli dati economici imparati dal passato,ricerca_39,10,2010-2020,"Sharpe netto 0,40","scartata: meglio i pesi uguali (0,81)"
+14:33,che cosa succede dopo i movimenti estremi,"ricerca_40, ricerca_64",864,"1999-2020, prima delle spese",emergenti che continuano a cadere,scartata con gli interessi
+14:34,decisioni sui tassi fuori dagli Stati Uniti e mosse delle banche di casa,"ricerca_42, ricerca_48",50,2008-2020 e 2016-2020,"Sharpe netto 0,57, circa zero nel 2016-2020",scartata
+14:35,"spinta per parte della giornata, asimmetria, posizione nel giorno","ricerca_43, ricerca_44",186,"2013-2020, prima delle spese",ore asiatiche,scartata: era la differenza fra i prezzi che si allarga alle 17:00
+14:36,posizioni dei fondi: gestori e fondi a leva,"ricerca_46, 47, 52",81,"2016-2020, prima delle spese","Sharpe 0,88",TENUTA solo nella ricetta 3: motivo C
+14:41,paniere dentro il mese tolta la Fed,ricerca_50,156,"1999-2020, prima delle spese",nessuna stabile,scartata
+14:45,"rendimenti, borse, oro e petrolio come motivi lenti",ricerca_54,70,"2016-2020, prima delle spese","Sharpe 0,69",scartata
+14:50,sorprese relative fra aree su scommesse senza dollaro,ricerca_60,924,"2008-2020, prima delle spese",nessuna stabile,scartata
+15:07,versioni vicine alla ricetta sul conto esatto,"ricerca_49, 53, 56, 58, 59, 62, 63, 67, 68",230,2016-2020 e 2008-2015,"Sharpe netto da 1,25 a 1,80 attorno alla ricetta 1",scelta dei pesi
+15:09,ricetta 1: Fed e sorprese di crescita su sei valute,ricette 1,1,2016-2020,"28,2 punti l'anno, Sharpe 1,61",CONGELATA
+15:09,ricetta 2: solo Fed su tre valute,ricette 2,1,2016-2020,"17,5 punti l'anno, Sharpe 1,27",CONGELATA
+15:09,"ricetta 3: Fed, sorprese e fondi su sei valute, rischio un terzo in piu'",ricette 3,1,2016-2020,"41,8 punti l'anno, Sharpe 1,79",CONGELATA
+15:03,Fed: riunioni di fine trimestre pesate meno; lotto minimo di 1.000 dollari,"ricerca_67, ricerca_68",24,2016-2020 e 2000-2015,Sharpe quasi uguale,lotto minimo acceso nelle ricette; i pesi per trimestre no
+15:12,coperture di fine mese: la borsa americana del mese muove il dollaro negli ultimi giorni,ricerca_69 - ricerca_72,170,2015-2020,"t 2,6-3,9 sulle valute europee; Sharpe netto 1,09 da sola",TENUTA: motivo D
+15:14,"ricette con le coperture: pesi, panieri, rischio","ricerca_73, ricerca_74",45,2016-2020,"Sharpe netto 1,74-2,01",TENUTA
+15:20,"ritorno dopo la fine del mese, verso contrario alla borsa","ricerca_75, ricerca_76",105,2014-2020,"t da -2,1 a -4,0; Sharpe netto 1,51 da solo",TENUTA nelle ricette 1 e 3: motivo E
+15:28,"a fine mese la mossa della valuta stessa, le altre borse, i rendimenti; il ritorno negli anni prima con australiano-yen al posto della borsa","ricerca_77, ricerca_78",140,"1999-2020, prima delle spese","ultimo giorno del mese, t 3,3-3,7","informa: il ritorno c'e' dal 2011, non nel 1999-2010"
+15:28,"versioni vicine alla ricetta 1 definitiva, conto esatto",ricerca_49,67,2016-2020,"Sharpe netto da 1,74 a 2,46",controllo; in vicine.csv
+15:33,segnali mescolati con le ricette definitive e ricerca uguale,ricerca_55,1200,2016-2020,nessuna delle 600 sopra il vero,controllo
+15:30,"ricetta 1 DEFINITIVA: Fed, sorprese, coperture, ritorno",ricette 1,1,2016-2020,"49,4 punti l'anno, Sharpe 2,28","CONGELATA: prende il posto della ricetta 1 delle 15:09, mai consegnata"
+15:30,"ricetta 2 DEFINITIVA: Fed, sorprese, coperture",ricette 2,1,2016-2020,"37,1 punti l'anno, Sharpe 1,88","CONGELATA: prende il posto della ricetta 2 delle 15:09, mai consegnata"
+15:30,"ricetta 3 DEFINITIVA: tutti e cinque i motivi, rischio un terzo in piu'",ricette 3,1,2016-2020,"62,0 punti l'anno, Sharpe 2,27","CONGELATA: prende il posto della ricetta 3 delle 15:09, mai consegnata"
