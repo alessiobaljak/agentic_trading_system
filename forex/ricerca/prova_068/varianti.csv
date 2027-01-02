@@ -1,0 +1,16 @@
+ora_utc,commit,versione,lettura,stato,esame,rendimento_annuo,sharpe,t_robusto,probabilita,discesa,operazioni,nota
+2027-01-02 10:21,a987d5c3,A,tutte le coppie,avviata,,,,,,,,
+2027-01-02 10:21,a987d5c3,B,tutte le coppie,avviata,,,,,,,,
+2027-01-02 10:21,a987d5c3,C,tutte le coppie,avviata,,,,,,,,
+2027-01-02 10:28,542176f7,A,28 coppie,conclusa,"esame intero: no (netto non positivo; anni in perdita 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024; t robusto -60.54 sotto 3; probabilità 0.00 sotto 0,80)",-0.25320,-26.667,-60.540,0.000,-0.92742,134024,
+2027-01-02 10:28,542176f7,B,28 coppie,conclusa,"esame intero: no (netto non positivo; anni in perdita 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024; t robusto -36.44 sotto 3; probabilità 0.00 sotto 0,80)",-0.28828,-24.526,-36.442,0.000,-0.95290,166285,
+2027-01-02 10:28,542176f7,C,28 coppie,conclusa,"esame intero: no (netto non positivo; anni in perdita 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024; t robusto -62.63 sotto 3; probabilità 0.00 sotto 0,80)",-0.29697,-31.620,-62.628,0.000,-0.95782,138477,
+2027-01-02 10:28,542176f7,A,20 coppie,conclusa,"esame intero: no (netto non positivo; anni in perdita 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024; t robusto -65.00 sotto 3; probabilità 0.00 sotto 0,80)",-0.32824,-36.691,-65.001,0.000,-0.97197,90206,
+2027-01-02 10:28,542176f7,B,20 coppie,conclusa,"esame intero: no (netto non positivo; anni in perdita 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024; t robusto -35.51 sotto 3; probabilità 0.00 sotto 0,80)",-0.32010,-28.882,-35.509,0.000,-0.96877,85743,
+2027-01-02 10:28,542176f7,C,20 coppie,conclusa,"esame intero: no (netto non positivo; anni in perdita 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024; t robusto -65.16 sotto 3; probabilità 0.00 sotto 0,80)",-0.35633,-39.186,-65.165,0.000,-0.98091,90169,
+2027-01-02 10:28,542176f7,A,48 coppie,conclusa,"esame intero: no (netto non positivo; anni in perdita 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024; t robusto -74.48 sotto 3; probabilità 0.00 sotto 0,80)",-0.49857,-39.987,-74.479,0.000,-0.99797,224230,
+2027-01-02 10:28,542176f7,B,48 coppie,conclusa,"esame intero: no (netto non positivo; anni in perdita 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024; t robusto -40.99 sotto 3; probabilità 0.00 sotto 0,80)",-0.51637,-32.845,-40.993,0.000,-0.99854,252028,
+2027-01-02 10:28,542176f7,C,48 coppie,conclusa,"esame intero: no (netto non positivo; anni in perdita 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024; t robusto -75.02 sotto 3; probabilità 0.00 sotto 0,80)",-0.54776,-44.959,-75.023,0.000,-0.99920,228646,
+2027-01-02 10:28,542176f7,A,ognuna delle 48 da sola,conclusa,,,,,,,,per_coppia.csv
+2027-01-02 10:28,542176f7,B,48 coppie: contributo per coppia,conclusa,,,,,,,,per_coppia.csv
+2027-01-02 10:28,542176f7,C,48 coppie: contributo per coppia,conclusa,,,,,,,,per_coppia.csv

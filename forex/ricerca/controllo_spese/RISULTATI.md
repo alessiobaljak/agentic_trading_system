@@ -36,3 +36,16 @@ La prima riga differisce di poco dal registro (+1,43% e +4,25%) perché la diffe
 
 ## Cosa non è verificato
 Lo scarto vero degli ordini; la differenza media di Dukascopy contro quella di HistData; se lo scarto è zero a queste ore. Si misurano con ordini veri o nel paper.
+
+## Secondo controllo (2 gennaio 2027, pomeriggio della stessa giornata): i prezzi veri di un intermediario
+L'archivio pubblico di FXCM dà vendita **e** acquisto minuto per minuto (`../seconda_fonte.py`). Due cose:
+1. **La differenza misurata su HistData è in media il doppio di quella di FXCM** (25 coppie, 2023, media nelle ore 3-15 di New York: 1,46 punti base contro 0,76; da 1,2 volte su dollaro-yen e sterlina-yen a 4 volte sul dollaro australiano). Con la commissione il giro intero passa in media da circa 2,2 a 1,5 punti base, scarto escluso. Le prove 1-41 erano già state rifatte con le spese di prezzo al 40%: nessuna passa tranne la B della 1. Dalla 42 alla 68 le perdite sono molto più grandi di questa differenza o stanno in più anni (`../../REGISTRO.md`).
+2. **La prova 1 con i prezzi di FXCM al minuto esatto di ogni ordine** (`prova_uno_fxcm.py`, `prova_uno_fxcm.csv`; 1.232 operazioni su 1.248 con il prezzo di FXCM), 5 volte il conto, 2016-2024:
+
+| Scarto per ordine | Versione A (fissata) | Versione B |
+|---|---|---|
+| 0,002% (quello delle prove) | +3,2% l'anno, in perdita 2016 e 2018, t 1,44 | **+8,8%, in perdita solo il 2018 (−3,0%), t 2,98, probabilità 1,00, discesa 7,6%** |
+| 0,001% | +4,0%, in perdita 2018, t 1,77 | +10,5%, in perdita 2018 (−1,5%), t 3,50 |
+| nessuno | +4,8%, in perdita 2018, t 2,10 | +12,2%, nessun anno in perdita, t 4,02 |
+
+Per anno, B con lo scarto delle prove: +7,6, +15,7, −3,0, +8,0, +16,0, +5,6, +11,7, +7,9, +10,8%; 63 mesi in guadagno su 100. **Non passa l'esame**: manca un anno (il 2018) e il t è a un soffio. La B era una delle tre versioni scritte prima del calcolo, ma la versione che doveva decidere era la A; è stata guardata tre volte con spese diverse. Va al revisore.
