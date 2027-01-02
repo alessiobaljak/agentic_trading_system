@@ -45,6 +45,8 @@ export interface DefStrategia {
   /** il nome nell'indirizzo della pagina Dettagli (#crypto/dettagli/<pagina>) */
   pagina: string;
   descrizione: string;
+  /** con quanti soldi lavora come nella ricerca (audits/reports/2027-01-02-CAPITALE.md; il proprietario, 2 gennaio 2027: «se ci sono strategie che richiedono più di 1000 per funzionare dovremmo saperlo») */
+  capitale?: string;
   tipo: Tipo;
   /** il campo dello stato con il capitale di partenza */
   base: 'capitale' | 'capitale_iniziale';
@@ -94,51 +96,61 @@ const DI_PARTENZA: DefStrategia[] = [
   {
     ramo: 'paper_g1', pagina: 'g1', breve: 'G1', nome: 'G1', tipo: 'paper', base: 'capitale', colore: 'var(--serie-1)', primoGiornoDallaBase: false,
     unita: '$',
+    capitale: 'Capitale minimo: 500 USDT, meglio 1.000.',
     descrizione: 'Il funding fra monete: compra quelle che pagano meno funding e vende quelle che pagano di più. Decide ogni giorno.',
   },
   {
     ramo: 'paper_g1t', pagina: 'g1tendenza', breve: 'G1 tendenza', nome: 'G1 con la tendenza', tipo: 'paper', base: 'capitale', colore: 'var(--serie-8)',
     primoGiornoDallaBase: true, unita: '$',
+    capitale: 'Capitale minimo: 500 USDT, meglio 1.000.',
     descrizione: 'Come G1, ma compra una moneta solo se sta sopra la sua media dei 20 giorni e la vende solo se sta sotto (dal 20 dicembre 2026).',
   },
   {
     ramo: 'paper_g1tm', pagina: 'g1tendenzameta', breve: 'G1 tendenza ½', nome: 'G1 con la tendenza a metà', tipo: 'paper', base: 'capitale',
     colore: 'var(--serie-9)', primoGiornoDallaBase: true, unita: '$',
+    capitale: 'Capitale minimo: 500 USDT, meglio 1.000.',
     descrizione: 'Come G1, ma le monete contro la loro media dei 20 giorni tengono metà del peso (dal 20 dicembre 2026).',
   },
   {
     ramo: 'paper_g1n', pagina: 'g1neutra', breve: 'G1 neutra', nome: 'G1 neutra', tipo: 'paper', base: 'capitale', colore: 'var(--serie-4)', primoGiornoDallaBase: false,
     unita: '$',
+    capitale: 'Capitale minimo: 500 USDT, meglio 1.000.',
     descrizione: 'Come G1, con i due lati pesati perché i movimenti del mercato intero contino poco.',
   },
   {
     ramo: 'paper_g11', pagina: 'g11', breve: 'G11', nome: 'G11', tipo: 'paper', base: 'capitale', colore: 'var(--serie-3)', primoGiornoDallaBase: false,
     unita: '$',
+    capitale: 'Capitale minimo: 500 USDT, meglio 1.000.',
     descrizione: 'Come G1, guardando anche il funding dell\'ultimo giorno.',
   },
   {
     ramo: 'paper_f5', pagina: 'f5', breve: 'F5', nome: 'F5', tipo: 'paper', base: 'capitale', colore: 'var(--serie-5)', primoGiornoDallaBase: false,
     unita: '$',
+    capitale: 'Capitale minimo: 500 USDT.',
     descrizione: 'Come G1, ma cambia le posizioni solo il lunedì.',
   },
   {
     ramo: 'paper_f5t', pagina: 'f5tendenza', breve: 'F5 tendenza', nome: 'F5 con la tendenza', tipo: 'paper', base: 'capitale', colore: 'var(--serie-10)',
     primoGiornoDallaBase: true, unita: '$',
+    capitale: 'Capitale minimo: 500 USDT.',
     descrizione: 'Come F5, ma il lunedì compra una moneta solo se sta sopra la sua media dei 20 giorni e la vende solo se sta sotto (dal 21 dicembre 2026).',
   },
   {
     ramo: 'paper_f5tc', pagina: 'f5tetto', breve: 'F5 tetto 30%', nome: 'F5 con la tendenza e il tetto al 30%', tipo: 'paper', base: 'capitale',
     colore: 'var(--serie-12)', primoGiornoDallaBase: true, unita: '$',
+    capitale: 'Capitale minimo: 500 USDT.',
     descrizione: 'Come F5 con la tendenza, ma il lunedì nessuna moneta pesa più del 30% del capitale: il resto va alle altre dello stesso lato (dal 21 dicembre 2026).',
   },
   {
     ramo: 'paper_f5tb', pagina: 'f5tendenzatetto50', breve: 'F5 tetto 50%', nome: 'F5 con la tendenza e il tetto al 50%', tipo: 'paper', base: 'capitale',
     colore: 'var(--serie-13)', primoGiornoDallaBase: true, unita: '$',
+    capitale: 'Capitale minimo: 500 USDT.',
     descrizione: 'Come F5 con la tendenza, con nessuna moneta sopra il 50% del conto il lunedì (dal 21 dicembre 2026).',
   },
   {
     ramo: 'paper_f5tl', pagina: 'f5tendenzacomprate', breve: 'F5 tendenza comprate', nome: 'F5 con la tendenza solo sulle comprate', tipo: 'paper',
     base: 'capitale', colore: 'var(--serie-15)', primoGiornoDallaBase: true, unita: '$',
+    capitale: 'Capitale minimo: 500 USDT.',
     descrizione: 'Come F5 con la tendenza e il tetto al 50%, ma la tendenza sceglie solo le monete da comprare; le vendute sono quelle di F5.',
   },
   {
@@ -156,16 +168,19 @@ const DI_PARTENZA: DefStrategia[] = [
   {
     ramo: 'paper_mercato/tendenza', pagina: 'moneteditendenza', breve: 'Monete di tendenza', nome: 'Vendere le monete di tendenza', tipo: 'demo', finto: true, casi: true,
     base: 'capitale_iniziale', colore: 'var(--serie-16)', primoGiornoDallaBase: true, unita: 'USDT',
+    capitale: 'Capitale minimo: 1.000 USDT con dieci monete scelte a sorte, 5.000 con tutte.',
     descrizione: 'Quando una moneta entra fra le più cercate di CoinGecko la vende per tre giorni e compra altre dieci monete per lo stesso valore. Se la venduta sale del 25% esce subito. Casi dal 1° gennaio 2027.',
   },
   {
     ramo: 'paper_mercato/crolli', pagina: 'crolli', breve: 'Comprare i crolli', nome: 'Comprare le monete che crollano da sole', tipo: 'demo', finto: true, crolli: true,
     base: 'capitale_iniziale', colore: 'var(--serie-14)', primoGiornoDallaBase: true, unita: 'USDT',
+    capitale: 'Capitale minimo: 1.000 USDT, meglio 2.000.',
     descrizione: 'Su 50 monete tiene un ordine d\'acquisto il 12% sotto il prezzo giusto rispetto al Bitcoin: compra solo se una moneta crolla da sola, e la rivende al rimbalzo o dopo 24 ore. Sta quasi sempre ferma.',
   },
   {
     ramo: 'paper_eventi', pagina: 'eventi', breve: 'Eventi', nome: 'Eventi', tipo: 'paper', base: 'capitale', colore: 'var(--serie-6)', primoGiornoDallaBase: false,
     unita: '$',
+    capitale: 'Capitale minimo: circa 2.000 USDT.',
     descrizione: 'Monete appena quotate e funding al tetto: vende la moneta e compra Bitcoin per lo stesso valore, per qualche giorno.',
   },
 ];

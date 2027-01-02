@@ -1,0 +1,4 @@
+ora_utc,versione,percentile,giorni_di_tenuta,commit,rendimenti_calcolati,esito
+2027-01-02T10:23,A,95,1,a987d5c3,no,fermata prima dei rendimenti: controllo 4 fallito (2023: 50.0% di entrate mancate contro 35% al massimo)
+2027-01-02T10:23,B,90,1,a987d5c3,no,fermata prima dei rendimenti con la A (controllo 4; nella B 2023: 41.0%)
+2027-01-02T10:23,C,95,5,a987d5c3,no,fermata prima dei rendimenti con la A (controllo 4; nella C 2023: 33.3%)

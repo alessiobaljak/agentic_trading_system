@@ -1,7 +1,7 @@
 # Errori ricorrenti di questo repo (catalogo dell'auditor)
 
 Ogni voce: cosa succede, dove è stato trovato, come cercarlo. La lista cresce e non si accorcia; oltre le 300 righe si
-raggruppano gli errori simili senza toglierne nessuno. Aggiornato il 2 gennaio 2027 (prova 381: nuove 104, 105, aggiunta a 1; prova 357: nuova 103, aggiunte a 73 e 95; prova 362: aggiunta a 51, nuova 102; prova 348: aggiunte a 66, 84, 88; nuove 95-98; 31 dicembre: risultato della 339: nuove 93, 94; programma della 339: aggiunte a 2, 92; prova 255: nuove 91, 92; prova 331: aggiunte a 72, 73; nuove 89, 90; prova 314: aggiunta a 85; nuove 86-88; prova 305: aggiunte a 45, 57, 72; nuove 83-85; prova 302: aggiunte a 14, 16, 57, 58, 72; nuove 81, 82; tolte alcune righe vuote fra le voci, nessun errore tolto).
+raggruppano gli errori simili senza toglierne nessuno. Aggiornato il 2 gennaio 2027 (capitale: aggiunta a 45; prova 381: nuove 104, 105, aggiunta a 1; prova 357: nuova 103, aggiunte a 73 e 95; prova 362: aggiunta a 51, nuova 102; prova 348: aggiunte a 66, 84, 88; nuove 95-98; 31 dicembre: risultato della 339: nuove 93, 94; programma della 339: aggiunte a 2, 92; prova 255: nuove 91, 92; prova 331: aggiunte a 72, 73; nuove 89, 90; prova 314: aggiunta a 85; nuove 86-88; prova 305: aggiunte a 45, 57, 72; nuove 83-85; prova 302: aggiunte a 14, 16, 57, 58, 72; nuove 81, 82; tolte alcune righe vuote fra le voci, nessun errore tolto).
 
 ## Dati
 1. **Giorno mancante nell'archivio pubblico di Binance.** 28 ottobre 2026 per tutte le monete (file del giorno 404, mensile di ottobre a 30 righe): le
@@ -149,7 +149,7 @@ raggruppano gli errori simili senza toglierne nessuno. Aggiornato il 2 gennaio 2
     (81-84% del suo Sharpe; G1 nella 148 il 96%), 2026 fra −5% e +1% l'anno, discesa −32/−33%; a 1.000 USDT regge. Le variazioni saltate (61% contro 90%) non dicono l'effetto. Cercare decisioni sotto i 1.000 USDT senza
     una prova a capitale dichiarato. 204: la parte piccola di una miscela (20% di 1.000, esposizione 26%) ha il 67% degli ordini e il 79% delle posizioni sotto i minimi (a 3.000 27% e 37%; `prova204_... minimi`); 207 A
     (200 USDT) 56% e 20%. 305: 20% di 1.000 USDT in ordini dal 2% = 4 USDT, **0%** ammessi (serve almeno 1.250; `prova305_... extra3`). 239: un conto solo da 1.000 con F5 e G11 salta l'1,1% del valore (F5 da sola a 500
-    il 4,4%): misurare la miscela sul conto unico.
+    il 4,4%): misurare la miscela sul conto unico. **2 gen 2027 (capitale)**: il contrario, «scartata perché 1.000 USDT erano pochi», non è mai successo: 41 prove «no» (315-373, 123 versioni) a 1.000 / 10.000 / 100.000, 0 esiti diversi, voto ±0,05 (mediana); i minimi sono nei programmi dalla 315, non dalla 328. Da cercare: copertura in Bitcoin arrotondata **in su** al minimo (325 C, 327 C: conto azzerato solo a 1.000), taglia in USDT fissi da scalare col conto (328-330, 341-346), `1000` scritto in più punti; con pochi soldi gli ordini saltati risparmiano spese e **abbelliscono** chi gira tanto (316 A/C, 321 A/B, 346 C, 371). `capitale_2027-01-02.py`.
 53. **Il capitale del conto vero simulato in un modo solo** (G1 a 250 USDT): oltre 600 USDT il conto vero non manda ordini (`conto_vero.py:127,811`) fino a un capitale nuovo, che chiude e riapre
     (`demo_binance.parti_da_zero`): riduzione senza chiusura 1,75, come il bot 1,91, fisso 250 1,86, composto 1,95, fissi 200-400 fra 1,56 e 1,88. Dare sempre fissa, tetto come il bot e composta; sotto 0,15 è rumore
     (`g1_conto_vero_250_2026-11-28.py conto rumore`).
