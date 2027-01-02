@@ -1,0 +1,4 @@
+ora,versione,soglia_sigma,uscita_tokyo,fissata,operazioni,rendimento_annuo,discesa_max,sharpe,t_robusto,probabilita,anni_in_perdita,esame
+2027-01-02T11:01Z,A,2.0,10:00,1,531,-0.006145,-0.093559,-0.2165,-0.5836,0.1378,2016 2017 2018 2022 2023 2024,"esame intero: no (netto non positivo; anni in perdita 2016, 2017, 2018, 2022, 2023, 2024; t robusto -0.58 sotto 3; probabilità 0.14 sotto 0,80)"
+2027-01-02T11:01Z,B,2.0,15:00,0,531,-0.014759,-0.159905,-0.269,-0.8062,0.0628,2016 2017 2018 2021 2022 2023 2024,"esame intero: no (netto non positivo; anni in perdita 2016, 2017, 2018, 2021, 2022, 2023, 2024; t robusto -0.81 sotto 3; probabilità 0.06 sotto 0,80)"
+2027-01-02T11:01Z,C,1.5,10:00,0,1077,-0.020621,-0.190006,-0.6589,-1.805,0.0162,2016 2017 2018 2022 2023 2024,"esame intero: no (netto non positivo; anni in perdita 2016, 2017, 2018, 2022, 2023, 2024; t robusto -1.81 sotto 3; probabilità 0.02 sotto 0,80)"
