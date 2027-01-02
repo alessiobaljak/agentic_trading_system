@@ -17577,9 +17577,14 @@
   {
    "numero": 363,
    "nome": "Comprare molto in basso le azioni appena crollate, e vendere al recupero",
-   "esito": "in corso",
-   "perche": "in calcolo",
-   "motivi": [],
+   "esito": "no",
+   "perche": "B (0,9% contro 14,6% l'anno; discesa −56,3%)",
+   "motivi": [
+    {
+     "lettera": "B",
+     "frase": "Non c'è proprio un vantaggio"
+    }
+   ],
    "con_numeri": false,
    "riga_tabella": null,
    "versione": null,
@@ -17617,7 +17622,7 @@
    "numero": 364,
    "nome": "Vendere in alto le fiammate dei titoli più nervosi",
    "esito": "in corso",
-   "perche": "in coda",
+   "perche": "in calcolo",
    "motivi": [],
    "con_numeri": false,
    "riga_tabella": null,
