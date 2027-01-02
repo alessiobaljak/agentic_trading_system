@@ -1,0 +1,21 @@
+ora_utc,versione,insieme,esame,rendimento_anno,sharpe,t,probabilita,discesa,mesi_in_guadagno
+2027-01-02 10:57,V1,prezzo a caso 500 serie,prova sul prezzo a caso superata (M=-0.00744% t=-0.96),,,,,,
+2027-01-02 11:09,V1 V2 V3,calcolo per coppia,interrotto apposta per aggiungere la colonna degli interessi incassati: nessun risultato letto,,,,,,
+2027-01-02 11:30,V1,24,"esame intero: no (netto non positivo; anni in perdita 2020, 2022, 2023, 2024; t robusto -0.65 sotto 3; probabilità 0.16 sotto 0,80)",-0.02234,-0.2172,-0.651,0.159,-0.33006,47.2
+2027-01-02 11:30,V2,24,"esame intero: no (netto non positivo; anni in perdita 2020, 2022, 2023, 2024; t robusto -0.62 sotto 3; probabilità 0.17 sotto 0,80)",-0.021487,-0.2072,-0.621,0.166,-0.32944,48.1
+2027-01-02 11:30,V3,24,"esame intero: no (netto non positivo; anni in perdita 2020, 2022, 2023, 2024; t robusto 0.08 sotto 3; probabilità 0.39 sotto 0,80)",-0.001607,0.0255,0.076,0.392,-0.28095,50.0
+2027-01-02 11:30,V1,23,"esame intero: no (netto non positivo; anni in perdita 2020, 2021, 2022, 2023, 2024; t robusto -0.70 sotto 3; probabilità 0.15 sotto 0,80)",-0.024456,-0.2346,-0.703,0.145,-0.34666,48.1
+2027-01-02 11:30,V2,23,"esame intero: no (netto non positivo; anni in perdita 2020, 2021, 2022, 2023, 2024; t robusto -0.67 sotto 3; probabilità 0.15 sotto 0,80)",-0.023599,-0.2249,-0.674,0.152,-0.34608,48.1
+2027-01-02 11:30,V3,23,"esame intero: no (netto non positivo; anni in perdita 2017, 2020, 2022, 2023, 2024; t robusto 0.03 sotto 3; probabilità 0.37 sotto 0,80)",-0.003124,0.0106,0.032,0.373,-0.29298,48.1
+2027-01-02 11:30,V1,48,"esame intero: no (netto non positivo; anni in perdita 2016, 2017, 2020, 2022, 2023; t robusto -0.50 sotto 3; probabilità 0.28 sotto 0,80)",-0.013356,-0.1678,-0.503,0.278,-0.18593,48.1
+2027-01-02 11:30,V2,48,"esame intero: no (netto non positivo; anni in perdita 2016, 2017, 2020, 2022, 2023; t robusto -0.47 sotto 3; probabilità 0.29 sotto 0,80)",-0.012695,-0.1581,-0.474,0.288,-0.18468,49.1
+2027-01-02 11:30,V3,48,"esame intero: no (netto non positivo; anni in perdita 2017, 2020, 2022, 2023, 2024; t robusto -0.32 sotto 3; probabilità 0.34 sotto 0,80)",-0.010027,-0.1064,-0.319,0.343,-0.18394,44.4
+2027-01-02 11:30,V1,48 lira,"esame intero: no (netto non positivo; anni in perdita 2016, 2017, 2020, 2022, 2023; t robusto -0.54 sotto 3; probabilità 0.27 sotto 0,80)",-0.014075,-0.1787,-0.536,0.269,-0.18593,47.2
+2027-01-02 11:30,V2,48 lira,"esame intero: no (netto non positivo; anni in perdita 2016, 2017, 2020, 2022, 2023; t robusto -0.51 sotto 3; probabilità 0.28 sotto 0,80)",-0.013413,-0.169,-0.507,0.279,-0.18468,49.1
+2027-01-02 11:30,V3,48 lira,"esame intero: no (netto non positivo; anni in perdita 2016, 2017, 2020, 2022, 2023, 2024; t robusto -0.37 sotto 3; probabilità 0.33 sotto 0,80)",-0.011174,-0.1227,-0.368,0.328,-0.18394,44.4
+2027-01-02 11:30,V1,24 doppia,"esame intero: no (netto non positivo; anni in perdita 2016, 2020, 2022, 2023, 2024; t robusto -0.95 sotto 3; probabilità 0.10 sotto 0,80)",-0.030503,-0.316,-0.947,0.098,-0.33486,46.3
+2027-01-02 11:30,V1,48 coppie da sole,passano 0 su 48,,,,,,
+2027-01-02 11:30,V2,48 coppie da sole,passano 0 su 48,,,,,,
+2027-01-02 11:30,V3,48 coppie da sole,passano 0 su 48,,,,,,
+2027-01-02 11:30,V1,24 coppie conto a parte 2015,solo il 15 gennaio (nessun esame),,,,,,
+2027-01-02 11:04,V1 V2 V3,controllo del motore su tratti brevi (GBPJPY e USDZAR),controllo a mano e confronto con riferimento.py: nessun esame,,,,,,
