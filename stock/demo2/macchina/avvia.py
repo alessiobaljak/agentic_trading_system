@@ -102,8 +102,8 @@ def controlla_conto(cliente: E.Alpaca, stato: dict) -> list:
         return ["le chiavi non sono quelle del secondo conto demo (impronta del conto diversa da quella dello stato)"]
     vere = E._posizioni(cliente.leggi("/v2/positions"))
     out = []
-    for sim in E.SIMBOLI:
-        parti = sum(float(stato["parti"][s]["quote"]) for s in E.di(sim) if s in stato["parti"])
+    for sim in (s for s in E.SIMBOLI if s != E.PARCHEGGIO):     # il fondo dei soldi fermi non ferma lo SPY: lo controlla il giro (E.fondo_non_torna)
+        parti = E.quote_delle_parti(stato["parti"], sim)
         if sim not in (stato.get("in_volo") or {}) and abs(parti - vere[sim]) > TOLLERANZA_QUOTE:
             out.append(f"{sim}: le parti hanno {parti:.4f} quote, il conto {vere[sim]:.4f} (stato vecchio o quote toccate a mano)")
     return out
@@ -256,6 +256,8 @@ def prova_a_schermo(cliente: E.Alpaca, cartella: Path, giro, stampa) -> int:
     attese = []
     try:
         p = giro(prova=True, cliente=cliente, dati=dati, cartella=cartella, stampa=stampa)
+        fondo = E.fondo_non_torna(stato, E._posizioni(cliente.leggi("/v2/positions"))[E.PARCHEGGIO]) if stato.get("parti") else None
+        male += [fondo] if fondo else []
         for n in p["note"]:
             if ": FERMA oggi (" in n and not any(f"fonte {k} non arrivata" in n for k in errori):
                 (attese if any(x in n for x in ATTESE) else male).append(n.split("): tiene")[0] + ")")

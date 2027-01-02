@@ -147,7 +147,8 @@ def prossima_mossa(strategia: str, d0: date, decise_56: dict, dentro: bool = Fal
                                                                          "non compra più, i suoi soldi restano fermi."), "data": str(d0) if dentro else None}
     if strategia == "20-vigilia":
         t, d = _finestra(_finestre_20(d0), d0, "lo SPY")
-        return {"regola": "Lo SPY dai 5 giorni di borsa prima di una festa ai 5 dopo.", "testo": t, "data": d}
+        fermi = f" Negli altri giorni i soldi stanno in {E.PARCHEGGIO}, un fondo che rende come i titoli di Stato a 3 mesi." if strategia in E.PARCHEGGIANO else ""
+        return {"regola": "Lo SPY dai 5 giorni di borsa prima di una festa ai 5 dopo." + fermi, "testo": t, "data": d}
     if strategia == "88-IEF-fine-mese":
         t, d = _finestra(_finestre_88(d0), d0, "l'IEF")
         return {"regola": "I titoli di Stato (IEF) negli ultimi 3 giorni di borsa del mese.", "testo": t, "data": d}
@@ -303,11 +304,10 @@ def costruisci(cartella: Path = CARTELLA_DEMO2, oggi: date | None = None) -> dic
         partenza = float(p["capitale_iniziale"]) if p else E.CAPITALE_PARTE
         quote = float(p["quote"]) if p else 0.0
         pr = prezzi.get(simbolo)
+        fermi, pf = E.fermi(p) if p else 0.0, prezzi.get(E.PARCHEGGIO)
         valore = None                                      # prima del primo giro la parte non esiste ancora: si mostra solo la partenza
-        if p and quote <= 1e-9:
-            valore = float(p["contanti"])
-        elif p and pr:
-            valore = E.valore_parte(p, pr["prezzo"])
+        if p and (quote <= 1e-9 or pr) and (fermi <= 1e-9 or pf):
+            valore = E.valore_parte(p, pr["prezzo"] if pr else 0.0, pf["prezzo"] if pf else None)
         parti.append({
             "chiave": s, "numero": n, "nome": nome, "simbolo": simbolo, "partenza": partenza,
             "valore": round(valore, 2) if valore is not None else None,
@@ -317,6 +317,7 @@ def costruisci(cartella: Path = CARTELLA_DEMO2, oggi: date | None = None) -> dic
             "prezzo": round(pr["prezzo"], 2) if pr and quote > 1e-9 else None, "prezzo_del": pr["data"] if pr and quote > 1e-9 else None,
             "investito": round(quote * pr["prezzo"], 2) if pr and quote > 1e-9 else None,
             "prestito": round(max(0.0, -float(p["contanti"])), 2) if p else 0.0,
+            "fondo": {"simbolo": E.PARCHEGGIO, "quote": round(fermi, 4), "valore": round(fermi * pf["prezzo"], 2)} if fermi > 1e-9 and pf else None,
             "ferma": s in ferme, "passato": ieri.get(n, []), "chiusa": E.CHIUSE.get(s),
             "prossima": prossima_mossa(s, d0, stato.get("decisioni_56") or {}, quote > 1e-9),
         })

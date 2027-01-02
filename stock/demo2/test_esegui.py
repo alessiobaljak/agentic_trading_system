@@ -14,7 +14,7 @@ import pytest
 from stock.demo2 import esegui as E
 
 NY = E.A.NY
-PREZZI = {"SPY": 500.0, "IEF": 100.0}
+PREZZI = {"SPY": 500.0, "IEF": 100.0, "BOXX": 120.0}
 
 
 class Risposta:
@@ -37,6 +37,8 @@ class SessioneFinta:
         self.aperti, self.conto, self.ore = list(aperti), conto, list(ore or [])
         self.rompi_dopo_post, self.esegui, self.passati = rompi_dopo_post, esegui, list(passati)
         self.chiamate, self.ordini = [], {}
+        self.senza_prezzo, self.ore_prezzi = set(), {}           # simboli senza prezzo; ora dell'ultimo scambio di un simbolo
+        self.a_meta, self.incastrati, self.rifiuta = {}, set(), set()     # {simbolo: parte eseguita, poi chiuso}; mai chiusi; rifiutati da Alpaca
 
     def get(self, url, params=None, timeout=None, allow_redirects=True):
         assert allow_redirects is False
@@ -59,7 +61,7 @@ class SessioneFinta:
         if p == "/v2/orders":
             if params.get("status") == "all":
                 return Risposta(200, self.passati + self.aperti + list(self.ordini.values()))
-            return Risposta(200, self.aperti)
+            return Risposta(200, self.aperti + [o for o in self.ordini.values() if o["symbol"] in self.incastrati and o["status"] == "accepted"])
         if p == "/v2/orders:by_client_order_id":
             o = next((o for o in self.ordini.values() if o["client_order_id"] == params["client_order_id"]), None)
             return Risposta(200, o) if o else Risposta(404, {"message": "order not found"})
@@ -67,21 +69,30 @@ class SessioneFinta:
             return Risposta(200, self.ordini[p.rsplit("/", 1)[1]])
         m = re.fullmatch(r"/v2/stocks/([A-Z]+)/trades/latest", p)
         if m:
-            return Risposta(200, {"trade": {"p": self.prezzi[m.group(1)], "t": f"{self.giorno}T{self.ora}-05:00"}})
+            if m.group(1) in self.senza_prezzo:
+                return Risposta(500, {"message": "fonte giu'"})
+            return Risposta(200, {"trade": {"p": self.prezzi[m.group(1)], "t": f"{self.giorno}T{self.ore_prezzi.get(m.group(1), self.ora)}-05:00"}})
         raise AssertionError("chiamata non prevista " + url)
 
     def _applica(self, o):
+        if o["symbol"] in self.incastrati:
+            return
         q = Decimal(o["qty"])
+        if o["symbol"] in self.a_meta:
+            q = (q * Decimal(str(self.a_meta[o["symbol"]]))).quantize(Decimal("0.0001"))
         segno = 1 if o["side"] == "buy" else -1
+        self.pos.setdefault(o["symbol"], Decimal(0))
         if segno < 0 and q > self.pos[o["symbol"]]:
             raise AssertionError("vendita oltre la posizione: sarebbe un corto")
-        o.update(status="filled", filled_qty=str(q), filled_avg_price=str(self.prezzi[o["symbol"]]))
+        o.update(status="canceled" if o["symbol"] in self.a_meta else "filled", filled_qty=str(q), filled_avg_price=str(self.prezzi[o["symbol"]]))
         self.pos[o["symbol"]] += segno * q
         self.contante -= segno * float(q) * self.prezzi[o["symbol"]]
 
     def post(self, url, json=None, timeout=None, allow_redirects=True):
         assert allow_redirects is False
         self.chiamate.append(("POST", url, json))
+        if json["symbol"] in self.rifiuta:
+            return Risposta(422, {"message": "rifiutato"})
         oid = f"o{len(self.ordini) + 1}"
         self.ordini[oid] = {**json, "id": oid, "status": "accepted", "filled_qty": "0", "filled_avg_price": None}
         if self.esegui:
@@ -104,13 +115,14 @@ L = E.LEVA                                                       # 21/12: leva 2
 PESI = {"20-vigilia": 1.0, "50-VIX9D": 1.0, "56-incertezza": 0.0, "88-IEF-fine-mese": 1.0, "96-volatilità": 0.0}
 
 
-CHIUSE_VERE = dict(E.CHIUSE)
+CHIUSE_VERE, PARCHEGGIANO_VERE = dict(E.CHIUSE), tuple(E.PARCHEGGIANO)
 
 
 @pytest.fixture(autouse=True)
 def nessuna_chiusa(monkeypatch):
     """I test scritti prima del 23/12/2026 provano il programma con le cinque strategie aperte; quelli in fondo («chiusa») usano E.CHIUSE vero."""
     monkeypatch.setattr(E, "CHIUSE", {})
+    monkeypatch.setattr(E, "PARCHEGGIANO", ())                   # i soldi fermi nel fondo (2/1/2027) hanno i loro test in fondo
 
 
 @pytest.fixture
@@ -163,7 +175,7 @@ def test_simbolo_non_permesso_rifiutato(simbolo):
     with pytest.raises(E.Rifiuto):
         c.ultimo_prezzo(simbolo)
     assert not _post(s)
-    assert E.SIMBOLI == ("SPY", "IEF") and set(E.STRATEGIE.values()) == {"SPY", "IEF"}
+    assert E.SIMBOLI == ("SPY", "IEF", "BOXX") and set(E.STRATEGIE.values()) == {"SPY", "IEF"}     # BOXX: proprietario, 2/1/2027
 
 
 def test_tutte_le_chiamate_vanno_al_demo(tmp_path, pesi):
@@ -982,3 +994,351 @@ def test_tutte_chiuse_si_svuota_e_non_ordina_piu(tmp_path, monkeypatch):
     assert all(p["quote"] == 0 for d in stati for p in d["parti"].values())
     assert E.interessi(stati[-1]["parti"], 1)[1] == 0 and [p["contanti"] for p in stati[0]["parti"].values()] == [p["contanti"] for p in stati[2]["parti"].values()]
     assert all("ferme" not in r["stato"] for r in E.leggi_giornale(tmp_path / "giornale.csv"))
+
+
+# ------------------------------------------------------------------ i soldi fermi della 20 nel fondo BOXX (proprietario, 2 gennaio 2027)
+S20 = "20-vigilia"
+
+
+@pytest.fixture
+def fondo(monkeypatch, nessuna_chiusa):
+    """Com'e' dal 2/1/2027: aperta solo la 20, le altre chiuse; `fondo["peso"]` e' il peso della 20, `fondo["ferme"]` le strategie ferme."""
+    monkeypatch.setattr(E, "CHIUSE", CHIUSE_VERE)
+    monkeypatch.setattr(E, "PARCHEGGIANO", PARCHEGGIANO_VERE)
+    come = {"peso": 0.0, "ferme": {}}
+    monkeypatch.setattr(E, "quote_strategie", lambda dati, g, adesso, stato: (
+        {s: come["peso"] if s == S20 else 0.0 for s in E.STRATEGIE}, ["finto"], {}, [], dict(come["ferme"])))
+    return come
+
+
+def _prepara(cartella, s, contanti=10_000.0, quote=0.0, fermi=0.0, **altro):
+    """Uno stato gia' avviato con la 20 come si vuole e il conto finto che torna."""
+    parti = {x: {"simbolo": y, "capitale_iniziale": 10_000.0, "contanti": 10_000.0, "quote": 0.0} for x, y in E.STRATEGIE.items()}
+    parti[S20].update(contanti=contanti, quote=quote, **({"fermi": fermi} if fermi else {}))
+    for x, k in altro.pop("parti", {}).items():
+        parti[x].update(k)
+    (cartella / "stato.json").write_text(json.dumps({"creato": "x", "capitale_iniziale_conto": 100_000.0, "parti": parti, "pesi": {}, "decisioni_56": {}, "giri": {},
+                                                     "in_volo": {}, "impronta_conto": E.impronta_conto("PA2SECONDO"), **altro}))
+    s.pos["SPY"], s.pos["BOXX"] = Decimal(str(quote)), Decimal(str(fermi))
+
+
+def _p20(cartella):
+    return _stato(cartella)["parti"][S20]
+
+
+def _tornano(s, cartella):
+    for x in E.SIMBOLI:
+        assert E.quote_delle_parti(_stato(cartella)["parti"], x) == pytest.approx(float(s.pos[x]), abs=1e-9)
+
+
+def test_fondo_solo_per_chi_ha_il_suo_si():
+    assert PARCHEGGIANO_VERE == (S20,) and E.PARCHEGGIO == "BOXX" and E.SIMBOLI[-1] == "BOXX"
+
+
+def test_fondo_alla_fine_della_festa_prima_vende_lo_spy_poi_parcheggia(tmp_path, fondo):
+    s = SessioneFinta()
+    _prepara(tmp_path, s, contanti=-10_000.0, quote=40.0)        # 20.000 $ di SPY, 10.000 suoi e 10.000 a prestito
+    r = _giro(s, tmp_path)
+    assert [(c[2]["symbol"], c[2]["side"], c[2]["qty"]) for c in _post(s)] == [("SPY", "sell", "40"), ("BOXX", "buy", "83.25")]
+    p = _p20(tmp_path)
+    assert p["quote"] == 0 and p["fermi"] == pytest.approx(83.25) and 0 <= p["contanti"] == pytest.approx(10.0)      # mai a debito per il fondo
+    assert E.valore_parte(p, 500.0, 120.0) == pytest.approx(10_000.0) and all(x["stato"] == "filled" for x in r["righe"] if x["simbolo"] != "IEF")
+    _tornano(s, tmp_path)
+
+
+def test_fondo_gia_comprato_niente_ordini_di_pochi_dollari(tmp_path, fondo):
+    s = SessioneFinta(prezzi={"BOXX": 120.05})
+    _prepara(tmp_path, s, contanti=10.0, fermi=83.25)
+    r = _giro(s, tmp_path)
+    assert not _post(s) and _riga(r, "BOXX")["stato"] == "nessun ordine: posizione gia' giusta" and _p20(tmp_path)["fermi"] == pytest.approx(83.25)
+    s.ore_prezzi, s.giorno = {"BOXX": "10:00:00"}, "2026-12-22"  # prezzo del fondo vecchio di ore, ma oggi non serve: nessun allarme
+    assert _riga(_giro(s, tmp_path), "BOXX")["stato"] == "nessun ordine: posizione gia' giusta"
+
+
+def test_fondo_all_inizio_della_festa_compra_due_volte_il_valore_intero(tmp_path, fondo):
+    fondo["peso"] = 1.0
+    s = SessioneFinta()
+    _prepara(tmp_path, s, contanti=10.0, fermi=83.25)
+    _giro(s, tmp_path)
+    assert [(c[2]["symbol"], c[2]["side"], c[2]["qty"]) for c in _post(s)] == [("SPY", "buy", "40"), ("BOXX", "sell", "83.25")]
+    p = _p20(tmp_path)
+    assert p["quote"] == 40 and p["fermi"] == 0 and p["contanti"] == pytest.approx(-10_000.0)      # come prima del fondo: 2 volte 10.000 $
+    _tornano(s, tmp_path)
+
+
+def test_fondo_lo_spy_non_venduto_non_si_parcheggia_a_debito(tmp_path, fondo):
+    s = SessioneFinta(esegui=False)
+    _prepara(tmp_path, s, contanti=-10_000.0, quote=40.0)
+    r = _giro(s, tmp_path)
+    assert not _post(s, "BOXX") and any("prossimo giro" in n for n in r["note"]) and _p20(tmp_path).get("fermi", 0) == 0
+    s.esegui_tutto()
+    s.esegui, s.giorno = True, "2026-12-22"                       # il giorno dopo la vendita risulta fatta: adesso si'
+    _giro(s, tmp_path)
+    assert [c[2]["side"] for c in _post(s, "BOXX")] == ["buy"] and _p20(tmp_path)["contanti"] > 0
+    _tornano(s, tmp_path)
+
+
+def test_fondo_senza_prezzo_lo_spy_va_avanti(tmp_path, fondo):
+    fondo["peso"] = 1.0
+    s = SessioneFinta()
+    _prepara(tmp_path, s, contanti=10.0, fermi=83.25, ultimi_prezzi={"BOXX": {"prezzo": 119.9, "del": "2026-12-18"}})
+    s.senza_prezzo = {"BOXX"}
+    r = _giro(s, tmp_path)
+    assert [(c[2]["symbol"], c[2]["side"]) for c in _post(s)] == [("SPY", "buy"), ("BOXX", "sell")]      # per vendere tutto il prezzo non serve
+    assert Decimal(_post(s)[0][2]["qty"]) == E.per_difetto(2 * (10 + 83.25 * 119.9) / 500)
+    assert any("prezzo di BOXX non arrivato" in n for n in r["note"]) and _riga(r, "BOXX")["prezzo_riferimento"] == "" and _p20(tmp_path)["fermi"] == 0
+
+
+def test_fondo_senza_prezzo_non_si_compra(tmp_path, fondo):
+    s = SessioneFinta()
+    _prepara(tmp_path, s, contanti=-10_000.0, quote=40.0)
+    s.senza_prezzo = {"BOXX"}
+    r = _giro(s, tmp_path)
+    assert [c[2]["symbol"] for c in _post(s)] == ["SPY"] and "non arrivato" in _riga(r, "BOXX")["stato"] and _p20(tmp_path)["contanti"] == pytest.approx(10_000.0)
+    with pytest.raises(E.Rifiuto):
+        E.valore_parte({"contanti": 1.0, "quote": 0.0, "fermi": 2.0}, 500.0)
+
+
+@pytest.mark.parametrize("ora, compra", [("14:00:00", True), ("13:30:00", False)])
+def test_fondo_prezzo_vecchio_piu_di_due_ore_ferma_solo_il_fondo(tmp_path, fondo, ora, compra):
+    s = SessioneFinta()
+    _prepara(tmp_path, s, contanti=-10_000.0, quote=40.0)
+    s.ore_prezzi = {"BOXX": ora}
+    _giro(s, tmp_path)
+    assert len(_post(s, "SPY")) == 1 and len(_post(s, "BOXX")) == compra
+
+
+def test_fondo_ordine_perso_si_riconcilia_sul_campo_giusto(tmp_path, fondo):
+    s = SessioneFinta()
+    _prepara(tmp_path, s, contanti=10_000.0)
+    s.rompi_dopo_post = True
+    assert "esito non letto" in _riga(_giro(s, tmp_path), "BOXX")["stato"]
+    assert list(_stato(tmp_path)["in_volo"]) == ["BOXX"]
+    s.rompi_dopo_post, s.giorno = False, "2026-12-22"
+    _giro(s, tmp_path)
+    p = _p20(tmp_path)
+    assert len(_post(s)) == 1 and p["quote"] == 0 and p["fermi"] == pytest.approx(83.25) and p["contanti"] == pytest.approx(10.0)
+    _tornano(s, tmp_path)
+
+
+def test_fondo_la_20_ferma_o_chiusa(tmp_path, fondo, monkeypatch):
+    s = SessioneFinta()
+    _prepara(tmp_path, s, contanti=10.0, fermi=83.25)
+    fondo["ferme"] = {S20: ["dato mancante"]}
+    _giro(s, tmp_path)
+    assert not _post(s) and _p20(tmp_path)["fermi"] == 83.25      # ferma: tiene quello che ha
+    fondo["ferme"], s.giorno = {}, "2026-12-22"
+    monkeypatch.setattr(E, "CHIUSE", {**CHIUSE_VERE, S20: "2026-12-22"})
+    _giro(s, tmp_path)
+    p = _p20(tmp_path)
+    assert [(c[2]["symbol"], c[2]["side"]) for c in _post(s)] == [("BOXX", "sell")] and p["fermi"] == 0 and p["contanti"] == pytest.approx(10_000.0)
+    assert E.chiusa_e_vuota(S20, p) and not E.chiusa_e_vuota(S20, {**p, "fermi": 1.0})
+
+
+def test_fondo_le_altre_strategie_non_lo_usano_mai(tmp_path, fondo):
+    s = SessioneFinta()
+    _prepara(tmp_path, s)
+    _giro(s, tmp_path)
+    assert all("fermi" not in p or p["fermi"] == 0 for x, p in _stato(tmp_path)["parti"].items() if x != S20)
+    assert all(p["contanti"] == 10_000.0 for x, p in _stato(tmp_path)["parti"].items() if x != S20)
+
+
+def test_fondo_un_guaio_nel_suo_conto_non_ferma_lo_spy(tmp_path, fondo, monkeypatch):
+    def rotto(*a):
+        raise E.Rifiuto("rotto")
+    s = SessioneFinta()
+    _prepara(tmp_path, s, contanti=-10_000.0, quote=40.0)
+    monkeypatch.setattr(E, "piano_fondo", rotto)
+    r = _giro(s, tmp_path)
+    assert [c[2]["symbol"] for c in _post(s)] == ["SPY"] and "rotto" in _riga(r, "BOXX")["stato"] and _p20(tmp_path)["contanti"] == pytest.approx(10_000.0)
+
+
+def test_fondo_in_prova_fa_vedere_tutti_e_due_gli_ordini(tmp_path, fondo):
+    s = SessioneFinta()
+    _prepara(tmp_path, s, contanti=-10_000.0, quote=40.0)
+    prima = (tmp_path / "stato.json").read_text()
+    r = _giro(s, tmp_path, prova=True)
+    assert _riga(r, "SPY")["ordine"] == "sell 40" and _riga(r, "BOXX")["ordine"] == "buy 83.25" and not _post(s)
+    assert (tmp_path / "stato.json").read_text() == prima
+
+
+def test_l_ief_senza_prezzo_non_ferma_piu_lo_spy_se_nessuno_lo_usa(tmp_path, fondo):
+    s = SessioneFinta()
+    _prepara(tmp_path, s, contanti=-10_000.0, quote=40.0)
+    s.senza_prezzo = {"IEF"}
+    r = _giro(s, tmp_path)
+    assert len(_post(s, "SPY")) == 1 and not _post(s, "IEF") and _riga(r, "IEF")["ordine"] == "nessuno"
+    s2, c2 = SessioneFinta(), tmp_path / "due"
+    c2.mkdir()
+    _prepara(c2, s2, contanti=10_000.0, parti={"88-IEF-fine-mese": {"quote": 10.0, "contanti": 9_000.0}})
+    s2.pos["IEF"], s2.senza_prezzo = Decimal(10), {"IEF"}         # qui l'IEF c'e' ancora: senza il suo prezzo ci si ferma, come prima
+    with pytest.raises(RuntimeError):
+        _giro(s2, c2)
+    assert not _post(s2)
+
+
+def test_fondo_due_anni_a_caso_i_conti_tornano_sempre(tmp_path, fondo):
+    """400 giri con prezzi e pesi a caso: le parti tornano con il conto, la 20 non supera mai la leva 2 nel momento in cui ordina, il fondo non e' mai
+    comprato a debito, e il valore della parte cambia solo per i prezzi e per gli interessi del prestito."""
+    caso, s = np.random.default_rng(7), SessioneFinta()
+    _prepara(tmp_path, s)
+    giorni = E.giorni_borsa(pd.Timestamp("2026-12-21").date(), pd.Timestamp("2028-07-31").date())[:400]
+    atteso, interessi = 10_000.0, 0.0
+    for g in giorni:
+        p = _p20(tmp_path)
+        vecchi = dict(s.prezzi)
+        s.prezzi = {"SPY": s.prezzi["SPY"] * (1 + caso.normal(0.0004, 0.012)), "IEF": 100.0, "BOXX": s.prezzi["BOXX"] * 1.00015}
+        atteso += p["quote"] * (s.prezzi["SPY"] - vecchi["SPY"]) + p.get("fermi", 0.0) * (s.prezzi["BOXX"] - vecchi["BOXX"])
+        s.giorno, fondo["peso"] = str(g.date()), float(caso.random() < 0.35) if caso.random() < 0.3 else fondo["peso"]
+        s.valore = 100_000.0 + atteso - 10_000.0
+        _giro(s, tmp_path)
+        p = _p20(tmp_path)
+        pagati = p.get("interessi_pagati", 0.0)
+        atteso, interessi = atteso - (pagati - interessi), pagati
+        v = E.valore_parte(p, s.prezzi["SPY"], s.prezzi["BOXX"])
+        assert v == pytest.approx(atteso, abs=1e-6)
+        assert p["quote"] * s.prezzi["SPY"] <= 2 * v + 1e-6
+        assert (p["quote"] == 0 and p["contanti"] >= -1e-6) or p.get("fermi", 0.0) == 0
+        _tornano(s, tmp_path)
+    assert len(_post(s, "BOXX")) > 20 and interessi > 0
+
+
+# --- i casi della revisione del 2 gennaio 2027 (stock/revisioni/2027-01-02-demo2-boxx.md): le lettere sono quelle del revisore
+def test_d_spy_venduto_in_parte_e_chiuso_le_quote_restano_sue(tmp_path, fondo):
+    s = SessioneFinta()
+    _prepara(tmp_path, s, contanti=-10_000.0, quote=40.0)
+    s.a_meta = {"SPY": 0.4}
+    _giro(s, tmp_path)
+    p = _p20(tmp_path)
+    assert p["quote"] == pytest.approx(24.0) and p["contanti"] == pytest.approx(-2_000.0) and not _post(s, "BOXX")      # incassa solo il venduto
+    _tornano(s, tmp_path)
+    s.a_meta, s.giorno = {}, "2026-12-22"
+    _giro(s, tmp_path)
+    p = _p20(tmp_path)
+    assert p["quote"] == 0 and p["fermi"] > 83 and p["contanti"] > 0
+    _tornano(s, tmp_path)
+
+
+def test_f_fondo_venduto_in_parte_e_chiuso_il_resto_si_vende_dopo(tmp_path, fondo):
+    fondo["peso"] = 1.0
+    s = SessioneFinta()
+    _prepara(tmp_path, s, contanti=10.0, fermi=83.25)
+    s.a_meta = {"BOXX": 0.4}
+    _giro(s, tmp_path)
+    assert _p20(tmp_path)["quote"] == 40 and _p20(tmp_path)["fermi"] == pytest.approx(49.95)
+    _tornano(s, tmp_path)
+    s.a_meta, s.giorno = {}, "2026-12-22"
+    _giro(s, tmp_path)
+    assert _p20(tmp_path)["fermi"] == 0
+    _tornano(s, tmp_path)
+
+
+def test_g_un_ordine_sul_fondo_incastrato_non_ferma_lo_spy(tmp_path, fondo):
+    s = SessioneFinta()
+    _prepara(tmp_path, s, contanti=10_000.0)
+    s.incastrati = {"BOXX"}
+    _giro(s, tmp_path)                                            # il fondo si manda e resta aperto per sempre
+    assert list(_stato(tmp_path)["in_volo"]) == ["BOXX"]
+    fondo["peso"], s.giorno = 1.0, "2026-12-22"                   # G3, entrata: lo SPY si compra lo stesso
+    r = _giro(s, tmp_path)
+    assert [c[2]["side"] for c in _post(s, "SPY")] == ["buy"] and not r["blocchi"] and "in volo" in _riga(r, "BOXX")["stato"]
+    fondo["peso"], s.giorno = 0.0, "2026-12-23"                   # G, uscita: lo SPY si vende lo stesso
+    r = _giro(s, tmp_path)
+    assert [c[2]["side"] for c in _post(s, "SPY")] == ["buy", "sell"] and _p20(tmp_path)["quote"] == 0 and len(_post(s, "BOXX")) == 1
+
+
+def test_un_ordine_aperto_a_mano_sul_fondo_ferma_solo_il_fondo_uno_sullo_spy_tutto(tmp_path, fondo):
+    for simbolo, spy in (("BOXX", 1), ("SPY", 0)):
+        c = tmp_path / simbolo
+        c.mkdir()
+        s = SessioneFinta(aperti=[{"symbol": simbolo, "status": "new"}])
+        _prepara(c, s, contanti=-10_000.0, quote=40.0)
+        _giro(s, c)
+        assert len(_post(s, "SPY")) == spy and not _post(s, "BOXX")
+
+
+def test_c_fondo_rifiutato_il_giro_finisce_e_la_vendita_dello_spy_resta_scritta(tmp_path, fondo):
+    s = SessioneFinta()
+    _prepara(tmp_path, s, contanti=-10_000.0, quote=40.0)
+    s.rifiuta = {"BOXX"}
+    r = _giro(s, tmp_path)
+    assert "esito non letto" in _riga(r, "BOXX")["stato"] and "2026-12-21" in _stato(tmp_path)["giri"]
+    giornale = E.leggi_giornale(tmp_path / "giornale.csv")
+    assert next(x for x in giornale if x["simbolo"] == "SPY")["prezzo_eseguito"] == "500.0000" and _p20(tmp_path)["contanti"] == pytest.approx(10_000.0)
+    s.rifiuta, s.giorno = set(), "2026-12-22"
+    _giro(s, tmp_path)
+    assert _p20(tmp_path)["fermi"] == pytest.approx(83.25) and not _stato(tmp_path)["in_volo"]
+    _tornano(s, tmp_path)
+
+
+@pytest.mark.parametrize("letto", [1_200.0, 12.0])
+@pytest.mark.parametrize("noti", [{}, {"BOXX": {"prezzo": 120.0, "del": "2026-12-18"}}, {"BOXX": 120.0}, {"BOXX": {"prezzo": "x", "del": "boh"}}, None])
+def test_un_prezzo_del_fondo_sbagliato_non_cambia_lo_spy(tmp_path, fondo, letto, noti):
+    fondo["peso"] = 1.0
+    s = SessioneFinta(prezzi={"BOXX": letto})
+    _prepara(tmp_path, s, contanti=10.0, fermi=83.25, ultimi_prezzi=noti)
+    _giro(s, tmp_path)
+    assert float(_post(s, "SPY")[0][2]["qty"]) == pytest.approx(40.0, abs=0.15)
+    fondo["peso"], c = 0.0, tmp_path / "compra"
+    c.mkdir()
+    s = SessioneFinta(prezzi={"BOXX": letto})                     # e con un prezzo cosi' il fondo non si compra
+    _prepara(c, s, ultimi_prezzi=noti)
+    _giro(s, c)
+    assert not _post(s)
+
+
+def test_il_prezzo_del_fondo_dopo_una_lunga_pausa_e_ancora_buono():
+    g = pd.Timestamp("2027-12-31")
+    E.controlla_prezzo_fondo(119.69 * 1.045, None, g)
+    with pytest.raises(ValueError):
+        E.controlla_prezzo_fondo(119.69 * 1.045, {"prezzo": 119.69, "del": "2027-12-30"}, g)
+
+
+def test_fondo_venduto_a_mano_allarme_ma_lo_spy_va_avanti(tmp_path, fondo):
+    fondo["peso"] = 1.0
+    s = SessioneFinta()
+    _prepara(tmp_path, s, contanti=10.0, fermi=83.25)
+    s.pos["BOXX"] = Decimal(0)
+    r = _giro(s, tmp_path)
+    assert len(_post(s, "SPY")) == 1 and not _post(s, "BOXX") and "il conto 0.0000" in _riga(r, "BOXX")["stato"] and _p20(tmp_path)["fermi"] == 83.25
+
+
+def test_all_inizio_della_festa_il_fondo_si_vende_anche_con_il_prezzo_vecchio(tmp_path, fondo):
+    fondo["peso"] = 1.0
+    s = SessioneFinta()
+    _prepara(tmp_path, s, contanti=10.0, fermi=83.25)
+    s.ore_prezzi = {"BOXX": "10:00:00"}
+    _giro(s, tmp_path)
+    assert [(c[2]["symbol"], c[2]["side"]) for c in _post(s)] == [("SPY", "buy"), ("BOXX", "sell")]
+
+
+def test_prezzi_che_non_servono_niente_allarmi_nella_prova_delle_15_33(tmp_path, fondo):
+    s = SessioneFinta()
+    _prepara(tmp_path, s, contanti=10.0, fermi=83.25)
+    s.ore_prezzi, s.senza_prezzo = {"BOXX": "10:00:00"}, {"IEF"}
+    for prova in (True, False):
+        r = _giro(s, tmp_path, prova=prova)
+        assert not any(r["per_simbolo"].values()) and not r["blocchi"]
+    assert _riga(r, "IEF")["stato"] == _riga(r, "BOXX")["stato"] == "nessun ordine: posizione gia' giusta"
+
+
+def test_il_fondo_non_usa_il_potere_d_acquisto_gia_speso():
+    parti = {s: {"simbolo": x, "capitale_iniziale": 10_000.0, "contanti": 10_000.0, "quote": 0.0} for s, x in E.STRATEGIE.items()}
+    vere, E.PARCHEGGIANO = E.PARCHEGGIANO, (S20,)
+    try:
+        p = E.piano_fondo(parti, {s: 0.0 for s in parti}, PREZZI, "0", 5_000.0, 100_000.0)
+    finally:
+        E.PARCHEGGIANO = vere
+    assert p["diff"] * 120 <= 5_000 * 0.995 and any("potere" in n for n in p["note"])
+
+
+def test_il_potere_speso_sullo_spy_si_toglie_dal_fondo(tmp_path, fondo, monkeypatch):
+    """Nel giro il fondo riceve il potere d'acquisto meno gli acquisti dello stesso giro (qui un'altra strategia, riaperta, compra lo SPY)."""
+    visti, vero = [], E.piano_fondo
+    monkeypatch.setattr(E, "piano_fondo", lambda *a: (visti.append(a[4]), vero(*a))[1])
+    monkeypatch.setattr(E, "CHIUSE", {k: v for k, v in CHIUSE_VERE.items() if k != "50-VIX9D"})
+    monkeypatch.setattr(E, "quote_strategie", lambda *a: ({s: float(s == "50-VIX9D") for s in E.STRATEGIE}, [], {}, [], {}))
+    s = SessioneFinta()
+    _prepara(tmp_path, s)
+    _giro(s, tmp_path)
+    assert visti[-1] == pytest.approx(200_000.0 - 20_000.0) and len(_post(s, "BOXX")) == 1

@@ -54,9 +54,10 @@ export function StrategieDentro({ dati, numero }: { dati: DatiDemo2; numero: num
   if (!p) return null;
   return (
     <div className="dt-due">
-      <Pannello titolo="Posizione e prossima mossa" destra={p.dentro ? `dentro · ${p.simbolo}` : 'in contanti'}>
+      <Pannello titolo="Posizione e prossima mossa" destra={p.dentro ? `dentro · ${p.simbolo}` : p.fondo ? `fuori · soldi in ${p.fondo.simbolo}` : 'in contanti'}>
         <div className="cr-riquadri">
-          <Riquadro nome="Posizione" valore={p.dentro ? `${cifre(p.quote, 2)} ${p.simbolo}` : 'contanti'} sotto={p.dentro && ok(p.investito) ? `vale ${dollari(p.investito)}` : null} />
+          <Riquadro nome="Posizione" valore={p.dentro ? `${cifre(p.quote, 2)} ${p.simbolo}` : p.fondo ? `${cifre(p.fondo.quote, 2)} ${p.fondo.simbolo}` : 'contanti'}
+            sotto={p.dentro && ok(p.investito) ? `vale ${dollari(p.investito)}` : !p.dentro && p.fondo ? `vale ${dollari(p.fondo.valore)}, rende come i titoli di Stato a 3 mesi` : null} />
           <Riquadro nome="In prestito" valore={p.dentro && p.prestito > 0 ? dollari(p.prestito) : '—'} />
         </div>
         <div className="cr-mossa" style={{ marginTop: 10 }}><span>Prossima mossa</span>{p.prossima.testo}</div>
