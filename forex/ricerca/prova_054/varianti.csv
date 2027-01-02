@@ -1,0 +1,16 @@
+ora_utc,versione,parametri,gruppo,stato,operazioni,sharpe,t_robusto,probabilita,esito,commit,seme,nota
+2027-01-02 08:34:40,A,soglia=1.0 giorni_dopo=1 ora_uscita=9,,errore,,,,,,02b5e3d0,54,AttributeError: 'Pandas' object has no attribute '_ein'
+2027-01-02 08:34:40,B,soglia=2.0 giorni_dopo=1 ora_uscita=9,,errore,,,,,,02b5e3d0,54,AttributeError: 'Pandas' object has no attribute '_ein'
+2027-01-02 08:34:40,C,soglia=1.0 giorni_dopo=2 ora_uscita=16,,errore,,,,,,02b5e3d0,54,AttributeError: 'Pandas' object has no attribute '_ein'
+2027-01-02 08:37:09,A,soglia=1.0 giorni_dopo=1 ora_uscita=9,,errore,,,,,,02b5e3d0,54,KeyError: '_notti'
+2027-01-02 08:37:09,B,soglia=2.0 giorni_dopo=1 ora_uscita=9,,errore,,,,,,02b5e3d0,54,KeyError: '_notti'
+2027-01-02 08:37:09,C,soglia=1.0 giorni_dopo=2 ora_uscita=16,,errore,,,,,,02b5e3d0,54,KeyError: '_notti'
+2027-01-02 08:39:51,A,soglia=1.0 giorni_dopo=1 ora_uscita=9,48,eseguita,6290,-0.5751,-1.6947,0.0212,"esame intero: no (netto non positivo; anni in perdita 2017, 2018, 2019, 2020, 2022, 2023, 2024; t robusto -1.69 sotto 3; probabilità 0.02 sotto 0,80)",02b5e3d0,54,fissata
+2027-01-02 08:39:51,B,soglia=2.0 giorni_dopo=1 ora_uscita=9,48,eseguita,1139,-0.333,-0.9983,0.0711,"esame intero: no (netto non positivo; anni in perdita 2016, 2017, 2018, 2019, 2020, 2022, 2024; t robusto -1.00 sotto 3; probabilità 0.07 sotto 0,80)",02b5e3d0,54,
+2027-01-02 08:39:51,C,soglia=1.0 giorni_dopo=2 ora_uscita=16,48,eseguita,6290,-0.4108,-1.1588,0.0729,"esame intero: no (netto non positivo; anni in perdita 2016, 2017, 2018, 2022, 2024; t robusto -1.16 sotto 3; probabilità 0.07 sotto 0,80)",02b5e3d0,54,
+2027-01-02 08:39:51,A,soglia=1.0 giorni_dopo=1 ora_uscita=9,28,eseguita,3820,0.0533,0.157,0.4411,"esame intero: no (anni in perdita 2017, 2018, 2019, 2020, 2024; t robusto 0.16 sotto 3; probabilità 0.44 sotto 0,80)",02b5e3d0,54,fissata
+2027-01-02 08:39:51,B,soglia=2.0 giorni_dopo=1 ora_uscita=9,28,eseguita,695,-0.1903,-0.5488,0.1744,"esame intero: no (netto non positivo; anni in perdita 2016, 2018, 2019, 2020, 2024; t robusto -0.55 sotto 3; probabilità 0.17 sotto 0,80)",02b5e3d0,54,
+2027-01-02 08:39:51,C,soglia=1.0 giorni_dopo=2 ora_uscita=16,28,eseguita,3820,-0.0689,-0.2066,0.3022,"esame intero: no (netto non positivo; anni in perdita 2016, 2018, 2022, 2024; t robusto -0.21 sotto 3; probabilità 0.30 sotto 0,80)",02b5e3d0,54,
+2027-01-02 08:39:51,A,soglia=1.0 giorni_dopo=1 ora_uscita=9,20,eseguita,2470,-1.1202,-3.3577,0.0002,"esame intero: no (netto non positivo; anni in perdita 2016, 2017, 2018, 2019, 2020, 2022, 2023, 2024; t robusto -3.36 sotto 3; probabilità 0.00 sotto 0,80)",02b5e3d0,54,fissata
+2027-01-02 08:39:51,B,soglia=2.0 giorni_dopo=1 ora_uscita=9,20,eseguita,444,-0.5289,-1.5854,0.0294,"esame intero: no (netto non positivo; anni in perdita 2016, 2017, 2018, 2019, 2020, 2022, 2023, 2024; t robusto -1.59 sotto 3; probabilità 0.03 sotto 0,80)",02b5e3d0,54,
+2027-01-02 08:39:51,C,soglia=1.0 giorni_dopo=2 ora_uscita=16,20,eseguita,2470,-0.5487,-1.6448,0.0439,"esame intero: no (netto non positivo; anni in perdita 2016, 2017, 2018, 2022, 2023, 2024; t robusto -1.64 sotto 3; probabilità 0.04 sotto 0,80)",02b5e3d0,54,
