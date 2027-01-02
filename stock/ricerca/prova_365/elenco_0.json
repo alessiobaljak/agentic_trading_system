@@ -1,0 +1,3248 @@
+{
+ "fondi": {
+  "formule": [
+   {
+    "testo": "max2(ass(media(74,beta(106,somma(9,io.pos),sopra(0,io.amp)))),massimo(43,min2(VIX.notte,io.pos)))",
+    "albero": [
+     "max2",
+     null,
+     [
+      "ass",
+      null,
+      [
+       "media",
+       74,
+       [
+        "beta",
+        106,
+        [
+         "somma",
+         9,
+         [
+          "X",
+          "io",
+          "pos"
+         ]
+        ],
+        [
+         "sopra",
+         0.0,
+         [
+          "X",
+          "io",
+          "amp"
+         ]
+        ]
+       ]
+      ]
+     ],
+     [
+      "massimo",
+      43,
+      [
+       "min2",
+       null,
+       [
+        "X",
+        "io",
+        "pos"
+       ],
+       [
+        "X",
+        "VIX",
+        "notte"
+       ]
+      ]
+     ]
+    ],
+    "F": 1.103043465767265,
+    "nodi": 12
+   },
+   {
+    "testo": "sopra(0.5,media_esp(65,minimo(9,ass(massimo(21,VIX.notte)))))",
+    "albero": [
+     "sopra",
+     0.5,
+     [
+      "media_esp",
+      65,
+      [
+       "minimo",
+       9,
+       [
+        "ass",
+        null,
+        [
+         "massimo",
+         21,
+         [
+          "X",
+          "VIX",
+          "notte"
+         ]
+        ]
+       ]
+      ]
+     ]
+    ],
+    "F": 1.0013120587471969,
+    "nodi": 6
+   },
+   {
+    "testo": "massimo(43,min2(VIX.notte,io.corpo))",
+    "albero": [
+     "massimo",
+     43,
+     [
+      "min2",
+      null,
+      [
+       "X",
+       "io",
+       "corpo"
+      ],
+      [
+       "X",
+       "VIX",
+       "notte"
+      ]
+     ]
+    ],
+    "F": 0.9958121484048008,
+    "nodi": 4
+   },
+   {
+    "testo": "massimo(43,min2(QQQ.ombra_giu,VIX.notte))",
+    "albero": [
+     "massimo",
+     43,
+     [
+      "min2",
+      null,
+      [
+       "X",
+       "QQQ",
+       "ombra_giu"
+      ],
+      [
+       "X",
+       "VIX",
+       "notte"
+      ]
+     ]
+    ],
+    "F": 0.8158644360517291,
+    "nodi": 4
+   },
+   {
+    "testo": "sopra(0.5,massimo(35,VIX.notte))",
+    "albero": [
+     "sopra",
+     0.5,
+     [
+      "massimo",
+      35,
+      [
+       "X",
+       "VIX",
+       "notte"
+      ]
+     ]
+    ],
+    "F": 0.6661248374975594,
+    "nodi": 3
+   },
+   {
+    "testo": "media(72,media_esp(198,minimo(55,io.dv)))",
+    "albero": [
+     "media",
+     72,
+     [
+      "media_esp",
+      198,
+      [
+       "minimo",
+       55,
+       [
+        "X",
+        "io",
+        "dv"
+       ]
+      ]
+     ]
+    ],
+    "F": 0.6572838304186468,
+    "nodi": 4
+   },
+   {
+    "testo": "maggiore(dev(2,VIX.ombra_giu),*(SPY.r,io.giorno))",
+    "albero": [
+     "maggiore",
+     null,
+     [
+      "dev",
+      2,
+      [
+       "X",
+       "VIX",
+       "ombra_giu"
+      ]
+     ],
+     [
+      "*",
+      null,
+      [
+       "X",
+       "io",
+       "giorno"
+      ],
+      [
+       "X",
+       "SPY",
+       "r"
+      ]
+     ]
+    ],
+    "F": 0.6485302220557858,
+    "nodi": 6
+   },
+   {
+    "testo": "+(ass(media(74,beta(106,media_esp(9,io.pos),sopra(0,io.amp)))),diviso(pendenza(81,io.lD),rango_tL(4,SPY.lL)))",
+    "albero": [
+     "+",
+     null,
+     [
+      "ass",
+      null,
+      [
+       "media",
+       74,
+       [
+        "beta",
+        106,
+        [
+         "media_esp",
+         9,
+         [
+          "X",
+          "io",
+          "pos"
+         ]
+        ],
+        [
+         "sopra",
+         0.0,
+         [
+          "X",
+          "io",
+          "amp"
+         ]
+        ]
+       ]
+      ]
+     ],
+     [
+      "diviso",
+      null,
+      [
+       "pendenza",
+       81,
+       [
+        "L",
+        "io",
+        "lD"
+       ]
+      ],
+      [
+       "rango_tL",
+       4,
+       [
+        "L",
+        "SPY",
+        "lL"
+       ]
+      ]
+     ]
+    ],
+    "F": 0.6085842120508758,
+    "nodi": 13
+   },
+   {
+    "testo": "media(93,massimo(4,ass(somma(7,positivo(VIX.notte)))))",
+    "albero": [
+     "media",
+     93,
+     [
+      "massimo",
+      4,
+      [
+       "ass",
+       null,
+       [
+        "somma",
+        7,
+        [
+         "positivo",
+         null,
+         [
+          "X",
+          "VIX",
+          "notte"
+         ]
+        ]
+       ]
+      ]
+     ]
+    ],
+    "F": 0.5950287451147459,
+    "nodi": 6
+   },
+   {
+    "testo": "sopra(1,min2(-(io.amp,SPY.corpo),media_esp(65,massimo(21,VIX.notte))))",
+    "albero": [
+     "sopra",
+     1.0,
+     [
+      "min2",
+      null,
+      [
+       "media_esp",
+       65,
+       [
+        "massimo",
+        21,
+        [
+         "X",
+         "VIX",
+         "notte"
+        ]
+       ]
+      ],
+      [
+       "-",
+       null,
+       [
+        "X",
+        "io",
+        "amp"
+       ],
+       [
+        "X",
+        "SPY",
+        "corpo"
+       ]
+      ]
+     ]
+    ],
+    "F": 0.5678365092664465,
+    "nodi": 8
+   },
+   {
+    "testo": "corr(160,min2(min2(io.notte,neg(io.notte)),ritardo(2,io.giorno)),SPY.r)",
+    "albero": [
+     "corr",
+     160,
+     [
+      "min2",
+      null,
+      [
+       "min2",
+       null,
+       [
+        "X",
+        "io",
+        "notte"
+       ],
+       [
+        "neg",
+        null,
+        [
+         "X",
+         "io",
+         "notte"
+        ]
+       ]
+      ],
+      [
+       "ritardo",
+       2,
+       [
+        "X",
+        "io",
+        "giorno"
+       ]
+      ]
+     ],
+     [
+      "X",
+      "SPY",
+      "r"
+     ]
+    ],
+    "F": 0.5322993343293996,
+    "nodi": 9
+   },
+   {
+    "testo": "media_titoli(sopra(2,media_esp(3,massimo(30,VIX.notte))))",
+    "albero": [
+     "media_titoli",
+     null,
+     [
+      "sopra",
+      2.0,
+      [
+       "media_esp",
+       3,
+       [
+        "massimo",
+        30,
+        [
+         "X",
+         "VIX",
+         "notte"
+        ]
+       ]
+      ]
+     ]
+    ],
+    "F": 0.517494662636697,
+    "nodi": 5
+   },
+   {
+    "testo": "somma(64,dev(38,SPY.ombra_giu))",
+    "albero": [
+     "somma",
+     64,
+     [
+      "dev",
+      38,
+      [
+       "X",
+       "SPY",
+       "ombra_giu"
+      ]
+     ]
+    ],
+    "F": 0.5071641724075152,
+    "nodi": 3
+   },
+   {
+    "testo": "diff(30,somma(32,asimmetria(110,neg(io.notte))))",
+    "albero": [
+     "diff",
+     30,
+     [
+      "somma",
+      32,
+      [
+       "asimmetria",
+       110,
+       [
+        "neg",
+        null,
+        [
+         "X",
+         "io",
+         "notte"
+        ]
+       ]
+      ]
+     ]
+    ],
+    "F": 0.4576316282103048,
+    "nodi": 5
+   },
+   {
+    "testo": "-(media(72,media_esp(51,corr(17,io.dv,VIX.amp))),dal_massimo(8,io.lH))",
+    "albero": [
+     "-",
+     null,
+     [
+      "media",
+      72,
+      [
+       "media_esp",
+       51,
+       [
+        "corr",
+        17,
+        [
+         "X",
+         "io",
+         "dv"
+        ],
+        [
+         "X",
+         "VIX",
+         "amp"
+        ]
+       ]
+      ]
+     ],
+     [
+      "dal_massimo",
+      8,
+      [
+       "L",
+       "io",
+       "lH"
+      ]
+     ]
+    ],
+    "F": 0.4433394025535054,
+    "nodi": 8
+   },
+   {
+    "testo": "media_esp(51,corr(17,QQQ.dv,VIX.amp))",
+    "albero": [
+     "media_esp",
+     51,
+     [
+      "corr",
+      17,
+      [
+       "X",
+       "QQQ",
+       "dv"
+      ],
+      [
+       "X",
+       "VIX",
+       "amp"
+      ]
+     ]
+    ],
+    "F": 0.4386791300899027,
+    "nodi": 4
+   },
+   {
+    "testo": "beta(148,asimmetria(239,io.ombra_giu),+(io.amp,sopra(0,somma(201,dispersione(40,VIX.lC)))))",
+    "albero": [
+     "beta",
+     148,
+     [
+      "asimmetria",
+      239,
+      [
+       "X",
+       "io",
+       "ombra_giu"
+      ]
+     ],
+     [
+      "+",
+      null,
+      [
+       "X",
+       "io",
+       "amp"
+      ],
+      [
+       "sopra",
+       0.0,
+       [
+        "somma",
+        201,
+        [
+         "dispersione",
+         40,
+         [
+          "L",
+          "VIX",
+          "lC"
+         ]
+        ]
+       ]
+      ]
+     ]
+    ],
+    "F": 0.4385972136296023,
+    "nodi": 9
+   },
+   {
+    "testo": "asimmetria(59,VIX.notte)",
+    "albero": [
+     "asimmetria",
+     59,
+     [
+      "X",
+      "VIX",
+      "notte"
+     ]
+    ],
+    "F": 0.4219760505146849,
+    "nodi": 2
+   },
+   {
+    "testo": "dev(116,QQQ.dv)",
+    "albero": [
+     "dev",
+     116,
+     [
+      "X",
+      "QQQ",
+      "dv"
+     ]
+    ],
+    "F": 0.4089039457969754,
+    "nodi": 2
+   },
+   {
+    "testo": "max2(VIX.notte,media_esp(118,asimmetria(84,somma(180,VIX.r))))",
+    "albero": [
+     "max2",
+     null,
+     [
+      "media_esp",
+      118,
+      [
+       "asimmetria",
+       84,
+       [
+        "somma",
+        180,
+        [
+         "X",
+         "VIX",
+         "r"
+        ]
+       ]
+      ]
+     ],
+     [
+      "X",
+      "VIX",
+      "notte"
+     ]
+    ],
+    "F": 0.4087217391381083,
+    "nodi": 6
+   },
+   {
+    "testo": "massimo(44,+(media(176,io.ombra_giu),ritardo(12,VIX.amp)))",
+    "albero": [
+     "massimo",
+     44,
+     [
+      "+",
+      null,
+      [
+       "ritardo",
+       12,
+       [
+        "X",
+        "VIX",
+        "amp"
+       ]
+      ],
+      [
+       "media",
+       176,
+       [
+        "X",
+        "io",
+        "ombra_giu"
+       ]
+      ]
+     ]
+    ],
+    "F": 0.38768624478223224,
+    "nodi": 6
+   },
+   {
+    "testo": "corr(160,min2(SPY.r,min2(diviso(io.notte,io.pos),io.notte)),SPY.r)",
+    "albero": [
+     "corr",
+     160,
+     [
+      "min2",
+      null,
+      [
+       "min2",
+       null,
+       [
+        "X",
+        "io",
+        "notte"
+       ],
+       [
+        "diviso",
+        null,
+        [
+         "X",
+         "io",
+         "notte"
+        ],
+        [
+         "X",
+         "io",
+         "pos"
+        ]
+       ]
+      ],
+      [
+       "X",
+       "SPY",
+       "r"
+      ]
+     ],
+     [
+      "X",
+      "SPY",
+      "r"
+     ]
+    ],
+    "F": 0.3641428699019214,
+    "nodi": 9
+   },
+   {
+    "testo": "sopra(0.5,min2(media_esp(65,segno(segno(VIX.ombra_giu))),segno(dev(6,io.giorno))))",
+    "albero": [
+     "sopra",
+     0.5,
+     [
+      "min2",
+      null,
+      [
+       "media_esp",
+       65,
+       [
+        "segno",
+        null,
+        [
+         "segno",
+         null,
+         [
+          "X",
+          "VIX",
+          "ombra_giu"
+         ]
+        ]
+       ]
+      ],
+      [
+       "segno",
+       null,
+       [
+        "dev",
+        6,
+        [
+         "X",
+         "io",
+         "giorno"
+        ]
+       ]
+      ]
+     ]
+    ],
+    "F": 0.35859620110053214,
+    "nodi": 9
+   },
+   {
+    "testo": "media_titoli(massimo(71,+(io.pos,massimo(71,+(VIX.notte,io.pos)))))",
+    "albero": [
+     "media_titoli",
+     null,
+     [
+      "massimo",
+      71,
+      [
+       "+",
+       null,
+       [
+        "X",
+        "io",
+        "pos"
+       ],
+       [
+        "massimo",
+        71,
+        [
+         "+",
+         null,
+         [
+          "X",
+          "io",
+          "pos"
+         ],
+         [
+          "X",
+          "VIX",
+          "notte"
+         ]
+        ]
+       ]
+      ]
+     ]
+    ],
+    "F": 0.3585221039379634,
+    "nodi": 8
+   },
+   {
+    "testo": "ass(segno(SPY.giorno))",
+    "albero": [
+     "ass",
+     null,
+     [
+      "segno",
+      null,
+      [
+       "X",
+       "SPY",
+       "giorno"
+      ]
+     ]
+    ],
+    "F": 0.35417522406966795,
+    "nodi": 3
+   },
+   {
+    "testo": "sopra(0.5,min2(media_esp(65,massimo(3,VIX.notte)),rango_titoli(massimo(5,VIX.notte))))",
+    "albero": [
+     "sopra",
+     0.5,
+     [
+      "min2",
+      null,
+      [
+       "media_esp",
+       65,
+       [
+        "massimo",
+        3,
+        [
+         "X",
+         "VIX",
+         "notte"
+        ]
+       ]
+      ],
+      [
+       "rango_titoli",
+       null,
+       [
+        "massimo",
+        5,
+        [
+         "X",
+         "VIX",
+         "notte"
+        ]
+       ]
+      ]
+     ]
+    ],
+    "F": 0.34139994064753915,
+    "nodi": 8
+   },
+   {
+    "testo": "media_titoli(massimo(71,rango_titoli(sopra_media(69,io.lH))))",
+    "albero": [
+     "media_titoli",
+     null,
+     [
+      "massimo",
+      71,
+      [
+       "rango_titoli",
+       null,
+       [
+        "sopra_media",
+        69,
+        [
+         "L",
+         "io",
+         "lH"
+        ]
+       ]
+      ]
+     ]
+    ],
+    "F": 0.33126666694614915,
+    "nodi": 5
+   },
+   {
+    "testo": "+(ass(media(74,beta(106,somma(9,io.pos),sopra(0,io.amp)))),media(74,beta(106,somma(9,io.pos),io.pos)))",
+    "albero": [
+     "+",
+     null,
+     [
+      "ass",
+      null,
+      [
+       "media",
+       74,
+       [
+        "beta",
+        106,
+        [
+         "somma",
+         9,
+         [
+          "X",
+          "io",
+          "pos"
+         ]
+        ],
+        [
+         "sopra",
+         0.0,
+         [
+          "X",
+          "io",
+          "amp"
+         ]
+        ]
+       ]
+      ]
+     ],
+     [
+      "media",
+      74,
+      [
+       "beta",
+       106,
+       [
+        "somma",
+        9,
+        [
+         "X",
+         "io",
+         "pos"
+        ]
+       ],
+       [
+        "X",
+        "io",
+        "pos"
+       ]
+      ]
+     ]
+    ],
+    "F": 0.32728507638179843,
+    "nodi": 13
+   }
+  ],
+  "conti": {
+   "con_F_positivo": 30232,
+   "scelte": 200,
+   "confermate": 79,
+   "stabili": 28,
+   "K": 28,
+   "valutate": 76947
+  }
+ },
+ "az1": {
+  "formule": [
+   {
+    "testo": "corr(107,se(neg(GLD.dv),io.giorno,io.notte),QQQ.r)",
+    "albero": [
+     "corr",
+     107,
+     [
+      "se",
+      null,
+      [
+       "neg",
+       null,
+       [
+        "X",
+        "GLD",
+        "dv"
+       ]
+      ],
+      [
+       "X",
+       "io",
+       "giorno"
+      ],
+      [
+       "X",
+       "io",
+       "notte"
+      ]
+     ],
+     [
+      "X",
+      "QQQ",
+      "r"
+     ]
+    ],
+    "F": 3.3814799171839156,
+    "nodi": 7
+   },
+   {
+    "testo": "massimo(105,se(positivo(IEF.ombra_su),io.giorno,se(io.notte,IEF.ombra_giu,QQQ.pos)))",
+    "albero": [
+     "massimo",
+     105,
+     [
+      "se",
+      null,
+      [
+       "positivo",
+       null,
+       [
+        "X",
+        "IEF",
+        "ombra_su"
+       ]
+      ],
+      [
+       "X",
+       "io",
+       "giorno"
+      ],
+      [
+       "se",
+       null,
+       [
+        "X",
+        "io",
+        "notte"
+       ],
+       [
+        "X",
+        "IEF",
+        "ombra_giu"
+       ],
+       [
+        "X",
+        "QQQ",
+        "pos"
+       ]
+      ]
+     ]
+    ],
+    "F": 2.567107433538608,
+    "nodi": 9
+   },
+   {
+    "testo": "massimo(44,+(corr(83,rango_tL(53,QQQ.lO),diff(30,minimo(3,io.giorno))),dev(71,io.notte)))",
+    "albero": [
+     "massimo",
+     44,
+     [
+      "+",
+      null,
+      [
+       "corr",
+       83,
+       [
+        "rango_tL",
+        53,
+        [
+         "L",
+         "QQQ",
+         "lO"
+        ]
+       ],
+       [
+        "diff",
+        30,
+        [
+         "minimo",
+         3,
+         [
+          "X",
+          "io",
+          "giorno"
+         ]
+        ]
+       ]
+      ],
+      [
+       "dev",
+       71,
+       [
+        "X",
+        "io",
+        "notte"
+       ]
+      ]
+     ]
+    ],
+    "F": 2.449829345472949,
+    "nodi": 10
+   },
+   {
+    "testo": "corr(194,minimo(5,-(io.notte,SPY.dv)),io.r)",
+    "albero": [
+     "corr",
+     194,
+     [
+      "minimo",
+      5,
+      [
+       "-",
+       null,
+       [
+        "X",
+        "io",
+        "notte"
+       ],
+       [
+        "X",
+        "SPY",
+        "dv"
+       ]
+      ]
+     ],
+     [
+      "X",
+      "io",
+      "r"
+     ]
+    ],
+    "F": 2.378078564994522,
+    "nodi": 6
+   },
+   {
+    "testo": "beta(194,minimo(5,se(UUP.amp,ass(-(QQQ.ombra_su,io.notte)),var(86,io.rel_UUP))),somma(4,io.r))",
+    "albero": [
+     "beta",
+     194,
+     [
+      "minimo",
+      5,
+      [
+       "se",
+       null,
+       [
+        "X",
+        "UUP",
+        "amp"
+       ],
+       [
+        "ass",
+        null,
+        [
+         "-",
+         null,
+         [
+          "X",
+          "QQQ",
+          "ombra_su"
+         ],
+         [
+          "X",
+          "io",
+          "notte"
+         ]
+        ]
+       ],
+       [
+        "var",
+        86,
+        [
+         "L",
+         "io",
+         "rel_UUP"
+        ]
+       ]
+      ]
+     ],
+     [
+      "somma",
+      4,
+      [
+       "X",
+       "io",
+       "r"
+      ]
+     ]
+    ],
+    "F": 2.3040302107952795,
+    "nodi": 12
+   },
+   {
+    "testo": "corr(107,se(se(io.giorno,IEF.ombra_giu,io.notte),IEF.ombra_giu,io.notte),io.giorno)",
+    "albero": [
+     "corr",
+     107,
+     [
+      "se",
+      null,
+      [
+       "se",
+       null,
+       [
+        "X",
+        "io",
+        "giorno"
+       ],
+       [
+        "X",
+        "IEF",
+        "ombra_giu"
+       ],
+       [
+        "X",
+        "io",
+        "notte"
+       ]
+      ],
+      [
+       "X",
+       "IEF",
+       "ombra_giu"
+      ],
+      [
+       "X",
+       "io",
+       "notte"
+      ]
+     ],
+     [
+      "X",
+      "io",
+      "giorno"
+     ]
+    ],
+    "F": 2.008080668987506,
+    "nodi": 9
+   },
+   {
+    "testo": "corr(107,se(io.giorno,IEF.ombra_giu,UUP.corpo),neg(GLD.dv))",
+    "albero": [
+     "corr",
+     107,
+     [
+      "se",
+      null,
+      [
+       "X",
+       "io",
+       "giorno"
+      ],
+      [
+       "X",
+       "IEF",
+       "ombra_giu"
+      ],
+      [
+       "X",
+       "UUP",
+       "corpo"
+      ]
+     ],
+     [
+      "neg",
+      null,
+      [
+       "X",
+       "GLD",
+       "dv"
+      ]
+     ]
+    ],
+    "F": 1.8048591889929095,
+    "nodi": 7
+   },
+   {
+    "testo": "corr(194,minimo(5,io.notte),somma(4,SPY.notte))",
+    "albero": [
+     "corr",
+     194,
+     [
+      "minimo",
+      5,
+      [
+       "X",
+       "io",
+       "notte"
+      ]
+     ],
+     [
+      "somma",
+      4,
+      [
+       "X",
+       "SPY",
+       "notte"
+      ]
+     ]
+    ],
+    "F": 1.8021674574523197,
+    "nodi": 5
+   },
+   {
+    "testo": "corr(194,minimo(5,-(io.notte,QQQ.amp)),io.r)",
+    "albero": [
+     "corr",
+     194,
+     [
+      "minimo",
+      5,
+      [
+       "-",
+       null,
+       [
+        "X",
+        "io",
+        "notte"
+       ],
+       [
+        "X",
+        "QQQ",
+        "amp"
+       ]
+      ]
+     ],
+     [
+      "X",
+      "io",
+      "r"
+     ]
+    ],
+    "F": 1.7489331071422582,
+    "nodi": 6
+   },
+   {
+    "testo": "minimo(84,maggiore(dal_minimo(31,io.rel_TLT),minimo(2,io.r)))",
+    "albero": [
+     "minimo",
+     84,
+     [
+      "maggiore",
+      null,
+      [
+       "dal_minimo",
+       31,
+       [
+        "L",
+        "io",
+        "rel_TLT"
+       ]
+      ],
+      [
+       "minimo",
+       2,
+       [
+        "X",
+        "io",
+        "r"
+       ]
+      ]
+     ]
+    ],
+    "F": 1.7450591557344384,
+    "nodi": 6
+   },
+   {
+    "testo": "corr(194,minimo(5,-(io.notte,io.dv)),somma(4,SPY.notte))",
+    "albero": [
+     "corr",
+     194,
+     [
+      "minimo",
+      5,
+      [
+       "-",
+       null,
+       [
+        "X",
+        "io",
+        "notte"
+       ],
+       [
+        "X",
+        "io",
+        "dv"
+       ]
+      ]
+     ],
+     [
+      "somma",
+      4,
+      [
+       "X",
+       "SPY",
+       "notte"
+      ]
+     ]
+    ],
+    "F": 1.6199334495911197,
+    "nodi": 7
+   },
+   {
+    "testo": "+(corr(83,rango_tL(53,io.lO),diff(30,minimo(3,io.giorno))),dev(71,ritardo(19,io.notte)))",
+    "albero": [
+     "+",
+     null,
+     [
+      "corr",
+      83,
+      [
+       "rango_tL",
+       53,
+       [
+        "L",
+        "io",
+        "lO"
+       ]
+      ],
+      [
+       "diff",
+       30,
+       [
+        "minimo",
+        3,
+        [
+         "X",
+         "io",
+         "giorno"
+        ]
+       ]
+      ]
+     ],
+     [
+      "dev",
+      71,
+      [
+       "ritardo",
+       19,
+       [
+        "X",
+        "io",
+        "notte"
+       ]
+      ]
+     ]
+    ],
+    "F": 1.4079088260128716,
+    "nodi": 10
+   },
+   {
+    "testo": "media_esp(43,corr(107,se(se(io.giorno,IEF.ombra_giu,io.notte),UUP.giorno,io.notte),neg(GLD.dv)))",
+    "albero": [
+     "media_esp",
+     43,
+     [
+      "corr",
+      107,
+      [
+       "se",
+       null,
+       [
+        "se",
+        null,
+        [
+         "X",
+         "io",
+         "giorno"
+        ],
+        [
+         "X",
+         "IEF",
+         "ombra_giu"
+        ],
+        [
+         "X",
+         "io",
+         "notte"
+        ]
+       ],
+       [
+        "X",
+        "UUP",
+        "giorno"
+       ],
+       [
+        "X",
+        "io",
+        "notte"
+       ]
+      ],
+      [
+       "neg",
+       null,
+       [
+        "X",
+        "GLD",
+        "dv"
+       ]
+      ]
+     ]
+    ],
+    "F": 1.3207925691057565,
+    "nodi": 11
+   },
+   {
+    "testo": "massimo(105,se(se(io.r,io.notte,io.notte),media_titoli(HYG.amp),se(io.notte,io.notte,QQQ.pos)))",
+    "albero": [
+     "massimo",
+     105,
+     [
+      "se",
+      null,
+      [
+       "se",
+       null,
+       [
+        "X",
+        "io",
+        "r"
+       ],
+       [
+        "X",
+        "io",
+        "notte"
+       ],
+       [
+        "X",
+        "io",
+        "notte"
+       ]
+      ],
+      [
+       "media_titoli",
+       null,
+       [
+        "X",
+        "HYG",
+        "amp"
+       ]
+      ],
+      [
+       "se",
+       null,
+       [
+        "X",
+        "io",
+        "notte"
+       ],
+       [
+        "X",
+        "io",
+        "notte"
+       ],
+       [
+        "X",
+        "QQQ",
+        "pos"
+       ]
+      ]
+     ]
+    ],
+    "F": 1.2919385497830032,
+    "nodi": 12
+   },
+   {
+    "testo": "diff(4,media_esp(27,media_titoli(dispersione(5,io.lO))))",
+    "albero": [
+     "diff",
+     4,
+     [
+      "media_esp",
+      27,
+      [
+       "media_titoli",
+       null,
+       [
+        "dispersione",
+        5,
+        [
+         "L",
+         "io",
+         "lO"
+        ]
+       ]
+      ]
+     ]
+    ],
+    "F": 1.2183428763792563,
+    "nodi": 5
+   },
+   {
+    "testo": "+(corr(107,se(se(io.giorno,IEF.ombra_giu,io.notte),GLD.notte,io.notte),io.giorno),scarto_titoli(dal_minimo(44,VIX.lL)))",
+    "albero": [
+     "+",
+     null,
+     [
+      "corr",
+      107,
+      [
+       "se",
+       null,
+       [
+        "se",
+        null,
+        [
+         "X",
+         "io",
+         "giorno"
+        ],
+        [
+         "X",
+         "IEF",
+         "ombra_giu"
+        ],
+        [
+         "X",
+         "io",
+         "notte"
+        ]
+       ],
+       [
+        "X",
+        "GLD",
+        "notte"
+       ],
+       [
+        "X",
+        "io",
+        "notte"
+       ]
+      ],
+      [
+       "X",
+       "io",
+       "giorno"
+      ]
+     ],
+     [
+      "scarto_titoli",
+      null,
+      [
+       "dal_minimo",
+       44,
+       [
+        "L",
+        "VIX",
+        "lL"
+       ]
+      ]
+     ]
+    ],
+    "F": 1.2086851393784497,
+    "nodi": 13
+   },
+   {
+    "testo": "minimo(84,maggiore(dal_minimo(3,io.lD),beta(65,io.r,QQQ.dv)))",
+    "albero": [
+     "minimo",
+     84,
+     [
+      "maggiore",
+      null,
+      [
+       "dal_minimo",
+       3,
+       [
+        "L",
+        "io",
+        "lD"
+       ]
+      ],
+      [
+       "beta",
+       65,
+       [
+        "X",
+        "io",
+        "r"
+       ],
+       [
+        "X",
+        "QQQ",
+        "dv"
+       ]
+      ]
+     ]
+    ],
+    "F": 1.071343248351922,
+    "nodi": 7
+   },
+   {
+    "testo": "somma(93,min2(QQQ.dv,io.dv))",
+    "albero": [
+     "somma",
+     93,
+     [
+      "min2",
+      null,
+      [
+       "X",
+       "QQQ",
+       "dv"
+      ],
+      [
+       "X",
+       "io",
+       "dv"
+      ]
+     ]
+    ],
+    "F": 0.9919417814966938,
+    "nodi": 4
+   },
+   {
+    "testo": "min2(minimo(10,*(media_titoli(io.notte),positivo(io.notte))),neg(beta(38,io.r,GLD.corpo)))",
+    "albero": [
+     "min2",
+     null,
+     [
+      "minimo",
+      10,
+      [
+       "*",
+       null,
+       [
+        "media_titoli",
+        null,
+        [
+         "X",
+         "io",
+         "notte"
+        ]
+       ],
+       [
+        "positivo",
+        null,
+        [
+         "X",
+         "io",
+         "notte"
+        ]
+       ]
+      ]
+     ],
+     [
+      "neg",
+      null,
+      [
+       "beta",
+       38,
+       [
+        "X",
+        "io",
+        "r"
+       ],
+       [
+        "X",
+        "GLD",
+        "corpo"
+       ]
+      ]
+     ]
+    ],
+    "F": 0.8424052837068126,
+    "nodi": 11
+   },
+   {
+    "testo": "diff(4,media_esp(27,media_titoli(io.giorno)))",
+    "albero": [
+     "diff",
+     4,
+     [
+      "media_esp",
+      27,
+      [
+       "media_titoli",
+       null,
+       [
+        "X",
+        "io",
+        "giorno"
+       ]
+      ]
+     ]
+    ],
+    "F": 0.7191038708629769,
+    "nodi": 4
+   },
+   {
+    "testo": "media_esp(13,-(media_esp(52,rango_titoli(io.r)),dev(16,sopra(1,io.notte))))",
+    "albero": [
+     "media_esp",
+     13,
+     [
+      "-",
+      null,
+      [
+       "media_esp",
+       52,
+       [
+        "rango_titoli",
+        null,
+        [
+         "X",
+         "io",
+         "r"
+        ]
+       ]
+      ],
+      [
+       "dev",
+       16,
+       [
+        "sopra",
+        1.0,
+        [
+         "X",
+         "io",
+         "notte"
+        ]
+       ]
+      ]
+     ]
+    ],
+    "F": 0.6930410071368494,
+    "nodi": 8
+   },
+   {
+    "testo": "min2(UUP.ombra_giu,minimo(10,*(media_titoli(io.notte),positivo(io.notte))))",
+    "albero": [
+     "min2",
+     null,
+     [
+      "minimo",
+      10,
+      [
+       "*",
+       null,
+       [
+        "media_titoli",
+        null,
+        [
+         "X",
+         "io",
+         "notte"
+        ]
+       ],
+       [
+        "positivo",
+        null,
+        [
+         "X",
+         "io",
+         "notte"
+        ]
+       ]
+      ]
+     ],
+     [
+      "X",
+      "UUP",
+      "ombra_giu"
+     ]
+    ],
+    "F": 0.6134466159705878,
+    "nodi": 8
+   },
+   {
+    "testo": "corr(194,minimo(5,rango_titoli(io.r)),somma(4,io.r))",
+    "albero": [
+     "corr",
+     194,
+     [
+      "minimo",
+      5,
+      [
+       "rango_titoli",
+       null,
+       [
+        "X",
+        "io",
+        "r"
+       ]
+      ]
+     ],
+     [
+      "somma",
+      4,
+      [
+       "X",
+       "io",
+       "r"
+      ]
+     ]
+    ],
+    "F": 0.583355787131725,
+    "nodi": 6
+   },
+   {
+    "testo": "massimo(105,se(segno(+(IEF.corpo,io.r)),min2(SPY.r,VIX.ombra_su),se(io.notte,io.notte,QQQ.pos)))",
+    "albero": [
+     "massimo",
+     105,
+     [
+      "se",
+      null,
+      [
+       "segno",
+       null,
+       [
+        "+",
+        null,
+        [
+         "X",
+         "IEF",
+         "corpo"
+        ],
+        [
+         "X",
+         "io",
+         "r"
+        ]
+       ]
+      ],
+      [
+       "min2",
+       null,
+       [
+        "X",
+        "VIX",
+        "ombra_su"
+       ],
+       [
+        "X",
+        "SPY",
+        "r"
+       ]
+      ],
+      [
+       "se",
+       null,
+       [
+        "X",
+        "io",
+        "notte"
+       ],
+       [
+        "X",
+        "io",
+        "notte"
+       ],
+       [
+        "X",
+        "QQQ",
+        "pos"
+       ]
+      ]
+     ]
+    ],
+    "F": 0.5678827649790903,
+    "nodi": 13
+   },
+   {
+    "testo": "min2(minimo(10,sopra_media(169,GLD.lO)),neg(beta(38,io.r,GLD.corpo)))",
+    "albero": [
+     "min2",
+     null,
+     [
+      "minimo",
+      10,
+      [
+       "sopra_media",
+       169,
+       [
+        "L",
+        "GLD",
+        "lO"
+       ]
+      ]
+     ],
+     [
+      "neg",
+      null,
+      [
+       "beta",
+       38,
+       [
+        "X",
+        "io",
+        "r"
+       ],
+       [
+        "X",
+        "GLD",
+        "corpo"
+       ]
+      ]
+     ]
+    ],
+    "F": 0.5616105700899947,
+    "nodi": 8
+   },
+   {
+    "testo": "beta(150,media_esp(19,dal_massimo(2,io.lV)),segno(dal_minimo(45,io.lC)))",
+    "albero": [
+     "beta",
+     150,
+     [
+      "media_esp",
+      19,
+      [
+       "dal_massimo",
+       2,
+       [
+        "L",
+        "io",
+        "lV"
+       ]
+      ]
+     ],
+     [
+      "segno",
+      null,
+      [
+       "dal_minimo",
+       45,
+       [
+        "L",
+        "io",
+        "lC"
+       ]
+      ]
+     ]
+    ],
+    "F": 0.5282734226349841,
+    "nodi": 7
+   },
+   {
+    "testo": "*(rango_titoli(corr(107,se(io.giorno,neg(GLD.dv),UUP.corpo),neg(GLD.dv))),segno(dispersione(19,UUP.lC)))",
+    "albero": [
+     "*",
+     null,
+     [
+      "rango_titoli",
+      null,
+      [
+       "corr",
+       107,
+       [
+        "se",
+        null,
+        [
+         "X",
+         "io",
+         "giorno"
+        ],
+        [
+         "neg",
+         null,
+         [
+          "X",
+          "GLD",
+          "dv"
+         ]
+        ],
+        [
+         "X",
+         "UUP",
+         "corpo"
+        ]
+       ],
+       [
+        "neg",
+        null,
+        [
+         "X",
+         "GLD",
+         "dv"
+        ]
+       ]
+      ]
+     ],
+     [
+      "segno",
+      null,
+      [
+       "dispersione",
+       19,
+       [
+        "L",
+        "UUP",
+        "lC"
+       ]
+      ]
+     ]
+    ],
+    "F": 0.4796365858805018,
+    "nodi": 13
+   },
+   {
+    "testo": "massimo(105,se(neg(io.notte),dispersione(68,io.lC),massimo(105,se(neg(IEF.ombra_su),dispersione(68,io.lO),se(io.notte,io.notte,QQQ.pos)))))",
+    "albero": [
+     "massimo",
+     105,
+     [
+      "se",
+      null,
+      [
+       "neg",
+       null,
+       [
+        "X",
+        "io",
+        "notte"
+       ]
+      ],
+      [
+       "dispersione",
+       68,
+       [
+        "L",
+        "io",
+        "lC"
+       ]
+      ],
+      [
+       "massimo",
+       105,
+       [
+        "se",
+        null,
+        [
+         "neg",
+         null,
+         [
+          "X",
+          "IEF",
+          "ombra_su"
+         ]
+        ],
+        [
+         "dispersione",
+         68,
+         [
+          "L",
+          "io",
+          "lO"
+         ]
+        ],
+        [
+         "se",
+         null,
+         [
+          "X",
+          "io",
+          "notte"
+         ],
+         [
+          "X",
+          "io",
+          "notte"
+         ],
+         [
+          "X",
+          "QQQ",
+          "pos"
+         ]
+        ]
+       ]
+      ]
+     ]
+    ],
+    "F": 0.41154558070456204,
+    "nodi": 16
+   },
+   {
+    "testo": "corr(83,rango_tL(53,io.lO),diff(30,minimo(14,io.r)))",
+    "albero": [
+     "corr",
+     83,
+     [
+      "rango_tL",
+      53,
+      [
+       "L",
+       "io",
+       "lO"
+      ]
+     ],
+     [
+      "diff",
+      30,
+      [
+       "minimo",
+       14,
+       [
+        "X",
+        "io",
+        "r"
+       ]
+      ]
+     ]
+    ],
+    "F": 0.3210879948204153,
+    "nodi": 6
+   },
+   {
+    "testo": "media_esp(13,se(neg(IEF.ombra_su),dispersione(68,UUP.lH),se(io.notte,io.notte,VIX.ombra_su)))",
+    "albero": [
+     "media_esp",
+     13,
+     [
+      "se",
+      null,
+      [
+       "neg",
+       null,
+       [
+        "X",
+        "IEF",
+        "ombra_su"
+       ]
+      ],
+      [
+       "dispersione",
+       68,
+       [
+        "L",
+        "UUP",
+        "lH"
+       ]
+      ],
+      [
+       "se",
+       null,
+       [
+        "X",
+        "io",
+        "notte"
+       ],
+       [
+        "X",
+        "io",
+        "notte"
+       ],
+       [
+        "X",
+        "VIX",
+        "ombra_su"
+       ]
+      ]
+     ]
+    ],
+    "F": 0.3079021139755231,
+    "nodi": 10
+   },
+   {
+    "testo": "corr(194,minimo(5,se(UUP.amp,beta(65,io.giorno,HYG.pos),SPY.r)),*(SPY.r,diviso(*(io.notte,io.r),massimo(2,GLD.notte))))",
+    "albero": [
+     "corr",
+     194,
+     [
+      "minimo",
+      5,
+      [
+       "se",
+       null,
+       [
+        "X",
+        "UUP",
+        "amp"
+       ],
+       [
+        "beta",
+        65,
+        [
+         "X",
+         "io",
+         "giorno"
+        ],
+        [
+         "X",
+         "HYG",
+         "pos"
+        ]
+       ],
+       [
+        "X",
+        "SPY",
+        "r"
+       ]
+      ]
+     ],
+     [
+      "*",
+      null,
+      [
+       "X",
+       "SPY",
+       "r"
+      ],
+      [
+       "diviso",
+       null,
+       [
+        "*",
+        null,
+        [
+         "X",
+         "io",
+         "notte"
+        ],
+        [
+         "X",
+         "io",
+         "r"
+        ]
+       ],
+       [
+        "massimo",
+        2,
+        [
+         "X",
+         "GLD",
+         "notte"
+        ]
+       ]
+      ]
+     ]
+    ],
+    "F": 0.27201433779138595,
+    "nodi": 16
+   },
+   {
+    "testo": "corr(194,minimo(62,dal_minimo(31,io.rel_TLT)),io.notte)",
+    "albero": [
+     "corr",
+     194,
+     [
+      "minimo",
+      62,
+      [
+       "dal_minimo",
+       31,
+       [
+        "L",
+        "io",
+        "rel_TLT"
+       ]
+      ]
+     ],
+     [
+      "X",
+      "io",
+      "notte"
+     ]
+    ],
+    "F": 0.23239487888879426,
+    "nodi": 5
+   }
+  ],
+  "conti": {
+   "con_F_positivo": 1978,
+   "scelte": 200,
+   "confermate": 96,
+   "stabili": 32,
+   "K": 32,
+   "valutate": 9017
+  }
+ },
+ "az2": {
+  "formule": [
+   {
+    "testo": "positivo(somma(195,asimmetria(123,meno(io.lO,io.lC))))",
+    "albero": [
+     "positivo",
+     null,
+     [
+      "somma",
+      195,
+      [
+       "asimmetria",
+       123,
+       [
+        "meno",
+        [
+         "io",
+         "lO",
+         "lC"
+        ]
+       ]
+      ]
+     ]
+    ],
+    "F": 1.3833382705453154,
+    "nodi": 6
+   },
+   {
+    "testo": "corr(127,positivo(QQQ.amp),se(io.dv,TLT.pos,io.dv))",
+    "albero": [
+     "corr",
+     127,
+     [
+      "positivo",
+      null,
+      [
+       "X",
+       "QQQ",
+       "amp"
+      ]
+     ],
+     [
+      "se",
+      null,
+      [
+       "X",
+       "io",
+       "dv"
+      ],
+      [
+       "X",
+       "TLT",
+       "pos"
+      ],
+      [
+       "X",
+       "io",
+       "dv"
+      ]
+     ]
+    ],
+    "F": 0.9401253651056662,
+    "nodi": 7
+   },
+   {
+    "testo": "media_esp(14,media_esp(185,se(-(HYG.corpo,io.giorno),z_t(4,UUP.amp),max2(io.dv,scarto_titoli(io.giorno)))))",
+    "albero": [
+     "media_esp",
+     14,
+     [
+      "media_esp",
+      185,
+      [
+       "se",
+       null,
+       [
+        "-",
+        null,
+        [
+         "X",
+         "HYG",
+         "corpo"
+        ],
+        [
+         "X",
+         "io",
+         "giorno"
+        ]
+       ],
+       [
+        "z_t",
+        4,
+        [
+         "X",
+         "UUP",
+         "amp"
+        ]
+       ],
+       [
+        "max2",
+        null,
+        [
+         "scarto_titoli",
+         null,
+         [
+          "X",
+          "io",
+          "giorno"
+         ]
+        ],
+        [
+         "X",
+         "io",
+         "dv"
+        ]
+       ]
+      ]
+     ]
+    ],
+    "F": 0.8378866397437612,
+    "nodi": 12
+   },
+   {
+    "testo": "beta(49,+(io.r,somma(200,ritardo(58,QQQ.r))),sopra(-1.5,GLD.dv))",
+    "albero": [
+     "beta",
+     49,
+     [
+      "+",
+      null,
+      [
+       "somma",
+       200,
+       [
+        "ritardo",
+        58,
+        [
+         "X",
+         "QQQ",
+         "r"
+        ]
+       ]
+      ],
+      [
+       "X",
+       "io",
+       "r"
+      ]
+     ],
+     [
+      "sopra",
+      -1.5,
+      [
+       "X",
+       "GLD",
+       "dv"
+      ]
+     ]
+    ],
+    "F": 0.8155478495995282,
+    "nodi": 8
+   },
+   {
+    "testo": "somma(52,dev(36,minimo(49,io.giorno)))",
+    "albero": [
+     "somma",
+     52,
+     [
+      "dev",
+      36,
+      [
+       "minimo",
+       49,
+       [
+        "X",
+        "io",
+        "giorno"
+       ]
+      ]
+     ]
+    ],
+    "F": 0.7721770117850333,
+    "nodi": 4
+   },
+   {
+    "testo": "minimo(7,somma(179,rango_titoli(media_esp(139,SPY.corpo))))",
+    "albero": [
+     "minimo",
+     7,
+     [
+      "somma",
+      179,
+      [
+       "rango_titoli",
+       null,
+       [
+        "media_esp",
+        139,
+        [
+         "X",
+         "SPY",
+         "corpo"
+        ]
+       ]
+      ]
+     ]
+    ],
+    "F": 0.6572510157186692,
+    "nodi": 5
+   },
+   {
+    "testo": "minimo(7,corr(127,se(media_esp(155,ritardo(59,io.giorno)),sopra(1,io.r),*(SPY.amp,io.giorno)),min2(ritardo(15,UUP.r),se(sopra(1,io.r),QQQ.ombra_giu,io.r))))",
+    "albero": [
+     "minimo",
+     7,
+     [
+      "corr",
+      127,
+      [
+       "se",
+       null,
+       [
+        "media_esp",
+        155,
+        [
+         "ritardo",
+         59,
+         [
+          "X",
+          "io",
+          "giorno"
+         ]
+        ]
+       ],
+       [
+        "sopra",
+        1.0,
+        [
+         "X",
+         "io",
+         "r"
+        ]
+       ],
+       [
+        "*",
+        null,
+        [
+         "X",
+         "SPY",
+         "amp"
+        ],
+        [
+         "X",
+         "io",
+         "giorno"
+        ]
+       ]
+      ],
+      [
+       "min2",
+       null,
+       [
+        "se",
+        null,
+        [
+         "sopra",
+         1.0,
+         [
+          "X",
+          "io",
+          "r"
+         ]
+        ],
+        [
+         "X",
+         "QQQ",
+         "ombra_giu"
+        ],
+        [
+         "X",
+         "io",
+         "r"
+        ]
+       ],
+       [
+        "ritardo",
+        15,
+        [
+         "X",
+         "UUP",
+         "r"
+        ]
+       ]
+      ]
+     ]
+    ],
+    "F": 0.5456358549424437,
+    "nodi": 19
+   },
+   {
+    "testo": "dev(69,ritardo(2,somma(195,asimmetria(123,meno(io.lO,io.lC)))))",
+    "albero": [
+     "dev",
+     69,
+     [
+      "ritardo",
+      2,
+      [
+       "somma",
+       195,
+       [
+        "asimmetria",
+        123,
+        [
+         "meno",
+         [
+          "io",
+          "lO",
+          "lC"
+         ]
+        ]
+       ]
+      ]
+     ]
+    ],
+    "F": 0.5247255591177957,
+    "nodi": 7
+   },
+   {
+    "testo": "corr(127,maggiore(io.dv,io.r),io.dv)",
+    "albero": [
+     "corr",
+     127,
+     [
+      "maggiore",
+      null,
+      [
+       "X",
+       "io",
+       "dv"
+      ],
+      [
+       "X",
+       "io",
+       "r"
+      ]
+     ],
+     [
+      "X",
+      "io",
+      "dv"
+     ]
+    ],
+    "F": 0.5234330100065506,
+    "nodi": 5
+   },
+   {
+    "testo": "ass(sopra_media(202,io.lC))",
+    "albero": [
+     "ass",
+     null,
+     [
+      "sopra_media",
+      202,
+      [
+       "L",
+       "io",
+       "lC"
+      ]
+     ]
+    ],
+    "F": 0.47004686979733507,
+    "nodi": 3
+   },
+   {
+    "testo": "media_esp(176,corr(61,ass(io.giorno),positivo(sopra(-0.5,z_t(3,VIX.giorno)))))",
+    "albero": [
+     "media_esp",
+     176,
+     [
+      "corr",
+      61,
+      [
+       "ass",
+       null,
+       [
+        "X",
+        "io",
+        "giorno"
+       ]
+      ],
+      [
+       "positivo",
+       null,
+       [
+        "sopra",
+        -0.5,
+        [
+         "z_t",
+         3,
+         [
+          "X",
+          "VIX",
+          "giorno"
+         ]
+        ]
+       ]
+      ]
+     ]
+    ],
+    "F": 0.3811572310307039,
+    "nodi": 8
+   },
+   {
+    "testo": "somma(29,beta(81,minimo(16,media_esp(139,SPY.corpo)),io.notte))",
+    "albero": [
+     "somma",
+     29,
+     [
+      "beta",
+      81,
+      [
+       "minimo",
+       16,
+       [
+        "media_esp",
+        139,
+        [
+         "X",
+         "SPY",
+         "corpo"
+        ]
+       ]
+      ],
+      [
+       "X",
+       "io",
+       "notte"
+      ]
+     ]
+    ],
+    "F": 0.38015042812357325,
+    "nodi": 6
+   },
+   {
+    "testo": "media_esp(13,minimo(87,media_esp(176,corr(131,ass(io.giorno),positivo(UUP.r)))))",
+    "albero": [
+     "media_esp",
+     13,
+     [
+      "minimo",
+      87,
+      [
+       "media_esp",
+       176,
+       [
+        "corr",
+        131,
+        [
+         "ass",
+         null,
+         [
+          "X",
+          "io",
+          "giorno"
+         ]
+        ],
+        [
+         "positivo",
+         null,
+         [
+          "X",
+          "UUP",
+          "r"
+         ]
+        ]
+       ]
+      ]
+     ]
+    ],
+    "F": 0.3497501711097909,
+    "nodi": 8
+   },
+   {
+    "testo": "dev(50,dev(219,media_esp(23,positivo(VIX.ombra_su))))",
+    "albero": [
+     "dev",
+     50,
+     [
+      "dev",
+      219,
+      [
+       "media_esp",
+       23,
+       [
+        "positivo",
+        null,
+        [
+         "X",
+         "VIX",
+         "ombra_su"
+        ]
+       ]
+      ]
+     ]
+    ],
+    "F": 0.3472840510803326,
+    "nodi": 5
+   },
+   {
+    "testo": "beta(139,se(io.r,io.giorno,GLD.notte),media(2,io.notte))",
+    "albero": [
+     "beta",
+     139,
+     [
+      "se",
+      null,
+      [
+       "X",
+       "io",
+       "r"
+      ],
+      [
+       "X",
+       "io",
+       "giorno"
+      ],
+      [
+       "X",
+       "GLD",
+       "notte"
+      ]
+     ],
+     [
+      "media",
+      2,
+      [
+       "X",
+       "io",
+       "notte"
+      ]
+     ]
+    ],
+    "F": 0.28447528373533126,
+    "nodi": 7
+   },
+   {
+    "testo": "somma(29,beta(81,dispersione(201,HYG.lL),io.notte))",
+    "albero": [
+     "somma",
+     29,
+     [
+      "beta",
+      81,
+      [
+       "dispersione",
+       201,
+       [
+        "L",
+        "HYG",
+        "lL"
+       ]
+      ],
+      [
+       "X",
+       "io",
+       "notte"
+      ]
+     ]
+    ],
+    "F": 0.21472789890132696,
+    "nodi": 5
+   },
+   {
+    "testo": "media_esp(90,neg(dev(34,maggiore(media(107,SPY.notte),min2(io.dv,io.dv)))))",
+    "albero": [
+     "media_esp",
+     90,
+     [
+      "neg",
+      null,
+      [
+       "dev",
+       34,
+       [
+        "maggiore",
+        null,
+        [
+         "media",
+         107,
+         [
+          "X",
+          "SPY",
+          "notte"
+         ]
+        ],
+        [
+         "min2",
+         null,
+         [
+          "X",
+          "io",
+          "dv"
+         ],
+         [
+          "X",
+          "io",
+          "dv"
+         ]
+        ]
+       ]
+      ]
+     ]
+    ],
+    "F": 0.1869371400529949,
+    "nodi": 9
+   }
+  ],
+  "conti": {
+   "con_F_positivo": 1583,
+   "scelte": 200,
+   "confermate": 93,
+   "stabili": 17,
+   "K": 17,
+   "valutate": 9003
+  }
+ },
+ "az3": {
+  "formule": [
+   {
+    "testo": "asimmetria(180,beta(23,io.dv,minimo(4,io.notte)))",
+    "albero": [
+     "asimmetria",
+     180,
+     [
+      "beta",
+      23,
+      [
+       "X",
+       "io",
+       "dv"
+      ],
+      [
+       "minimo",
+       4,
+       [
+        "X",
+        "io",
+        "notte"
+       ]
+      ]
+     ]
+    ],
+    "F": 0.4903333855171269,
+    "nodi": 5
+   },
+   {
+    "testo": "corr(177,*(dal_minimo(208,io.rel_UUP),io.notte),io.r)",
+    "albero": [
+     "corr",
+     177,
+     [
+      "*",
+      null,
+      [
+       "dal_minimo",
+       208,
+       [
+        "L",
+        "io",
+        "rel_UUP"
+       ]
+      ],
+      [
+       "X",
+       "io",
+       "notte"
+      ]
+     ],
+     [
+      "X",
+      "io",
+      "r"
+     ]
+    ],
+    "F": 0.47371777309148566,
+    "nodi": 6
+   },
+   {
+    "testo": "+(-(+(dispersione(109,io.lO),io.giorno),somma(80,io.notte)),somma(56,media_esp(47,io.giorno)))",
+    "albero": [
+     "+",
+     null,
+     [
+      "-",
+      null,
+      [
+       "+",
+       null,
+       [
+        "X",
+        "io",
+        "giorno"
+       ],
+       [
+        "dispersione",
+        109,
+        [
+         "L",
+         "io",
+         "lO"
+        ]
+       ]
+      ],
+      [
+       "somma",
+       80,
+       [
+        "X",
+        "io",
+        "notte"
+       ]
+      ]
+     ],
+     [
+      "somma",
+      56,
+      [
+       "media_esp",
+       47,
+       [
+        "X",
+        "io",
+        "giorno"
+       ]
+      ]
+     ]
+    ],
+    "F": 0.38028903080723836,
+    "nodi": 11
+   },
+   {
+    "testo": "media_esp(12,somma(47,QQQ.notte))",
+    "albero": [
+     "media_esp",
+     12,
+     [
+      "somma",
+      47,
+      [
+       "X",
+       "QQQ",
+       "notte"
+      ]
+     ]
+    ],
+    "F": 0.3502136331614024,
+    "nodi": 3
+   },
+   {
+    "testo": "asimmetria(40,neg(max2(io.notte,io.notte)))",
+    "albero": [
+     "asimmetria",
+     40,
+     [
+      "neg",
+      null,
+      [
+       "max2",
+       null,
+       [
+        "X",
+        "io",
+        "notte"
+       ],
+       [
+        "X",
+        "io",
+        "notte"
+       ]
+      ]
+     ]
+    ],
+    "F": 0.2722067713933752,
+    "nodi": 5
+   },
+   {
+    "testo": "somma(20,corr(150,neg(scarto_titoli(rango_tL(121,io.lC))),TLT.amp))",
+    "albero": [
+     "somma",
+     20,
+     [
+      "corr",
+      150,
+      [
+       "neg",
+       null,
+       [
+        "scarto_titoli",
+        null,
+        [
+         "rango_tL",
+         121,
+         [
+          "L",
+          "io",
+          "lC"
+         ]
+        ]
+       ]
+      ],
+      [
+       "X",
+       "TLT",
+       "amp"
+      ]
+     ]
+    ],
+    "F": 0.2581422253590956,
+    "nodi": 7
+   },
+   {
+    "testo": "corr(177,*(io.notte,media(3,dal_minimo(208,HYG.lC))),io.r)",
+    "albero": [
+     "corr",
+     177,
+     [
+      "*",
+      null,
+      [
+       "media",
+       3,
+       [
+        "dal_minimo",
+        208,
+        [
+         "L",
+         "HYG",
+         "lC"
+        ]
+       ]
+      ],
+      [
+       "X",
+       "io",
+       "notte"
+      ]
+     ],
+     [
+      "X",
+      "io",
+      "r"
+     ]
+    ],
+    "F": 0.22763803699974597,
+    "nodi": 7
+   },
+   {
+    "testo": "max2(pendenza(128,io.rel_UUP),ritardo(15,dev(38,media(185,maggiore(TLT.pos,io.r)))))",
+    "albero": [
+     "max2",
+     null,
+     [
+      "ritardo",
+      15,
+      [
+       "dev",
+       38,
+       [
+        "media",
+        185,
+        [
+         "maggiore",
+         null,
+         [
+          "X",
+          "TLT",
+          "pos"
+         ],
+         [
+          "X",
+          "io",
+          "r"
+         ]
+        ]
+       ]
+      ]
+     ],
+     [
+      "pendenza",
+      128,
+      [
+       "L",
+       "io",
+       "rel_UUP"
+      ]
+     ]
+    ],
+    "F": 0.17675653941508834,
+    "nodi": 9
+   }
+  ],
+  "conti": {
+   "con_F_positivo": 1796,
+   "scelte": 200,
+   "confermate": 90,
+   "stabili": 8,
+   "K": 8,
+   "valutate": 8977
+  }
+ }
+}
