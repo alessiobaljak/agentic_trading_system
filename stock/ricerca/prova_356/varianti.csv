@@ -1,0 +1,4 @@
+versione,tenuta_sedute,peso,spy_sotto,operazioni,rendimento_annuo,discesa,sharpe,esito
+A,126,0.05,0,,,,,"non eseguita: controllo a mano 15 casi giusti su 20 (minimo 17), non misurabile"
+B,63,0.05,0,,,,,"non eseguita: controllo a mano 15 casi giusti su 20 (minimo 17), non misurabile"
+C,126,0.025,1,,,,,"non eseguita: controllo a mano 15 casi giusti su 20 (minimo 17), non misurabile"

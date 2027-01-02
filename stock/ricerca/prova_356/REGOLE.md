@@ -29,6 +29,16 @@ Un deposito `424B5` è un «programma» se:
 È un programma **nuovo** se la stessa società non ha un altro deposito che soddisfa 1 e 2 nei 365 giorni prima (si guardano tutti i suoi 424B5, anche quelli che non passano i filtri di prezzo). Per il 2016 si leggono anche i depositi del 2015.
 L'ora in cui è noto è quella di accettazione della SEC (quasi sempre dopo la chiusura).
 
+### Correzione del segnale (2 gennaio 2027, della sessione, prima di ogni rendimento)
+Il primo controllo a mano ha dato 15 casi giusti su 20 (ne servono 17): la lettura severa è quella giusta. Il filtro prendeva offerte con sottoscrittori che citano soltanto un programma, e accordi vecchi rimessi in un prospetto nuovo. Nessun
+rendimento è stato guardato. Al segnale si aggiungono tre condizioni, tutte sui primi 8.000 caratteri di testo (gli stessi già scaricati; spazi ripetuti contati come uno; maiuscole indifferenti):
+3. ci sono sia `at[- ]the[- ]market` sia `(sales|distribution) agreement` (il programma è detto in copertina, non solo citato più avanti);
+4. non c'è né `underwriting discount` né `public offering price` (le due voci della tabella di un'offerta con sottoscrittori);
+5. se dopo `(sales|distribution) agreement`, entro 250 caratteri e prima di un punto, c'è `dated` (o `dated as of`) con una data, quella data non è più vecchia di 90 giorni rispetto al deposito. Senza data il caso resta.
+La condizione «nessun altro programma nei 365 giorni prima» resta com'era, con la definizione di programma delle condizioni 1 e 2. Il codice è `conta_filtro_corretto.py`.
+Conteggio rifatto: **388 casi** (2016-2024: 18, 22, 16, 28, 86, 81, 44, 46, 47); i minimi restano 200 in tutto e 15 ogni anno. Serve un **nuovo controllo a mano su 20 casi mai letti** (seme 3562, senza i 20 già letti né i 10 del conteggio): almeno 17 giusti, lettura severa.
+Se non ci sono, la prova si chiude come non misurabile e il filtro non si tocca più. Il conto a mente scende: il ricavato delle vendite allo scoperto non rende interessi, quindi circa 3% l'anno invece di 5%.
+
 ## Entrata, uscita, quote, spese
 * Entrata: vendita allo scoperto alla chiusura (asta) della **seconda seduta dopo il giorno del deposito**, così il calo dell'annuncio è già passato. Se il titolo è sceso del 10% o più quel giorno o il giorno prima (regola SEC 201) il caso si salta.
 * Insieme si compra IWM per lo stesso importo.
