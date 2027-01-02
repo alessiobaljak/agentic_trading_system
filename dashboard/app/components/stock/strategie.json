@@ -17367,9 +17367,14 @@
   {
    "numero": 358,
    "nome": "Vendere quando un fondo consegna le azioni ai suoi soci, che poi le vendono",
-   "esito": "in corso",
-   "perche": "in calcolo",
-   "motivi": [],
+   "esito": "no",
+   "perche": "B (−3,2% contro 14,4% l'anno)",
+   "motivi": [
+    {
+     "lettera": "B",
+     "frase": "Non c'è proprio un vantaggio"
+    }
+   ],
    "con_numeri": false,
    "riga_tabella": null,
    "versione": null,

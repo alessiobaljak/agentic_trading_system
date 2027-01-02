@@ -1,0 +1,17 @@
+quando,versione,che_cosa,operazioni,annuo,discesa,sharpe,spese,nota
+2027-01-02 02:46,A,versione delle regole,469,-3.15,-57.5,-0.15,1700,"esame intero: no (netto non positivo; t robusto -0.90 sotto 3; probabilita' con lo sconto per 3 versioni 0.02 sotto 0,80; 6 anni in perdita (2017, 2018, 2019, 2020, 2023, 2024), al massimo 0)"
+2027-01-02 02:46,B,versione delle regole,562,6.25,-23.7,0.5,3209,"esame intero: no (t robusto 1.14 sotto 3; probabilita' con lo sconto per 3 versioni 0.49 sotto 0,80; 4 anni in perdita (2018, 2019, 2023, 2024), al massimo 0)"
+2027-01-02 02:46,C,versione delle regole,469,10.52,-36.5,0.63,4503,"esame intero: no (t robusto 1.84 sotto 3; probabilita' con lo sconto per 3 versioni 0.68 sotto 0,80; 2 anni in perdita (2018, 2022), al massimo 0)"
+2027-01-02 02:46,A,informazione: prestito 0%,468,-1.4,-54.4,-0.03,,non decide
+2027-01-02 02:46,A,informazione: prestito 15%,469,-9.87,-68.3,-0.67,,non decide
+2027-01-02 02:46,A,informazione: solo facili da prestare oggi,317,-4.33,-51.0,-0.36,,non decide
+2027-01-02 02:46,A,informazione: debito compensato,469,-3.15,-57.5,-0.15,,non decide
+2027-01-02 02:46,B,informazione: prestito 0%,562,7.88,-20.0,0.6,,non decide
+2027-01-02 02:46,B,informazione: prestito 15%,563,0.68,-37.5,0.12,,non decide
+2027-01-02 02:46,B,informazione: solo facili da prestare oggi,374,-0.35,-30.8,0.02,,non decide
+2027-01-02 02:46,B,informazione: debito compensato,563,6.46,-23.7,0.51,,non decide
+2027-01-02 02:46,C,informazione: prestito 0%,469,11.42,-36.2,0.67,,non decide
+2027-01-02 02:46,C,informazione: prestito 15%,468,6.7,-36.9,0.44,,non decide
+2027-01-02 02:46,C,informazione: solo facili da prestare oggi,318,10.25,-34.9,0.63,,non decide
+2027-01-02 02:46,C,informazione: debito compensato,469,12.66,-36.1,0.73,,non decide
+2027-01-02 02:49,A,"segnale rimescolato, 200 giri",554,-2.24,-47.0,,,passano 0 su 200
