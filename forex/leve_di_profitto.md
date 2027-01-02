@@ -133,5 +133,6 @@ Guadagno atteso = guadagno se riesce × probabilità di passare l'esame. **Sono 
 | 127 | Rame e ferro cinesi, poi il dollaro australiano | ogni giorno | chi reagisce tardi; idea nostra | 1%, 0,02 | da scrivere, dati da controllare |
 | 128 | Liquidità in dollari di banca centrale e Tesoro americani | a settimana | chi la guarda tardi; video e forum | 0-2%, 0,01 | da scrivere, in fondo |
 | 129 | Rischio di guerre al giorno, yen e franco comprati | a eventi | chi deve coprirsi; Caldara e Iacoviello | 0-1%, 0,01 | da scrivere, in fondo |
+| 130 | Ordini in attesa a gradini, dal programma degli autori | in giornata, ordini in attesa | chi ha fretta; Golub, Glattfelder, Olsen 2017 | 1,4%, 0,03 | prova 73 (la 66 aveva due soglie scambiate) |
 
 Il numero 46 non si usa: le regole scritte da un cercatore facevano la stessa domanda della 53 (la direzione degli ultimi 12 mesi, coppia per coppia), che la contiene tutta (2 gennaio 2027).
