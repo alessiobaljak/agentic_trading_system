@@ -33,4 +33,15 @@ L'esame in vigore su tutto il 2021-2024. In più, sul 2023-2024 da solo: i due a
 Punto 12 del metodo.
 
 ## Ricette congelate
-Le scrive la sessione principale dopo la ricerca, prima del giudizio.
+Scritte dalla sessione principale il 2 gennaio 2027 alle 15:45 UTC, dopo la ricerca e **prima di leggere il 2023-2024**. Il programma è `trecentottantaquattresima.py`, salvato insieme a questo testo: il giudizio lo usa così com'è. Ogni numero è in `RICETTE`, `CONTO`, `FORMULA` e `ALBERI`; la descrizione intera è in `RISULTATI_TRECENTOTTANTAQUATTRESIMA.md`, «Le tre ricette in parole semplici».
+
+Comune a tutte e tre: ogni giorno alle 00:00 UTC, le 100 monete più scambiate nei 30 giorni chiusi; metà valore comprato e metà venduto, senza scommettere su grandezza, mercato e volatilità; nessuna moneta oltre il 5% circa; leva fino a 3; fascia di non scambio; una venduta che sale del 40% nel giorno si ricompra; posizioni a metà se il conto è oltre il 15% sotto il suo massimo.
+* **A**: formula, modello lineare e alberi a pesi uguali; i modelli si rifanno ogni 30 giorni solo col passato; volatilità voluta 45% l'anno.
+* **B**: formula e modello lineare; 45%.
+* **C**: sola formula di cinque misure; 35%.
+
+**Prima del giudizio**: le settimane fino a dicembre 2022 devono essere uguali a `ricerca_settimane_*.csv`. Dove leggere fino al 2024 cambia i dati di prima la differenza si spiega prima di andare avanti; se non si spiega ci si ferma. Si guarda anche la quota di monete con il premio: se nel 2023-2024 scende sotto il 90%, lo si scrive in testa.
+
+**Chi va avanti** (cambiato adesso, prima di leggere il 2023-2024, come nella ricerca 383): ogni ricetta che passa il suo esame va avanti da sola, con la sua revisione e il suo 2025-2026 una volta sola.
+
+**Controlli che informano e non bloccano**, sul 2023-2024 e sui due anni separati: prezzi veri 2 e 5 minuti dopo mezzanotte con uno scatto intero di scarto; scarto 0,10%; un'ora dopo; mai oltre lo 0,5% del volume del giorno; senza i cinque giorni migliori; solo le 50 monete più scambiate; conto da 10.000. Accanto alle cifre composte si scrive sempre la somma dei giorni.
