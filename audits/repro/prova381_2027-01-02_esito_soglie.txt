@@ -1,0 +1,87 @@
+== minuto MARK, come il bot
+  F5 300 orig 124.8% dd -46.4 22-24 72.6% dd -46.3 mesi 32 lordo 6.42 o5 8 stop ['2021-02-13', '2023-12-31']
+  F5 200 orig 81.5% dd -28.6 22-24 49.6% dd -28.6 mesi 33 lordo 4.12 o5 0 stop []
+  F5 limite 1.067 ritorno 1.0: NO 2_rend | 300: 124.1% dd -36.3 22-24 78.4% dd -36.3 mesi 33 lordo 3.80 o5 0 stop ['2024-03-22'] sett 104 | 200: 75.1% dd -26.7 22-24 48.7% dd -26.7 mesi 34 lordo 2.41 o5 0 stop [] sett 102
+  F5 limite 1.200 ritorno 1.0: SI | 300: 126.9% dd -44.8 22-24 72.7% dd -44.8 mesi 33 lordo 3.81 o5 0 stop ['2023-12-31'] sett 22 | 200: 81.7% dd -27.0 22-24 49.8% dd -27.0 mesi 34 lordo 2.53 o5 0 stop [] sett 15
+  F5 limite 1.250 ritorno 1.0: SI | 300: 131.0% dd -44.8 22-24 74.4% dd -44.8 mesi 33 lordo 3.87 o5 0 stop ['2023-12-31'] sett 9 | 200: 81.7% dd -27.5 22-24 50.4% dd -27.5 mesi 34 lordo 2.59 o5 0 stop [] sett 9
+  F5 limite 1.333 ritorno 1.0: SI | 300: 127.3% dd -44.9 22-24 73.6% dd -44.9 mesi 33 lordo 4.14 o5 0 stop ['2023-12-31'] sett 7 | 200: 79.5% dd -28.2 22-24 49.6% dd -28.2 mesi 34 lordo 2.76 o5 0 stop [] sett 6
+  F5 limite 1.400 ritorno 1.0: SI | 300: 126.3% dd -45.8 22-24 73.2% dd -45.8 mesi 33 lordo 4.49 o5 0 stop ['2023-12-31'] sett 3 | 200: 79.1% dd -28.6 22-24 49.6% dd -28.6 mesi 34 lordo 2.89 o5 0 stop [] sett 3
+  F5 limite 1.467 ritorno 1.0: SI | 300: 123.8% dd -46.4 22-24 72.6% dd -46.4 mesi 33 lordo 4.76 o5 0 stop ['2023-12-31'] sett 3 | 200: 82.7% dd -28.6 22-24 49.6% dd -28.6 mesi 34 lordo 3.00 o5 0 stop [] sett 1
+  F5 limite 1.500 ritorno 1.0: SI | 300: 123.8% dd -46.4 22-24 72.6% dd -46.4 mesi 33 lordo 4.76 o5 0 stop ['2023-12-31'] sett 3 | 200: 82.6% dd -28.6 22-24 49.6% dd -28.6 mesi 34 lordo 3.08 o5 0 stop [] sett 1
+  F5 limite 1.600 ritorno 1.0: NO 5_lordo,5_ore5 | 300: 131.5% dd -46.7 22-24 72.3% dd -46.6 mesi 33 lordo 5.33 o5 1 stop ['2023-12-31'] sett 2 | 200: 82.2% dd -28.6 22-24 49.6% dd -28.6 mesi 34 lordo 3.37 o5 0 stop [] sett 1
+  F5 limite 1.333 ritorno 0.8: SI | 300: 125.1% dd -44.1 22-24 74.2% dd -44.1 mesi 33 lordo 4.14 o5 0 stop ['2023-12-31'] sett 7 | 200: 78.0% dd -28.0 22-24 49.5% dd -28.0 mesi 34 lordo 2.76 o5 0 stop [] sett 6
+  F5 limite 1.333 ritorno 0.9: SI | 300: 124.8% dd -44.5 22-24 73.9% dd -44.5 mesi 32 lordo 4.14 o5 0 stop ['2023-12-31'] sett 7 | 200: 78.9% dd -28.1 22-24 49.6% dd -28.1 mesi 34 lordo 2.76 o5 0 stop [] sett 6
+  F5 limite 1.333 ritorno 1.1: SI | 300: 128.2% dd -45.4 22-24 73.3% dd -45.3 mesi 32 lordo 4.26 o5 0 stop ['2023-12-31'] sett 7 | 200: 80.8% dd -28.3 22-24 49.6% dd -28.3 mesi 34 lordo 2.76 o5 0 stop [] sett 6
+  F5 limite 1.333 ritorno 1.2: SI | 300: 126.1% dd -45.8 22-24 73.0% dd -45.7 mesi 32 lordo 4.27 o5 0 stop ['2023-12-31'] sett 7 | 200: 80.8% dd -28.4 22-24 49.6% dd -28.4 mesi 34 lordo 2.76 o5 0 stop [] sett 6
+  F5TB 300 orig 207.6% dd -42.2 22-24 193.2% dd -35.6 mesi 31 lordo 6.42 o5 8 stop ['2021-02-13', '2021-09-02', '2024-05-29']
+  F5TB 200 orig 124.5% dd -26.6 22-24 112.1% dd -25.4 mesi 34 lordo 4.12 o5 0 stop []
+  F5TB limite 1.067 ritorno 1.0: NO 4_mesi,6_rend | 300: 201.6% dd -36.1 22-24 183.4% dd -35.8 mesi 32 lordo 3.68 o5 0 stop ['2024-05-29'] sett 106 | 200: 118.9% dd -25.3 22-24 108.4% dd -25.1 mesi 32 lordo 2.37 o5 0 stop [] sett 100
+  F5TB limite 1.200 ritorno 1.0: SI | 300: 208.0% dd -37.2 22-24 188.8% dd -35.7 mesi 32 lordo 3.81 o5 0 stop ['2021-09-02', '2024-05-29'] sett 28 | 200: 123.2% dd -25.6 22-24 110.0% dd -25.4 mesi 34 lordo 2.53 o5 0 stop [] sett 20
+  F5TB limite 1.250 ritorno 1.0: SI | 300: 213.8% dd -37.1 22-24 189.8% dd -35.7 mesi 33 lordo 3.85 o5 0 stop ['2021-09-02', '2024-05-29'] sett 15 | 200: 125.1% dd -25.6 22-24 111.5% dd -25.4 mesi 34 lordo 2.60 o5 0 stop [] sett 9
+  F5TB limite 1.333 ritorno 1.0: SI | 300: 214.6% dd -37.6 22-24 191.4% dd -35.6 mesi 32 lordo 4.18 o5 0 stop ['2021-09-02', '2024-05-29'] sett 5 | 200: 124.8% dd -25.7 22-24 112.1% dd -25.4 mesi 35 lordo 2.77 o5 0 stop [] sett 4
+  F5TB limite 1.400 ritorno 1.0: SI | 300: 198.3% dd -37.4 22-24 193.2% dd -35.6 mesi 31 lordo 4.46 o5 0 stop ['2021-02-22', '2021-09-02', '2024-05-29'] sett 2 | 200: 126.3% dd -25.7 22-24 112.1% dd -25.4 mesi 34 lordo 2.89 o5 0 stop [] sett 1
+  F5TB limite 1.467 ritorno 1.0: SI | 300: 213.3% dd -37.4 22-24 193.2% dd -35.6 mesi 32 lordo 4.66 o5 0 stop ['2021-09-02', '2024-05-29'] sett 2 | 200: 126.0% dd -25.7 22-24 112.1% dd -25.4 mesi 34 lordo 3.00 o5 0 stop [] sett 1
+  F5TB limite 1.500 ritorno 1.0: SI | 300: 218.3% dd -37.4 22-24 193.2% dd -35.6 mesi 32 lordo 4.66 o5 0 stop ['2021-09-02', '2024-05-29'] sett 1 | 200: 125.8% dd -25.7 22-24 112.1% dd -25.4 mesi 34 lordo 3.08 o5 0 stop [] sett 1
+  F5TB limite 1.600 ritorno 1.0: NO 5_lordo,5_ore5 | 300: 217.2% dd -37.4 22-24 193.2% dd -35.6 mesi 32 lordo 5.33 o5 1 stop ['2021-09-02', '2024-05-29'] sett 1 | 200: 125.5% dd -25.7 22-24 112.1% dd -25.4 mesi 34 lordo 3.37 o5 0 stop [] sett 1
+  F5TB limite 1.333 ritorno 0.8: SI | 300: 214.7% dd -37.1 22-24 190.3% dd -35.6 mesi 33 lordo 4.18 o5 0 stop ['2021-09-02', '2024-05-29'] sett 5 | 200: 124.9% dd -25.7 22-24 112.1% dd -25.4 mesi 35 lordo 2.77 o5 0 stop [] sett 4
+  F5TB limite 1.333 ritorno 0.9: SI | 300: 212.9% dd -37.1 22-24 190.8% dd -35.6 mesi 33 lordo 4.18 o5 0 stop ['2021-09-02', '2024-05-29'] sett 5 | 200: 125.1% dd -25.7 22-24 112.1% dd -25.4 mesi 35 lordo 2.77 o5 0 stop [] sett 4
+  F5TB limite 1.333 ritorno 1.1: SI | 300: 214.7% dd -37.5 22-24 191.9% dd -35.6 mesi 32 lordo 4.26 o5 0 stop ['2021-09-02', '2024-05-29'] sett 5 | 200: 125.3% dd -25.7 22-24 112.1% dd -25.4 mesi 35 lordo 2.77 o5 0 stop [] sett 4
+  F5TB limite 1.333 ritorno 1.2: SI | 300: 215.4% dd -37.5 22-24 192.5% dd -35.6 mesi 32 lordo 4.23 o5 0 stop ['2021-09-02', '2024-05-29'] sett 5 | 200: 124.4% dd -25.7 22-24 112.1% dd -25.4 mesi 34 lordo 2.77 o5 0 stop [] sett 4
+== ore
+  F5 300 orig 127.8% dd -42.7 22-24 76.4% dd -42.7 mesi 32 lordo 6.52 o5 8 stop ['2021-02-13', '2024-01-12']
+  F5 200 orig 81.5% dd -28.6 22-24 49.6% dd -28.6 mesi 33 lordo 4.07 o5 0 stop []
+  F5 limite 1.067 ritorno 1.0: NO 2_rend | 300: 124.2% dd -36.4 22-24 77.9% dd -36.4 mesi 33 lordo 3.40 o5 0 stop ['2024-03-22'] sett 105 | 200: 75.2% dd -26.7 22-24 48.7% dd -26.7 mesi 34 lordo 2.21 o5 0 stop [] sett 102
+  F5 limite 1.200 ritorno 1.0: SI | 300: 135.0% dd -36.4 22-24 81.0% dd -36.4 mesi 33 lordo 3.79 o5 0 stop ['2024-03-22'] sett 22 | 200: 81.8% dd -27.0 22-24 49.8% dd -27.0 mesi 34 lordo 2.52 o5 0 stop [] sett 15
+  F5 limite 1.250 ritorno 1.0: SI | 300: 139.2% dd -36.5 22-24 82.7% dd -36.5 mesi 34 lordo 3.83 o5 0 stop ['2024-03-22'] sett 9 | 200: 81.7% dd -27.5 22-24 50.4% dd -27.5 mesi 34 lordo 2.56 o5 0 stop [] sett 9
+  F5 limite 1.333 ritorno 1.0: SI | 300: 135.3% dd -36.4 22-24 82.2% dd -36.4 mesi 33 lordo 4.12 o5 0 stop ['2024-03-18'] sett 7 | 200: 79.5% dd -28.2 22-24 49.6% dd -28.2 mesi 34 lordo 2.72 o5 0 stop [] sett 6
+  F5 limite 1.400 ritorno 1.0: SI | 300: 130.0% dd -42.1 22-24 77.1% dd -42.1 mesi 33 lordo 4.40 o5 0 stop ['2024-01-12'] sett 3 | 200: 79.1% dd -28.6 22-24 49.6% dd -28.6 mesi 34 lordo 2.85 o5 0 stop [] sett 3
+  F5 limite 1.467 ritorno 1.0: SI | 300: 128.1% dd -42.1 22-24 77.1% dd -42.1 mesi 33 lordo 4.76 o5 0 stop ['2024-01-12'] sett 3 | 200: 82.7% dd -28.6 22-24 49.6% dd -28.6 mesi 34 lordo 2.94 o5 0 stop [] sett 1
+  F5 limite 1.500 ritorno 1.0: SI | 300: 127.5% dd -42.7 22-24 76.4% dd -42.7 mesi 33 lordo 4.76 o5 0 stop ['2024-01-12'] sett 3 | 200: 82.6% dd -28.6 22-24 49.6% dd -28.6 mesi 34 lordo 3.04 o5 0 stop [] sett 1
+  F5 limite 1.600 ritorno 1.0: NO 5_lordo,5_ore5 | 300: 135.3% dd -43.0 22-24 76.1% dd -43.0 mesi 33 lordo 5.27 o5 1 stop ['2024-01-12'] sett 2 | 200: 82.2% dd -28.6 22-24 49.6% dd -28.6 mesi 34 lordo 3.35 o5 0 stop [] sett 1
+  F5 limite 1.333 ritorno 0.8: SI | 300: 132.5% dd -36.4 22-24 81.8% dd -36.4 mesi 34 lordo 4.09 o5 0 stop ['2024-03-22'] sett 7 | 200: 78.0% dd -28.0 22-24 49.5% dd -28.0 mesi 34 lordo 2.72 o5 0 stop [] sett 6
+  F5 limite 1.333 ritorno 0.9: SI | 300: 132.8% dd -36.2 22-24 82.2% dd -36.2 mesi 33 lordo 4.09 o5 0 stop ['2024-03-20'] sett 7 | 200: 78.9% dd -28.1 22-24 49.6% dd -28.1 mesi 34 lordo 2.72 o5 0 stop [] sett 6
+  F5 limite 1.333 ritorno 1.1: SI | 300: 136.6% dd -36.9 22-24 81.9% dd -36.9 mesi 34 lordo 4.22 o5 0 stop ['2024-03-18'] sett 7 | 200: 80.8% dd -28.3 22-24 49.6% dd -28.3 mesi 34 lordo 2.72 o5 0 stop [] sett 6
+  F5 limite 1.333 ritorno 1.2: SI | 300: 135.5% dd -36.5 22-24 82.4% dd -36.5 mesi 34 lordo 4.27 o5 0 stop ['2024-03-18'] sett 7 | 200: 80.8% dd -28.4 22-24 49.6% dd -28.4 mesi 34 lordo 2.72 o5 0 stop [] sett 6
+  F5TB 300 orig 205.1% dd -42.5 22-24 192.3% dd -36.2 mesi 32 lordo 6.53 o5 8 stop ['2021-02-13', '2021-09-02', '2024-05-29']
+  F5TB 200 orig 124.5% dd -26.2 22-24 112.1% dd -25.3 mesi 34 lordo 4.07 o5 0 stop []
+  F5TB limite 1.067 ritorno 1.0: NO 4_mesi | 300: 201.4% dd -35.9 22-24 183.3% dd -35.9 mesi 32 lordo 3.38 o5 0 stop ['2024-05-31'] sett 106 | 200: 118.8% dd -25.1 22-24 108.4% dd -25.1 mesi 32 lordo 2.21 o5 0 stop [] sett 101
+  F5TB limite 1.200 ritorno 1.0: SI | 300: 207.4% dd -37.0 22-24 188.2% dd -36.0 mesi 33 lordo 3.79 o5 0 stop ['2021-09-02', '2024-05-29'] sett 28 | 200: 123.2% dd -25.3 22-24 110.0% dd -25.3 mesi 34 lordo 2.52 o5 0 stop [] sett 20
+  F5TB limite 1.250 ritorno 1.0: SI | 300: 212.1% dd -37.8 22-24 189.3% dd -35.9 mesi 33 lordo 3.85 o5 0 stop ['2021-09-02', '2024-05-29'] sett 16 | 200: 125.1% dd -25.4 22-24 111.5% dd -25.3 mesi 34 lordo 2.59 o5 0 stop [] sett 9
+  F5TB limite 1.333 ritorno 1.0: SI | 300: 212.9% dd -38.0 22-24 190.5% dd -36.2 mesi 33 lordo 4.12 o5 0 stop ['2021-09-02', '2024-05-29'] sett 5 | 200: 124.8% dd -25.4 22-24 112.1% dd -25.3 mesi 35 lordo 2.75 o5 0 stop [] sett 4
+  F5TB limite 1.400 ritorno 1.0: SI | 300: 210.2% dd -37.7 22-24 192.3% dd -36.2 mesi 33 lordo 4.46 o5 0 stop ['2021-09-02', '2024-05-29'] sett 2 | 200: 126.3% dd -25.4 22-24 112.1% dd -25.3 mesi 34 lordo 2.85 o5 0 stop [] sett 1
+  F5TB limite 1.467 ritorno 1.0: SI | 300: 211.7% dd -37.7 22-24 192.3% dd -36.2 mesi 33 lordo 4.54 o5 0 stop ['2021-09-02', '2024-05-29'] sett 2 | 200: 126.0% dd -25.4 22-24 112.1% dd -25.3 mesi 34 lordo 2.94 o5 0 stop [] sett 1
+  F5TB limite 1.500 ritorno 1.0: SI | 300: 216.6% dd -37.7 22-24 192.3% dd -36.2 mesi 33 lordo 4.54 o5 0 stop ['2021-09-02', '2024-05-29'] sett 1 | 200: 125.8% dd -25.4 22-24 112.1% dd -25.3 mesi 34 lordo 3.04 o5 0 stop [] sett 1
+  F5TB limite 1.600 ritorno 1.0: NO 5_lordo,5_ore5 | 300: 215.5% dd -37.7 22-24 192.3% dd -36.2 mesi 33 lordo 5.27 o5 1 stop ['2021-09-02', '2024-05-29'] sett 1 | 200: 125.5% dd -25.4 22-24 112.1% dd -25.3 mesi 34 lordo 3.35 o5 0 stop [] sett 1
+  F5TB limite 1.333 ritorno 0.8: SI | 300: 213.0% dd -38.1 22-24 189.4% dd -36.2 mesi 33 lordo 4.09 o5 0 stop ['2021-09-02', '2024-05-29'] sett 5 | 200: 124.9% dd -25.4 22-24 112.1% dd -25.3 mesi 35 lordo 2.75 o5 0 stop [] sett 4
+  F5TB limite 1.333 ritorno 0.9: SI | 300: 211.2% dd -38.0 22-24 190.0% dd -36.2 mesi 33 lordo 4.09 o5 0 stop ['2021-09-02', '2024-05-29'] sett 5 | 200: 125.1% dd -25.4 22-24 112.1% dd -25.3 mesi 35 lordo 2.75 o5 0 stop [] sett 4
+  F5TB limite 1.333 ritorno 1.1: SI | 300: 213.5% dd -37.9 22-24 191.0% dd -36.2 mesi 33 lordo 4.21 o5 0 stop ['2021-09-02', '2024-05-29'] sett 5 | 200: 125.3% dd -25.4 22-24 112.1% dd -25.3 mesi 35 lordo 2.75 o5 0 stop [] sett 4
+  F5TB limite 1.333 ritorno 1.2: SI | 300: 212.5% dd -37.8 22-24 191.6% dd -36.2 mesi 33 lordo 4.19 o5 0 stop ['2021-09-02', '2024-05-29'] sett 5 | 200: 124.4% dd -25.4 22-24 112.1% dd -25.3 mesi 34 lordo 2.75 o5 0 stop [] sett 4
+== minuto MARK, ripartenza 275
+  F5 300 orig 131.4% dd -44.6 22-24 74.5% dd -44.5 mesi 33 lordo 6.42 o5 8 stop ['2021-02-13', '2023-12-31']
+  F5 200 orig 81.5% dd -28.6 22-24 49.6% dd -28.6 mesi 33 lordo 4.12 o5 0 stop []
+  F5 limite 1.067 ritorno 1.0: NO 2_rend | 300: 124.1% dd -36.3 22-24 78.4% dd -36.3 mesi 33 lordo 3.80 o5 0 stop ['2024-03-22'] sett 104 | 200: 75.1% dd -26.7 22-24 48.7% dd -26.7 mesi 34 lordo 2.41 o5 0 stop [] sett 102
+  F5 limite 1.200 ritorno 1.0: SI | 300: 128.8% dd -42.9 22-24 74.6% dd -42.9 mesi 34 lordo 3.81 o5 0 stop ['2023-12-31'] sett 22 | 200: 81.7% dd -27.0 22-24 49.8% dd -27.0 mesi 34 lordo 2.53 o5 0 stop [] sett 15
+  F5 limite 1.250 ritorno 1.0: SI | 300: 132.9% dd -42.9 22-24 76.3% dd -42.9 mesi 34 lordo 3.87 o5 0 stop ['2023-12-31'] sett 9 | 200: 81.7% dd -27.5 22-24 50.4% dd -27.5 mesi 34 lordo 2.59 o5 0 stop [] sett 9
+  F5 limite 1.333 ritorno 1.0: SI | 300: 129.2% dd -43.1 22-24 75.6% dd -43.1 mesi 34 lordo 4.14 o5 0 stop ['2023-12-31'] sett 7 | 200: 79.5% dd -28.2 22-24 49.6% dd -28.2 mesi 34 lordo 2.76 o5 0 stop [] sett 6
+  F5 limite 1.400 ritorno 1.0: SI | 300: 128.2% dd -44.0 22-24 75.2% dd -43.9 mesi 34 lordo 4.49 o5 0 stop ['2023-12-31'] sett 3 | 200: 79.1% dd -28.6 22-24 49.6% dd -28.6 mesi 34 lordo 2.89 o5 0 stop [] sett 3
+  F5 limite 1.467 ritorno 1.0: SI | 300: 125.7% dd -44.6 22-24 74.5% dd -44.5 mesi 34 lordo 4.76 o5 0 stop ['2023-12-31'] sett 3 | 200: 82.7% dd -28.6 22-24 49.6% dd -28.6 mesi 34 lordo 3.00 o5 0 stop [] sett 1
+  F5 limite 1.500 ritorno 1.0: SI | 300: 125.7% dd -44.6 22-24 74.5% dd -44.5 mesi 34 lordo 4.76 o5 0 stop ['2023-12-31'] sett 3 | 200: 82.6% dd -28.6 22-24 49.6% dd -28.6 mesi 34 lordo 3.08 o5 0 stop [] sett 1
+  F5 limite 1.600 ritorno 1.0: NO 5_lordo,5_ore5 | 300: 133.4% dd -44.9 22-24 74.2% dd -44.8 mesi 34 lordo 5.33 o5 1 stop ['2023-12-31'] sett 2 | 200: 82.2% dd -28.6 22-24 49.6% dd -28.6 mesi 34 lordo 3.37 o5 0 stop [] sett 1
+  F5 limite 1.333 ritorno 0.8: SI | 300: 126.9% dd -42.2 22-24 76.1% dd -42.2 mesi 34 lordo 4.14 o5 0 stop ['2023-12-31'] sett 7 | 200: 78.0% dd -28.0 22-24 49.5% dd -28.0 mesi 34 lordo 2.76 o5 0 stop [] sett 6
+  F5 limite 1.333 ritorno 0.9: SI | 300: 126.6% dd -42.7 22-24 75.9% dd -42.6 mesi 33 lordo 4.14 o5 0 stop ['2023-12-31'] sett 7 | 200: 78.9% dd -28.1 22-24 49.6% dd -28.1 mesi 34 lordo 2.76 o5 0 stop [] sett 6
+  F5 limite 1.333 ritorno 1.1: SI | 300: 130.1% dd -43.5 22-24 75.3% dd -43.5 mesi 33 lordo 4.26 o5 0 stop ['2023-12-31'] sett 7 | 200: 80.8% dd -28.3 22-24 49.6% dd -28.3 mesi 34 lordo 2.76 o5 0 stop [] sett 6
+  F5 limite 1.333 ritorno 1.2: SI | 300: 128.0% dd -43.9 22-24 75.0% dd -43.9 mesi 33 lordo 4.27 o5 0 stop ['2023-12-31'] sett 7 | 200: 80.8% dd -28.4 22-24 49.6% dd -28.4 mesi 34 lordo 2.76 o5 0 stop [] sett 6
+  F5TB 300 orig 214.0% dd -37.4 22-24 193.2% dd -35.6 mesi 32 lordo 6.42 o5 8 stop ['2021-02-13', '2021-09-02', '2024-05-29']
+  F5TB 200 orig 124.5% dd -26.6 22-24 112.1% dd -25.4 mesi 34 lordo 4.12 o5 0 stop []
+  F5TB limite 1.067 ritorno 1.0: NO 2_rend,4_mesi,6_rend | 300: 201.6% dd -36.1 22-24 183.4% dd -35.8 mesi 32 lordo 3.68 o5 0 stop ['2024-05-29'] sett 106 | 200: 118.9% dd -25.3 22-24 108.4% dd -25.1 mesi 32 lordo 2.37 o5 0 stop [] sett 100
+  F5TB limite 1.200 ritorno 1.0: SI | 300: 208.0% dd -37.2 22-24 188.8% dd -35.7 mesi 32 lordo 3.81 o5 0 stop ['2021-09-02', '2024-05-29'] sett 28 | 200: 123.2% dd -25.6 22-24 110.0% dd -25.4 mesi 34 lordo 2.53 o5 0 stop [] sett 20
+  F5TB limite 1.250 ritorno 1.0: SI | 300: 213.8% dd -37.1 22-24 189.8% dd -35.7 mesi 33 lordo 3.85 o5 0 stop ['2021-09-02', '2024-05-29'] sett 15 | 200: 125.1% dd -25.6 22-24 111.5% dd -25.4 mesi 34 lordo 2.60 o5 0 stop [] sett 9
+  F5TB limite 1.333 ritorno 1.0: SI | 300: 214.6% dd -37.6 22-24 191.4% dd -35.6 mesi 32 lordo 4.18 o5 0 stop ['2021-09-02', '2024-05-29'] sett 5 | 200: 124.8% dd -25.7 22-24 112.1% dd -25.4 mesi 35 lordo 2.77 o5 0 stop [] sett 4
+  F5TB limite 1.400 ritorno 1.0: NO 2_rend,4_mesi | 300: 198.3% dd -37.4 22-24 193.2% dd -35.6 mesi 31 lordo 4.46 o5 0 stop ['2021-02-22', '2021-09-02', '2024-05-29'] sett 2 | 200: 126.3% dd -25.7 22-24 112.1% dd -25.4 mesi 34 lordo 2.89 o5 0 stop [] sett 1
+  F5TB limite 1.467 ritorno 1.0: SI | 300: 213.3% dd -37.4 22-24 193.2% dd -35.6 mesi 32 lordo 4.66 o5 0 stop ['2021-09-02', '2024-05-29'] sett 2 | 200: 126.0% dd -25.7 22-24 112.1% dd -25.4 mesi 34 lordo 3.00 o5 0 stop [] sett 1
+  F5TB limite 1.500 ritorno 1.0: SI | 300: 218.3% dd -37.4 22-24 193.2% dd -35.6 mesi 32 lordo 4.66 o5 0 stop ['2021-09-02', '2024-05-29'] sett 1 | 200: 125.8% dd -25.7 22-24 112.1% dd -25.4 mesi 34 lordo 3.08 o5 0 stop [] sett 1
+  F5TB limite 1.600 ritorno 1.0: NO 5_lordo,5_ore5 | 300: 217.2% dd -37.4 22-24 193.2% dd -35.6 mesi 32 lordo 5.33 o5 1 stop ['2021-09-02', '2024-05-29'] sett 1 | 200: 125.5% dd -25.7 22-24 112.1% dd -25.4 mesi 34 lordo 3.37 o5 0 stop [] sett 1
+  F5TB limite 1.333 ritorno 0.8: SI | 300: 214.7% dd -37.1 22-24 190.3% dd -35.6 mesi 33 lordo 4.18 o5 0 stop ['2021-09-02', '2024-05-29'] sett 5 | 200: 124.9% dd -25.7 22-24 112.1% dd -25.4 mesi 35 lordo 2.77 o5 0 stop [] sett 4
+  F5TB limite 1.333 ritorno 0.9: SI | 300: 212.9% dd -37.1 22-24 190.8% dd -35.6 mesi 33 lordo 4.18 o5 0 stop ['2021-09-02', '2024-05-29'] sett 5 | 200: 125.1% dd -25.7 22-24 112.1% dd -25.4 mesi 35 lordo 2.77 o5 0 stop [] sett 4
+  F5TB limite 1.333 ritorno 1.1: SI | 300: 214.7% dd -37.5 22-24 191.9% dd -35.6 mesi 32 lordo 4.26 o5 0 stop ['2021-09-02', '2024-05-29'] sett 5 | 200: 125.3% dd -25.7 22-24 112.1% dd -25.4 mesi 35 lordo 2.77 o5 0 stop [] sett 4
+  F5TB limite 1.333 ritorno 1.2: SI | 300: 215.4% dd -37.5 22-24 192.5% dd -35.6 mesi 32 lordo 4.23 o5 0 stop ['2021-09-02', '2024-05-29'] sett 5 | 200: 124.4% dd -25.7 22-24 112.1% dd -25.4 mesi 34 lordo 2.77 o5 0 stop [] sett 4

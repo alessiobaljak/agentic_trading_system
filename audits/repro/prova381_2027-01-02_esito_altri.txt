@@ -1,0 +1,209 @@
+#### base
+== Le due letture del programma, a ore: «originale» = funding sul lunedi' e fuori dallo stop, ripartenza 275; «regole» = come il bot
+F5 300 originale (cancello zero)              132.5% (22-24   77.4%) dd  -42.9% (ore -42.9, 22-24 -42.9) mesi 32 t 3.36 | +419 +55 +50 +139 | lordo 6.58 o4 152 o5 8 | freno 0/0 sett | stop ['2021-02-13 03:59', '2024-01-12 14:59']
+      mio x28.951 programma x29.189 scarto -0.813%
+F5 300 orig regole, ore                       127.8% (22-24   76.4%) dd  -42.7% (ore -42.7, 22-24 -42.7) mesi 32 t 3.26 | +387 +51 +52 +139 | lordo 6.52 o4 146 o5 8 | freno 0/0 sett | stop ['2021-02-13 03:59', '2024-01-12 14:59']
+      programma 128.8% (77.4%) dd -42.7 (-42.7) mesi 32 lordo 6.52 o4 147 o5 9 sett 0 stop ['2021-02-13 03:--', '2024-01-12 14:--']
+F5 300 A regole, ore                          135.3% (22-24   82.2%) dd  -36.4% (ore -36.4, 22-24 -36.4) mesi 33 t 3.47 | +403 +51 +52 +163 | lordo 4.12 o4 8 o5 0 | freno 8/7 sett | stop ['2024-03-18 01:59']
+      programma 136.3% (83.2%) dd -36.4 (-36.4) mesi 33 lordo 4.12 o4 8 o5 0 sett 7 stop ['2024-03-18 01:--']
+        freno 2021-01-06 11:59 lordo 4.06 -> 3.02, 17 ordini, mosso 0.86, spesa 0.059%
+        freno 2021-02-05 14:59 lordo 4.04 -> 3.00, 17 ordini, mosso 1.02, spesa 0.071%
+        freno 2021-02-11 07:59 lordo 4.09 -> 3.02, 19 ordini, mosso 1.05, spesa 0.073%
+        freno 2021-02-13 01:59 lordo 4.12 -> 3.10, 17 ordini, mosso 0.87, spesa 0.061%
+        freno 2021-08-15 22:59 lordo 4.04 -> 3.03, 48 ordini, mosso 0.92, spesa 0.064%
+        freno 2023-12-24 03:59 lordo 4.01 -> 3.01, 54 ordini, mosso 0.85, spesa 0.059%
+        freno 2024-03-01 21:59 lordo 4.03 -> 3.01, 51 ordini, mosso 0.88, spesa 0.061%
+        freno 2024-11-10 11:59 lordo 4.08 -> 3.01, 57 ordini, mosso 1.02, spesa 0.071%
+F5 300 B regole, ore                          132.0% (22-24   77.8%) dd  -40.8% (ore -40.8, 22-24 -40.8) mesi 32 t 3.39 | +411 +51 +52 +145 | lordo 4.10 o4 8 o5 0 | freno 8/7 sett | stop ['2024-01-12 14:59']
+      programma 133.0% (78.8%) dd -40.8 (-40.8) mesi 32 lordo 4.10 o4 8 o5 0 sett 7 stop ['2024-01-12 14:--']
+F5 300 C regole, ore                          129.7% (22-24   78.4%) dd  -36.5% (ore -36.5, 22-24 -36.5) mesi 33 t 3.48 | +386 +49 +51 +153 | lordo 3.90 o4 0 o5 0 | freno 411/162 sett | stop ['2024-03-22 06:59']
+      programma 130.5% (79.2%) dd -36.4 (-36.4) mesi 33 lordo 3.90 o4 0 o5 0 sett 153 stop ['2024-03-22 06:--']
+F5 200 originale (cancello zero)               81.3% (22-24   50.2%) dd  -28.7% (ore -28.7, 22-24 -28.7) mesi 33 t 3.41 | +217 +35 +33 +87 | lordo 4.10 o4 2 o5 0 | freno 0/0 sett | stop []
+      mio x10.726 programma x10.817 scarto -0.840%
+F5 200 orig regole, ore                        81.5% (22-24   49.6%) dd  -28.6% (ore -28.6, 22-24 -28.6) mesi 33 t 3.41 | +223 +33 +34 +87 | lordo 4.07 o4 1 o5 0 | freno 0/0 sett | stop []
+      programma 82.0% (50.1%) dd -28.6 (-28.6) mesi 33 lordo 4.07 o4 1 o5 0 sett 0 stop []
+F5 200 A regole, ore                           79.5% (22-24   49.6%) dd  -28.2% (ore -28.2, 22-24 -28.2) mesi 34 t 3.41 | +209 +33 +34 +88 | lordo 2.72 o4 0 o5 0 | freno 7/6 sett | stop []
+      programma 80.0% (50.1%) dd -28.2 (-28.2) mesi 34 lordo 2.72 o4 0 o5 0 sett 6 stop []
+        freno 2021-01-06 23:59 lordo 2.68 -> 2.07, 16 ordini, mosso 0.53, spesa 0.037%
+        freno 2021-02-05 14:59 lordo 2.68 -> 2.01, 16 ordini, mosso 0.66, spesa 0.046%
+        freno 2021-02-11 07:59 lordo 2.71 -> 2.06, 17 ordini, mosso 0.64, spesa 0.045%
+        freno 2021-02-13 02:59 lordo 2.72 -> 2.08, 17 ordini, mosso 0.57, spesa 0.040%
+        freno 2021-05-26 06:59 lordo 2.68 -> 2.07, 38 ordini, mosso 0.64, spesa 0.045%
+        freno 2024-03-02 00:59 lordo 2.72 -> 2.02, 51 ordini, mosso 0.62, spesa 0.043%
+        freno 2024-11-10 11:59 lordo 2.67 -> 2.01, 57 ordini, mosso 0.64, spesa 0.045%
+F5 200 B regole, ore                           80.4% (22-24   49.7%) dd  -27.9% (ore -27.9, 22-24 -27.9) mesi 34 t 3.43 | +214 +33 +34 +88 | lordo 2.72 o4 0 o5 0 | freno 7/6 sett | stop []
+      programma 80.9% (50.3%) dd -27.9 (-27.9) mesi 34 lordo 2.72 o4 0 o5 0 sett 6 stop []
+F5 200 C regole, ore                           77.7% (22-24   48.5%) dd  -26.5% (ore -26.5, 22-24 -26.5) mesi 33 t 3.47 | +203 +31 +33 +87 | lordo 2.52 o4 0 o5 0 | freno 495/160 sett | stop []
+      programma 78.2% (49.1%) dd -26.5 (-26.5) mesi 34 lordo 2.52 o4 0 o5 0 sett 139 stop []
+F5TB 300 originale (cancello zero)            206.7% (22-24  188.0%) dd  -38.0% (ore -38.0, 22-24 -36.1) mesi 33 t 3.87 | +267 +138 +191 +245 | lordo 6.58 o4 91 o5 8 | freno 0/0 sett | stop ['2021-02-13 03:59', '2021-09-02 21:59', '2024-05-29 16:59']
+      mio x87.357 programma x87.192 scarto +0.190%
+F5TB 300 orig regole, ore                     205.1% (22-24  192.3%) dd  -42.5% (ore -42.5, 22-24 -36.2) mesi 32 t 3.83 | +244 +137 +206 +243 | lordo 6.53 o4 91 o5 8 | freno 0/0 sett | stop ['2021-02-13 03:59', '2021-09-02 21:59', '2024-05-29 16:59']
+      programma 206.4% (193.9%) dd -42.5 (-36.2) mesi 32 lordo 6.53 o4 92 o5 9 sett 0 stop ['2021-02-13 03:--', '2021-09-02 21:--', '2024-05-29 16:--']
+F5TB 300 A regole, ore                        212.9% (22-24  190.5%) dd  -38.0% (ore -38.0, 22-24 -36.2) mesi 33 t 3.90 | +288 +137 +206 +237 | lordo 4.12 o4 6 o5 0 | freno 6/5 sett | stop ['2021-09-02 21:59', '2024-05-29 16:59']
+      programma 214.2% (192.1%) dd -38.0 (-36.2) mesi 33 lordo 4.12 o4 6 o5 0 sett 5 stop ['2021-09-02 21:--', '2024-05-29 16:--']
+        freno 2021-01-06 20:59 lordo 4.00 -> 3.02, 13 ordini, mosso 0.85, spesa 0.058%
+        freno 2021-02-11 07:59 lordo 4.09 -> 3.02, 19 ordini, mosso 1.05, spesa 0.073%
+        freno 2021-02-13 01:59 lordo 4.12 -> 3.01, 18 ordini, mosso 0.95, spesa 0.066%
+        freno 2021-08-15 22:59 lordo 4.04 -> 3.03, 48 ordini, mosso 0.93, spesa 0.064%
+        freno 2024-08-24 16:59 lordo 4.03 -> 3.00, 18 ordini, mosso 0.93, spesa 0.065%
+        freno 2024-11-10 11:59 lordo 4.01 -> 3.00, 56 ordini, mosso 0.97, spesa 0.068%
+F5TB 300 B regole, ore                        213.2% (22-24  190.2%) dd  -38.0% (ore -38.0, 22-24 -36.2) mesi 33 t 3.90 | +290 +137 +206 +236 | lordo 4.10 o4 6 o5 0 | freno 6/5 sett | stop ['2021-09-02 21:59', '2024-05-29 16:59']
+      programma 214.4% (191.8%) dd -38.0 (-36.2) mesi 33 lordo 4.10 o4 6 o5 0 sett 5 stop ['2021-09-02 21:--', '2024-05-29 16:--']
+F5TB 300 C regole, ore                        205.3% (22-24  182.6%) dd  -36.1% (ore -36.1, 22-24 -36.1) mesi 32 t 3.96 | +281 +135 +194 +226 | lordo 3.90 o4 0 o5 0 | freno 393/155 sett | stop ['2024-05-31 23:59']
+      programma 206.5% (184.0%) dd -36.1 (-36.1) mesi 32 lordo 3.90 o4 0 o5 0 sett 151 stop ['2024-05-31 23:--']
+F5TB 200 originale (cancello zero)            121.8% (22-24  109.9%) dd  -26.6% (ore -26.6, 22-24 -25.3) mesi 34 t 3.95 | +160 +82 +110 +141 | lordo 4.10 o4 2 o5 0 | freno 0/0 sett | stop []
+      mio x23.997 programma x24.046 scarto -0.204%
+F5TB 200 orig regole, ore                     124.5% (22-24  112.1%) dd  -26.2% (ore -26.2, 22-24 -25.3) mesi 34 t 3.97 | +165 +82 +117 +141 | lordo 4.07 o4 1 o5 0 | freno 0/0 sett | stop []
+      programma 125.1% (112.8%) dd -26.2 (-25.3) mesi 34 lordo 4.07 o4 1 o5 0 sett 0 stop []
+F5TB 200 A regole, ore                        124.8% (22-24  112.1%) dd  -25.4% (ore -25.4, 22-24 -25.3) mesi 35 t 3.98 | +166 +82 +117 +141 | lordo 2.75 o4 0 o5 0 | freno 5/4 sett | stop []
+      programma 125.4% (112.8%) dd -25.4 (-25.3) mesi 35 lordo 2.75 o4 0 o5 0 sett 4 stop []
+        freno 2021-01-07 00:59 lordo 2.75 -> 2.08, 12 ordini, mosso 0.59, spesa 0.041%
+        freno 2021-02-11 07:59 lordo 2.71 -> 2.06, 17 ordini, mosso 0.64, spesa 0.045%
+        freno 2021-02-13 02:59 lordo 2.72 -> 2.08, 17 ordini, mosso 0.57, spesa 0.040%
+        freno 2021-05-26 06:59 lordo 2.69 -> 2.06, 38 ordini, mosso 0.65, spesa 0.045%
+        freno 2021-09-05 20:59 lordo 2.67 -> 2.01, 26 ordini, mosso 0.62, spesa 0.043%
+F5TB 200 B regole, ore                        125.2% (22-24  112.1%) dd  -25.4% (ore -25.4, 22-24 -25.3) mesi 35 t 3.99 | +168 +82 +117 +141 | lordo 2.75 o4 0 o5 0 | freno 5/4 sett | stop []
+      programma 125.8% (112.8%) dd -25.4 (-25.3) mesi 35 lordo 2.75 o4 0 o5 0 sett 4 stop []
+F5TB 200 C regole, ore                        120.2% (22-24  108.0%) dd  -25.1% (ore -25.1, 22-24 -25.1) mesi 32 t 4.02 | +159 +81 +112 +134 | lordo 2.52 o4 0 o5 0 | freno 438/156 sett | stop []
+      programma 120.6% (108.7%) dd -25.1 (-25.1) mesi 32 lordo 2.52 o4 0 o5 0 sett 144 stop []
+#### severe
+F5 tutte severe insieme: SI {'2_rend': 0.0, '3_disc': 0.008, '3_stop': 0, '4_mesi': 0, '4_anni': 0.33, '5_lordo': 0.049, '5_ore5': 0, '6_rend': 0.05, '6_disc': 0.008}
+     300 orig 116.4% dd -47.6 22-24 73.1% dd -47.6 mesi 33 lordo 6.42 o5 8 stop ['2021-02-13', '2023-12-31'] 
+      300 A 119.8% dd -47.3 22-24 73.1% dd -47.3 mesi 33 lordo 4.50 o5 0 stop ['2023-12-31']
+     200 orig 84.0% dd -28.6 22-24 54.6% dd -28.6 mesi 33 lordo 4.10 o5 0 stop [] 
+      200 A 79.8% dd -28.0 22-24 55.0% dd -27.9 mesi 33 lordo 2.89 o5 0 stop []
+F5TB tutte severe insieme: ['4_mesi'] {'2_rend': 0.045, '3_disc': 0.021, '3_stop': 0, '4_mesi': -1, '4_anni': 0.893, '5_lordo': 0.06, '5_ore5': 0, '6_rend': 0.039, '6_disc': 0.005}
+     300 orig 197.5% dd -44.5 22-24 194.4% dd -36.7 mesi 31 lordo 6.43 o5 8 stop ['2021-02-13', '2021-09-02', '2024-05-29'] 
+      300 A 206.3% dd -38.2 22-24 192.4% dd -36.7 mesi 32 lordo 4.44 o5 0 stop ['2021-09-02', '2024-05-29']
+     200 orig 125.7% dd -26.9 22-24 116.0% dd -25.0 mesi 35 lordo 4.12 o5 0 stop [] 
+      200 A 125.1% dd -25.3 22-24 116.0% dd -25.0 mesi 34 lordo 2.87 o5 0 stop []
+F5: passa in 49 letture su 66; mancati {'2_rend': 16, '3_disc': 2, '4_mesi': 3, '6_disc': 2}; margini minimo/mediano: 2_rend -0.002/+0.003, 3_disc -0.003/+0.009, 3_stop +0.000/+0.000, 4_mesi -1.000/+0.000, 4_anni +0.326/+0.330, 5_lordo +0.049/+0.107, 5_ore5 +0.000/+0.000, 6_rend +0.028/+0.065, 6_disc -0.003/+0.019
+F5TB: passa in 48 letture su 66; mancati {'4_mesi': 18, '3_disc': 2}; margini minimo/mediano: 2_rend +0.011/+0.048, 3_disc -0.023/+0.015, 3_stop +0.000/+0.000, 4_mesi -1.000/+0.000, 4_anni +0.815/+0.819, 5_lordo +0.055/+0.101, 5_ore5 +0.000/+0.000, 6_rend +0.036/+0.040, 6_disc +0.005/+0.005
+#### una_leva
+F5 su 66 letture: {300: "passa 63, mancati {'3d': 2, '4': 3, '6': 2}", 200: "passa 50, mancati {'2': 16}"}
+F5TB su 66 letture: {300: "passa 59, mancati {'4': 7, '3d': 2}", 200: "passa 50, mancati {'4': 16}"}
+#### chiuso_criterio
+F5 300 spese del lunedi' 0.0%: lordo massimo 7.18, ore oltre 4 202, oltre 5 53; 2022-2024 massimo 4.87, oltre 4 76, oltre 5 0
+F5 300 spese del lunedi' 0.1%: lordo massimo 7.19, ore oltre 4 204, oltre 5 53; 2022-2024 massimo 4.87, oltre 4 77, oltre 5 0
+F5 300 spese del lunedi' 0.3%: lordo massimo 7.21, ore oltre 4 206, oltre 5 53; 2022-2024 massimo 4.89, oltre 4 77, oltre 5 0
+F5 200 spese del lunedi' 0.0%: lordo massimo 4.17, ore oltre 4 5, oltre 5 0; 2022-2024 massimo 2.94, oltre 4 0, oltre 5 0
+F5 200 spese del lunedi' 0.1%: lordo massimo 4.18, ore oltre 4 5, oltre 5 0; 2022-2024 massimo 2.94, oltre 4 0, oltre 5 0
+F5 200 spese del lunedi' 0.3%: lordo massimo 4.19, ore oltre 4 6, oltre 5 0; 2022-2024 massimo 2.95, oltre 4 0, oltre 5 0
+F5TB 300 spese del lunedi' 0.0%: lordo massimo 7.18, ore oltre 4 174, oltre 5 53; 2022-2024 massimo 4.09, oltre 4 7, oltre 5 0
+F5TB 300 spese del lunedi' 0.1%: lordo massimo 7.19, ore oltre 4 178, oltre 5 53; 2022-2024 massimo 4.10, oltre 4 8, oltre 5 0
+F5TB 300 spese del lunedi' 0.3%: lordo massimo 7.21, ore oltre 4 179, oltre 5 53; 2022-2024 massimo 4.11, oltre 4 8, oltre 5 0
+F5TB 200 spese del lunedi' 0.0%: lordo massimo 4.17, ore oltre 4 5, oltre 5 0; 2022-2024 massimo 2.64, oltre 4 0, oltre 5 0
+F5TB 200 spese del lunedi' 0.1%: lordo massimo 4.18, ore oltre 4 5, oltre 5 0; 2022-2024 massimo 2.64, oltre 4 0, oltre 5 0
+F5TB 200 spese del lunedi' 0.3%: lordo massimo 4.19, ore oltre 4 6, oltre 5 0; 2022-2024 massimo 2.65, oltre 4 0, oltre 5 0
+F5 partendo dal 3 gennaio 2022: lordo massimo originale 4.80, A 4.08, rapporto 0.849 (serve 0,75)
+F5TB partendo dal 3 gennaio 2022: lordo massimo originale 4.07, A 4.03, rapporto 0.991 (serve 0,75)
+#### parita
+scarto massimo {'F5': 2.7755575615628914e-17, 'F5TB': 1.1102230246251565e-16} lunedi' diversi su 208 {'F5': 0, 'F5TB': 0}
+minimi della prova diversi da quelli del conto vero: 0 su 177 ; monete senza filtri oggi 77 su 254
+#### taglio
+2021-01-04 scarto massimo dei pesi 0.0e+00
+2021-02-08 scarto massimo dei pesi 0.0e+00
+2021-10-11 scarto massimo dei pesi 0.0e+00
+2022-09-26 scarto massimo dei pesi 0.0e+00
+2023-07-03 scarto massimo dei pesi 0.0e+00
+2024-04-08 scarto massimo dei pesi 0.0e+00
+2024-12-23 scarto massimo dei pesi 0.0e+00
+lunedi' diversi: 0 su 7
+#### dati
+F5 moneta-ore tenute 1719648 senza candela 2617 per giorno: {'2021-12-19': 21, '2022-02-15': 21, '2022-02-16': 24, '2022-02-17': 24, '2022-02-18': 24, '2022-02-19': 24, '2022-02-20': 24, '2022-02-26': 480, '2022-02-27': 480, '2022-04-01': 624, '2022-04-02': 624, '2022-05-13': 17, '2022-05-14': 24, '2022-05-15': 24, '2022-05-27': 14, '2022-05-28': 24, '2022-05-29': 24, '2023-02-01': 24, '2023-02-02': 24, '2023-02-03': 24, '2023-02-04': 24, '2023-02-05': 24}
+   moneta-giorni senza nessun regolamento: archivio 618 con i buchi riempiti 423 su 71652 ; funding in un verso solo diverso di 0.1416 (somma dei tassi)
+   ore di regolamento viste (UTC): {0: 1456, 2: 17, 4: 500, 6: 18, 8: 1456, 10: 18, 12: 497, 14: 18, 16: 1456, 18: 17, 20: 502, 22: 18}
+   candele impossibili 0
+F5TB moneta-ore tenute 1296960 senza candela 2596 per giorno: {'2022-02-15': 21, '2022-02-16': 24, '2022-02-17': 24, '2022-02-18': 24, '2022-02-19': 24, '2022-02-20': 24, '2022-02-26': 480, '2022-02-27': 480, '2022-04-01': 624, '2022-04-02': 624, '2022-05-13': 17, '2022-05-14': 24, '2022-05-15': 24, '2022-05-27': 14, '2022-05-28': 24, '2022-05-29': 24, '2023-02-01': 24, '2023-02-02': 24, '2023-02-03': 24, '2023-02-04': 24, '2023-02-05': 24}
+   moneta-giorni senza nessun regolamento: archivio 445 con i buchi riempiti 312 su 54040 ; funding in un verso solo diverso di 0.1210 (somma dei tassi)
+   ore di regolamento viste (UTC): {0: 1456, 2: 17, 4: 500, 6: 18, 8: 1456, 10: 18, 12: 497, 14: 18, 16: 1456, 18: 17, 20: 502, 22: 18}
+   candele impossibili 0
+#### misure
+F5 300 orig: Sharpe 2.01 Sortino 3.06 t 3.16; 5 giorni migliori 16% del guadagno (log), 3 mesi migliori 38%; esposta 100%, lordo mediano 3.00; sott'acqua al massimo 363 giorni; spese l'anno lunedi' 4.7% freno 0.00% stop 0.1% funding -30.5% | clima rialzo 85 sett +1.27%, ribasso 57 sett +1.44%, laterale 66 sett +2.02%
+F5 300 A: Sharpe 2.09 Sortino 3.19 t 3.25; 5 giorni migliori 15% del guadagno (log), 3 mesi migliori 38%; esposta 100%, lordo mediano 3.00; sott'acqua al massimo 362 giorni; spese l'anno lunedi' 4.6% freno 0.13% stop 0.1% funding -30.4% | clima rialzo 85 sett +1.18%, ribasso 57 sett +1.44%, laterale 66 sett +2.20%
+F5 200 orig: Sharpe 2.14 Sortino 3.30 t 3.41; 5 giorni migliori 15% del guadagno (log), 3 mesi migliori 36%; esposta 100%, lordo mediano 2.00; sott'acqua al massimo 262 giorni; spese l'anno lunedi' 3.1% freno 0.00% stop 0.0% funding -20.5% | clima rialzo 85 sett +0.98%, ribasso 57 sett +0.98%, laterale 66 sett +1.50%
+F5 200 A: Sharpe 2.14 Sortino 3.30 t 3.41; 5 giorni migliori 15% del guadagno (log), 3 mesi migliori 36%; esposta 100%, lordo mediano 2.00; sott'acqua al massimo 257 giorni; spese l'anno lunedi' 3.1% freno 0.07% stop 0.0% funding -20.2% | clima rialzo 85 sett +0.90%, ribasso 57 sett +1.00%, laterale 66 sett +1.51%
+F5TB 300 orig: Sharpe 2.28 Sortino 3.70 t 3.86; 5 giorni migliori 15% del guadagno (log), 3 mesi migliori 35%; esposta 99%, lordo mediano 2.99; sott'acqua al massimo 219 giorni; spese l'anno lunedi' 6.7% freno 0.00% stop 0.2% funding -37.7% | clima rialzo 85 sett +1.82%, ribasso 57 sett +2.29%, laterale 66 sett +2.46%
+F5TB 300 A: Sharpe 2.34 Sortino 3.85 t 3.92; 5 giorni migliori 15% del guadagno (log), 3 mesi migliori 35%; esposta 99%, lordo mediano 2.99; sott'acqua al massimo 223 giorni; spese l'anno lunedi' 6.7% freno 0.10% stop 0.1% funding -37.7% | clima rialzo 85 sett +1.76%, ribasso 57 sett +2.28%, laterale 66 sett +2.69%
+F5TB 200 orig: Sharpe 2.34 Sortino 3.84 t 3.97; 5 giorni migliori 15% del guadagno (log), 3 mesi migliori 34%; esposta 100%, lordo mediano 2.00; sott'acqua al massimo 213 giorni; spese l'anno lunedi' 4.5% freno 0.00% stop 0.0% funding -25.4% | clima rialzo 85 sett +1.31%, ribasso 57 sett +1.61%, laterale 66 sett +1.81%
+F5TB 200 A: Sharpe 2.36 Sortino 3.89 t 3.98; 5 giorni migliori 15% del guadagno (log), 3 mesi migliori 34%; esposta 100%, lordo mediano 2.00; sott'acqua al massimo 213 giorni; spese l'anno lunedi' 4.5% freno 0.05% stop 0.0% funding -25.2% | clima rialzo 85 sett +1.27%, ribasso 57 sett +1.62%, laterale 66 sett +1.86%
+#### alternative
+F5 A 300                                      127.3% (22-24   73.6%) dd  -44.9% (ore -44.9, 22-24 -44.9) mesi 33 t 3.25 | +406 +51 +38 +151 | lordo 4.14 o4 8 o5 0 | freno 8/7 sett | stop ['2023-12-31 20:25']
+F5 orig 300                                   124.8% (22-24   72.6%) dd  -46.4% (ore -46.3, 22-24 -46.3) mesi 32 t 3.16 | +392 +51 +38 +147 | lordo 6.42 o4 145 o5 8 | freno 0/0 sett | stop ['2021-02-13 03:20', '2023-12-31 20:25']
+F5 orig 290                                   117.9% (22-24   69.4%) dd  -45.7% (ore -45.7, 22-24 -45.7) mesi 32 t 3.12 | +360 +49 +36 +140 | lordo 6.30 o4 100 o5 8 | freno 0/0 sett | stop ['2021-02-13 03:27', '2023-12-31 20:26']
+F5 orig 280                                   119.7% (22-24   74.5%) dd  -41.7% (ore -41.3, 22-24 -36.2) mesi 33 t 3.33 | +335 +47 +48 +143 | lordo 6.08 o4 82 o5 5 | freno 0/0 sett | stop ['2021-02-13 03:31', '2024-03-20 21:24']
+F5 orig 270                                   119.6% (22-24   70.5%) dd  -36.2% (ore -36.2, 22-24 -36.2) mesi 33 t 3.43 | +366 +45 +47 +132 | lordo 6.08 o4 95 o5 41 | freno 0/0 sett | stop ['2024-03-22 07:12']
+F5 orig 260                                   113.0% (22-24   66.6%) dd  -36.1% (ore -36.1, 22-24 -36.1) mesi 33 t 3.41 | +343 +44 +45 +122 | lordo 5.78 o4 59 o5 31 | freno 0/0 sett | stop ['2024-03-24 18:37']
+F5 orig 250                                   107.5% (22-24   63.7%) dd  -34.9% (ore -34.9, 22-24 -34.9) mesi 33 t 3.41 | +320 +42 +43 +116 | lordo 5.48 o4 53 o5 13 | freno 0/0 sett | stop []
+F5 orig 225                                    94.2% (22-24   56.5%) dd  -31.8% (ore -31.8, 22-24 -31.8) mesi 33 t 3.41 | +269 +37 +39 +101 | lordo 4.78 o4 44 o5 0 | freno 0/0 sett | stop []
+F5 orig 200                                    81.5% (22-24   49.6%) dd  -28.6% (ore -28.6, 22-24 -28.6) mesi 33 t 3.41 | +223 +33 +34 +87 | lordo 4.12 o4 1 o5 0 | freno 0/0 sett | stop []
+F5TB A 300                                    214.6% (22-24  191.4%) dd  -37.6% (ore -37.3, 22-24 -35.6) mesi 32 t 3.92 | +292 +137 +206 +240 | lordo 4.18 o4 6 o5 0 | freno 6/5 sett | stop ['2021-09-02 20:46', '2024-05-29 14:04']
+F5TB orig 300                                 207.6% (22-24  193.2%) dd  -42.2% (ore -41.8, 22-24 -35.6) mesi 31 t 3.86 | +252 +137 +206 +247 | lordo 6.42 o4 89 o5 8 | freno 0/0 sett | stop ['2021-02-13 03:19', '2021-09-02 20:46', '2024-05-29 14:04']
+F5TB orig 290                                 193.9% (22-24  182.6%) dd  -42.3% (ore -41.9, 22-24 -35.6) mesi 32 t 3.81 | +228 +131 +196 +229 | lordo 6.30 o4 45 o5 8 | freno 0/0 sett | stop ['2021-02-13 03:27', '2021-09-02 21:41', '2024-05-29 17:01']
+F5TB orig 280                                 188.8% (22-24  176.5%) dd  -41.8% (ore -41.4, 22-24 -34.4) mesi 33 t 3.88 | +226 +125 +186 +227 | lordo 6.08 o4 40 o5 5 | freno 0/0 sett | stop ['2021-02-13 03:31']
+F5TB orig 270                                 187.6% (22-24  167.8%) dd  -34.9% (ore -34.2, 22-24 -33.3) mesi 34 t 3.97 | +253 +119 +177 +215 | lordo 6.08 o4 73 o5 41 | freno 0/0 sett | stop []
+F5TB orig 260                                 177.9% (22-24  159.3%) dd  -33.7% (ore -33.1, 22-24 -32.2) mesi 34 t 3.97 | +239 +114 +168 +204 | lordo 5.78 o4 58 o5 31 | freno 0/0 sett | stop []
+F5TB orig 250                                 168.4% (22-24  150.9%) dd  -32.6% (ore -32.0, 22-24 -31.1) mesi 34 t 3.97 | +226 +108 +159 +192 | lordo 5.48 o4 53 o5 13 | freno 0/0 sett | stop []
+F5TB orig 225                                 145.8% (22-24  130.9%) dd  -29.6% (ore -29.1, 22-24 -28.3) mesi 34 t 3.97 | +194 +95 +137 +166 | lordo 4.78 o4 44 o5 0 | freno 0/0 sett | stop []
+F5TB orig 200                                 124.5% (22-24  112.1%) dd  -26.6% (ore -26.1, 22-24 -25.4) mesi 34 t 3.97 | +165 +82 +117 +141 | lordo 4.12 o4 1 o5 0 | freno 0/0 sett | stop []
+#### partenze
+F5 tutte: 53 partenze; rendimento A/orig mediana 1.015 (min 1.006 max 1.068), sotto 0,95 0; discesa diff mediana +1.4 punti (peggio +1.4), peggiore di 0,5: 0; stop in piu' 0, in meno 3; lordo max A 4.14 orig 6.42
+F5 prima dell'8 feb 2021: 3 partenze; rendimento A/orig mediana 1.061 (min 1.020 max 1.068), sotto 0,95 0; discesa diff mediana +1.4 punti (peggio +1.4), peggiore di 0,5: 0; stop in piu' 0, in meno 3; lordo max A 4.14 orig 6.42
+F5 dopo: 50 partenze; rendimento A/orig mediana 1.015 (min 1.006 max 1.021), sotto 0,95 0; discesa diff mediana +1.4 punti (peggio +1.4), peggiore di 0,5: 0; stop in piu' 0, in meno 0; lordo max A 4.09 orig 4.84
+F5TB tutte: 53 partenze; rendimento A/orig mediana 0.990 (min 0.987 max 1.050), sotto 0,95 0; discesa diff mediana +0.0 punti (peggio -0.3), peggiore di 0,5: 0; stop in piu' 0, in meno 3; lordo max A 4.18 orig 6.42
+F5TB prima dell'8 feb 2021: 3 partenze; rendimento A/orig mediana 1.049 (min 1.034 max 1.050), sotto 0,95 0; discesa diff mediana +4.6 punti (peggio +4.6), peggiore di 0,5: 0; stop in piu' 0, in meno 3; lordo max A 4.18 orig 6.42
+F5TB dopo: 50 partenze; rendimento A/orig mediana 0.989 (min 0.987 max 0.991), sotto 0,95 0; discesa diff mediana +0.0 punti (peggio -0.3), peggiore di 0,5: 0; stop in piu' 0, in meno 0; lordo max A 4.11 orig 4.23
+#### freni
+F5 300 freno ore 8 volte; 2021-01-06 11:59 conto -18% dal lunedi', 4.07->3.02, 17 ordini; 2021-02-05 14:59 conto -2% dal lunedi', 4.05->3.00, 17 ordini; 2021-02-11 07:59 conto -2% dal lunedi', 4.08->3.02, 19 ordini; 2021-02-13 00:59 conto -13% dal lunedi', 4.00->3.09, 17 ordini; 2021-08-15 22:59 conto -9% dal lunedi', 4.04->3.03, 48 ordini; 2023-12-24 03:59 conto -15% dal lunedi', 4.00->3.01, 54 ordini; 2024-03-01 21:59 conto -14% dal lunedi', 4.03->3.01, 51 ordini; 2024-11-10 11:59 conto -5% dal lunedi', 4.08->3.01, 57 ordini
+F5 300 freno ogni minuto 8 volte; 2021-01-06 11:40 conto -17% dal lunedi', 4.01->3.01, 17 ordini; 2021-02-05 14:52 conto -1% dal lunedi', 4.03->2.98, 17 ordini; 2021-02-11 07:04 conto -1% dal lunedi', 4.00->3.06, 19 ordini; 2021-02-13 00:15 conto -13% dal lunedi', 4.02->3.10, 17 ordini; 2021-08-15 21:15 conto -9% dal lunedi', 4.00->3.03, 48 ordini; 2023-12-24 03:22 conto -15% dal lunedi', 4.00->3.01, 54 ordini; 2024-03-01 21:44 conto -13% dal lunedi', 4.00->3.00, 51 ordini; 2024-11-10 10:42 conto -4% dal lunedi', 4.00->3.00, 57 ordini
+F5 200 freno ore 7 volte; 2021-01-06 23:59 conto -14% dal lunedi', 2.67->2.07, 16 ordini; 2021-02-05 14:59 conto -1% dal lunedi', 2.68->2.01, 16 ordini; 2021-02-11 07:59 conto -1% dal lunedi', 2.71->2.07, 17 ordini; 2021-02-13 02:59 conto -11% dal lunedi', 2.72->2.08, 17 ordini; 2021-05-26 06:59 conto +4% dal lunedi', 2.68->2.07, 38 ordini; 2024-03-02 00:59 conto -13% dal lunedi', 2.72->2.02, 51 ordini; 2024-11-10 11:59 conto -3% dal lunedi', 2.67->2.01, 57 ordini
+F5 200 freno ogni minuto 7 volte; 2021-01-06 12:42 conto -15% dal lunedi', 2.69->2.05, 16 ordini; 2021-02-05 14:52 conto -1% dal lunedi', 2.67->2.00, 16 ordini; 2021-02-11 07:04 conto -0% dal lunedi', 2.68->2.08, 17 ordini; 2021-02-13 01:37 conto -9% dal lunedi', 2.68->2.06, 17 ordini; 2021-05-26 06:17 conto +3% dal lunedi', 2.67->2.07, 38 ordini; 2024-03-02 00:30 conto -11% dal lunedi', 2.67->2.02, 51 ordini; 2024-11-10 11:49 conto -3% dal lunedi', 2.67->2.01, 57 ordini
+F5TB 300 freno ore 6 volte; 2021-01-06 23:59 conto -15% dal lunedi', 4.12->3.04, 13 ordini; 2021-02-11 07:59 conto -2% dal lunedi', 4.08->3.03, 19 ordini; 2021-02-13 00:59 conto -13% dal lunedi', 4.01->3.09, 17 ordini; 2021-08-15 22:59 conto -9% dal lunedi', 4.04->3.03, 48 ordini; 2024-08-24 16:59 conto -10% dal lunedi', 4.03->3.00, 18 ordini; 2024-11-10 11:59 conto -4% dal lunedi', 4.01->3.00, 56 ordini
+F5TB 300 freno ogni minuto 8 volte; 2021-01-06 12:28 conto -15% dal lunedi', 4.01->3.06, 13 ordini; 2021-02-05 15:05 conto +0% dal lunedi', 4.02->3.03, 14 ordini; 2021-02-11 07:04 conto -1% dal lunedi', 4.00->3.06, 19 ordini; 2021-02-13 00:15 conto -13% dal lunedi', 4.01->3.10, 17 ordini; 2021-08-01 20:19 conto -10% dal lunedi', 4.00->3.01, 24 ordini; 2021-08-15 21:15 conto -9% dal lunedi', 4.00->3.03, 48 ordini; 2024-08-24 14:51 conto -11% dal lunedi', 4.00->3.00, 18 ordini; 2024-11-10 11:50 conto -4% dal lunedi', 4.00->3.01, 56 ordini
+F5TB 200 freno ore 5 volte; 2021-01-07 00:59 conto -13% dal lunedi', 2.75->2.08, 12 ordini; 2021-02-11 07:59 conto -1% dal lunedi', 2.71->2.07, 17 ordini; 2021-02-13 02:59 conto -11% dal lunedi', 2.72->2.08, 17 ordini; 2021-05-26 06:59 conto +4% dal lunedi', 2.68->2.06, 38 ordini; 2021-09-05 20:59 conto -7% dal lunedi', 2.67->2.01, 26 ordini
+F5TB 200 freno ogni minuto 6 volte; 2021-01-07 00:40 conto -11% dal lunedi', 2.67->2.06, 12 ordini; 2021-02-05 15:04 conto +1% dal lunedi', 2.67->2.02, 14 ordini; 2021-02-11 07:04 conto -0% dal lunedi', 2.68->2.08, 17 ordini; 2021-02-13 01:37 conto -9% dal lunedi', 2.68->2.06, 17 ordini; 2021-05-26 06:17 conto +3% dal lunedi', 2.67->2.06, 38 ordini; 2021-09-04 20:49 conto -9% dal lunedi', 2.67->2.03, 25 ordini
+#### mosse
+F5 ore 1 mosse peggiori del libro in quota del suo valore: [('-2.3%', '2021-09-07 15:00'), ('-1.9%', '2021-01-06 20:00'), ('-1.8%', '2021-02-21 01:00'), ('-1.7%', '2021-02-12 19:00')]
+F5 ore 4 mosse peggiori del libro in quota del suo valore: [('-3.4%', '2021-02-11 05:00'), ('-3.4%', '2021-01-30 13:00'), ('-3.0%', '2021-02-13 00:00'), ('-2.9%', '2021-01-30 14:00')]
+F5 ore 24 mosse peggiori del libro in quota del suo valore: [('-5.8%', '2021-01-30 13:00'), ('-5.8%', '2021-01-05 14:00'), ('-5.7%', '2021-02-10 16:00'), ('-5.7%', '2021-01-30 11:00')]
+F5 ore 1 prudente mosse peggiori del libro in quota del suo valore: [('-21.2%', '2021-05-19 13:00'), ('-19.1%', '2021-05-19 12:00'), ('-12.8%', '2021-12-04 05:00'), ('-12.8%', '2021-09-07 15:00')]
+F5TB ore 1 mosse peggiori del libro in quota del suo valore: [('-3.7%', '2021-05-19 14:00'), ('-2.3%', '2021-09-13 13:00'), ('-2.3%', '2021-09-07 15:00'), ('-1.9%', '2021-05-19 12:00')]
+F5TB ore 4 mosse peggiori del libro in quota del suo valore: [('-3.7%', '2023-09-08 06:00'), ('-3.6%', '2021-01-30 13:00'), ('-3.6%', '2023-09-08 05:00'), ('-3.4%', '2021-02-11 05:00')]
+F5TB ore 24 mosse peggiori del libro in quota del suo valore: [('-6.4%', '2021-01-30 13:00'), ('-5.7%', '2021-02-10 16:00'), ('-5.6%', '2021-01-30 14:00'), ('-5.5%', '2021-02-12 05:00')]
+F5TB ore 1 prudente mosse peggiori del libro in quota del suo valore: [('-22.1%', '2021-05-19 12:00'), ('-21.8%', '2021-05-19 13:00'), ('-12.8%', '2021-09-07 15:00'), ('-11.8%', '2021-05-19 14:00')]
+#### esame
+orig_F5_300 {'probabilita': 0.999, 't': 3.151, 'settimane_efficaci': 135, 'settimane_usate': 'efficaci (Newey e West, 4 settimane di ritardo)', 'rapporto': 0.65, 'ritardi': 4, 't_semplice': 3.907, 'altre_prove': 'non contano (29 dicembre 2026)', 'ogni_anno_positivo': True, 'esito': 'PROMETTENTE'}
+programma_orig_F5_300 {'probabilita': 0.999, 't': 3.162, 'settimane_efficaci': 135, 'settimane_usate': 'efficaci (Newey e West, 4 settimane di ritardo)', 'rapporto': 0.65, 'ritardi': 4, 't_semplice': 3.922, 'altre_prove': 'non contano (29 dicembre 2026)', 'ogni_anno_positivo': True, 'esito': 'PROMETTENTE'}
+A_F5_300 {'probabilita': 0.999, 't': 3.244, 'settimane_efficaci': 129, 'settimane_usate': 'efficaci (Newey e West, 4 settimane di ritardo)', 'rapporto': 0.619, 'ritardi': 4, 't_semplice': 4.122, 'altre_prove': 'non contano (29 dicembre 2026)', 'ogni_anno_positivo': True, 'esito': 'PROMETTENTE'}
+programma_A_F5_300 {'probabilita': 0.999, 't': 3.252, 'settimane_efficaci': 129, 'settimane_usate': 'efficaci (Newey e West, 4 settimane di ritardo)', 'rapporto': 0.62, 'ritardi': 4, 't_semplice': 4.131, 'altre_prove': 'non contano (29 dicembre 2026)', 'ogni_anno_positivo': True, 'esito': 'PROMETTENTE'}
+B_F5_300 {'probabilita': 1.0, 't': 3.253, 'settimane_efficaci': 129, 'settimane_usate': 'efficaci (Newey e West, 4 settimane di ritardo)', 'rapporto': 0.619, 'ritardi': 4, 't_semplice': 4.135, 'altre_prove': 'non contano (29 dicembre 2026)', 'ogni_anno_positivo': True, 'esito': 'PROMETTENTE'}
+programma_B_F5_300 {'probabilita': 1.0, 't': 3.267, 'settimane_efficaci': 129, 'settimane_usate': 'efficaci (Newey e West, 4 settimane di ritardo)', 'rapporto': 0.618, 'ritardi': 4, 't_semplice': 4.154, 'altre_prove': 'non contano (29 dicembre 2026)', 'ogni_anno_positivo': True, 'esito': 'PROMETTENTE'}
+C_F5_300 {'probabilita': 1.0, 't': 3.48, 'settimane_efficaci': 135, 'settimane_usate': 'efficaci (Newey e West, 4 settimane di ritardo)', 'rapporto': 0.651, 'ritardi': 4, 't_semplice': 4.312, 'altre_prove': 'non contano (29 dicembre 2026)', 'ogni_anno_positivo': True, 'esito': 'PROMETTENTE'}
+programma_C_F5_300 {'probabilita': 1.0, 't': 3.494, 'settimane_efficaci': 135, 'settimane_usate': 'efficaci (Newey e West, 4 settimane di ritardo)', 'rapporto': 0.651, 'ritardi': 4, 't_semplice': 4.33, 'altre_prove': 'non contano (29 dicembre 2026)', 'ogni_anno_positivo': True, 'esito': 'PROMETTENTE'}
+orig_F5_200 {'probabilita': 1.0, 't': 3.4, 'settimane_efficaci': 137, 'settimane_usate': 'efficaci (Newey e West, 4 settimane di ritardo)', 'rapporto': 0.656, 'ritardi': 4, 't_semplice': 4.197, 'altre_prove': 'non contano (29 dicembre 2026)', 'ogni_anno_positivo': True, 'esito': 'PROMETTENTE'}
+programma_orig_F5_200 {'probabilita': 1.0, 't': 3.416, 'settimane_efficaci': 136, 'settimane_usate': 'efficaci (Newey e West, 4 settimane di ritardo)', 'rapporto': 0.656, 'ritardi': 4, 't_semplice': 4.217, 'altre_prove': 'non contano (29 dicembre 2026)', 'ogni_anno_positivo': True, 'esito': 'PROMETTENTE'}
+A_F5_200 {'probabilita': 1.0, 't': 3.398, 'settimane_efficaci': 134, 'settimane_usate': 'efficaci (Newey e West, 4 settimane di ritardo)', 'rapporto': 0.645, 'ritardi': 4, 't_semplice': 4.231, 'altre_prove': 'non contano (29 dicembre 2026)', 'ogni_anno_positivo': True, 'esito': 'PROMETTENTE'}
+programma_A_F5_200 {'probabilita': 1.0, 't': 3.414, 'settimane_efficaci': 134, 'settimane_usate': 'efficaci (Newey e West, 4 settimane di ritardo)', 'rapporto': 0.645, 'ritardi': 4, 't_semplice': 4.251, 'altre_prove': 'non contano (29 dicembre 2026)', 'ogni_anno_positivo': True, 'esito': 'PROMETTENTE'}
+B_F5_200 {'probabilita': 1.0, 't': 3.421, 'settimane_efficaci': 134, 'settimane_usate': 'efficaci (Newey e West, 4 settimane di ritardo)', 'rapporto': 0.644, 'ritardi': 4, 't_semplice': 4.262, 'altre_prove': 'non contano (29 dicembre 2026)', 'ogni_anno_positivo': True, 'esito': 'PROMETTENTE'}
+programma_B_F5_200 {'probabilita': 1.0, 't': 3.437, 'settimane_efficaci': 134, 'settimane_usate': 'efficaci (Newey e West, 4 settimane di ritardo)', 'rapporto': 0.644, 'ritardi': 4, 't_semplice': 4.284, 'altre_prove': 'non contano (29 dicembre 2026)', 'ogni_anno_positivo': True, 'esito': 'PROMETTENTE'}
+C_F5_200 {'probabilita': 1.0, 't': 3.457, 'settimane_efficaci': 136, 'settimane_usate': 'efficaci (Newey e West, 4 settimane di ritardo)', 'rapporto': 0.652, 'ritardi': 4, 't_semplice': 4.28, 'altre_prove': 'non contano (29 dicembre 2026)', 'ogni_anno_positivo': True, 'esito': 'PROMETTENTE'}
+programma_C_F5_200 {'probabilita': 1.0, 't': 3.478, 'settimane_efficaci': 136, 'settimane_usate': 'efficaci (Newey e West, 4 settimane di ritardo)', 'rapporto': 0.652, 'ritardi': 4, 't_semplice': 4.307, 'altre_prove': 'non contano (29 dicembre 2026)', 'ogni_anno_positivo': True, 'esito': 'PROMETTENTE'}
+orig_F5TB_300 {'probabilita': 1.0, 't': 3.856, 'settimane_efficaci': 165, 'settimane_usate': 'efficaci (Newey e West, 4 settimane di ritardo)', 'rapporto': 0.796, 'ritardi': 4, 't_semplice': 4.323, 'altre_prove': 'non contano (29 dicembre 2026)', 'ogni_anno_positivo': True, 'esito': 'PROMETTENTE'}
+programma_orig_F5TB_300 {'probabilita': 1.0, 't': 3.865, 'settimane_efficaci': 166, 'settimane_usate': 'efficaci (Newey e West, 4 settimane di ritardo)', 'rapporto': 0.796, 'ritardi': 4, 't_semplice': 4.331, 'altre_prove': 'non contano (29 dicembre 2026)', 'ogni_anno_positivo': True, 'esito': 'PROMETTENTE'}
+A_F5TB_300 {'probabilita': 1.0, 't': 3.913, 'settimane_efficaci': 161, 'settimane_usate': 'efficaci (Newey e West, 4 settimane di ritardo)', 'rapporto': 0.774, 'ritardi': 4, 't_semplice': 4.447, 'altre_prove': 'non contano (29 dicembre 2026)', 'ogni_anno_positivo': True, 'esito': 'PROMETTENTE'}
+programma_A_F5TB_300 {'probabilita': 1.0, 't': 3.924, 'settimane_efficaci': 161, 'settimane_usate': 'efficaci (Newey e West, 4 settimane di ritardo)', 'rapporto': 0.775, 'ritardi': 4, 't_semplice': 4.456, 'altre_prove': 'non contano (29 dicembre 2026)', 'ogni_anno_positivo': True, 'esito': 'PROMETTENTE'}
+B_F5TB_300 {'probabilita': 1.0, 't': 3.908, 'settimane_efficaci': 161, 'settimane_usate': 'efficaci (Newey e West, 4 settimane di ritardo)', 'rapporto': 0.775, 'ritardi': 4, 't_semplice': 4.439, 'altre_prove': 'non contano (29 dicembre 2026)', 'ogni_anno_positivo': True, 'esito': 'PROMETTENTE'}
+programma_B_F5TB_300 {'probabilita': 1.0, 't': 3.925, 'settimane_efficaci': 161, 'settimane_usate': 'efficaci (Newey e West, 4 settimane di ritardo)', 'rapporto': 0.775, 'ritardi': 4, 't_semplice': 4.459, 'altre_prove': 'non contano (29 dicembre 2026)', 'ogni_anno_positivo': True, 'esito': 'PROMETTENTE'}
+C_F5TB_300 {'probabilita': 1.0, 't': 3.959, 'settimane_efficaci': 164, 'settimane_usate': 'efficaci (Newey e West, 4 settimane di ritardo)', 'rapporto': 0.79, 'ritardi': 4, 't_semplice': 4.453, 'altre_prove': 'non contano (29 dicembre 2026)', 'ogni_anno_positivo': True, 'esito': 'PROMETTENTE'}
+programma_C_F5TB_300 {'probabilita': 1.0, 't': 3.97, 'settimane_efficaci': 164, 'settimane_usate': 'efficaci (Newey e West, 4 settimane di ritardo)', 'rapporto': 0.791, 'ritardi': 4, 't_semplice': 4.465, 'altre_prove': 'non contano (29 dicembre 2026)', 'ogni_anno_positivo': True, 'esito': 'PROMETTENTE'}
+orig_F5TB_200 {'probabilita': 1.0, 't': 3.963, 'settimane_efficaci': 162, 'settimane_usate': 'efficaci (Newey e West, 4 settimane di ritardo)', 'rapporto': 0.781, 'ritardi': 4, 't_semplice': 4.484, 'altre_prove': 'non contano (29 dicembre 2026)', 'ogni_anno_positivo': True, 'esito': 'PROMETTENTE'}
+programma_orig_F5TB_200 {'probabilita': 1.0, 't': 3.979, 'settimane_efficaci': 163, 'settimane_usate': 'efficaci (Newey e West, 4 settimane di ritardo)', 'rapporto': 0.782, 'ritardi': 4, 't_semplice': 4.5, 'altre_prove': 'non contano (29 dicembre 2026)', 'ogni_anno_positivo': True, 'esito': 'PROMETTENTE'}
+A_F5TB_200 {'probabilita': 1.0, 't': 3.975, 'settimane_efficaci': 162, 'settimane_usate': 'efficaci (Newey e West, 4 settimane di ritardo)', 'rapporto': 0.781, 'ritardi': 4, 't_semplice': 4.498, 'altre_prove': 'non contano (29 dicembre 2026)', 'ogni_anno_positivo': True, 'esito': 'PROMETTENTE'}
+programma_A_F5TB_200 {'probabilita': 1.0, 't': 3.991, 'settimane_efficaci': 163, 'settimane_usate': 'efficaci (Newey e West, 4 settimane di ritardo)', 'rapporto': 0.782, 'ritardi': 4, 't_semplice': 4.514, 'altre_prove': 'non contano (29 dicembre 2026)', 'ogni_anno_positivo': True, 'esito': 'PROMETTENTE'}
+B_F5TB_200 {'probabilita': 1.0, 't': 3.985, 'settimane_efficaci': 163, 'settimane_usate': 'efficaci (Newey e West, 4 settimane di ritardo)', 'rapporto': 0.781, 'ritardi': 4, 't_semplice': 4.508, 'altre_prove': 'non contano (29 dicembre 2026)', 'ogni_anno_positivo': True, 'esito': 'PROMETTENTE'}
+programma_B_F5TB_200 {'probabilita': 1.0, 't': 4.0, 'settimane_efficaci': 163, 'settimane_usate': 'efficaci (Newey e West, 4 settimane di ritardo)', 'rapporto': 0.782, 'ritardi': 4, 't_semplice': 4.524, 'altre_prove': 'non contano (29 dicembre 2026)', 'ogni_anno_positivo': True, 'esito': 'PROMETTENTE'}
+C_F5TB_200 {'probabilita': 1.0, 't': 4.008, 'settimane_efficaci': 165, 'settimane_usate': 'efficaci (Newey e West, 4 settimane di ritardo)', 'rapporto': 0.793, 'ritardi': 4, 't_semplice': 4.502, 'altre_prove': 'non contano (29 dicembre 2026)', 'ogni_anno_positivo': True, 'esito': 'PROMETTENTE'}
+programma_C_F5TB_200 {'probabilita': 1.0, 't': 4.024, 'settimane_efficaci': 165, 'settimane_usate': 'efficaci (Newey e West, 4 settimane di ritardo)', 'rapporto': 0.792, 'ritardi': 4, 't_semplice': 4.52, 'altre_prove': 'non contano (29 dicembre 2026)', 'ogni_anno_positivo': True, 'esito': 'PROMETTENTE'}
+#### caso
+F5: placebo che passa i punti 2, 3, 4 e 6: 82%; rendimento su originale 300% mediana 0.994 (5-95%: 0.977-1.041), A 1.020; 200% mediana 0.997, A 0.975; A batte il 89% dei placebo al 300% e il 2% al 200%; placebo con zero ore oltre 5: 2%
+F5TB: placebo che passa i punti 2, 3, 4 e 6: 82%; rendimento su originale 300% mediana 0.995 (5-95%: 0.968-1.018), A 1.034; 200% mediana 0.998, A 1.002; A batte il 96% dei placebo al 300% e il 72% al 200%; placebo con zero ore oltre 5: 4%
