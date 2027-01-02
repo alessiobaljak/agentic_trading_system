@@ -24,7 +24,10 @@ Chiuse il 2 gennaio 2027 alle 09:48 UTC. Nessun prezzo era stato letto per quest
 15. Conversione in dollari del guadagno: coppie col dollaro davanti, al prezzo della coppia nello stesso momento; incroci, al prezzo della coppia col dollaro della seconda valuta nello stesso momento (decisione o sera).
 16. Quota per valuta: il guadagno di ogni coppia col dollaro va alla valuta diversa dal dollaro.
 
-## Dove andrà ogni spesa di `forex/README.md` (il programma `calcolo.py` non è ancora stato scritto: la prova si è fermata ai controlli)
+17. (2 gennaio 2027, 09:55 UTC, prima di ogni rendimento) Versione C nelle prime quattro settimane del 2016: il prezzo di 28 giorni prima è del 2015, preso dai minuti del 2015 (solo storia del segnale).
+18. (09:55 UTC) Il controllo sul giorno segue la «Correzione del controllo sul giorno» scritta dalla sessione principale in fondo alle regole: sostituisce i punti 2 e 3 per la parte sull'ampiezza, che resta informazione.
+
+## Dove sta ogni spesa di `forex/README.md` (programma `calcolo.py`)
 | Spesa | Dove |
 |---|---|
 | Differenza fra acquisto e vendita (con la commissione 0,007% per giro), all'ora in cui si compra, solo sulla parte mossa | `spese.differenza` nella funzione `prezzo_eseguito`: sul prezzo d'entrata di chi compra, sul prezzo d'uscita di chi ha venduto |
