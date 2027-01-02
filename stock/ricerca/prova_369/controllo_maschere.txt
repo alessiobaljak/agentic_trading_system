@@ -1,0 +1,10 @@
+SMG~5099 2018-02-07 sedute 529 grezzo 89.17 chiusure [66.19, 64.39, 65.2, 65.23] max/min 66.00/64.97 apertura 65.25 | rsi14<30 23.37 VERO; nr7 1.03 VERO; adx>25 33.59 VERO | coincide
+FRCB~2257 2019-01-18 sedute 767 grezzo 96.02 chiusure [91.71, 92.95, 93.03, 93.36] max/min 94.73/92.56 apertura 93.47 | cci>100 132.7 VERO; c>m200 92.92 VERO; vol<0.5x 0.2492 VERO | coincide
+EPAM~1970 2020-04-14 sedute 1077 grezzo 200.62 chiusure [187.86, 192.29, 197.14, 200.62] max/min 207.69/199.05 apertura 200.00 | rsi2>90 97.1 VERO; ibs<0.2 0.1817 VERO; c<m50 205.8 VERO | coincide
+COUP~1398 2021-07-29 sedute 1211 grezzo 217.14 chiusure [225.33, 216.31, 218.9, 217.14] max/min 221.65/216.88 apertura 217.67 | mfi<20 19.52 VERO; vol<0.5x 0.3701 VERO; nr7 4.77 VERO | coincide
+GAP~2336 2022-12-15 sedute 1752 grezzo 13.10 chiusure [12.06, 12.01, 11.99, 11.31] max/min 11.72/11.24 apertura 11.72 | c>m50 10.49 VERO; salto_giu -0.02252 VERO; spy<m200 -0.02647 VERO | coincide
+GAP~2336 2023-03-15 sedute 1812 grezzo 9.75 chiusure [9.51, 9.07, 8.73, 8.53] max/min 8.57/8.22 apertura 8.47 | ibs>0.8 0.8771 VERO; nr7 0.35 VERO; spy<m200 -0.004446 VERO | coincide
+RBLX~4628 2024-12-31 sedute 960 grezzo 57.86 chiusure [59.93, 59.45, 58.48, 57.86] max/min 58.78/57.71 apertura 58.52 | rsi2<10 6.402 VERO; ibs<0.2 0.14 VERO; nr7 1.071 VERO | coincide
+ADM~97 2018-09-11 sedute 678 grezzo 49.75 chiusure [38.77, 38.7, 39.0, 39.04] max/min 39.12/38.77 apertura 38.96 | mfi<20 18.51 VERO; c>m50 38.18 VERO; m50>m200 3.714 VERO | coincide
+MPWR~3719 2021-03-02 sedute 1299 grezzo 370.58 chiusure [347.95, 359.39, 373.34, 355.61] max/min 374.67/354.38 apertura 374.67 | mfi>80 86.65 VERO; c<m50 358.3 VERO; c>m200 283.9 VERO | coincide
+CDNS~1139 2023-02-14 sedute 1792 grezzo 199.09 chiusure [186.27, 183.8, 185.7, 199.09] max/min 199.86/192.00 apertura 193.40 | macd_su 0.2124 VERO; m50>m200 7.964 VERO; salto_su 0.04146 VERO | coincide

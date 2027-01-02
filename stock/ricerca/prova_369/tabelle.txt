@@ -1,0 +1,41 @@
+A: oper 5615 annuo 2.31 discesa -44.1 sharpe 0.21/0.12 finale 12274 mesi 62.0 P>spy 0.024 Pdiff 0.026 t 0.37/0.35 P 0.221 Pcap 0.637 spese {'scarto': 4535, 'tasse': 163, 'prestito': 463, 'debito': 1, 'interessi_incassati': 68} lordo_max 2.08 quota 0.63 op.guad 0.516 ecc -0.078
+   esame intero: no (t robusto 0.37 sotto 3; probabilita' con lo sconto per 3 versioni 0.22 sotto 0,80; 3 anni in perdita (2018, 2022, 2023), al massimo 0) | anni composti in perdita [2018, 2022, 2023]
+   anni 2016:11.1 2017:21.7 2018:-17.9 2019:9.4 2020:9.6 2021:18.9 2022:-22.6 2023:-6.4 2024:6.9
+   {'prestito_0': (2.72, -43.5, 3), 'prestito_15': (0.72, -47.5, 3)}
+B: oper 5615 annuo -8.74 discesa -60.2 sharpe -0.50/-0.63 finale 4396 mesi 49.1 P>spy 0.000 Pdiff 0.000 t -2.25/-1.88 P 0.002 Pcap 0.032 spese {'scarto': 2568, 'tasse': 91, 'prestito': 1251, 'debito': 1, 'interessi_incassati': 330} lordo_max 2.09 quota 0.63 op.guad 0.516 ecc -0.076
+   esame intero: no (netto non positivo; t robusto -2.25 sotto 3; probabilita' con lo sconto per 3 versioni 0.00 sotto 0,80; 6 anni in perdita (2018, 2019, 2021, 2022, 2023, 2024), al massimo 0) | anni composti in perdita [2018, 2019, 2021, 2022, 2023, 2024]
+   anni 2016:0.3 2017:0.9 2018:-16.9 2019:-6.0 2020:0.6 2021:-10.0 2022:-11.7 2023:-17.5 2024:-15.8
+   {'prestito_0': (-7.0, -53.9, 6), 'prestito_15': (-15.51, -79.4, 7)}
+C: oper 9201 annuo 2.77 discesa -46.7 sharpe 0.23/0.15 finale 12778 mesi 55.6 P>spy 0.045 Pdiff 0.052 t 0.42/0.42 P 0.256 Pcap 0.662 spese {'scarto': 8627, 'tasse': 305, 'prestito': 474, 'debito': 0, 'interessi_incassati': 107} lordo_max 2.04 quota 0.68 op.guad 0.510 ecc 0.034
+   esame intero: no (t robusto 0.42 sotto 3; probabilita' con lo sconto per 3 versioni 0.26 sotto 0,80; 3 anni in perdita (2018, 2022, 2024), al massimo 0) | anni composti in perdita [2018, 2019, 2022, 2023, 2024]
+   anni 2016:11.1 2017:6.6 2018:-11.9 2019:0.7 2020:82.5 2021:0.2 2022:-24.8 2023:4.9 2024:-15.6
+   {'prestito_0': (3.12, -46.3, 3), 'prestito_15': (1.27, -49.5, 4)}
+SPY annuo 14.41 discesa -33.7 sharpe 0.84 finale 33525 mesi 71.3
+{'giri': 100, 'passa_criterio1': 0, 'annuo_mediano': 0.02883514995380443, 'annuo_5': -0.013013875992379093, 'annuo_95': 0.0650644498705923, 'discesa_mediana': -0.41369815493170714, 'quanti_sopra_A': 57}
+A 2016: positive 0/0 casi 0 media regole nan sui casi nan
+A 2018: positive 9/20 casi 17418 media regole 0.131 sui casi 0.148
+A 2019: positive 3/20 casi 10538 media regole -0.351 sui casi -0.323
+A 2020: positive 13/20 casi 7683 media regole 0.127 sui casi 0.133
+A 2021: positive 1/8 casi 1846 media regole -1.164 sui casi -0.936
+A 2022: positive 11/20 casi 118571 media regole 0.120 sui casi 0.267
+A 2023: positive 9/20 casi 16165 media regole -0.071 sui casi -0.808
+A 2024: positive 3/6 casi 5032 media regole 0.158 sui casi -0.266
+C 2016: positive 0/0 casi 0 media regole nan sui casi nan
+C 2017: positive 4/20 casi 68741 media regole -0.164 sui casi -0.094
+C 2018: positive 8/20 casi 98710 media regole -0.011 sui casi -0.015
+C 2019: positive 0/20 casi 77102 media regole -0.294 sui casi -0.229
+C 2020: positive 11/20 casi 138700 media regole -0.113 sui casi 0.139
+C 2021: positive 15/20 casi 118742 media regole 0.167 sui casi 0.062
+C 2022: positive 17/20 casi 133265 media regole 0.372 sui casi 0.445
+C 2023: positive 4/20 casi 99499 media regole -0.255 sui casi -0.123
+C 2024: positive 5/20 casi 105140 media regole -0.153 sui casi -0.224
+estrema FRCB~2257 2023-03-09->2023-03-13 entrata 105.4400 uscita 31.2100 grezzo prima 115.00 grezzo fine 31.21 netto -70.4
+estrema PE~4301 2020-03-04->2020-03-17 entrata 12.7800 uscita 4.8200 grezzo prima 12.75 grezzo fine 4.88 netto -62.3
+estrema PCG~4280 2019-01-09->2019-01-23 entrata 17.2300 uscita 7.8210 grezzo prima 17.56 grezzo fine 7.99 netto -54.7
+estrema W~5935 2020-03-19->2020-04-01 entrata 24.5200 uscita 48.2000 grezzo prima 24.92 grezzo fine 48.20 netto 96.4
+estrema FLNA~2201 2021-10-25->2021-11-05 entrata 45.6200 uscita 90.9100 grezzo prima 45.71 grezzo fine 90.91 netto 99.1
+estrema GME~2473 2021-02-26->2021-03-11 entrata 29.3700 uscita 65.0000 grezzo prima 108.73 grezzo fine 260.00 netto 121.1
+uscite senza barra [('MON~3701', '2018-06-15'), ('OAK~4085', '2019-10-01'), ('PLAN~4375', '2022-06-22'), ('NLSN~3927', '2022-10-19'), ('CLR~1280', '2022-11-28'), ('KRTX~3231', '2024-03-28')]
+media netta per operazione 0.165; senza le 20 migliori -0.035
+mattoni piu' usati {'5g_peggio_spy': 204, 'ibs<0.2': 75, 'adx>25': 75, '3giu': 52, 'spy<m200': 50, 'sotto_keltner': 50, 'vol<0.5x': 49, 'salto_giu': 48}
+uscite scelte {3: 150, 5: 110, 10: 80}

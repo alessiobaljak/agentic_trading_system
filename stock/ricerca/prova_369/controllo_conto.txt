@@ -1,0 +1,25 @@
+--- giornata 2022-02-15 (SPY venduto); sera prima: cassa 14317.87, SPY -12731.58, titoli 12566.73, conto 14153.02
+interessi 0.0283, prestito 1.0610, conto all'apertura 14184.44
+compro SE~4930 apertura 134.0100 importo 707.65 quote 5.28058 scarto 0.0002
+compro AFRM~147 apertura 45.0000 importo 707.65 quote 15.72558 scarto 0.0002
+apertura: SPY venduto portato a 32 quote a 443.73 (differenza -1331.19)
+vendo SNOW~5138 (comprato il 2022-02-02) chiusura 300.0000 valore 808.41 tasse 0.0171
+vendo U~5678 (comprato il 2022-02-02) chiusura 113.5800 valore 789.64 tasse 0.0174
+vendo META~3592 (comprato il 2022-02-09) chiusura 218.7400 valore 714.03 tasse 0.0153
+vendo APD~378 (comprato il 2022-02-09) chiusura 219.4400 valore 700.77 tasse 0.0149
+chiusura: SPY venduto portato a 25 quote a 446.10 (differenza 3122.70)
+rifatto a mano: cassa 14120.57, SPY -11152.50, titoli 11361.31, conto 14329.3764 | motore: 14329.3764 | differenza 0.000000 $
+--- giornata 2023-01-17 (SPY comprato); sera prima: cassa 0.00, SPY 5608.47, titoli 6578.45, conto 12186.92
+interessi 0.0000, prestito 0.0000, conto all'apertura 12329.24
+compro BAH~641 apertura 88.0200 importo 609.35 quote 6.92281 scarto 0.0005
+compro LHX~3339 apertura 182.9300 importo 609.35 quote 3.33103 scarto 0.0005
+compro K~3132 apertura 59.1600 importo 609.35 quote 10.29997 scarto 0.0005
+compro LDOS~3292 apertura 94.2100 importo 609.35 quote 6.46796 scarto 0.0005
+compro ACM~74 apertura 83.2200 importo 609.35 quote 7.32211 scarto 0.0005
+apertura: vendo SPY per 3048.93
+vendo WBA~5949 (comprato il 2023-01-03) chiusura 31.3300 valore 588.50 tasse 0.0149
+vendo MU~3786 (comprato il 2023-01-03) chiusura 55.9900 valore 689.32 tasse 0.0162
+vendo CF~1173 (comprato il 2023-01-03) chiusura 78.6700 valore 622.61 tasse 0.0140
+vendo CVS~1559 (comprato il 2023-01-12) chiusura 77.3200 valore 598.61 tasse 0.0135
+chiusura: compro SPY per 2497.62
+rifatto a mano: cassa 0.00, SPY 5052.32, titoli 7099.70, conto 12152.0194 | motore: 12152.0194 | differenza 0.000000 $
