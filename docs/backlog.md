@@ -1498,6 +1498,14 @@ Rapporto `audits/reports/2027-01-01-REVISIONE_AGENTI.md`. Rimandate apposta (un 
 * quanto consumano gli agenti delle tre sessioni: un conto il lunedì, prima di aumentare i giri dello scout;
 * la prova della fuga una volta al mese: la prima (1° gennaio) dice che le pagine dei fatti sono pulite, ma una sessione già aperta passa ai suoi agenti la versione di `CLAUDE.md` che aveva in memoria: dopo ogni riassunto si ricontrolla.
 
+### P88 — I conti paper al 200%, se il proprietario sceglie il 200% (progetto del 2 gennaio 2027, da fare entro domenica sera dopo la risposta)
+Tre conti nuovi nel gruppo `paper_mercato`, accanto agli altri: F5, F5 con la tendenza e il tetto, G1, con 1.000 USDT. Solo `bot/portafoglio/paper_come_demo.py`, niente in `demo_binance.py`:
+* una riga in `STRATEGIE` con la leva del conto; prima di ogni giro il conto scrive in `data/paper_mercato/` una copia della decisione alla sua leva e legge quella;
+* F5 e G1: pesi del paper (150% per lato) per 2/3. **F5 con il tetto no**: il tetto è il 50% del conto a qualunque leva (così è nella ricerca), quindi si parte da `paper_f5t.json` diviso 1,5 e si rifà `f5.tetto_per_moneta(pesi, 0.5, 1.0)`;
+* la copia porta lo stesso giorno della decisione e si scrive in un colpo solo; se la decisione manca o è rotta, nessuna copia nuova;
+* prima decisione lunedì 4 gennaio; test con le tre strategie, revisore, ok del proprietario al riavvio (mai fra le 23:30 e le 01:45 UTC);
+* `gate2/confronto_giorni.py` ha già `--leva 2`; in dashboard una riga «al 200%» accanto alla strategia, senza toccare lo storico.
+
 ### P87 — Prima di aprire il periodo chiuso della 357 (1° gennaio 2027)
 Solo se il proprietario dice di aprire: il programma `research/insieme/prova_357_chiuso.py` non avvisa se mancano candele orarie di F5 (togliendole a 10 monete fra le più tenute A va da 313% a 263% l'anno senza nessun messaggio). Da fare prima: contare il peso senza ore e il funding stimato e fermarsi sopra una soglia scritta prima; aggiungere le colonne al minuto e a 20 posizioni; consenso esplicito del proprietario scritto nel programma, non un ritocco al controllo.
 
