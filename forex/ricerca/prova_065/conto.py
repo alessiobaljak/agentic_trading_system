@@ -25,7 +25,7 @@ def registra(versione, stato, dettaglio=""):
     with open(REGISTRO, "a", encoding="utf-8") as f:
         if nuovo:
             f.write("ora_utc,versione,stato,commit,seme,dettaglio\n")
-        f.write(f"{pd.Timestamp.now(tz='UTC'):%Y-%m-%d %H:%M:%S},{versione},{stato},{commit},65,\"{dettaglio}\"\n")
+        f.write(f"{pd.Timestamp.now(tz='UTC'):%Y-%m-%d %H:%M:%S},{versione},{stato},{commit},65,\"ore del Giappone corrette; {dettaglio}\"\n")
 
 
 def cambi(c):
