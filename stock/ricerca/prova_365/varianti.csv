@@ -1,0 +1,54 @@
+versione,che cosa,annuo,discesa,sharpe_oltre_contanti,spy_annuo,punto1,formule_fondi
+A,giro 1 contro il caso,0.0472,-0.3515,0.256,0.1467,0,27
+B,giro 1 contro il caso,0.0369,-0.5075,0.186,0.1467,0,27
+C,giro 1 contro il caso,0.0456,-0.2138,0.318,0.1467,0,27
+A,giro 2 contro il caso,0.0918,-0.2116,0.587,0.1467,0,9
+B,giro 2 contro il caso,0.1049,-0.3094,0.506,0.1467,0,9
+C,giro 2 contro il caso,0.0721,-0.2010,0.542,0.1467,0,9
+A,giro 3 contro il caso,0.0744,-0.3759,0.413,0.1467,0,40
+B,giro 3 contro il caso,0.0712,-0.5175,0.328,0.1467,0,40
+C,giro 3 contro il caso,0.0598,-0.3759,0.377,0.1467,0,40
+A,giro 4 contro il caso,0.0723,-0.3237,0.444,0.1467,0,29
+B,giro 4 contro il caso,0.0748,-0.4546,0.364,0.1467,0,29
+C,giro 4 contro il caso,0.0575,-0.3237,0.400,0.1467,0,29
+A,giro 5 contro il caso,0.0783,-0.2602,0.450,0.1467,0,47
+B,giro 5 contro il caso,0.0790,-0.3700,0.365,0.1467,0,47
+C,giro 5 contro il caso,0.0594,-0.2602,0.388,0.1467,0,47
+A,giro 6 contro il caso,0.0768,-0.3594,0.451,0.1467,0,34
+B,giro 6 contro il caso,0.0781,-0.5249,0.367,0.1467,0,34
+C,giro 6 contro il caso,0.0523,-0.1937,0.358,0.1467,0,34
+A,giro 7 contro il caso,0.0793,-0.3524,0.483,0.1467,0,28
+B,giro 7 contro il caso,0.0850,-0.4893,0.405,0.1467,0,28
+C,giro 7 contro il caso,0.0571,-0.3524,0.366,0.1467,0,28
+A,giro 8 contro il caso,0.0828,-0.2221,0.594,0.1467,0,34
+B,giro 8 contro il caso,0.0954,-0.3272,0.511,0.1467,0,34
+C,giro 8 contro il caso,0.0468,-0.1308,0.380,0.1467,0,34
+A,giro 9 contro il caso,0.0872,-0.3153,0.522,0.1467,0,15
+B,giro 9 contro il caso,0.0959,-0.4549,0.445,0.1467,0,15
+C,giro 9 contro il caso,0.0612,-0.1827,0.440,0.1467,0,15
+A,giro 10 contro il caso,0.0621,-0.2676,0.385,0.1467,0,38
+B,giro 10 contro il caso,0.0625,-0.4131,0.311,0.1467,0,38
+C,giro 10 contro il caso,0.0578,-0.1414,0.456,0.1467,0,38
+A,giro 11 contro il caso,0.0842,-0.3263,0.522,0.1467,0,18
+B,giro 11 contro il caso,0.0912,-0.4558,0.437,0.1467,0,18
+A,giro 12 contro il caso,0.0718,-0.1988,0.560,0.1467,0,38
+B,giro 12 contro il caso,0.0806,-0.3031,0.469,0.1467,0,38
+A,giro 13 contro il caso,0.0523,-0.1966,0.375,0.1467,0,5
+B,giro 13 contro il caso,0.0536,-0.2984,0.299,0.1467,0,5
+A,giro 14 contro il caso,0.1076,-0.3310,0.640,0.1467,0,35
+B,giro 14 contro il caso,0.1215,-0.4631,0.545,0.1467,0,35
+A,giro 15 contro il caso,0.0828,-0.1890,0.604,0.1467,0,28
+B,giro 15 contro il caso,0.0955,-0.2866,0.519,0.1467,0,28
+A,giro 16 contro il caso,0.0646,-0.3232,0.390,0.1467,0,14
+B,giro 16 contro il caso,0.0663,-0.4535,0.324,0.1467,0,14
+A,giro 17 contro il caso,0.0818,-0.1399,0.626,0.1467,0,19
+B,giro 17 contro il caso,0.0986,-0.2093,0.560,0.1467,0,19
+A,giro 18 contro il caso,0.0500,-0.2890,0.292,0.1467,0,22
+B,giro 18 contro il caso,0.0454,-0.4142,0.226,0.1467,0,22
+A,giro 19 contro il caso,0.0774,-0.3200,0.480,0.1467,0,14
+B,giro 19 contro il caso,0.0835,-0.4481,0.404,0.1467,0,14
+A,giro 20 contro il caso,0.0808,-0.2673,0.535,0.1467,0,26
+B,giro 20 contro il caso,0.0883,-0.3966,0.446,0.1467,0,26
+A,versione,0.0537,-0.3120,0.366,0.1467,0,28
+B,versione,0.0566,-0.4385,0.305,0.1467,0,28
+C,versione,0.0355,-0.2343,0.233,0.1467,0,28
