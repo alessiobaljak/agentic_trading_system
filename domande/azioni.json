@@ -1,44 +1,25 @@
 {
  "nota": "Le domande della sessione «trading stock» per il proprietario, mostrate in dashboard («Domande per te»). Regole in domande/README.md. La tiene la sessione delle azioni.",
- "aggiornato": "2027-01-02T06:52:56Z",
+ "aggiornato": "2027-01-02T08:59:22Z",
  "domande": [
   {
-   "id": "regole-capitale",
-   "titolo": "Approvi le sei regole sul capitale delle azioni?",
-   "del": "2026-12-28",
-   "testo": "Dicono quando si cambia strategia e quando no, così non te lo chiediamo ogni volta.",
+   "id": "regole-capitale-2",
+   "titolo": "Approvi le regole sul capitale delle azioni, corrette?",
+   "del": "2027-01-02",
+   "testo": "Avevi chiesto se erano in conflitto con le regole comuni. Sì, in tre punti: li ho corretti. Ora dicono quando ti proponiamo un cambio, e decidi sempre tu.",
    "punti": [
-    "L'obiettivo è battere la borsa senza scendere di più, nei due periodi.",
-    "Sul demo solo codice rivisto e strategie non bocciate.",
-    "Parti uguali e fisse.",
-    "Si cambia solo per una bocciatura, un'esecuzione sbagliata, il controllo ogni tre mesi o una discesa di oltre 10 punti peggiore di quella della borsa negli stessi giorni.",
-    "Una parte propria a chi sta in contanti solo se il gruppo rende di più.",
-    "La notte fra azioni a zero finché non è provata, poi al massimo un quarto."
+    "Obiettivo: ogni anno in guadagno, ogni mese quando si può. Battere la borsa senza scendere di più è il confronto.",
+    "Nessuna strategia si accende sul demo, si spegne o si sostituisce senza il tuo sì.",
+    "Ti proponiamo un cambio solo per una bocciatura, un'esecuzione sbagliata, il controllo ogni tre mesi o una discesa di oltre 10 punti peggiore di quella della borsa negli stessi giorni.",
+    "Parti uguali e fisse da 10.000 $. Il conto «tutte insieme» ha le sue quote, scritte prima.",
+    "Chi sta quasi sempre in contanti ha una parte propria solo se il gruppo rende di più.",
+    "La notte fra azioni resta solo nel paper, come hai deciso il 31 dicembre."
    ],
    "consiglio": "Sì a tutte e sei.",
-   "seNo": "A ogni cambio te lo chiediamo.",
+   "seNo": "Vale già la regola comune: ogni cambio te lo chiediamo.",
    "opzioni": [
-    "Approvo le sei regole sul capitale delle azioni",
-    "No, avvisami solo se una strategia scende 10 punti più della borsa"
-   ]
-  },
-  {
-   "id": "feste-soldi-fermi",
-   "titolo": "Sul demo delle feste, metto i soldi fermi in un fondo che rende come i titoli di Stato a breve?",
-   "del": "2027-01-02",
-   "testo": "Le feste stanno fuori dalla borsa 64 giorni su 100, e in quei giorni i soldi non rendono niente. Li terrei nel fondo BOXX e lo venderei quando arriva la festa. Corretto il 2 gennaio: prima parlavo di titoli di Stato, ma il conto demo non paga le cedole e non avrebbero reso niente. BOXX mette gli interessi nel prezzo.",
-   "punti": [
-    "BOXX ha reso 5,0% nel 2023, 5,2% nel 2024, 4,3% nel 2025 e 3,9% nel 2026: come i titoli di Stato a 3 mesi.",
-    "Calcolo 2016-2026 con quel rendimento: 18,3% l'anno invece di 16,8% (la borsa 13,8%). Il fondo esiste da fine 2022: prima è un'ipotesi.",
-    "Mesi in guadagno: 66 su 100 invece di 53 (la borsa 69).",
-    "Discesa peggiore uguale: −27,5%. Il 2022 resta in perdita: −7,9% invece di −8,9%.",
-    "Il fondo usa opzioni sulla borsa americana per avere un rendimento fisso: il rischio è piccolo ma non zero. Soldi finti."
-   ],
-   "consiglio": "Sì: rende di più e il rischio cambia poco.",
-   "seNo": "Le feste continuano come oggi, con i soldi fermi che non rendono.",
-   "opzioni": [
-    "Sì, metti i soldi fermi delle feste nel fondo BOXX",
-    "No, lascia fermi i soldi delle feste"
+    "Approvo le regole sul capitale delle azioni, corrette",
+    "No, le riguardo più avanti"
    ]
   }
  ],
@@ -58,6 +39,20 @@
   }
  ],
  "risposte": [
+  {
+   "id": "regole-capitale",
+   "titolo": "Approvi le sei regole sul capitale delle azioni?",
+   "del": "2027-01-02",
+   "risposta": "Queste regole non vanno in conflitto con la regola generale impostate dalla sessione crypto?",
+   "fatto": "Sì, in tre punti: permettevano cambi senza chiederti, mettevano la borsa prima del guadagno di ogni anno, e lasciavano una porta aperta alla notte sul demo. Corrette e rimesse come domanda nuova."
+  },
+  {
+   "id": "feste-soldi-fermi",
+   "titolo": "Sul demo delle feste, metto i soldi fermi in un fondo che rende come i titoli di Stato a breve?",
+   "del": "2027-01-02",
+   "risposta": "Sì, metti i soldi fermi delle feste nel fondo BOXX",
+   "fatto": "Controllato dal revisore e installato sul conto demo il 2 gennaio. Lunedì 4 gennaio, quando finisce la finestra di Natale, vende lo SPY e compra circa 82 quote di BOXX."
+  },
   {
    "id": "quattro-o-regola",
    "titolo": "Tengo le quattro con un solo anno in perdita, o applico la regola alla lettera?",

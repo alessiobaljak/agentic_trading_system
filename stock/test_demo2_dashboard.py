@@ -222,3 +222,18 @@ def test_le_strategie_accese_dicono_il_loro_anno_in_perdita():
     notte = righe[("paper", "La notte con il modello")]
     assert all(abs(anno_di("176-notte", a) - float(notte[f"anno_{a}"])) < 1e-3 for a in range(2021, 2027))
     assert f"il 2022 (−{abs(anno_di('224-insieme', 2022)) * 100:.1f}%)".replace(".", ",") in elenco
+
+
+def test_la_pagina_conta_i_soldi_fermi_nel_fondo(tmp_path):
+    """2 gennaio 2027: senza il fondo il valore della parte sembrerebbe crollato a pochi dollari."""
+    parti = {x: {"simbolo": y, "capitale_iniziale": 10_000.0, "contanti": 10_000.0, "quote": 0.0} for x, y in E.STRATEGIE.items()}
+    parti["20-vigilia"].update(contanti=10.0, fermi=83.25)
+    E.scrivi_stato({"parti": parti, "pesi": {"20-vigilia": 0.0}, "giri": {"2027-01-04": {}}, "capitale_iniziale_conto": 100_000.0}, tmp_path / E.F_STATO.name)
+    righe = [{"data": "2027-01-04", "ora_ny": "15:43:00", "simbolo": x, "pesi": "20=0", "ordine": o, "stato": "filled", "prezzo_riferimento": p, "prezzo_eseguito": p,
+              "quantita_eseguita": q, "valore_conto": "100000"} for x, o, p, q in (("SPY", "sell 40", "500.0", "40"), ("BOXX", "buy 83.25", "120.0", "83.25"))]
+    E.scrivi_giornale(righe, tmp_path / E.F_GIORNALE.name)
+    d = D.costruisci(tmp_path, oggi=date(2027, 1, 5))
+    p = next(x for x in d["parti"] if x["numero"] == 20)
+    assert p["valore"] == 10_000.0 and not p["dentro"] and p["fondo"] == {"simbolo": "BOXX", "quote": 83.25, "valore": 9_990.0} and p["prestito"] == 0
+    assert "BOXX" in p["prossima"]["regola"] and [o["simbolo"] for o in d["ordini"]] == ["BOXX", "SPY"]
+    assert all(x["fondo"] is None for x in d["parti"] if x["numero"] != 20)

@@ -369,3 +369,18 @@ def test_librerie_con_versione_esatta():
     righe = [x for x in (QUI / "librerie.txt").read_text(encoding="utf-8").split("\n") if x and not x.startswith("#")]
     assert all(re.fullmatch(r"[a-z0-9.-]+==[0-9][\w.]*", x) for x in righe)
     assert {"numpy", "pandas", "scipy", "requests", "firebase-admin"} <= {x.split("==")[0] for x in righe}
+
+
+def test_il_fondo_dei_soldi_fermi_deve_tornare_con_il_conto(macchina, monkeypatch):
+    """2 gennaio 2027: le quote di BOXX delle parti contro quelle vere, come per lo SPY e l'IEF."""
+    s = SessioneFinta(ora="15:33:00")
+    parti = {x: {"simbolo": y, "capitale_iniziale": 10_000.0, "contanti": 10_000.0, "quote": 0.0} for x, y in E.STRATEGIE.items()}
+    parti["20-vigilia"].update(contanti=10.0, fermi=83.25)
+    stato = {"parti": parti, "impronta_conto": E.impronta_conto("PA2SECONDO"), "in_volo": {}}
+    assert V.controlla_conto(E.Alpaca(s), stato) == []             # il fondo non ferma il giro: lo SPY deve poter andare avanti
+    assert "il conto 0.0000" in E.fondo_non_torna(stato, 0.0) and E.fondo_non_torna(stato, 83.25) is None
+    (macchina["stato"] / "stato.json").write_text(json.dumps({**stato, "pesi": {}, "decisioni_56": {}, "giri": {}}))
+    monkeypatch.setattr(E, "PARCHEGGIANO", ("20-vigilia",))
+    monkeypatch.setattr(E, "quote_strategie", lambda dati, g, adesso, x: ({k: 0.0 for k in E.STRATEGIE}, ["finto"], {}, [], {}))
+    s.ora = "15:43:00"
+    assert _lancia(macchina, s) == V.CON_ALLARME and "BOXX" in _allarme(macchina) and not _post(s)

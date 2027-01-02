@@ -86,6 +86,8 @@ def demo2(righe: list[dict]) -> dict:
     contanti: dict[str, float] = {}
     fuori: dict[str, dict[str, float]] = {}
     for r in sorted(righe, key=lambda r: (r["data"], r["simbolo"])):
+        if r["simbolo"] == "BOXX" or not (r["prezzo_eseguito"] or r["prezzo_riferimento"]):      # i soldi fermi della 20 (2/1/2027): qui restano fra i contanti
+            continue
         prezzo = float(r["prezzo_eseguito"] or r["prezzo_riferimento"])
         for pezzo in r["quote_volute"].split("|"):
             n, q = pezzo.split("=")

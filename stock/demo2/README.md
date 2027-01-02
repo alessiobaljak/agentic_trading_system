@@ -1,5 +1,18 @@
 # Secondo conto demo: 20-vigilia (50-VIX9D, 56-incertezza, 88-IEF-fine-mese e 96-volatilità chiuse)
 
+> **2 gennaio 2027, «Sì, metti i soldi fermi delle feste nel fondo BOXX»** (il proprietario, dalla dashboard, 08:09 UTC). Quando la 20 è fuori dallo SPY, il 99,9% del valore della sua parte sta nel fondo **BOXX**
+> (`PARCHEGGIO`, `PARCHEGGIANO` in `esegui.py`): rende come i buoni del Tesoro a 3 mesi e mette gli interessi nel prezzo (il conto demo non paga cedole). Le regole della 20 non cambiano.
+> * **Ordine dei fatti nello stesso giro**: fine della festa, prima si vende lo SPY e poi, solo se la vendita è riuscita, si compra BOXX; inizio, prima si compra lo SPY (2 volte il valore della parte, fondo compreso) e poi si vende BOXX.
+> * **Mai a debito**: se lo SPY non è stato venduto il fondo non si compra. Differenze sotto 50 $: nessun ordine.
+> * **Il fondo non ferma lo SPY** (revisione `stock/revisioni/2027-01-02-demo2-boxx.md`). Prezzo mancante, o lontano oltre il 2% dall'ultimo saputo (`ultimi_prezzi` in `stato.json`): si usa l'ultimo saputo e quel giorno il fondo non si compra; il prezzo può avere fino a
+>   due ore (sullo IEX scambia poco, e si muove di circa 0,01% al giorno). Ordine sul fondo ancora in volo, rifiutato o aperto a mano, oppure quote che non tornano con il conto (venduto dal sito, diviso dal gestore): allarme, fondo fermo, SPY avanti. Per
+>   vendere tutto il fondo il suo prezzo non serve.
+> * **Vendita eseguita in parte e poi chiusa** (SPY o fondo): le quote rimaste restano alla strategia, si incassa solo il venduto, e il resto si vende al giro dopo. Prima si perdevano.
+> * **Non si torna a mano a una versione di prima** finché la parte ha BOXX: quella conterebbe solo i contanti (circa 10 $). Prima si fa vendere il fondo (togliere la 20 da `PARCHEGGIANO`).
+> * Nello stato la parte ha il campo `fermi` (quote di BOXX; assente = zero). La strategia chiusa vende anche il fondo. Le altre strategie non lo usano mai.
+> * Nello stesso gruppo: **l'IEF senza prezzo non ferma più lo SPY** quando nessuno lo tiene (backlog del 31/12).
+> * Passato 2016 - 11/12/2026: 18,3% l'anno invece di 16,8%, discesa uguale (−27,5%), 66 mesi in guadagno su 100 invece di 53 (`stock/STATO.md`, 2/1/2027; prima di fine 2022 il fondo non esisteva).
+
 > **31 dicembre 2026, «Ok solo queste 4»** (il proprietario, con davanti gli anni in perdita di ognuna): restano accese la 20 qui, la regola sul VIX sul primo demo, la 176 e il conto insieme 224 nel
 > paper. La 50 e la 96 sono in `CHIUSE`: a leva 2 perdono nel 2018 e nel 2022, la 50 anche nel 2026 (`stock/paper/CONFRONTO_SPY.md`); la 20 perde solo nel 2022 (−8,9%) ed è un'eccezione decisa da lui.
 > Il Cboe e la FRED non servono più; lo SPY e l'IEF di Yahoo si scaricano ancora per il calendario e la misura del giornale. Sulla macchina vale da quando il proprietario rilancia l'installatore.
@@ -87,7 +100,7 @@ python3 -m pytest stock/demo2 -q        # test senza rete
 * **Subito prima dell'ordine** si rileggono orologio, posizione e interruttore: se la finestra è scaduta durante lo scarico dei dati, niente.
 * **Ordine in volo**: prima di mandarlo si salva su disco (`in_volo` in `stato.json`); al giro dopo si cerca con l'id del cliente e si chiude
   (parti e riga del giornale). Giornale, stato e `STATO_DEMO2.md` si scrivono con file temporaneo e rinomina, prima il giornale e poi lo stato.
-* Simboli in una lista chiusa (`SIMBOLI = ("SPY", "IEF")`): ogni altro simbolo è rifiutato prima di qualsiasi chiamata.
+* Simboli in una lista chiusa (`SIMBOLI = ("SPY", "IEF", "BOXX")`): ogni altro simbolo è rifiutato prima di qualsiasi chiamata.
 * Niente corti; leva al massimo 2 sul valore di ogni parte (`LEVA`, e `LEVA_MASSIMA` = 2 anche se qualcuno alzasse `LEVA`: di notte Alpaca
   non dà di più); gli acquisti dei due simboli insieme al massimo il 99,5% del **potere d'acquisto della notte** di Alpaca
   (`regt_buying_power`, 2 × patrimonio − posizioni), o del contante se Alpaca non lo dà; una vendita non supera mai la posizione (la vendita

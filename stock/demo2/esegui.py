@@ -4,6 +4,9 @@
 ogni parte tiene il suo simbolo a LEVA 2: quote = peso x 2 x valore della parte / prezzo. Il prestito e' virtuale: le parti investite hanno i
 contanti sotto zero, e il debito del gruppo (quanto i contanti delle cinque parti insieme sono sotto zero) paga il 6,75% l'anno su 360 giorni,
 come nelle prove (`stock/README.md`); sul conto di Alpaca i 50.000 $ che le parti non usano coprono quasi sempre l'esposizione.
+Dal 2/1/2027 («Sì, metti i soldi fermi delle feste nel fondo BOXX») la 20, quando e' fuori dallo SPY, tiene i suoi contanti nel fondo BOXX
+(PARCHEGGIO): rende come i buoni del Tesoro a 3 mesi e mette gli interessi nel prezzo (il conto demo non paga cedole). Prima si chiude la posizione nello
+SPY e poi si parcheggia; prima si compra lo SPY e poi si vende il fondo. Mai a debito, e un guaio sul fondo non ferma lo SPY.
 
     python3 -m stock.demo2.esegui            # un giro (pensato per le 15:40 di New York dei giorni di borsa): al massimo un ordine per simbolo
     python3 -m stock.demo2.esegui --prova    # calcola tutto e stampa cosa farebbe: nessun ordine, nessun file scritto
@@ -18,6 +21,7 @@ altro indirizzo di Alpaca (in particolare quello dei soldi veri) e' rifiutato ne
 from __future__ import annotations
 
 import argparse
+import copy
 import csv
 import hashlib
 import json
@@ -45,7 +49,8 @@ INDIRIZZO_DEMO = "https://paper-api.alpaca.markets"     # l'UNICO conto su cui s
 INDIRIZZO_DATI = "https://data.alpaca.markets"
 HOST_PERMESSI = {"paper-api.alpaca.markets", "data.alpaca.markets"}
 HOST_VIETATO = "api.alpaca.markets"                     # soldi veri: rifiutato sempre
-SIMBOLI = ("SPY", "IEF")                                # lista chiusa: ogni altro simbolo e' rifiutato
+PARCHEGGIO = "BOXX"                                     # il fondo dei soldi fermi (proprietario, 2/1/2027, domanda «feste-soldi-fermi»)
+SIMBOLI = ("SPY", "IEF", PARCHEGGIO)                    # lista chiusa: ogni altro simbolo e' rifiutato. Il fondo per ultimo: si decide dopo lo SPY
 CAPITALE_PARTE = 10_000.0                               # parte fissa di ogni strategia al primo giro (USD); il resto del conto non si usa
 LEVA = 2.0                                              # 21/12, «Prepara demo leva 2»: esposizione = peso x LEVA x valore della parte
 LEVA_MASSIMA = 2.0                                      # Alpaca: di notte al massimo 2 volte (Reg T); mai di piu', qualunque cosa dica LEVA
@@ -61,11 +66,19 @@ ATTESA_ESECUZIONE_S = 60
 PASSO_ATTESA_S = 2
 TIMEOUT_S = 30
 PREZZO_VECCHIO_MIN = 10                                 # un prezzo di riferimento piu' vecchio di 10 minuti blocca l'ordine
+PREZZO_VECCHIO_FONDO_MIN = 120                          # il fondo sullo IEX scambia poco ma si muove di circa 0,01% al giorno: bastano due ore
+PREZZO_FONDO_NOTO = {"prezzo": 119.69, "del": "2026-12-31"}   # l'ultimo scambio visto prima di partire: il primo prezzo letto si confronta con questo
+SCARTO_PREZZO_FONDO = 0.02                              # un prezzo piu' lontano di cosi' dall'ultimo saputo (piu' 0,05% al giorno passato) e' sbagliato
+TOLLERANZA_FONDO = 0.001                                # quote del fondo: parti contro conto
+QUOTA_FONDO = Decimal("0.999")                          # del valore della parte: lo scarto dell'ordine a mercato non la porta a debito
+SCARTO_FONDO_USD = 50.0                                 # sotto questa differenza il fondo gia' comprato non si tocca (niente ordini di pochi dollari)
 PREFISSO_ID = "demo2-"
 TERMINALI = {"filled", "canceled", "expired", "rejected", "done_for_day", "replaced"}
 
 STRATEGIE = {"20-vigilia": "SPY", "50-VIX9D": "SPY", "56-incertezza": "SPY", "88-IEF-fine-mese": "IEF", "96-volatilità": "SPY"}
-assert set(STRATEGIE.values()) <= set(SIMBOLI)
+assert set(STRATEGIE.values()) <= set(SIMBOLI) - {PARCHEGGIO}
+PARCHEGGIANO = ("20-vigilia",)                          # solo le strategie per cui il proprietario ha detto si'
+assert set(PARCHEGGIANO) <= set(STRATEGIE)
 # Strategie chiuse dal proprietario, con il giorno. Restano nello stato (la storia non si perde) ma valgono sempre zero: al primo giro vendono tutto e
 # poi non comprano più; non si scaricano i dati che servono solo a loro; quando sono vuote i loro contanti non entrano nel prestito del gruppo.
 # 56: «Togli la 56» (23/12/2026), dopo il FAIL di stock/revisioni/2026-12-23-prove-020-050-056-096.md.
@@ -103,8 +116,66 @@ def di(simbolo: str) -> list:
     return [s for s, x in STRATEGIE.items() if x == simbolo]
 
 
+def fermi(parte: dict) -> float:
+    """Le quote del fondo dei soldi fermi tenute da una parte (zero negli stati scritti prima del 2/1/2027)."""
+    return float(parte.get("fermi", 0.0))
+
+
 def chiusa_e_vuota(s: str, parte: dict) -> bool:
-    return s in CHIUSE and abs(float(parte["quote"])) <= 1e-9
+    return s in CHIUSE and abs(float(parte["quote"])) <= 1e-9 and abs(fermi(parte)) <= 1e-9
+
+
+def campo_di(simbolo: str) -> str:
+    """Dove una parte tiene quel simbolo: «fermi» per il fondo, «quote» per il simbolo della strategia."""
+    return "fermi" if simbolo == PARCHEGGIO else "quote"
+
+
+def quote_delle_parti(parti: dict, simbolo: str) -> float:
+    """La somma delle quote di `simbolo` tenute dalle parti: deve tornare con la posizione vera del conto."""
+    chi = parti if simbolo == PARCHEGGIO else [s for s in di(simbolo) if s in parti]
+    return sum(float(parti[s].get(campo_di(simbolo), 0.0)) for s in chi)
+
+
+def serve(simbolo: str, parti: dict, posizioni: dict) -> bool:
+    """Senza il prezzo di `simbolo` il giro non si puo' fare: qualcuno lo tiene o lo puo' comprare. Lo SPY sempre; l'IEF solo se la sua strategia e'
+    aperta o ne resta; il fondo mai (se il suo prezzo manca si usa l'ultimo saputo e oggi non si ordina)."""
+    if simbolo == PARCHEGGIO:
+        return False
+    return simbolo == "SPY" or abs(posizioni.get(simbolo, 0.0)) > 1e-9 or any(not chiusa_e_vuota(s, parti[s]) for s in di(simbolo))
+
+
+def fondo_non_torna(stato: dict, posizione: float) -> str | None:
+    """Il fondo delle parti contro quello del conto (venduto a mano, diviso dal gestore). Ferma solo il fondo, con un allarme; lo SPY va avanti."""
+    if PARCHEGGIO in (stato.get("in_volo") or {}):
+        return None
+    parti = quote_delle_parti(stato.get("parti") or {}, PARCHEGGIO)
+    if abs(parti - posizione) <= TOLLERANZA_FONDO:
+        return None
+    return f"{PARCHEGGIO}: le parti hanno {parti:.4f} quote, il conto {posizione:.4f}: il fondo resta fermo finche' non torna (lo SPY va avanti)"
+
+
+def prezzo_noto(noti, simbolo: str) -> dict | None:
+    """L'ultimo prezzo saputo di `simbolo` scritto nello stato, o None se manca o e' illeggibile (uno stato rovinato qui non deve fermare lo SPY)."""
+    try:
+        x = noti[simbolo]
+        p = {"prezzo": float(x["prezzo"]), "del": str(pd.Timestamp(x["del"]).date())}
+        return p if p["prezzo"] > 0 and math.isfinite(p["prezzo"]) else None
+    except (KeyError, TypeError, ValueError, IndexError):
+        return None
+
+
+def controlla_prezzo_fondo(prezzo: float, noto: dict | None, g: pd.Timestamp) -> None:
+    """Il valore della parte, e quindi quanto SPY si compra, dipende dal prezzo del fondo: un numero strano si tratta come mancante (revisione del 2/1/2027)."""
+    noto = noto or PREZZO_FONDO_NOTO
+    giorni = max((g - pd.Timestamp(noto["del"])).days, 0)
+    if abs(prezzo / noto["prezzo"] - 1) > SCARTO_PREZZO_FONDO + 0.0005 * giorni:
+        raise ValueError(f"{prezzo:g} troppo lontano da {noto['prezzo']:g} del {noto['del']}")
+
+
+def simboli_del_giro(parti: dict, posizioni: dict) -> tuple:
+    """Il fondo entra nel giro solo se una strategia puo' usarlo o ce n'e' ancora."""
+    con_fondo = bool(PARCHEGGIANO) or posizioni.get(PARCHEGGIO, 0.0) != 0 or any(fermi(p) != 0 for p in parti.values())
+    return tuple(s for s in SIMBOLI if s != PARCHEGGIO or con_fondo)
 
 
 def fonti_utili() -> set:
@@ -189,7 +260,7 @@ class Alpaca:
         return float(j["trade"]["p"]), (pd.Timestamp(ora) if ora else None)
 
     def ordina(self, simbolo: str, quantita: str, lato: str, id_cliente: str) -> dict:
-        """L'UNICO ordine che questo modulo sa mandare: SPY o IEF, a mercato, valido per il giorno («day», mai «cls»: le frazioni Alpaca le
+        """L'UNICO ordine che questo modulo sa mandare: SPY, IEF o il fondo BOXX, a mercato, valido per il giorno («day», mai «cls»: le frazioni Alpaca le
         accetta solo a mercato «day» in orario di borsa), quantita' frazionaria come testo, positiva, al massimo 9 decimali."""
         controlla_simbolo(simbolo)
         if lato not in ("buy", "sell") or not quantita_valida(quantita):
@@ -466,8 +537,13 @@ def parti_iniziali(valore_conto: float) -> dict:
     return {s: {"simbolo": x, "capitale_iniziale": CAPITALE_PARTE, "contanti": CAPITALE_PARTE, "quote": 0.0} for s, x in STRATEGIE.items()}
 
 
-def valore_parte(p: dict, prezzo: float) -> float:
-    return p["contanti"] + p["quote"] * prezzo
+def valore_parte(p: dict, prezzo: float, prezzo_fondo: float | None = None) -> float:
+    """Contanti, quote del simbolo e quote del fondo dei soldi fermi. Se la parte ha del fondo il suo prezzo e' obbligatorio: senza, il valore sarebbe
+    troppo basso e si comprerebbe la quantita' sbagliata."""
+    f = fermi(p)
+    if abs(f) > 1e-9 and not (prezzo_fondo and math.isfinite(prezzo_fondo) and prezzo_fondo > 0):
+        raise Rifiuto(f"manca il prezzo di {PARCHEGGIO} e la parte ne ha {f:g} quote")
+    return p["contanti"] + p["quote"] * prezzo + (f * prezzo_fondo if f else 0.0)
 
 
 def interessi(parti: dict, giorni: int) -> tuple[dict, float]:
@@ -512,18 +588,18 @@ def piano(parti: dict, pesi: dict, prezzi: dict, pos_prima: dict, potere: float,
     numero). Limiti: niente corti; leva al massimo LEVA sul valore di ogni parte (21/12); gli acquisti di tutti i simboli insieme al massimo il
     99,5% di `potere` (il potere d'acquisto della notte di Alpaca, o il contante se Alpaca non lo da'); valore di un ordine
     <= TETTO_ORDINE * conto; una differenza sotto MINIMO_ORDINE_USD non si ordina (tranne la vendita di tutto). `qta` = quantita' dell'ordine
-    come testo ("" se nessun ordine), `diff` con il segno, `finale` = posizione dopo l'ordine."""
+    come testo ("" se nessun ordine), `diff` con il segno, `finale` = posizione dopo l'ordine. Il fondo dei soldi fermi non e' qui: `piano_fondo`."""
     if not (valore_conto > 0):
         raise Rifiuto("valore del conto non positivo")
     resto = max(potere, 0.0) * MARGINE_ACQUISTO
     out = {}
-    for sim in SIMBOLI:
+    for sim in (s for s in SIMBOLI if s != PARCHEGGIO):
         prezzo = prezzi[sim]
         if not (prezzo > 0 and math.isfinite(prezzo)):
             raise Rifiuto(f"prezzo di {sim} non valido")
         vol, tagliate = {}, []
         for s in di(sim):
-            tetto_parte = min(LEVA, LEVA_MASSIMA) * max(valore_parte(parti[s], prezzo), 0.0) / prezzo
+            tetto_parte = min(LEVA, LEVA_MASSIMA) * max(valore_parte(parti[s], prezzo, prezzi.get(PARCHEGGIO)), 0.0) / prezzo
             if s in ferme:
                 # revisione del 21/12, Alto 1: una parte ferma tiene le sue quote ma mai oltre LEVA volte il suo valore (a leva 2 i suoi
                 # contanti sono sotto zero, e ogni discesa alzerebbe la sua leva): vende solo l'eccesso, non compra mai
@@ -534,62 +610,120 @@ def piano(parti: dict, pesi: dict, prezzi: dict, pos_prima: dict, potere: float,
             else:
                 vol[s] = min(max(pesi[s], 0.0), 1.0) * tetto_parte
         somma = sum(vol.values())
-        voluta = per_difetto(somma)
-        note = []
-        try:
-            pp = Decimal(str(pos_prima[sim]))
-        except InvalidOperation:
-            raise Rifiuto(f"posizione di {sim} illeggibile: {pos_prima[sim]!r}") from None
-        if not pp.is_finite() or pp < 0:
-            raise Rifiuto(f"posizione di {sim} non valida ({pos_prima[sim]}): mai corti")
-        if pp and pp.normalize().as_tuple().exponent < -9:
-            raise Rifiuto(f"posizione di {sim} con piu' di 9 decimali ({pos_prima[sim]}): Alpaca non accetterebbe la vendita esatta")
-        tutto = voluta == 0 and pp > 0
-        if tutto:
-            diff = -pp                                        # vendita di tutta la posizione, quantita' esatta
-        elif voluta > pp:
-            diff = (voluta - pp).quantize(PASSO, rounding=ROUND_DOWN)
-            massimo = per_difetto(resto / prezzo)
-            if diff > massimo:
-                note.append(f"{sim}: limite del potere d'acquisto della notte: {testo_quantita(diff)} -> {testo_quantita(massimo)}")
-                diff = massimo
-        else:
-            diff = -((pp - voluta).quantize(PASSO, rounding=ROUND_DOWN))   # vendita parziale per difetto: resta >= la somma voluta
-        tetto = per_difetto(TETTO_ORDINE * valore_conto / prezzo)
-        if abs(diff) > tetto:
-            note.append(f"{sim}: tetto dell'ordine ({TETTO_ORDINE:.0%} del conto): {testo_quantita(abs(diff))} -> {testo_quantita(tetto)}")
-            diff, tutto = (tetto if diff > 0 else -tetto), False
-        if diff and not tutto and float(abs(diff)) * prezzo < MINIMO_ORDINE_USD:
-            note.append(f"{sim}: differenza di {testo_quantita(abs(diff))} quote (sotto {MINIMO_ORDINE_USD:.0f} $): nessun ordine")
-            diff = Decimal(0)
-        if pp + diff < 0:                                     # mai corti
-            diff = -pp
-        finale = pp + diff
+        voluta, diff, finale, note = quantita_ordine(sim, somma, pos_prima[sim], prezzo, resto, valore_conto)
         resto -= max(float(diff), 0.0) * prezzo
         if tagliate:
             note.append(f"{sim}: ferme oltre {min(LEVA, LEVA_MASSIMA):g} volte il loro valore: {', '.join(tagliate)} vendono l'eccesso")
-        out[sim] = {"volute": vol, "somma": somma, "voluta": float(voluta), "finale": float(finale), "diff": float(diff), "tagliate": tagliate,
-                    "qta": testo_quantita(abs(diff)) if diff else "", "lato": "buy" if diff > 0 else "sell" if diff < 0 else "",
-                    "note": note}
+        out[sim] = _voce(vol, somma, voluta, diff, finale, tagliate, note)
     return out
 
 
-def ripartisci(parti: dict, volute: dict, q_dopo: float, prezzo: float, fisse=()) -> list:
+def _voce(vol: dict, somma: float, voluta: Decimal, diff: Decimal, finale: Decimal, tagliate: list, note: list) -> dict:
+    return {"volute": vol, "somma": somma, "voluta": float(voluta), "finale": float(finale), "diff": float(diff), "tagliate": tagliate,
+            "qta": testo_quantita(abs(diff)) if diff else "", "lato": "buy" if diff > 0 else "sell" if diff < 0 else "", "note": note}
+
+
+def piano_fondo(parti: dict, pesi: dict, prezzi: dict, pos_fondo, potere: float, valore_conto: float, ferme=()) -> dict:
+    """Il fondo dei soldi fermi, da chiamare DOPO gli ordini sullo SPY, con le parti gia' aggiornate. Una strategia di PARCHEGGIANO fuori dal mercato (peso
+    zero) e davvero vuota (nessuna quota del suo simbolo) tiene nel fondo QUOTA_FONDO del suo valore, mai piu' dei soldi che ha; se ha ancora quote
+    (vendita non riuscita o in volo) non compra il fondo. Dentro il mercato (peso 1), o chiusa: zero. Ferma oggi: tiene quello che ha. Chi non e' in
+    PARCHEGGIANO vende quello che ha. Differenze sotto SCARTO_FONDO_USD: niente."""
+    prezzo = prezzi.get(PARCHEGGIO)
+    if not (prezzo and prezzo > 0 and math.isfinite(prezzo)):
+        raise Rifiuto(f"prezzo di {PARCHEGGIO} non valido")
+    vol, note = {}, []
+    for s, p in parti.items():
+        tiene = max(fermi(p), 0.0)
+        vol[s] = 0.0
+        if s not in PARCHEGGIANO or s in CHIUSE:
+            continue
+        if s in ferme:
+            vol[s] = tiene
+        elif pesi[s] <= 0:
+            if abs(float(p["quote"])) > 1e-9:
+                vol[s] = tiene
+                note.append(f"{PARCHEGGIO}: {s} ha ancora {p['quote']:g} quote di {p['simbolo']}: i soldi si parcheggiano al prossimo giro")
+            else:
+                vol[s] = max(valore_parte(p, prezzi[p["simbolo"]], prezzo), 0.0) * float(QUOTA_FONDO) / prezzo
+                if tiene > 0 and abs(vol[s] - tiene) * prezzo < SCARTO_FONDO_USD:
+                    vol[s] = tiene
+    somma = sum(vol.values())
+    resto = max(potere, 0.0) * MARGINE_ACQUISTO
+    voluta, diff, finale, n = quantita_ordine(PARCHEGGIO, somma, pos_fondo, prezzo, resto, valore_conto)
+    return _voce(vol, somma, voluta, diff, finale, [], note + n)
+
+
+def fondo_sicuro(parti: dict, *argomenti) -> tuple[dict, str | None]:
+    """`piano_fondo`, ma un suo rifiuto non ferma lo SPY: ognuno tiene il fondo che ha, nessun ordine, e il motivo si scrive."""
+    try:
+        return piano_fondo(parti, *argomenti), None
+    except (Rifiuto, ArithmeticError, KeyError, TypeError, ValueError) as e:
+        tiene = {s: fermi(p) for s, p in parti.items()}
+        somma = sum(tiene.values())
+        return (_voce(tiene, somma, per_difetto(somma), Decimal(0), Decimal(repr(somma)), [], []),
+                f"{PARCHEGGIO}: conto dei soldi fermi non riuscito ({str(e)[:150]}): oggi il fondo resta com'e'")
+
+
+def quantita_ordine(sim: str, somma: float, pos, prezzo: float, resto: float, valore_conto: float) -> tuple[Decimal, Decimal, Decimal, list]:
+    """Da quante quote si vogliono (`somma`) a quante se ne ordinano, con tutti i limiti scritti in `piano`. Ritorna (voluta, differenza con il segno,
+    posizione dopo l'ordine, note)."""
+    voluta = per_difetto(somma)
+    note = []
+    try:
+        pp = Decimal(str(pos))
+    except InvalidOperation:
+        raise Rifiuto(f"posizione di {sim} illeggibile: {pos!r}") from None
+    if not pp.is_finite() or pp < 0:
+        raise Rifiuto(f"posizione di {sim} non valida ({pos}): mai corti")
+    if pp and pp.normalize().as_tuple().exponent < -9:
+        raise Rifiuto(f"posizione di {sim} con piu' di 9 decimali ({pos}): Alpaca non accetterebbe la vendita esatta")
+    tutto = voluta == 0 and pp > 0
+    if tutto:
+        diff = -pp                                        # vendita di tutta la posizione, quantita' esatta
+    elif voluta > pp:
+        diff = (voluta - pp).quantize(PASSO, rounding=ROUND_DOWN)
+        massimo = per_difetto(resto / prezzo)
+        if diff > massimo:
+            note.append(f"{sim}: limite del potere d'acquisto della notte: {testo_quantita(diff)} -> {testo_quantita(massimo)}")
+            diff = massimo
+    else:
+        diff = -((pp - voluta).quantize(PASSO, rounding=ROUND_DOWN))   # vendita parziale per difetto: resta >= la somma voluta
+    tetto = per_difetto(TETTO_ORDINE * valore_conto / prezzo)
+    if abs(diff) > tetto:
+        note.append(f"{sim}: tetto dell'ordine ({TETTO_ORDINE:.0%} del conto): {testo_quantita(abs(diff))} -> {testo_quantita(tetto)}")
+        diff, tutto = (tetto if diff > 0 else -tetto), False
+    if diff and not tutto and float(abs(diff)) * prezzo < MINIMO_ORDINE_USD:
+        note.append(f"{sim}: differenza di {testo_quantita(abs(diff))} quote (sotto {MINIMO_ORDINE_USD:.0f} $): nessun ordine")
+        diff = Decimal(0)
+    if pp + diff < 0:                                     # mai corti
+        diff = -pp
+    finale = pp + diff
+    return voluta, diff, finale, note
+
+
+def ripartisci(parti: dict, volute: dict, q_dopo: float, prezzo: float, fisse=(), campo: str = "quote") -> list:
     """Le parti di un simbolo tengono le loro quote volute scalate perche' la somma sia la posizione vera dopo l'ordine; la differenza di quote
     si paga al prezzo dato (eseguito, o di riferimento se non serviva un ordine). Le parti in `fisse` (strategie ferme oggi) tengono le loro
-    quote e i resti degli arrotondamenti vanno alle altre; se le altre sono tutte a zero si scala tutto. Ritorna le note."""
+    quote e i resti degli arrotondamenti vanno alle altre; se le altre sono tutte a zero si scala tutto. `campo`: «quote», o «fermi» per il fondo
+    dei soldi fermi. Ritorna le note."""
     fermi = {s: v for s, v in volute.items() if s in fisse}
     liberi = {s: v for s, v in volute.items() if s not in fisse}
     resto, somma = q_dopo - sum(fermi.values()), sum(liberi.values())
     if fermi and (somma <= 0 or resto < 0):
         fermi, liberi, resto, somma = {}, dict(volute), q_dopo, sum(volute.values())
-    k = resto / somma if somma > 0 else 0.0
     note = []
     if somma <= 0 and resto > 1e-9:
-        note.append(f"posizione vera {q_dopo:g} con tutte le parti a zero: non assegnata alle parti")
+        # vendita di tutto eseguita in parte: quello che resta e' ancora di chi l'aveva, e si incassa solo il venduto (revisione del 2/1/2027, Alto 2)
+        avevano = {s: max(float(parti[s].get(campo, 0.0)), 0.0) for s in liberi}
+        if sum(avevano.values()) > 0:
+            liberi, somma = avevano, sum(avevano.values())
+            note.append(f"vendita eseguita in parte: {resto:g} quote restano a chi le aveva")
+        else:
+            note.append(f"posizione vera {q_dopo:g} con tutte le parti a zero: non assegnata alle parti")
+    k = resto / somma if somma > 0 else 0.0
     for s, v in {**fermi, **{s: v * k for s, v in liberi.items()}}.items():
-        parti[s]["contanti"] -= (v - parti[s]["quote"]) * prezzo
-        parti[s]["quote"] = v
+        parti[s]["contanti"] -= (v - float(parti[s].get(campo, 0.0))) * prezzo
+        parti[s][campo] = v
     return note
 
 
@@ -646,13 +780,14 @@ def completa_chiusure(righe: list, dati: dict, adesso: datetime) -> None:
 
 def scrivi_md(righe_giro: list, parti: dict, prezzi: dict, pesi: dict, note: list, f: Path = F_STATO_MD) -> None:
     r0 = righe_giro[0]
-    p = "\n".join(f"| {s}{' (chiusa)' if s in CHIUSE else ''} | {x} | {pesi[s]:.0f} | {parti[s]['quote']:.4f} | {valore_parte(parti[s], prezzi[x]):,.2f} | "
-                  f"{parti[s]['capitale_iniziale']:,.2f} |" for s, x in STRATEGIE.items())
+    p = "\n".join(f"| {s}{' (chiusa)' if s in CHIUSE else ''} | {x} | {pesi[s]:.0f} | {parti[s]['quote']:.4f} | {fermi(parti[s]):.4f} | "
+                  f"{valore_parte(parti[s], prezzi[x], prezzi.get(PARCHEGGIO)):,.2f} | {parti[s]['capitale_iniziale']:,.2f} |" for s, x in STRATEGIE.items())
     o = "\n".join(f"* **{r['simbolo']}**: voluta {r['quantita_voluta']}, prima {r['posizione_prima']}, ordine {r['ordine']} (stato: **{r['stato']}**), "
                   f"prezzo di riferimento {r['prezzo_riferimento']}, eseguito {r['prezzo_eseguito'] or '-'}." for r in righe_giro)
     testo = (f"# Secondo conto demo: stato del giro\n\nGiro del **{r0['data']}** alle {r0['ora_ny']} di New York "
              f"({r0['minuti_alla_chiusura']} minuti alla chiusura). Scritto da `python3 -m stock.demo2.esegui`.\n\n"
-             f"| strategia | simbolo | peso | quote tenute | valore della parte | capitale iniziale |\n|---|---|---|---|---|---|\n{p}\n\n"
+             f"| strategia | simbolo | peso | quote tenute | soldi fermi: quote di {PARCHEGGIO} | valore della parte | capitale iniziale |\n"
+             f"|---|---|---|---|---|---|---|\n{p}\n\n"
              f"{o}\n* Valore del conto: {r0['valore_conto']} USD (ogni parte parte da {CAPITALE_PARTE:,.0f} $ e tiene il suo simbolo a leva "
              f"{LEVA:g}: fino a {LEVA:g} volte il suo valore; il prestito e' virtuale, al {TASSO_PRESTITO:.2%} l'anno, gia' tolto dai contanti "
              f"delle parti; il resto del conto non si usa).\n\nNote:\n" + "\n".join(f"* {n}" for n in note) + "\n")
@@ -748,7 +883,7 @@ def giro(prova: bool = False, cliente: Alpaca | None = None, dati: dict | None =
     conto = cliente.leggi("/v2/account")
     posizioni = cliente.leggi("/v2/positions")
     valore_conto, contante = float(conto["equity"]), float(conto["cash"])
-    note, rifiuti, blocchi = [], [], []
+    note, rifiuti, blocchi, guai_fondo = [], [], [], []
     try:
         potere = float(conto["regt_buying_power"])                # di notte: 2 x patrimonio - posizioni (Reg T)
         if not math.isfinite(potere):
@@ -815,11 +950,12 @@ def giro(prova: bool = False, cliente: Alpaca | None = None, dati: dict | None =
             q = _esito(rv, o)
             if q > 0:
                 note += ripartisci(parti, volo["volute"], volo["pos_prima"] + (q if volo["lato"] == "buy" else -q), float(o["filled_avg_price"]),
-                                   volo.get("ferme", ()))
+                                   volo.get("ferme", ()), campo_di(sim))
             note.append(f"ordine in volo {volo['id_cliente']}: {o.get('status')}, eseguite {q:g} (chiuso a questo giro)")
         else:
             chiuso = False
-            blocchi.append(f"ordine in volo {volo['id_cliente']} ancora «{o.get('status')}»")
+            motivo = f"ordine in volo {volo['id_cliente']} ancora «{o.get('status')}»"
+            (guai_fondo if sim == PARCHEGGIO else blocchi).append(motivo)      # un ordine sul fondo non ferma lo SPY (revisione del 2/1/2027, Alto 1)
         if chiuso:
             del stato["in_volo"][sim]
             rv["note"] = (rv.get("note", "") + " | chiuso al giro dopo").strip(" |")
@@ -828,9 +964,29 @@ def giro(prova: bool = False, cliente: Alpaca | None = None, dati: dict | None =
     dati = dati if dati is not None else scarica_dati()
     pesi, n, nuove56, errori, ferme = quote_strategie(dati, g, adesso, stato)
     note += n
-    prezzi, ore_prezzo = {}, {}
-    for sim in SIMBOLI:
-        prezzi[sim], ore_prezzo[sim] = cliente.ultimo_prezzo(sim)
+    simboli = simboli_del_giro(parti, pos_f)
+    prezzi, ore_prezzo, senza_prezzo = {}, {}, {}
+    if not isinstance(stato.get("ultimi_prezzi"), dict):
+        stato["ultimi_prezzi"] = {}
+    noti = stato["ultimi_prezzi"]
+    for sim in simboli:
+        try:
+            prezzi[sim], ore_prezzo[sim] = cliente.ultimo_prezzo(sim)
+            if not (prezzi[sim] > 0 and math.isfinite(prezzi[sim])):
+                raise ValueError(f"prezzo {prezzi[sim]}")
+            if sim == PARCHEGGIO:
+                controlla_prezzo_fondo(prezzi[sim], prezzo_noto(noti, sim), g)
+        except Rifiuto:
+            raise
+        except Exception as e:                                 # noqa: BLE001 - il fondo, o l'IEF che nessuno usa, non fermano lo SPY
+            if serve(sim, parti, pos_f):
+                raise
+            senza_prezzo[sim] = f"prezzo di {sim} non arrivato o sbagliato ({type(e).__name__}: {str(e)[:80]}): uso l'ultimo saputo, oggi non si compra {sim}"
+            prezzi[sim], ore_prezzo[sim] = float((prezzo_noto(noti, sim) or (PREZZO_FONDO_NOTO if sim == PARCHEGGIO else {"prezzo": 1.0}))["prezzo"]), None
+            if sim == PARCHEGGIO:
+                note.append(senza_prezzo[sim])
+        else:
+            noti[sim] = {"prezzo": prezzi[sim], "del": str(g.date())}
 
     # controlli prima di ordinare: per tutto il giro (conto, orologio, posizioni, interruttore, ordini aperti), poi per simbolo; una fonte giu'
     # ferma solo le sue strategie (piano: tengono le loro quote), non il giro
@@ -841,26 +997,56 @@ def giro(prova: bool = False, cliente: Alpaca | None = None, dati: dict | None =
     blocchi += _blocchi_orario(orologio, minuti)
     if str(g.date()) in stato.get("giri", {}):
         blocchi.append("giro gia' fatto oggi")
-    aperti = cliente.leggi("/v2/orders", {"status": "open", "symbols": ",".join(SIMBOLI)})
-    if aperti:
-        blocchi.append(f"{len(aperti)} ordine/i gia' aperti su {'/'.join(SIMBOLI)}")
-    per_sim = {}
-    for sim in SIMBOLI:
-        b = []
+    aperti = cliente.leggi("/v2/orders", {"status": "open", "symbols": ",".join(simboli)})
+    sul_fondo = [o for o in aperti if o.get("symbol") == PARCHEGGIO]
+    if len(aperti) > len(sul_fondo):
+        blocchi.append(f"{len(aperti) - len(sul_fondo)} ordine/i gia' aperti su {'/'.join(s for s in simboli if s != PARCHEGGIO)}")
+    if sul_fondo and not guai_fondo:
+        guai_fondo.append(f"{len(sul_fondo)} ordine/i gia' aperti su {PARCHEGGIO}")
+    if PARCHEGGIO in simboli and (x := fondo_non_torna(stato, pos_f[PARCHEGGIO])):
+        guai_fondo.append(x)
+    per_sim, per_ordine = {}, {}                               # motivi che valgono sempre; motivi che contano solo se c'e' un ordine da mandare
+    for sim in simboli:
+        b, c = [], []
         t = ore_prezzo[sim]
-        if t is None or (pd.Timestamp(orologio["timestamp"]) - t) > pd.Timedelta(minutes=PREZZO_VECCHIO_MIN):
-            b.append(f"prezzo di {sim} vecchio o senza ora ({t})")
-        if cliente.ordine_per_id_cliente(id_del_giorno(g, sim)):
-            b.append(f"ordine {id_del_giorno(g, sim)} gia' mandato oggi")
-        if sim in stato["in_volo"]:
+        limite = PREZZO_VECCHIO_FONDO_MIN if sim == PARCHEGGIO else PREZZO_VECCHIO_MIN
+        if sim in senza_prezzo:
+            c.append(senza_prezzo[sim])
+        elif t is None or (pd.Timestamp(orologio["timestamp"]) - t) > pd.Timedelta(minutes=limite):
+            c.append(f"prezzo di {sim} vecchio o senza ora ({t})")
+        gia = [f"ordine {id_del_giorno(g, sim)} gia' mandato oggi"] if cliente.ordine_per_id_cliente(id_del_giorno(g, sim)) else []
+        if sim == PARCHEGGIO:
+            b += guai_fondo
+        elif sim in stato["in_volo"]:
             b.append(f"ordine in volo su {sim}")
-        per_sim[sim] = b
+        if serve(sim, parti, pos_f):                           # SPY, e l'IEF se qualcuno lo tiene: come prima del fondo
+            b, c = c + gia + b, []
+        per_sim[sim], per_ordine[sim] = b, {"prezzo": c, "gia": [] if serve(sim, parti, pos_f) else gia}
+
+    def motivi(sim: str) -> list:
+        """Perche' oggi non si ordina su `sim`. Per il fondo e per l'IEF che nessuno usa prezzo e doppione contano solo se c'e' un ordine; per vendere TUTTO il
+        fondo il suo prezzo non serve (revisione del 2/1/2027, Basso 7: se no la parte terrebbe lo SPY a leva 2 e anche il fondo)."""
+        v = pl[sim]
+        if not v["qta"]:
+            return per_sim[sim]
+        vende_tutto = sim == PARCHEGGIO and v["lato"] == "sell" and v["finale"] == 0
+        return per_sim[sim] + ([] if vende_tutto else per_ordine[sim]["prezzo"]) + per_ordine[sim]["gia"]
 
     # interessi del prestito virtuale (21/12, leva 2): solo in un giro che non e' bloccato (o in prova, solo in memoria), prima del piano
     if prova or not blocchi:
         note += paga_interessi(stato, g)
     pl = piano(parti, pesi, prezzi, pos_t, potere, valore_conto, ferme)
-    for sim in SIMBOLI:
+    con_fondo = PARCHEGGIO in simboli
+    if con_fondo:                                              # il fondo come andrebbe se lo SPY si eseguisse al prezzo di riferimento: in un giro vero si rifa' dopo
+        finte = copy.deepcopy(parti)
+        for sim in pl:
+            ripartisci(finte, pl[sim]["volute"], pl[sim]["finale"], prezzi[sim], ferme)
+        pl[PARCHEGGIO], guaio = fondo_sicuro(finte, pesi, prezzi, pos_t[PARCHEGGIO], potere, valore_conto, ferme)
+        if prova and guaio:
+            per_sim[PARCHEGGIO].append(guaio)
+    for sim in simboli:
+        if sim == PARCHEGGIO:
+            continue
         note += pl[sim]["note"]
         vive = [s for s in di(sim) if not chiusa_e_vuota(s, parti[s])]
         if vive and all(s in ferme for s in vive):
@@ -872,29 +1058,34 @@ def giro(prova: bool = False, cliente: Alpaca | None = None, dati: dict | None =
                 per_sim[sim].append(f"tutte le strategie su {sim} ferme oggi ({perche})")
 
     righe_giro = []
-    for sim in SIMBOLI:
+    for sim in simboli:
         p = pl[sim]
+        di_chi = PARCHEGGIANO if sim == PARCHEGGIO else di(sim)
         righe_giro.append({"data": str(g.date()), "ora_ny": adesso.strftime("%H:%M:%S"), "minuti_alla_chiusura": f"{minuti:.1f}", "simbolo": sim,
-                           "pesi": "|".join(f"{s[:2]}={pesi[s]:.0f}" + (" ferma" if s in ferme else "") for s in di(sim)),
-                           "quote_volute": "|".join(f"{s[:2]}={p['volute'][s]:.4f}" for s in di(sim)),
+                           "pesi": "|".join(f"{s[:2]} soldi fermi" for s in di_chi) if sim == PARCHEGGIO else
+                                   "|".join(f"{s[:2]}={pesi[s]:.0f}" + (" ferma" if s in ferme else "") for s in di_chi),
+                           "quote_volute": "|".join(f"{s[:2]}={p['volute'][s]:.4f}" for s in di_chi),
                            "quantita_voluta": testo_quantita(p["finale"]), "posizione_prima": testo_quantita(pos_t[sim]),
                            "ordine": f"{p['lato']} {p['qta']}" if p["qta"] else "nessuno", "id_ordine": "",
-                           "prezzo_riferimento": f"{prezzi[sim]:.4f}", "prezzo_eseguito": "", "quantita_eseguita": "",
+                           "prezzo_riferimento": "" if sim in senza_prezzo else f"{prezzi[sim]:.4f}", "prezzo_eseguito": "", "quantita_eseguita": "",
                            "valore_conto": f"{valore_conto:.2f}"})
 
     if prova:
         stampa(f"PROVA giro per la chiusura del {g.date()} (ora {adesso:%H:%M} New York, {minuti:.0f} minuti alla chiusura)")
         stampa(f"conto {valore_conto:,.2f} USD, contante {contante:,.2f}, potere d'acquisto della notte {potere:,.2f}, leva {LEVA:g}, posizioni {pos_prima}, prezzi "
-               + ", ".join(f"{s} {prezzi[s]:.2f}" for s in SIMBOLI))
+               + ", ".join(f"{s} {prezzi[s]:.2f}" for s in simboli))
         for s, x in STRATEGIE.items():
-            stampa(f"  {s} ({x}): peso {pesi[s]:.0f}, parte {valore_parte(parti[s], prezzi[x]):,.2f}, quote volute {pl[x]['volute'][s]:.4f}")
+            stampa(f"  {s} ({x}): peso {pesi[s]:.0f}, parte {valore_parte(parti[s], prezzi[x], prezzi.get(PARCHEGGIO)):,.2f}, quote volute {pl[x]['volute'][s]:.4f}"
+                   + (f", soldi fermi: {pl[PARCHEGGIO]['volute'][s]:.4f} {PARCHEGGIO}" if con_fondo and s in PARCHEGGIANO else ""))
+        if con_fondo:
+            note += pl[PARCHEGGIO]["note"]
         for r in righe_giro:
-            b = blocchi + per_sim[r["simbolo"]]
+            b = blocchi + motivi(r["simbolo"])
             r["stato"] = "prova: nessun ordine" + (f" (lo rifiuterebbe: {'; '.join(b)})" if b else "")
             stampa(f"{r['simbolo']}: voluta {r['quantita_voluta']}, ordine che manderebbe: {r['ordine']} a mercato «day» - {r['stato']}")
         for x in note:
             stampa("  - " + x)
-        return {"righe": righe_giro, "note": note, "pesi": pesi, "piano": pl, "blocchi": blocchi, "per_simbolo": per_sim, "ordini": []}
+        return {"righe": righe_giro, "note": note, "pesi": pesi, "piano": pl, "blocchi": blocchi, "per_simbolo": {s: motivi(s) for s in simboli}, "ordini": []}
 
     ordini = []
     if not blocchi:
@@ -902,8 +1093,16 @@ def giro(prova: bool = False, cliente: Alpaca | None = None, dati: dict | None =
         stato.setdefault("decisioni_56", {}).update(nuove56)
     for r in righe_giro:
         sim = r["simbolo"]
+        if sim == PARCHEGGIO:                                  # dopo lo SPY, con le parti come sono davvero adesso
+            speso = sum(float(pl[x]["qta"]) * prezzi[x] for x in pl if x != sim and pl[x]["lato"] == "buy")
+            pl[sim], guaio = fondo_sicuro(parti, pesi, prezzi, pos_t[sim], potere - speso, valore_conto, ferme)
+            p = pl[sim]
+            note += p["note"]
+            per_sim[sim] += [guaio] if guaio else []
+            r.update(quantita_voluta=testo_quantita(p["finale"]), ordine=f"{p['lato']} {p['qta']}" if p["qta"] else "nessuno",
+                     quote_volute="|".join(f"{s[:2]}={p['volute'][s]:.4f}" for s in PARCHEGGIANO))
         p = pl[sim]
-        b = blocchi + per_sim[sim]
+        b = blocchi + motivi(sim)
         if not b and p["qta"]:
             # subito prima dell'ordine: orologio, posizione e interruttore riletti (lo scarico dei dati puo' durare minuti)
             orologio2 = cliente.leggi("/v2/clock")
@@ -921,7 +1120,7 @@ def giro(prova: bool = False, cliente: Alpaca | None = None, dati: dict | None =
             r["stato"] = "nessun ordine: " + "; ".join(b)
             continue
         if not p["qta"]:
-            note += ripartisci(parti, p["volute"], pos_prima[sim], prezzi[sim], ferme)
+            note += ripartisci(parti, p["volute"], pos_prima[sim], prezzi[sim], ferme, campo_di(sim))
             r["stato"] = "nessun ordine: posizione gia' giusta"
             continue
         lato, qta, idc = p["lato"], p["qta"], id_del_giorno(g, sim)
@@ -929,14 +1128,22 @@ def giro(prova: bool = False, cliente: Alpaca | None = None, dati: dict | None =
         stato["in_volo"][sim] = {"id_cliente": idc, "data": r["data"], "volute": p["volute"], "pos_prima": pos_prima[sim], "lato": lato,
                                  "quantita": qta, "ferme": sorted(s for s in ferme if s in p["volute"]), "riga": {**r, "note": " | ".join(note)}}
         scrivi_stato(stato, f_stato)                          # su disco PRIMA di mandare: un giro interrotto lascia traccia
-        ordine = cliente.ordina(sim, qta, lato, idc)
-        ordini.append(ordine)
-        r["id_ordine"] = ordine.get("id", "")
-        o = aspetta(cliente, ordine["id"], dormi)
+        try:
+            ordine = cliente.ordina(sim, qta, lato, idc)
+            ordini.append(ordine)
+            r["id_ordine"] = ordine.get("id", "")
+            o = aspetta(cliente, ordine["id"], dormi)
+        except Exception as e:                                 # noqa: BLE001 - sul fondo il giro finisce lo stesso: la vendita dello SPY va scritta nel giornale
+            if sim != PARCHEGGIO:
+                raise
+            r["stato"] = f"esito non letto ({type(e).__name__}: {str(e)[:120]}): si riconcilia al giro dopo"
+            note.append(f"{sim}: {r['stato']}")
+            stato["in_volo"][sim]["riga"] = {**r, "note": " | ".join(note)}
+            continue
         q = _esito(r, o)
         if o.get("status") in TERMINALI:
             if q > 0:
-                note += ripartisci(parti, p["volute"], pos_prima[sim] + (q if lato == "buy" else -q), float(o["filled_avg_price"]), ferme)
+                note += ripartisci(parti, p["volute"], pos_prima[sim] + (q if lato == "buy" else -q), float(o["filled_avg_price"]), ferme, campo_di(sim))
             if q < float(qta) - 1e-9:
                 note.append(f"{sim}: ordine eseguito in parte: {q:g} su {qta}")
             del stato["in_volo"][sim]
@@ -957,11 +1164,11 @@ def giro(prova: bool = False, cliente: Alpaca | None = None, dati: dict | None =
         stampa(f"giro {g.date()} {r['simbolo']}: {r['stato']} (voluta {r['quantita_voluta']}, prima {r['posizione_prima']}, ordine {r['ordine']})")
     for x in note:
         stampa("  - " + x)
-    return {"righe": righe_giro, "note": note, "pesi": pesi, "piano": pl, "blocchi": blocchi, "per_simbolo": per_sim, "ordini": ordini}
+    return {"righe": righe_giro, "note": note, "pesi": pesi, "piano": pl, "blocchi": blocchi, "per_simbolo": {s: motivi(s) for s in simboli}, "ordini": ordini}
 
 
 def main(argv=None) -> int:
-    ap = argparse.ArgumentParser(description="Secondo conto demo: 20, 50, 56, 96 su SPY e 88 su IEF")
+    ap = argparse.ArgumentParser(description="Secondo conto demo: 20, 50, 56, 96 su SPY e 88 su IEF; i soldi fermi della 20 in BOXX")
     ap.add_argument("--prova", action="store_true", help="calcola e stampa, senza ordini e senza scrivere file")
     a = ap.parse_args(argv)
     try:

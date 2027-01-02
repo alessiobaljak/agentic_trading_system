@@ -1,11 +1,11 @@
 {
  "area": "azioni",
- "commit": "0536da505b45f41e2483022001fe40cfa7ea1564",
+ "commit": "0c1c9313cb6d8d464e515e9342e9f12762669071",
  "parti": [
   "demo2"
  ],
- "revisione": "stock/revisioni/2026-12-31-demo2-chiusura-50-96.md",
- "cosa": "sul secondo demo si spengono paura a breve, borsa agitata e titoli di Stato a fine mese; le feste restano accese («Ok solo queste 4»)",
- "ordinata": "2026-12-31T13:38:36Z",
- "ordinata_da": "sessione principale crypto, custode, per la sessione delle azioni"
+ "revisione": "stock/revisioni/2027-01-02-demo2-boxx.md",
+ "cosa": "sul secondo demo i soldi delle feste, quando sono fuori dalla borsa, vanno nel fondo BOXX («Sì, metti i soldi fermi delle feste nel fondo BOXX», dashboard, 2 gennaio 2027); nessuna strategia si accende o si spegne",
+ "ordinata": "2027-01-02T09:36:38Z",
+ "ordinata_da": "sessione principale delle azioni («trading stock»)"
 }

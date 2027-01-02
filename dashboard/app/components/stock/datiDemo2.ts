@@ -16,6 +16,8 @@ export interface Parte {
   chiave: string; numero: number; nome: string; simbolo: string; partenza: number; valore: number | null; guadagno: number | null;
   guadagno_pct: number | null; quote: number; dentro: boolean; voluta_dentro: boolean | null; prezzo: number | null; prezzo_del: string | null;
   investito: number | null; prestito: number; uguale_a: number[]; ferma: boolean; passato: Passato[]; chiusa?: string | null; prossima: Prossima;
+  /** i soldi fermi fuori dal mercato, nel fondo BOXX (proprietario, 2 gennaio 2027); manca negli stati scritti prima */
+  fondo?: { simbolo: string; quote: number; valore: number } | null;
 }
 export interface Ordine { data: string | null; ora_ny: string | null; simbolo: string | null; lato: string; quantita: number | null; prezzo: number | null; stato: string }
 export interface DatiDemo2 {

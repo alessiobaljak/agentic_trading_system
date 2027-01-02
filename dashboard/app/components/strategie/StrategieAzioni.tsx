@@ -47,7 +47,7 @@ export default function StrategieAzioni() {
           const p = parteDi(s, tutte.demo2);
           return (
             <Conto key={s.ramo} nome={s.nome} colore={s.colore} tipo="demo" link={`#azioni/dettagli/${s.pagina}`}>
-              <span><b>{p?.dentro ? `Tiene ${p.quote.toLocaleString('it-IT', { maximumFractionDigits: 2 })} quote di ${p.simbolo}` : 'In contanti'}</b></span>
+              <span><b>{p?.dentro ? `Tiene ${p.quote.toLocaleString('it-IT', { maximumFractionDigits: 2 })} quote di ${p.simbolo}` : p?.fondo ? `Soldi fermi in ${p.fondo.simbolo}, rende come i titoli di Stato a 3 mesi` : 'In contanti'}</b></span>
               {p && <span>{p.prossima.testo}</span>}
             </Conto>
           );

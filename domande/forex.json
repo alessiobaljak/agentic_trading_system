@@ -1,7 +1,27 @@
 {
  "nota": "Le domande della sessione «trading forex» per il proprietario, mostrate in dashboard («Domande per te»). Regole in domande/README.md. La tiene la sessione del forex.",
- "aggiornato": "2027-01-02T07:37:29Z",
- "domande": [],
+ "aggiornato": "2027-01-02T09:19:43Z",
+ "domande": [
+  {
+   "id": "contro-tendenze-forti",
+   "titolo": "Lasciamo perdere la regola contro le tendenze forti, o la guardiamo sul 2025-2026?",
+   "del": "2027-01-02",
+   "testo": "È l'unica idea uscita da tutti gli indicatori provati insieme che non perde mai dal 2016 al 2024: con candele di un giorno, quando una coppia è in tendenza molto forte si va contro. Però l'abbiamo scelta guardando i risultati, e le mancano due criteri dell'esame.",
+   "punti": [
+    "Guadagna in media il 5,1% l'anno con 3 volte il conto, ma dal 2020 al 2023 quasi niente (meno del 2% l'anno).",
+    "Sulle altre 20 coppie la stessa regola perde 8 anni su 9.",
+    "Con i segnali messi a caso, una regola altrettanto bella esce 5 volte su 60.",
+    "La strategia sul dollaro era nella stessa situazione, e sul 2025-2026 ha perso tutti e due gli anni."
+   ],
+   "consiglio": "Lasciarla perdere e tenere chiuso il 2025-2026: è una regola scelta fra più di ventimila.",
+   "seNo": "L'idea resta da parte e il 2025-2026 resta chiuso.",
+   "opzioni": [
+    "Lasciala perdere",
+    "Guardala sul 2025-2026"
+   ],
+   "quandoVuoi": true
+  }
+ ],
  "daFare": [],
  "risposte": [
   {

@@ -43,11 +43,11 @@ Guadagno atteso = guadagno se riesce × probabilità di passare l'esame. **Sono 
 | 37 | Ritorno dentro le bande quando la tendenza è debole, 1-4 ore | in giornata | chi ha fretta; Bollinger 2001, LeBaron | 15% se l'ipotesi è vera, 0,03 | prova 19 |
 | 38 | Indicatore di forza a 2 candele nel verso della tendenza | a settimana | chi vende il ritorno; Connors, Alvarez 2009 | 2%, 0,06 | prova 59 |
 | 39 | Incrocio di medie sulle 4 ore | a settimana | chi frena la tendenza; Schulmeister 2008 | 0-2%, 0,04 | prova 44 |
-| 40 | Rottura della prima candela di 4 ore di New York | in giornata | chi è dal lato sbagliato; video | 1%, 0,04 | da scrivere |
+| 40 | Rottura della prima candela di 4 ore di New York | in giornata | chi è dal lato sbagliato; video | 1%, 0,04 | regole in scrittura, prova 68 |
 | 41 | Candela che ingloba la precedente, su un livello e con la tendenza | a settimana | chi è intrappolato; Nison 1991 | 1%, 0,04 | prova 44 |
 | 42 | Candela interna rotta nel verso della tendenza | a settimana | ordini di protezione; forum e video | 1%, 0,04 | prova 44 |
 | 43 | Dopo la decisione di una banca centrale la valuta continua | a eventi | chi deve aspettare comitati e limiti; International Journal of Central Banking, vol. 14 | 6%, 0,07 | prova 21 |
-| 44 | Interessi fra valute solo di giorno, senza la notte | in giornata | chi si copre di giorno; Krohn, Mueller, Whelan 2018 | 3%, 0,05 | da scrivere, controllare se è un doppione della prova 3 |
+| 44 | Interessi fra valute solo di giorno, senza la notte | in giornata | chi si copre di giorno; Krohn, Mueller, Whelan 2018 | 3%, 0,05 | regole in scrittura, prova 69 |
 | 45 | Petrolio e oro che guidano corona norvegese, dollaro canadese e australiano | ogni giorno | chi reagisce tardi; Ferraro, Rogoff, Rossi 2015 | 1%, 0,02 | prova 38 |
 | 46 | Inversione oraria nelle ore di New York | in giornata | chi ha fretta; LeBaron | circa 0, 0,02 | da scrivere |
 | 47 | Un programma che impara dalle candele di 4 ore e di 1 ora | in giornata | chi scambia per necessità a ore fisse; idea nostra | 0-20%, 0,07 | prova 22 |
@@ -87,7 +87,7 @@ Guadagno atteso = guadagno se riesce × probabilità di passare l'esame. **Sono 
 | 81 | Il vuoto fra tre candele di 1 o 4 ore, al ritorno | in giornata | ordini grossi non finiti; video e comunità | 4%, 0,05 | prova 39 |
 | 82 | Scossa della borsa americana, yen e franco in ritardo | in giornata | chi si copre tardi; idea nostra, dato SPXUSD mai usato | 3%, 0,06 | prova 51 |
 | 83 | Cambio fissato ogni mattina dalla Cina che guida australiano e neozelandese | in giornata | chi reagisce tardi; idea nostra, dato non verificato | 3%, 0,05 | prova 52 |
-| 84 | Festa in Giappone, il movimento dello yen torna indietro | a eventi | chi converte con pochi scambi; idea nostra | 1-2%, 0,05 | da scrivere |
+| 84 | Festa in Giappone, il movimento dello yen torna indietro | a eventi | chi converte con pochi scambi; idea nostra | 1-2%, 0,05 | regole in scrittura, prova 67 |
 | 85 | Mesi e giorni che si ripetono | a eventi | flussi di calendario; Keloharju, Linnainmaa, Nyberg 2016 | 1-3%, 0,03 | prova 55 |
 | 86 | Sistema HLHB, medie 5 e 10 con l'indicatore di forza a 1 ora | in giornata | chi va contro la tendenza; Huck, Babypips | 0-3%, 0,02 | coperta dalla prova 44 |
 | 87 | Giorno di schianto di Larry Williams | ogni giorno | chi vende sulla chiusura sotto il minimo; video | 0-3%, 0,02 | da scrivere |
@@ -97,5 +97,27 @@ Guadagno atteso = guadagno se riesce × probabilità di passare l'esame. **Sono 
 | 91 | Coppie che tornano alla media scelte da una prova statistica, 48 coppie | ogni giorno | chi spinge lontano un cambio ancorato; raccolta quant-trading | 3%, 0,02 | da scrivere, vicina alla prova 2 |
 | 92 | Petrolio e valore giusto di corona norvegese e dollaro canadese | ogni giorno | esportatori che convertono; raccolta quant-trading, «Oil Money» | 3%, 0,02 | da scrivere, vicina alla prova 38 |
 | 93 | Valute che salgono quando esplode la paura, per chi ha molti crediti esteri | a eventi | chi deve coprirsi; Liao e Zhang 2025 | 2%, 0,02 | da scrivere, manca il dato sui crediti esteri |
+| 94 | Valute col grafico che piace, teoria del prospetto | al mese | chi sceglie guardando il grafico; Xu, Kozhan, Taylor 2026 | 6-7%, 0,04 | prova 63 |
+| 95 | Dato americano il giorno dopo un'asta del Tesoro, dollaro giù | a eventi | intermediari pieni; Krohn e Vala 2025 | 0-6%, 0,03 | prova 64 |
+| 96 | Domanda debole o forte alle aste del Tesoro, dollaro nei giorni dopo | a eventi | intermediari pieni; Krohn, Uthemann, Vala, Yang 2025 | circa 0%, 0,02 | da scrivere, in fondo |
+| 97 | Aste del Tesoro più tutti i dati americani | a eventi | come sopra; Krohn e Vala 2025 | 2%, 0,04 | da scrivere, manca una fonte gratuita delle date di uscita |
+| 98 | Sorpresa d'inflazione rispetto alla stima della banca di Cleveland, si segue il dollaro | a eventi | chi si adegua tardi; idea nostra | 1%, 0,03 | da scrivere, dato da controllare |
+| 99 | Scosse di agitazione che passano da una valuta all'altra | al mese | rischio di un paese; Babiak e Baruník 2021 | 2%, 0,03 | non si può provare: servono prezzi di opzioni a pagamento |
+| 100 | Borsa e titoli di un paese emergente anticipano la sua valuta | ogni giorno | chi converte tardi; Phylaktis ed Ehab 2025 | 2%, 0,03 | da scrivere, vicina alle prove 31 e 45 |
+| 101 | Valute dei paesi indebitati con l'estero | al mese | chi finanzia i debitori; Della Corte, Riddiough, Sarno 2016 | 3%, 0,03 | da scrivere |
+| 102 | Ciclo dell'economia fra paesi | al mese | premio sul ciclo; Colacito, Riddiough, Sarno 2020 | 3%, 0,02 | da scrivere, servono i dati come pubblicati allora |
+| 103 | Prezzi delle esportazioni e valuta del paese | al mese | chi converte i ricavi; studio 551 della Banca dei regolamenti internazionali | 2%, 0,04 | da scrivere |
+| 104 | Somma delle sorprese dei dati economici, otto valute | a settimana | chi aggiorna tardi; Macrosynergy, Brooks 2017 | 1%, 0,05 | prova 61 |
+| 105 | Inflazione diversa dalle attese, la valuta per una settimana | a eventi | chi rinnova le coperture a date fisse; Clarida e Waldman 2007 | da -2% a 4,5%, 0,05 | prova 62 |
+| 106 | Voti a sorpresa nella banca d'Inghilterra, sterlina nei giorni dopo | a eventi | chi guarda solo il tasso; idea nostra dal calendario | 0-1%, 0,03 | da scrivere |
+| 107 | Sorprese dei dati cinesi, dollaro australiano e neozelandese il giorno dopo | a eventi | chi reagisce tardi; idea nostra dal calendario | 0-2%, 0,04 | da scrivere |
+| 108 | Previsto contro dato precedente, posizione prima dell'uscita | a eventi | chi aspetta il dato; idea nostra | 0-1%, 0,03 | da scrivere |
+| 109 | Griglia di ordini di notte su australiano, neozelandese e canadese | in giornata | chi ha fretta di notte; programmi per MetaTrader, conti pubblici su mql5.com con discese fino al 66% | 0-3% con rischio di azzerare il conto, 0,02 | da scrivere, in fondo; controllare i doppioni (griglia, scala, mezza posizione) |
+| 110 | Contro la folla degli speculatori dopo una notizia fallita | a eventi | chi è affollato ed esce tardi; Shapiro in Schwager 2020 | 4-7%, 0,10 | prova 65 |
+| 111 | Ordini in attesa contro i movimenti a gradini di prezzo | in giornata, ordini in attesa | chi ha fretta; Golub, Glattfelder, Olsen 2017 | 1-5%, 0,07 | prova 66 |
+| 112 | Contro i piccoli risparmiatori giapponesi affollati | a settimana | chi è costretto a chiudere; borsa di Tokyo, Click 365 | 2-5%, 0,06 | da scrivere, manca la storia delle posizioni (gratis c'è solo la settimana in corso) |
+| 113 | Rottura del campo dei primi giorni del mese | al mese | ordini di protezione appena oltre; Fisher, «The Logical Trader» | 1-4%, 0,04 | da scrivere, vicina alla prova 50 |
+| 114 | Rettangoli di settimane rotti sul giornaliero | ogni giorno | chi si adegua tardi; Brandt | 1-3%, 0,03 | da scrivere, vicina alla prova 15 |
+| 115 | Salto del prezzo al cambio della data di regolamento del mercoledì | a settimana | nessuno di chiaro; idea nostra | sotto le spese, 0,01 | da scrivere, in fondo |
 
 Il numero 46 non si usa: le regole scritte da un cercatore facevano la stessa domanda della 53 (la direzione degli ultimi 12 mesi, coppia per coppia), che la contiene tutta (2 gennaio 2027).

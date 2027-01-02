@@ -113,7 +113,7 @@ function Una({ def, tutte, adesso }: { def: DefAzioni; tutte: TutteLeAzioni; ade
   const v = tutte.azioni?.strategie?.vix_premio;
   const notte = def.numero === 176 ? tutte.azioni?.demo_notte : undefined;     // non accesa: si mostrerebbe qui, nella scheda della 176
   const tiene = demo1 ? (v?.quote_attuali ? `${v.quote_attuali.toLocaleString('it-IT')} quote di SPY` : 'contanti')
-    : parte ? (parte.dentro ? `${parte.quote.toLocaleString('it-IT', { maximumFractionDigits: 2 })} quote di ${parte.simbolo}` : 'contanti')
+    : parte ? (parte.dentro ? `${parte.quote.toLocaleString('it-IT', { maximumFractionDigits: 2 })} quote di ${parte.simbolo}` : parte.fondo ? `${parte.fondo.quote.toLocaleString('it-IT', { maximumFractionDigits: 2 })} quote di ${parte.fondo.simbolo} (soldi fermi)` : 'contanti')
       : inParole(l?.posizioni ?? {}).replace(/^in contanti$/, 'contanti');
   const frase = !d.dr.arrivato ? 'Lettura…' : d.dr.stato ? null
     : def.tipo === 'demo' ? 'Nessun dato ancora dal servizio sulla macchina.' : 'In attesa del primo giorno di calcolo.';
