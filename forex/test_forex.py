@@ -61,8 +61,9 @@ def test_il_periodo_chiuso_non_si_scarica_da_un_programma(monkeypatch):
         with pytest.raises(V.PeriodoChiuso): f()
 
 
-def test_oltre_la_fine_delle_tabelle_ci_si_ferma():
+def test_oltre_la_fine_delle_tabelle_ci_si_ferma(tmp_path, monkeypatch):
     """Revisione del 1° gennaio 2027: nel 2025-2026 si portava avanti l'ultimo tasso senza avvisare."""
+    monkeypatch.setattr(S, "CHIUSO", tmp_path); S.tassi.cache_clear(); S._tabella.cache_clear()      # non dipende da una prova aperta su questa macchina
     S.notte("USDJPY", ["2024-12-31"], 1); S.differenza("EURUSD", ["2024-12-31 15:00"])
     with pytest.raises(ValueError): S.notte("USDJPY", ["2025-06-10"], 1)
     with pytest.raises(ValueError): S.differenza("EURUSD", ["2025-06-10 15:00"])
@@ -113,7 +114,8 @@ def test_esame_del_periodo_chiuso(tmp_path, monkeypatch):
 
 def test_le_aperture_vere_hanno_le_carte():
     for n, a in json.loads((F / "ricerca/aperture.json").read_text()).items():
-        assert "esame intero: passa" in V.riga_registro(int(n)) and V.revisione_passata((F.parent / a["revisione"]).read_text(encoding="utf-8"))
+        assert "esame intero: passa" in V.riga_registro(int(n)) or V.eccezione(int(n), a.get("eccezione")), n      # o l'eccezione registrata del proprietario
+        assert V.revisione_passata((F.parent / a["revisione"]).read_text(encoding="utf-8"))
 
 
 def test_ogni_prova_del_registro_ha_le_regole_e_le_varianti_restano():
