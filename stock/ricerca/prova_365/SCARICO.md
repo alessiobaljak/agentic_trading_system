@@ -340,3 +340,44 @@ Errori: `stock/ricerca/dati/p365/tmp/errori.txt`. Finito quando l'ultima riga de
 - 10:46:08 giro 5 fondi generazione 9/25: 3084 formule nuove in 29 s, totale 27371
 - 10:46:35 giro 5 fondi generazione 10/25: 3080 formule nuove in 27 s, totale 30451
 - 10:47:10 giro 5 fondi generazione 11/25: 3091 formule nuove in 35 s, totale 33542
+- 10:47:41 giro 5 fondi generazione 12/25: 3086 formule nuove in 31 s, totale 36628
+- 10:48:07 giro 5 fondi generazione 13/25: 3087 formule nuove in 26 s, totale 39715
+- 10:48:32 giro 5 fondi generazione 14/25: 3088 formule nuove in 24 s, totale 42803
+- 10:49:03 giro 5 fondi generazione 15/25: 3087 formule nuove in 31 s, totale 45890
+- 10:49:35 giro 5 fondi generazione 16/25: 3096 formule nuove in 32 s, totale 48986
+- 10:50:04 giro 5 fondi generazione 17/25: 3093 formule nuove in 29 s, totale 52079
+- 10:50:29 giro 5 fondi generazione 18/25: 3084 formule nuove in 25 s, totale 55163
+- 10:50:54 giro 5 fondi generazione 19/25: 3092 formule nuove in 25 s, totale 58255
+- 10:51:22 giro 5 fondi generazione 20/25: 3095 formule nuove in 28 s, totale 61350
+- 10:51:51 giro 5 fondi generazione 21/25: 3084 formule nuove in 29 s, totale 64434
+- 10:52:21 giro 5 fondi generazione 22/25: 3091 formule nuove in 29 s, totale 67525
+- 10:52:47 giro 5 fondi generazione 23/25: 3085 formule nuove in 26 s, totale 70610
+- 10:53:21 giro 5 fondi generazione 24/25: 3087 formule nuove in 34 s, totale 73697
+- 10:54:05 giro 5 fondi generazione 25/25: 3088 formule nuove in 45 s, totale 76785
+- 10:54:15 giro 5 fondi: formule valutate 77171, rimaste 47
+- 10:54:24 giro 5 az1 generazione 1/8: 1163 formule nuove in 9 s, totale 1163
+- 10:54:34 giro 5 az1 generazione 2/8: 1077 formule nuove in 10 s, totale 2240
+- 10:54:44 giro 5 az1 generazione 3/8: 1078 formule nuove in 10 s, totale 3318
+- 10:54:54 giro 5 az1 generazione 4/8: 1073 formule nuove in 10 s, totale 4391
+- 10:55:04 giro 5 az1 generazione 5/8: 1078 formule nuove in 10 s, totale 5469
+- 10:55:14 giro 5 az1 generazione 6/8: 1088 formule nuove in 10 s, totale 6557
+- 10:55:23 giro 5 az1 generazione 7/8: 1085 formule nuove in 9 s, totale 7642
+- 10:55:33 giro 5 az1 generazione 8/8: 1098 formule nuove in 9 s, totale 8740
+- 10:55:34 giro 5 az1: formule valutate 8892, rimaste 6
+- 10:56:04 giro 5 az2 generazione 1/8: 1176 formule nuove in 30 s, totale 1176
+- 10:56:40 giro 5 az2 generazione 2/8: 1079 formule nuove in 36 s, totale 2255
+- 10:57:20 giro 5 az2 generazione 3/8: 1086 formule nuove in 40 s, totale 3341
+- 10:57:59 giro 5 az2 generazione 4/8: 1078 formule nuove in 39 s, totale 4419
+- 10:58:36 giro 5 az2 generazione 5/8: 1082 formule nuove in 37 s, totale 5501
+- 10:59:16 giro 5 az2 generazione 6/8: 1089 formule nuove in 40 s, totale 6590
+- 10:59:54 giro 5 az2 generazione 7/8: 1098 formule nuove in 38 s, totale 7688
+- 11:00:35 giro 5 az2 generazione 8/8: 1098 formule nuove in 41 s, totale 8786
+- 11:00:44 giro 5 az2: formule valutate 8962, rimaste 15
+- 11:01:48 giro 5 az3 generazione 1/8: 1169 formule nuove in 65 s, totale 1169
+- 11:02:59 giro 5 az3 generazione 2/8: 1070 formule nuove in 71 s, totale 2239
+- 11:04:16 giro 5 az3 generazione 3/8: 1086 formule nuove in 77 s, totale 3325
+- 11:05:31 giro 5 az3 generazione 4/8: 1101 formule nuove in 75 s, totale 4426
+- 11:06:53 giro 5 az3 generazione 5/8: 1097 formule nuove in 82 s, totale 5523
+- 11:08:06 giro 5 az3 generazione 6/8: 1100 formule nuove in 73 s, totale 6623
+- 11:08:57 giro 5 az3 generazione 7/8: 1105 formule nuove in 52 s, totale 7728
+- 11:09:51 giro 5 az3 generazione 8/8: 1105 formule nuove in 53 s, totale 8833
