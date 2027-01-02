@@ -81,3 +81,12 @@ Scritte il 2 gennaio 2027 alle 17:41 UTC (`date -u`), prima di qualunque calcolo
 * 15.5 (18:12): superato sul criterio del punto 28 (t 0,75), ma debole: 30 giri su 50 senza operazioni.
 * 15.6 (18:00): superato. 15.7 (17:59): superato.
 * La prova si ferma al 15.4. Nessun rendimento delle versioni calcolato. Il punto 37 non è stato cambiato dopo il conto.
+
+## Dopo la ripresa
+39. Controllo 15.4 accettato dalla modifica della sessione principale, scritta nelle regole alle 18:14 e salvata prima dei rendimenti delle versioni (tre guide, istanti di decisione: 841 contro 812).
+
+## Scritte DOPO i rendimenti: come sono state fatte le misure accanto (nessuna tocca le versioni né l'esame)
+40. Letture accanto: nella probabilità le tre versioni più la lettura; "altre 11" con le 48 coppie da sole più il conto stesso.
+41. Perdita dentro il giorno: posizioni segnate ogni minuto sul prezzo di vendita, spese dell'operazione tolte dall'entrata, senza il cambio del momento finché è aperta.
+42. Entrata a hh:10 con uscite a hh:11: nei rigiri la vecchia e la nuova posizione si sovrappongono per un minuto (massimo aperte 17 in quella lettura).
+43. Segnale più pesante: quello con il contributo più grande, nel verso dell'operazione, alla previsione che l'ha aperta.

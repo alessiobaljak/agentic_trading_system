@@ -5,3 +5,59 @@ ora_utc,versione,descrizione,stato,nota
 2027-01-02 18:13,A,fissata: sedici segnali soglia 1.5,non eseguita,ripresa dopo la modifica del 15.1 e fermata al controllo 15.4 (conto delle occasioni)
 2027-01-02 18:13,B,solo segnali 1-4 7-10 e 12,non eseguita,fermata al controllo 15.4
 2027-01-02 18:13,C,come A con soglia 3,non eseguita,fermata al controllo 15.4
+2027-01-02 18:17,A,fissata: sedici segnali; soglia 1;5,eseguita,operazioni 3342; rendimento annuo -9.594%; esame intero: no (netto non positivo; anni in perdita 2016. 2017. 2019. 2020. 2022. 2023. 2024; t robusto -3.82 sotto 3; probabilità 0.00 sotto 0.80)
+2027-01-02 18:19,B,segnali 1-4; 7-10 e 12,eseguita,operazioni 1713; rendimento annuo -3.935%; esame intero: no (netto non positivo; anni in perdita 2016. 2017. 2019. 2020. 2022. 2023. 2024; t robusto -2.05 sotto 3; probabilità 0.00 sotto 0.80)
+2027-01-02 18:20,C,come A; soglia 3,eseguita,operazioni 173; rendimento annuo -0.513%; esame intero: no (netto non positivo; anni in perdita 2016. 2017. 2018. 2019. 2020. 2021. 2022. 2023. 2024; t robusto -0.92 sotto 3; probabilità 0.03 sotto 0.80)
+2027-01-02 18:20,A_senza_minuto_vuoto,A con entrata a hh:10,eseguita (lettura accanto),operazioni 3342; rendimento annuo -9.156%
+2027-01-02 18:20,A_cinque_minuti,A con entrata a hh:15,eseguita (lettura accanto),operazioni 3342; rendimento annuo -9.690%
+2027-01-02 18:20,A_differenza_doppia,A con differenza doppia,eseguita (lettura accanto),operazioni 3342; rendimento annuo -14.030%
+2027-01-02 18:20,AUDCAD,coppia da sola: 1 volta il conto,eseguita (lettura accanto),operazioni 64; somma netta -1.953%
+2027-01-02 18:20,AUDCHF,coppia da sola: 1 volta il conto,eseguita (lettura accanto),operazioni 121; somma netta -3.180%
+2027-01-02 18:20,AUDJPY,coppia da sola: 1 volta il conto,eseguita (lettura accanto),operazioni 177; somma netta -7.854%
+2027-01-02 18:20,AUDNZD,coppia da sola: 1 volta il conto,eseguita (lettura accanto),operazioni 24; somma netta -2.245%
+2027-01-02 18:20,AUDUSD,coppia da sola: 1 volta il conto,eseguita (lettura accanto),operazioni 353; somma netta -10.547%
+2027-01-02 18:20,CADCHF,coppia da sola: 1 volta il conto,eseguita (lettura accanto),operazioni 57; somma netta -2.907%
+2027-01-02 18:20,CADJPY,coppia da sola: 1 volta il conto,eseguita (lettura accanto),operazioni 119; somma netta -11.561%
+2027-01-02 18:20,CHFJPY,coppia da sola: 1 volta il conto,eseguita (lettura accanto),operazioni 52; somma netta -7.320%
+2027-01-02 18:20,EURAUD,coppia da sola: 1 volta il conto,eseguita (lettura accanto),operazioni 127; somma netta -5.370%
+2027-01-02 18:20,EURCAD,coppia da sola: 1 volta il conto,eseguita (lettura accanto),operazioni 81; somma netta -4.689%
+2027-01-02 18:20,EURCHF,coppia da sola: 1 volta il conto,eseguita (lettura accanto),operazioni 2; somma netta -0.475%
+2027-01-02 18:20,EURCZK,coppia da sola: 1 volta il conto,eseguita (lettura accanto),operazioni 0; somma netta 0.000%
+2027-01-02 18:20,EURDKK,coppia da sola: 1 volta il conto,eseguita (lettura accanto),operazioni 0; somma netta 0.000%
+2027-01-02 18:20,EURGBP,coppia da sola: 1 volta il conto,eseguita (lettura accanto),operazioni 54; somma netta -2.603%
+2027-01-02 18:20,EURHUF,coppia da sola: 1 volta il conto,eseguita (lettura accanto),operazioni 0; somma netta 0.000%
+2027-01-02 18:20,EURJPY,coppia da sola: 1 volta il conto,eseguita (lettura accanto),operazioni 68; somma netta -4.454%
+2027-01-02 18:20,EURNOK,coppia da sola: 1 volta il conto,eseguita (lettura accanto),operazioni 114; somma netta 2.401%
+2027-01-02 18:20,EURNZD,coppia da sola: 1 volta il conto,eseguita (lettura accanto),operazioni 111; somma netta -5.837%
+2027-01-02 18:20,EURPLN,coppia da sola: 1 volta il conto,eseguita (lettura accanto),operazioni 0; somma netta 0.000%
+2027-01-02 18:20,EURSEK,coppia da sola: 1 volta il conto,eseguita (lettura accanto),operazioni 1; somma netta -0.004%
+2027-01-02 18:20,EURTRY,coppia da sola: 1 volta il conto,eseguita (lettura accanto),operazioni 72; somma netta -24.709%
+2027-01-02 18:20,EURUSD,coppia da sola: 1 volta il conto,eseguita (lettura accanto),operazioni 118; somma netta -4.776%
+2027-01-02 18:20,GBPAUD,coppia da sola: 1 volta il conto,eseguita (lettura accanto),operazioni 131; somma netta -10.150%
+2027-01-02 18:20,GBPCAD,coppia da sola: 1 volta il conto,eseguita (lettura accanto),operazioni 90; somma netta -5.631%
+2027-01-02 18:20,GBPCHF,coppia da sola: 1 volta il conto,eseguita (lettura accanto),operazioni 72; somma netta -6.254%
+2027-01-02 18:20,GBPJPY,coppia da sola: 1 volta il conto,eseguita (lettura accanto),operazioni 187; somma netta -13.339%
+2027-01-02 18:20,GBPNZD,coppia da sola: 1 volta il conto,eseguita (lettura accanto),operazioni 147; somma netta -4.634%
+2027-01-02 18:20,GBPUSD,coppia da sola: 1 volta il conto,eseguita (lettura accanto),operazioni 321; somma netta -18.371%
+2027-01-02 18:20,NZDCAD,coppia da sola: 1 volta il conto,eseguita (lettura accanto),operazioni 77; somma netta -4.039%
+2027-01-02 18:20,NZDCHF,coppia da sola: 1 volta il conto,eseguita (lettura accanto),operazioni 89; somma netta -6.241%
+2027-01-02 18:20,NZDJPY,coppia da sola: 1 volta il conto,eseguita (lettura accanto),operazioni 170; somma netta -15.314%
+2027-01-02 18:20,NZDUSD,coppia da sola: 1 volta il conto,eseguita (lettura accanto),operazioni 363; somma netta -19.311%
+2027-01-02 18:20,SGDJPY,coppia da sola: 1 volta il conto,eseguita (lettura accanto),operazioni 1; somma netta -0.490%
+2027-01-02 18:20,USDCAD,coppia da sola: 1 volta il conto,eseguita (lettura accanto),operazioni 99; somma netta -4.927%
+2027-01-02 18:20,USDCHF,coppia da sola: 1 volta il conto,eseguita (lettura accanto),operazioni 61; somma netta -3.914%
+2027-01-02 18:20,USDCZK,coppia da sola: 1 volta il conto,eseguita (lettura accanto),operazioni 0; somma netta 0.000%
+2027-01-02 18:20,USDDKK,coppia da sola: 1 volta il conto,eseguita (lettura accanto),operazioni 0; somma netta 0.000%
+2027-01-02 18:20,USDHKD,coppia da sola: 1 volta il conto,eseguita (lettura accanto),operazioni 0; somma netta 0.000%
+2027-01-02 18:20,USDHUF,coppia da sola: 1 volta il conto,eseguita (lettura accanto),operazioni 0; somma netta 0.000%
+2027-01-02 18:20,USDJPY,coppia da sola: 1 volta il conto,eseguita (lettura accanto),operazioni 243; somma netta -15.140%
+2027-01-02 18:20,USDMXN,coppia da sola: 1 volta il conto,eseguita (lettura accanto),operazioni 39; somma netta -2.765%
+2027-01-02 18:20,USDNOK,coppia da sola: 1 volta il conto,eseguita (lettura accanto),operazioni 130; somma netta -1.230%
+2027-01-02 18:20,USDPLN,coppia da sola: 1 volta il conto,eseguita (lettura accanto),operazioni 0; somma netta 0.000%
+2027-01-02 18:20,USDSEK,coppia da sola: 1 volta il conto,eseguita (lettura accanto),operazioni 9; somma netta 0.559%
+2027-01-02 18:20,USDSGD,coppia da sola: 1 volta il conto,eseguita (lettura accanto),operazioni 0; somma netta 0.000%
+2027-01-02 18:20,USDTRY,coppia da sola: 1 volta il conto,eseguita (lettura accanto),operazioni 76; somma netta -18.642%
+2027-01-02 18:20,USDZAR,coppia da sola: 1 volta il conto,eseguita (lettura accanto),operazioni 2; somma netta 0.512%
+2027-01-02 18:20,ZARJPY,coppia da sola: 1 volta il conto,eseguita (lettura accanto),operazioni 0; somma netta 0.000%
+2027-01-02 18:20,altre_11,le altre 11 coppie in un conto,eseguita (lettura accanto),operazioni 148; rendimento annuo -2.448%
+2027-01-02 18:20,15_gennaio_2015,A sul 15 gennaio 2015 con i soli prezzi,eseguita (lettura accanto),operazioni 35
