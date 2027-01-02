@@ -1,0 +1,39 @@
+name: pubblica-dashboard
+
+# La dashboard va online a orari fissi e solo se è cambiata, mai a ogni salvataggio (il proprietario, 2 gennaio 2027; REGOLE_COMUNI.md sezione 7).
+# Vercel accetta 100 pubblicazioni al giorno e conta anche quelle annullate: qui il tetto è 20 (scripts/pubblica_dashboard.py).
+# Urgenza (il proprietario aspetta di vederla): gh api -X POST repos/alessiobaljak/agentic_trading_system/actions/workflows/pubblica_dashboard.yml/dispatches -f ref=claude/brave-albattani-1b12fv
+on:
+  schedule:
+    - cron: "35 5-21/2 * * *"      # ogni due ore, dalle 05:35 alle 21:35 UTC: al massimo 9 al giorno
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+  deployments: read
+  statuses: read
+
+concurrency:
+  group: pubblica-dashboard
+  cancel-in-progress: false
+
+jobs:
+  pubblica:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: claude/brave-albattani-1b12fv
+          fetch-depth: 0
+          filter: blob:none
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Pubblica se serve
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "github-actions"
+          git config user.email "actions@github.com"
+          python -m scripts.pubblica_dashboard
