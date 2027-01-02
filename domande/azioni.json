@@ -1,6 +1,6 @@
 {
  "nota": "Le domande della sessione «trading stock» per il proprietario, mostrate in dashboard («Domande per te»). Regole in domande/README.md. La tiene la sessione delle azioni.",
- "aggiornato": "2026-12-31T14:40:41Z",
+ "aggiornato": "2027-01-02T06:46:49Z",
  "domande": [
   {
    "id": "regole-capitale",
@@ -20,6 +20,24 @@
    "opzioni": [
     "Approvo le sei regole sul capitale delle azioni",
     "No, avvisami solo se una strategia scende 10 punti più della borsa"
+   ]
+  },
+  {
+   "id": "feste-soldi-fermi",
+   "titolo": "Sul demo delle feste, metto i soldi fermi in titoli di Stato a brevissima scadenza?",
+   "del": "2027-01-02",
+   "testo": "Le feste stanno fuori dalla borsa 64 giorni su 100, e in quei giorni i soldi sul conto demo non rendono niente. Li terrei in un fondo di titoli di Stato americani a pochi mesi, e lo venderei quando arriva la festa.",
+   "punti": [
+    "Calcolo 2016-2026: 18,3% l'anno invece di 16,8% (la borsa 13,8%).",
+    "Mesi in guadagno: 66 su 100 invece di 53 (la borsa 69).",
+    "Discesa peggiore uguale: −27,5%. Il 2022 resta in perdita: −7,9% invece di −8,9%.",
+    "Le regole delle feste non cambiano. Soldi finti."
+   ],
+   "consiglio": "Sì: rende di più e il rischio resta quasi uguale.",
+   "seNo": "Le feste continuano come oggi, con i soldi fermi che non rendono.",
+   "opzioni": [
+    "Sì, metti i soldi fermi delle feste in titoli di Stato",
+    "No, lascia fermi i soldi delle feste"
    ]
   }
  ],
