@@ -1,0 +1,5 @@
+quando_utc,versione,stato,periodo,seme,commit_regole,rendimento_annuo,sharpe,t_robusto,probabilita,discesa_max,nota
+2027-01-02 10:33,A,fatta,2016-2024,70,1674ed5f,-0.046179731968740256,-0.5684892862488662,-1.7040095704433809,0.022619750784112998,-0.36771066821422427,"esame intero: no (netto non positivo; anni in perdita 2016, 2017, 2018, 2019, 2020, 2023, 2024; t robusto -1.70 sotto 3; probabilità 0.02 sotto 0,80)"
+2027-01-02 10:33,B,fatta,2016-2024,70,1674ed5f,-0.02791621846665926,-0.39080031826742406,-1.150910382378144,0.0739475489292232,-0.2911327913447569,"esame intero: no (netto non positivo; anni in perdita 2016, 2017, 2018, 2022, 2023, 2024; t robusto -1.15 sotto 3; probabilità 0.07 sotto 0,80)"
+2027-01-02 10:33,C,fatta,2016-2024,70,1674ed5f,-0.027594675033912996,-0.33900220058608244,-1.0161369935601021,0.09400354558028912,-0.31671118393140796,"esame intero: no (netto non positivo; anni in perdita 2016, 2018, 2019, 2022, 2024; t robusto -1.02 sotto 3; probabilità 0.09 sotto 0,80)"
+2027-01-02 10:34,sole_48,accanto (non decide),2016-2024,70,1674ed5f,,,,,,"48 coppie da sole col verso di C: 10 su 32 scambiate in guadagno, nessuna passa; per_coppia.csv"
