@@ -1,0 +1,14 @@
+ora_utc,versione,tipo,tenuta,prestito,titoli,operazioni,annuo,discesa,sharpe_252,annuo_spy,discesa_spy,esito
+2027-01-02 02:29:31,A,versione,126,0.03,tutti,,,,,,,errore: ValueError
+2027-01-02 02:29:37,A,versione,126,0.03,tutti,55,0.13084,-0.33318,0.963,0.14414,-0.33717,non passa il criterio
+2027-01-02 02:29:37,B,versione,63,0.03,tutti,61,0.04942,-0.28306,0.491,0.14414,-0.33717,non passa il criterio
+2027-01-02 02:29:37,C,versione,252,0.03,tutti,44,0.16787,-0.34686,1.023,0.14414,-0.33717,non passa il criterio
+2027-01-02 02:29:37,A,informazione,126,0.0,tutti,55,0.12455,-0.32533,0.903,0.14414,-0.33717,non passa il criterio
+2027-01-02 02:29:37,A,informazione,126,0.15,tutti,55,0.08093,-0.35558,0.625,0.14414,-0.33717,non passa il criterio
+2027-01-02 02:29:38,A,informazione,126,0.03,solo vendibili oggi,11,0.01521,-0.09376,0.344,0.14414,-0.33717,non passa il criterio
+2027-01-02 02:29:38,B,informazione,63,0.0,tutti,61,0.05404,-0.2822,0.53,0.14414,-0.33717,non passa il criterio
+2027-01-02 02:29:38,B,informazione,63,0.15,tutti,61,0.03199,-0.29514,0.339,0.14414,-0.33717,non passa il criterio
+2027-01-02 02:29:38,B,informazione,63,0.03,solo vendibili oggi,11,0.00711,-0.14792,0.199,0.14414,-0.33717,non passa il criterio
+2027-01-02 02:29:38,C,informazione,252,0.0,tutti,44,0.18125,-0.3375,1.092,0.14414,-0.33717,non passa il criterio
+2027-01-02 02:29:38,C,informazione,252,0.15,tutti,44,0.11881,-0.37788,0.762,0.14414,-0.33717,non passa il criterio
+2027-01-02 02:29:38,C,informazione,252,0.03,solo vendibili oggi,11,0.01444,-0.17612,0.251,0.14414,-0.33717,non passa il criterio

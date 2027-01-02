@@ -657,6 +657,7 @@ Video: due ricerche su youtube.com, nessuna regola completa.
 * 282 (comprare dopo la pausa di borsa per crollo) **non misurabile** prima del 2020: nessun rendimento calcolato. Motivo in `REGISTRO.md`.
 * 287 (vendere le azioni ferme prima dei conti) **non passa il 2016-2024**: il segnale va al contrario. Numeri in `REGISTRO.md`.
 * 318 (chi cerca un compratore) **non misurabile**: il segnale cercato nei testi è sbagliato più di una volta su due.
+* 357 (chi arriva in borsa dal mercato fuori borsa, venduto) **non passa il 2016-2024**: 13,1% l'anno contro 14,4%, 2020 in perdita, e quasi tutti i titoli oggi non si possono vendere allo scoperto. Numeri in `REGISTRO.md`.
 * 354 (matricole sotto il prezzo di collocamento, vendute) **non passa il 2016-2024**: −2,1% l'anno. Numeri in `REGISTRO.md`.
 * 351 (crolli serali senza notizie, comprati fino al mattino) **non passa il 2016-2024**: −18,4% l'anno; il calo della sera non rientra. Numeri in `REGISTRO.md`.
 * 352 (il socio che chiude l'accordo) **non misurabile**: 57 casi, minimo 60. 353 (poche proposte cancellate per scambio) **non passa il 2016-2024**: −9,8% l'anno. Numeri in `REGISTRO.md`.

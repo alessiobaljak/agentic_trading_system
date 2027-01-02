@@ -17323,9 +17323,14 @@
   {
    "numero": 357,
    "nome": "Vendere le società che arrivano in borsa dal mercato fuori borsa",
-   "esito": "in corso",
-   "perche": "in calcolo",
-   "motivi": [],
+   "esito": "no",
+   "perche": "E (2020 in perdita; 13,1% contro 14,4% l'anno)",
+   "motivi": [
+    {
+     "lettera": "E",
+     "frase": "Perde soldi in qualche anno"
+    }
+   ],
    "con_numeri": false,
    "riga_tabella": null,
    "versione": null,
