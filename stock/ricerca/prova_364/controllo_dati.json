@@ -1,0 +1,252 @@
+{
+ "A": {
+  "riempimenti": 935,
+  "senza_minuti": 1,
+  "massimo_al_minuto_non_sopra": 1,
+  "non_confermati": [
+   [
+    "TBIO",
+    "2021-06-30",
+    26.95,
+    25.7
+   ]
+  ],
+  "senza_minuti_casi": [
+   [
+    "LUMO",
+    "2017-09-08"
+   ]
+  ],
+  "volume_sopra_minore_di_10_volte_le_quote": 1,
+  "mai_un_minuto_intero_sopra": 112,
+  "aperture_sopra": 280,
+  "primo_minuto_contro_prezzo_medio": 7.659267959565983e-05,
+  "primo_minuto_contro_prezzo_mediano": 0.0,
+  "primo_minuto_oltre_1_per_cento_sotto": 2
+ },
+ "estremi_30": {
+  "confermati": 30,
+  "casi": [
+   [
+    "GME",
+    "2021-01-14",
+    -8.97
+   ],
+   [
+    "AGFY",
+    "2024-11-15",
+    -2.33
+   ],
+   [
+    "SPRT",
+    "2021-08-24",
+    -1.47
+   ],
+   [
+    "AMC",
+    "2021-05-27",
+    -1.33
+   ],
+   [
+    "DFNS",
+    "2024-12-18",
+    -1.24
+   ],
+   [
+    "WKHS",
+    "2020-06-24",
+    -1.16
+   ],
+   [
+    "SPCE",
+    "2021-05-21",
+    -1.13
+   ],
+   [
+    "SOGP",
+    "2021-02-03",
+    -1.06
+   ],
+   [
+    "TWG",
+    "2024-10-23",
+    0.93
+   ],
+   [
+    "NVAX",
+    "2024-05-13",
+    -0.84
+   ],
+   [
+    "REN",
+    "2016-08-09",
+    -0.81
+   ],
+   [
+    "APT",
+    "2020-02-25",
+    -0.79
+   ],
+   [
+    "GNMK",
+    "2020-04-16",
+    -0.78
+   ],
+   [
+    "KZR",
+    "2022-06-21",
+    -0.78
+   ],
+   [
+    "XCUR",
+    "2024-11-21",
+    -0.77
+   ],
+   [
+    "BTBT",
+    "2020-12-31",
+    -0.76
+   ],
+   [
+    "BBBY",
+    "2022-08-02",
+    -0.75
+   ],
+   [
+    "CRDO",
+    "2023-05-18",
+    -0.72
+   ],
+   [
+    "KALA",
+    "2022-12-29",
+    -0.71
+   ],
+   [
+    "CAN",
+    "2021-02-12",
+    -0.71
+   ],
+   [
+    "BMRA",
+    "2020-03-19",
+    0.68
+   ],
+   [
+    "QMCO",
+    "2024-11-25",
+    -0.68
+   ],
+   [
+    "CNX",
+    "2020-04-06",
+    -0.65
+   ],
+   [
+    "CLYM",
+    "2024-04-30",
+    -0.63
+   ],
+   [
+    "RVSN",
+    "2024-01-24",
+    -0.63
+   ],
+   [
+    "NCTY",
+    "2021-01-05",
+    -0.63
+   ],
+   [
+    "VERV",
+    "2022-07-07",
+    -0.63
+   ],
+   [
+    "SAEX",
+    "2016-08-05",
+    0.62
+   ],
+   [
+    "AGIG",
+    "2022-03-08",
+    0.62
+   ],
+   [
+    "HOLO",
+    "2024-02-08",
+    0.6
+   ]
+  ]
+ },
+ "ricompre_asta_contro_apertura": {
+  "confrontate": 924,
+  "senza_asta": 3,
+  "media": -0.000890139983251623,
+  "mediana": 0.0,
+  "media_tagliata_al_20": -0.00042849294034560606,
+  "oltre_1_per_cento": 57,
+  "oltre_10_per_cento": 1
+ },
+ "B": {
+  "riempimenti": 1137,
+  "senza_minuti": 4,
+  "massimo_al_minuto_non_sopra": 1,
+  "non_confermati": [
+   [
+    "TBIO",
+    "2021-06-30",
+    26.43,
+    25.7
+   ]
+  ],
+  "senza_minuti_casi": [
+   [
+    "LUMO",
+    "2017-06-22"
+   ],
+   [
+    "LUMO",
+    "2017-09-08"
+   ],
+   [
+    "CTLP",
+    "2019-02-05"
+   ],
+   [
+    "CTLP",
+    "2019-06-11"
+   ]
+  ],
+  "volume_sopra_minore_di_10_volte_le_quote": 2,
+  "mai_un_minuto_intero_sopra": 129,
+  "aperture_sopra": 367,
+  "primo_minuto_contro_prezzo_medio": -2.7100222650041763e-05,
+  "primo_minuto_contro_prezzo_mediano": 0.0,
+  "primo_minuto_oltre_1_per_cento_sotto": 3
+ },
+ "A_facili": {
+  "riempimenti": 481,
+  "senza_minuti": 0,
+  "massimo_al_minuto_non_sopra": 0,
+  "non_confermati": [],
+  "senza_minuti_casi": [],
+  "volume_sopra_minore_di_10_volte_le_quote": 0,
+  "mai_un_minuto_intero_sopra": 52,
+  "aperture_sopra": 141,
+  "primo_minuto_contro_prezzo_medio": 6.266012982355463e-05,
+  "primo_minuto_contro_prezzo_mediano": 0.0,
+  "primo_minuto_oltre_1_per_cento_sotto": 0
+ },
+ "A_senza_i_non_confermati": {
+  "tolti": 2,
+  "operazioni": 926,
+  "annuo": 0.009252289780800282,
+  "discesa": -0.9757026111528808,
+  "sharpe": 0.5345731594385175
+ },
+ "salti": {
+  "controllati": 68,
+  "con_frazionamento_dichiarato": []
+ }
+}

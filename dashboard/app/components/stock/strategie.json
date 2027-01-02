@@ -17621,9 +17621,18 @@
   {
    "numero": 364,
    "nome": "Vendere in alto le fiammate dei titoli più nervosi",
-   "esito": "in corso",
-   "perche": "in calcolo",
-   "motivi": [],
+   "esito": "no",
+   "perche": "C, E (0,1% contro 14,8% l'anno; discesa −97,7%, quasi tutta da un titolo solo, GameStop nel 2021)",
+   "motivi": [
+    {
+     "lettera": "C",
+     "frase": "Protegge nei crolli ma alla fine rende meno della borsa"
+    },
+    {
+     "lettera": "E",
+     "frase": "Perde soldi in qualche anno"
+    }
+   ],
    "con_numeri": false,
    "riga_tabella": null,
    "versione": null,
@@ -17739,7 +17748,7 @@
    "numero": 367,
    "nome": "Comprare chi apre molto giù e poi risale al minimo di ieri",
    "esito": "in corso",
-   "perche": "in coda",
+   "perche": "in calcolo",
    "motivi": [],
    "con_numeri": false,
    "riga_tabella": null,
