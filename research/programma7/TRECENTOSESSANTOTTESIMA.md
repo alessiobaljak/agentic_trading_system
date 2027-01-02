@@ -54,5 +54,11 @@ La seconda metà della giornata non continua la prima, o continua meno di circa 
 ## Adottata dalla sessione principale (2 gennaio 2027, prima di ogni calcolo)
 Regole com'erano, nessun cambio.
 
-## Chiuso prima del calcolo
-Lo riempie la sessione principale dopo la verifica.
+## Chiuso prima del calcolo (sessione principale, 2 gennaio 2027, dopo la verifica di strategy-researcher; nessun rendimento calcolato)
+1. **Monete ferme**: se tutte le candele dalle 00:00 alle 11:00 hanno i quattro prezzi uguali fra loro la moneta esce dal numeratore e dal denominatore; si conta.
+2. **Quota**: apertura della candela delle 00:00 e chiusura di quella delle 11:00; se manca una delle due la moneta esce. «Sopra» = strettamente maggiore. Bitcoin ed Ether entrano nella quota. Soglie incluse, con numeri interi (10 × sopra ≥ 9 × totale; 10 × sopra ≤ totale).
+3. **Paniere**: si tolgono Bitcoin ed Ether, poi si prendono le 20 con la mediana del volume dei 30 giorni fino a d−1 più alta. Chi non ha la candela d'entrata si salta senza sostituta.
+4. **Controllo a caso**: 200 scorrimenti circolari diversi della serie dei giorni 2021-2024 (in su, in giù, niente), seme 368, i due lati insieme, gli stessi per A, B e C; il paniere è quello del giorno di arrivo; stesse spese e funding vero; posizione del vero per conto composto e Sharpe.
+5. **Rilettura al minuto**, solo se una versione passa: scarico autorizzato dei minuti che mancano, in `research/data/p368/`, solo 2021-2024.
+6. Ritardo di un'ora: entrata alle 13:00, uscita all'01:00. Valutazione alla chiusura delle 23:00; il 31 dicembre 2024 si esce all'ultima chiusura. Prezzi peggiori dalle candele a 1 ora dalle 12:00 a mezzanotte. 2018-2020: non si fa.
+I casi contati si rifanno nel calcolo.
