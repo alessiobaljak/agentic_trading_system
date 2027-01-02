@@ -13,5 +13,17 @@
    "conto.py": "d6c90dbae654c5f9",
    "coppie_giuste.py": "36cc751c6f363e00"
   }
+ },
+ "80": {
+  "ricette": [
+   1,
+   2,
+   3
+  ],
+  "salvate_in": "107155c5",
+  "il": "2027-01-02T13:50Z",
+  "impronte": {
+   "ricette.py": "50112882eba09866"
+  }
  }
 }
