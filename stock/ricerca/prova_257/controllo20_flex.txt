@@ -1,0 +1,20 @@
+https://www.sec.gov/Archives/edgar/data/866374/000086637419000006/flex331201910-k.htm
+As of March 31,
+2019 2018
+(In thousands, except share amounts)
+ASSETS
+Current assets:
+Cash and cash equivalents 1,696,625 1,472,424
+Accounts receivable, net of allowance for doubtful accounts (Note 2) 2,612,961 2,517,695
+Contract assets 216,202 —
+Inventories 3,722,854 3,799,829
+Other current assets 854,790 1,380,466
+Total current assets 9,103,432 9,170,414
+Property and equipment, net 2,336,213 2,239,506
+Goodwill 1,073,055 1,121,170
+Other intangible assets, net 330,995 424,433
+Other assets 655,672 760,332
+Total assets 13,499,367 13,715,855
+-- flusso
+Net cash used in operating activities (2,971) (3,866) (3,822)
+Net cash used in operating activities (2,971,024) (3,866,335) (3,822,108)

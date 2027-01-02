@@ -1,0 +1,245 @@
+=== CASO 1: SHLD SEARS HOLDINGS CORP | T 2016-05-31 | 10-Q periodo 2016-04-30 depositato 2016-05-26 | https://www.sec.gov/Archives/edgar/data/1310067/000131006716000068/shldq12016.htm
+calcolato: cassa 286,000,000 invest 0 flusso12 -2,354,000,000 mesi 1.46 azioni 106,800,000 prezzo 13.26 valore 1,416 M
+Cash and cash equivalents 286 286 238
+Net cash used in operating activities (722 ) (535 )
+NET INCREASE IN CASH AND CASH EQUIVALENTS 48 36
+CASH AND CASH EQUIVALENTS, BEGINNING OF YEAR 238 250
+CASH AND CASH EQUIVALENTS, END OF PERIOD 286 286
+Cash and cash equivalents — 238 48 — 286
+Cash and cash equivalents — 253 33 — 286
+Cash and cash equivalents — 200 38 — 238
+Net cash provided by (used in) operating activities 50 (984 ) 265 (53 ) (722 )
+NET INCREASE IN CASH AND CASH EQUIVALENTS — 38 10 — 48
+CASH AND CASH EQUIVALENTS, BEGINNING OF YEAR — 200 38 — 238
+CASH AND CASH EQUIVALENTS, END OF PERIOD — 238 48 — 286
+Net cash provided by (used in) operating activities — (762 ) 227 — (535 )
+NET INCREASE IN CASH AND CASH EQUIVALENTS — 34 2 — 36
+CASH AND CASH EQUIVALENTS, BEGINNING OF YEAR — 219 31 — 250
+CASH AND CASH EQUIVALENTS, END OF PERIOD — 253 33 — 286
+=== CASO 2: ACRS ACLARIS THERAPEUTICS, INC. | T 2017-03-31 | 10-K periodo 2016-12-31 depositato 2017-03-15 | https://www.sec.gov/Archives/edgar/data/1557746/000155837017001802/acrs-20161231x10k.htm
+calcolato: cassa 30,171,000 invest 0 flusso12 -34,603,000 mesi 10.46 azioni 26,059,181 prezzo 29.82 valore 777 M
+Cash, cash equivalents and marketable securities 174,134 92,038 16,648 14,126
+Net cash used in operating activities (34,603) (20,369) (7,636)
+Net increase (decrease) in cash and cash equivalents 20,320 (906) 1,169
+Cash and cash equivalents 30,171 9,851
+Marketable securities 107,051 75,017
+Marketable securities 36,912 7,170
+Unrealized gain (loss) on marketable securities, net of tax of $0 105 (148) (9)
+Unrealized loss on marketable securities — — — — — (9) — (9)
+Unrealized loss on marketable securities — — — — — (148) — (148)
+Unrealized gain on marketable securities — — — — — 105 — 105
+The accompanying notes are an integral part of these consolidated financial statements. 95 Table of Contents ACLARIS THERAPEUTICS, INC. CONSOLIDATED STATEMENTS OF CASH FLOWS (In thousands)
+Purchases of marketable securities (148,764) (82,513) (5,035)
+Proceeds from sales and maturities of marketable securities 87,093 6,069 3,673
+Cash and cash equivalents at beginning of period 9,851 10,757 9,588
+Cash and cash equivalents at end of period 30,171 9,851 10,757
+Marketable securities — 143,963 — 143,963
+Marketable securities — 82,187 — 82,187
+Total marketable securities 144,012 14 (63) 143,963
+Total marketable securities 82,341 — (154) 82,187
+=== CASO 3: HRTX HERON THERAPEUTICS, INC. /DE/ | T 2017-08-31 | 10-Q periodo 2017-06-30 depositato 2017-08-09 | https://www.sec.gov/Archives/edgar/data/818033/000119312517252860/d439476d10q.htm
+calcolato: cassa 30,277,000 invest 78,986,000 flusso12 -157,247,000 mesi 8.34 azioni 53,791,000 prezzo 16.50 valore 888 M
+Cash and cash equivalents 30,277 13,414
+Short-term investments 78,986 37,724
+See accompanying notes. 2 Table of Contents HERON THERAPEUTICS, INC. Condensed Consolidated Statements of Comprehensive Loss (unaudited) (in thousands, except per share amounts)
+Unrealized gains (losses) on short-term investments 24 (2 ) 11 39
+See accompanying notes. 3 Table of Contents HERON THERAPEUTICS, INC. Condensed Consolidated Statements of Cash Flows (unaudited) (in thousands)
+(Accretion of discount) amortization of premium on short-term investments (168 ) 196
+Net cash used for operating activities (82,611 ) (59,461 )
+Purchases of short-term investments (93,776 ) —
+Maturities and sales of short-term investments 52,693 43,129
+Net increase (decrease) in cash and cash equivalents 16,863 (13,237 )
+Cash and cash equivalents at beginning of year 13,414 75,180
+Cash and cash equivalents at end of period 30,277 61,943
+We measure the following financial assets at fair value on a recurring basis. The fair values of these financial assets at June 30, 2017 and December 31, 2016 were as follows (in thousands):
+=== CASO 4: BCRX BIOCRYST PHARMACEUTICALS INC | T 2019-03-29 | 10-K periodo 2018-12-31 depositato 2019-03-14 | https://www.sec.gov/Archives/edgar/data/882796/000117184319001727/f10k_031219p.htm
+calcolato: cassa 26,731,000 invest 0 flusso12 -92,565,000 mesi 3.47 azioni 110,063,000 prezzo 8.14 valore 896 M
+The following table summarizes our R&D expenses for the periods indicated (amounts are in thousands). 2018 2017 2016
+BIOCRYST PHARMACEUTICALS, INC. CONSOLIDATED BALANCE SHEETS (In thousands, except per share amounts) December 31,
+Cash and cash equivalents 26,731 50,282
+Investments 77,736 64,115
+Investments 22,376 41,295
+BIOCRYST PHARMACEUTICALS, INC. CONSOLIDATED STATEMENTS OF COMPREHENSIVE LOSS (In thousands, except per share amounts) Year Ended December 31,
+Unrealized (loss) gain on available for sale investments (54 ) (231 ) 194
+BIOCRYST PHARMACEUTICALS, INC. CONSOLIDATED STATEMENTS OF CASH FLOWS (In thousands, except per share amounts) Year Ended December 31,
+Net cash used in operating activities: (92,565 ) (41,143 ) (53,438 )
+BIOCRYST PHARMACEUTICALS, INC. NOTES TO CONSOLIDATED FINANCIAL STATEMENTS (In thousands, except per share amounts) Note 11 — Quarterly Financial Information (Unaudited) First Second Third Fourth
+=== CASO 5: TCDA TRICIDA, INC. | T 2019-05-31 | 10-Q periodo 2019-03-31 depositato 2019-05-10 | https://www.sec.gov/Archives/edgar/data/1595585/000159558519000087/q10331201910qdocument.htm
+calcolato: cassa 21,928,000 invest 0 flusso12 -103,602,000 mesi 2.54 azioni 42,268,062 prezzo 36.74 valore 1,553 M
+Cash and cash equivalents 21,928 37,172
+Short-term investments 197,040 203,906
+See accompanying notes to condensed financial statements (unaudited). 3 TRICIDA, INC. CONDENSED STATEMENTS OF OPERATIONS AND COMPREHENSIVE LOSS (Unaudited) (in thousands, except share and per share amounts)
+Net unrealized gain (loss) on available-for-sale securities 302 (54 )
+See accompanying notes to condensed financial statements (unaudited). 4 TRICIDA, INC. CONDENSED STATEMENTS OF CONVERTIBLE PREFERRED STOCK AND STOCKHOLDERS' EQUITY (DEFICIT) (in thousands, except share amounts)
+Unrealized gain on available-for-sale investments — — — — — 302 — 302
+Unrealized loss on available-for-sales securities — — — — — (54 ) — (54 )
+See accompanying notes to condensed financial statements (unaudited). 5 TRICIDA, INC. CONDENSED STATEMENTS OF CASH FLOWS (Unaudited) (In thousands)
+Net cash used in operating activities (23,842 ) (15,096 )
+Net increase (decrease) in cash and cash equivalents (15,244 ) 2,708
+Cash and cash equivalents at beginning of period 37,172 9,774
+Cash and cash equivalents at end of period 21,928 12,482
+(in thousands, except lease term and discount rate) March 31, 2019
+(in thousands) March 31, 2019
+(in thousands) December 31, 2018
+(in thousands) March 31, 2019 December 31, 2018
+(In thousands, except share and per share amounts) 2019 2018
+(in thousands) March 31, 2019 March 31, 2019
+(in thousands) 2019 2018 %
+(in thousands) 2019 2018
+Operating activities (23,842 ) (15,096 )
+=== CASO 6: TCDA TRICIDA, INC. | T 2020-03-31 | 10-K periodo 2019-12-31 depositato 2020-03-02 | https://www.sec.gov/Archives/edgar/data/1595585/000159558520000032/tcda-20191231.htm
+calcolato: cassa 18,574,000 invest 0 flusso12 -129,590,000 mesi 1.72 azioni 49,763,176 prezzo 22.00 valore 1,095 M
+(in thousands, except share and per share amounts) 2019 2018 2017 2016 2015
+(in thousands) 2019 2018 2017 2016 2015
+(in thousands) 2019 2018 2017 % %
+(in thousands) 2019 2018 2017
+Operating activities (129,590) (94,856) (40,401)
+Net increase (decrease) in cash and cash equivalents (18,598) 27,398 4,092
+/s/ Ernst & Young LLP We have served as the Company’s auditor since 2017. Redwood City, California March 2, 2020 102 TRICIDA, INC. BALANCE SHEETS (in thousands, except share and per share amounts)
+Cash and cash equivalents 18,574 37,172
+Short-term investments 289,424 203,906
+See accompanying notes to financial statements. 103 TRICIDA, INC. STATEMENTS OF OPERATIONS AND COMPREHENSIVE LOSS ( in thousands, except share and per share amounts)
+Net unrealized gain (loss) on available-for-sale-investments, net of tax 346 ( 140 ) ( 13 )
+See accompanying notes to financial statements. 104 TRICIDA, INC. STATEMENTS OF CONVERTIBLE PREFERRED STOCK AND STOCKHOLDERS' EQUITY (DEFICIT) (in thousands, except share amounts)
+Net unrealized gain (loss) on available-for-sale investments, net of tax — — — — — ( 13 ) — ( 13 )
+Net unrealized gain (loss) on available-for-sale investments, net of tax — — — — — ( 140 ) — ( 140 )
+Net unrealized gain (loss) on available-for-sale investments, net of tax — — — — — 346 — 346
+See accompanying notes to financial statements. 105 TRICIDA, INC. STATEMENTS OF CASH FLOWS (in thousands)
+Net cash used in operating activities ( 129,590 ) ( 94,856 ) ( 40,401 )
+Net increase (decrease) in cash and cash equivalents ( 18,598 ) 27,398 4,092
+Cash and cash equivalents at beginning of year 37,172 9,774 5,682
+Cash and cash equivalents at end of year 18,574 37,172 9,774
+(in thousands) December 31, 2019
+(in thousands) December 31, 2018
+(in thousands) December 31, 2019 December 31, 2018
+(in thousands, except per share amounts) 2019 2018 2017
+(In thousands, except share and per share amounts) 2019 2018 2017
+(in thousands) 2019 2018
+Net unrealized gain on available-for-sale investments 0.1 — —
+(in thousands, except per share data) Q1 Q2 Q3 Q4
+=== CASO 7: CCXI CHEMOCENTRYX, INC. | T 2020-11-30 | 10-Q periodo 2020-09-30 depositato 2020-11-09 | https://www.sec.gov/Archives/edgar/data/1340652/000156459020052521/ccxi-10q_20200930.htm
+calcolato: cassa 56,177,000 invest 0 flusso12 -82,149,000 mesi 8.21 azioni 69,108,573 prezzo 55.15 valore 3,811 M
+CHEMOCENTRYX, INC. CONDENSED CONSOLIDATED BALANCE SHEETS (in thousands, except share and par value data) (unaudited) September 30, December 31,
+Cash and cash equivalents 56,177 39,179
+Short-term investments 415,207 133,607
+See accompanying notes. 3 CHEMOCENTRYX, INC. CONDENSED CONSOLIDATED STATEMENTS OF OPERATIONS (in thousands, except per share data) (unaudited) Three Months Ended September 30, Nine Months Ended September 30,
+See accompanying notes. 4 CHEMOCENTRYX, INC. CONDENSED CONSOLIDATED STATEMENTS OF COMPREHENSIVE LOSS (in thousands) (unaudited) Three Months Ended September 30, Nine Months Ended September 30,
+Unrealized gain (loss) on available-for-sale securities ( 216 ) 56 ( 46 ) 607
+See accompanying notes. 7 CHEMOCENTRYX, INC. CONDENSED CONSOLIDATED STATEMENTS OF CASH FLOWS (in thousands) (unaudited) Nine Months Ended September 30,
+Net cash used in operating activities ( 61,919 ) ( 49,893 )
+Total available-for-sale securities 479,864 283 ( 11 ) 480,136
+Short-term investments 415,207
+Total available-for-sale securities 480,136
+Total available-for-sale securities 193,068 322 ( 4 ) 193,386
+Short-term investments 133,607
+Total available-for-sale securities 193,386
+Accrued and other current liabilities consist of the following (in thousands): September 30, December 31,
+Operating activities (61,919 ) (49,893 )
+=== CASO 8: ZNTL ZENTALIS PHARMACEUTICALS, INC. | T 2022-02-28 | 10-K periodo 2021-12-31 depositato 2022-02-24 | https://www.sec.gov/Archives/edgar/data/1725160/000172516022000053/zntl-20211231.htm
+calcolato: cassa 59,714,000 invest 0 flusso12 -154,093,000 mesi 4.65 azioni 45,490,764 prezzo 49.89 valore 2,270 M
+Net cash used in operating activities (154,093) (86,825)
+Cash and cash equivalents 59,714 54,951
+Marketable securities, available for sale 280,173 283,554
+See accompanying notes to consolidated financial statements. F-5 Zentalis Pharmaceuticals, Inc. (Successor to Zentalis Pharmaceuticals, LLC) Consolidated Statements of Comprehensive Loss (In thousands)
+Unrealized gain (loss) on marketable securities, net ( 161 ) 36 —
+See accompanying notes to consolidated financial statements. F-9 Zentalis Pharmaceuticals, Inc. (Successor to Zentalis Pharmaceuticals, LLC) Consolidated Statements of Cash Flows (in thousands)
+Amortization of premiums on marketable securities, net 908 556 —
+Net cash used in operating activities ( 154,093 ) ( 86,825 ) ( 39,143 )
+Purchases of marketable securities ( 363,508 ) ( 400,984 ) —
+Proceeds from maturities of marketable securities 365,820 116,910 —
+Cash and cash equivalents 59,714 54,951 67,246
+5. Fair Value Measurement Available-for-sale marketable securities consisted of the following (in thousands):
+Total available-for-sale marketable securities: 50,785 229,388 280,173 31,109 252,445 283,554
+7. Property and Equipment, net Property and equipment, net consisted of the following (in thousands):
+Share-based compensation expense by type of share-based award (in thousands): F-24
+Members’ equity value (in thousands) 271,207 197,041 - 271,207
+Threshold amounts (in thousands) 309,824 143,800 - 309,824
+Approximate annual future minimum operating lease payments as of December 31, 2021 are as follows (in thousands):
+=== CASO 9: MDGL MADRIGAL PHARMACEUTICALS, INC. | T 2022-11-30 | 10-Q periodo 2022-09-30 depositato 2022-11-03 | https://www.sec.gov/Archives/edgar/data/1157601/000119312522276468/d403221d10q.htm
+calcolato: cassa 59,340,000 invest 0 flusso12 -214,393,000 mesi 3.32 azioni 17,103,395 prezzo 70.11 valore 1,199 M
+Cash and cash equivalents 59,340 36,269
+Marketable securities 93,852 234,077
+See accompanying notes to condensed consolidated financial statements. 4 Table of Contents MADRIGAL PHARMACEUTICALS, INC. CONDENSED CONSOLIDATED STATEMENTS OF COMPREHENSIVE LOSS (Unaudited; in thousands)
+Unrealized gain (loss) on available-for-sale securities 210 ( 11 ) ( 157 ) ( 43 )
+Unrealized loss on marketable securities — — — — — ( 322 ) — ( 322 )
+Unrealized loss on marketable securities — — — — — ( 45 ) — ( 45 )
+Unrealized loss on marketable securities — — — — — 210 — 210
+Unrealized loss on marketable securities — — — — — ( 61 ) — ( 61 )
+Unrealized gain on marketable securities — — — — — 29 — 29
+Unrealized loss on marketable securities — — — — — ( 11 ) — ( 11 )
+See accompanying notes to condensed consolidated financial statements. 7 Table of Contents MADRIGAL PHARMACEUTICALS, INC. CONDENSED CONSOLIDATED STATEMENTS OF CASH FLOWS (Unaudited; in thousands)
+Net cash used in operating activities ( 166,342 ) ( 135,866 )
+Purchases of marketable securities ( 130,693 ) ( 339,371 )
+Sales and maturities of marketable securities 271,180 318,769
+Net increase (decrease) in cash and cash equivalents 23,071 ( 4,830 )
+Cash and cash equivalents at beginning of period 36,269 54,004
+Cash and cash equivalents at end of period 59,340 49,174
+Total cash and cash equivalents 59,340 — — 59,340
+Total cash, cash equivalents and marketable securities 153,429 — ( 237 ) 153,192
+Total cash and cash equivalents 36,269 — — 36,269
+Total cash, cash equivalents and marketable securities 270,426 6 ( 86 ) 270,346
+5. Accrued Liabilities Accrued liabilities as of September 30, 2022 and December 31, 2021 consisted of the following (in thousands):
+Net cash used in operating activities (166,342 ) (135,866 )
+Net increase (decrease) in cash and cash equivalents 23,071 (4,830 )
+=== CASO 10: ARCC ARES CAPITAL CORP | T 2024-07-31 | 10-Q periodo 2024-06-30 depositato 2024-07-30 | https://www.sec.gov/Archives/edgar/data/1287750/000128775024000039/arcc-20240630.htm
+calcolato: cassa 601,000,000 invest 0 flusso12 -1,652,000,000 mesi 4.37 azioni 630,000,000 prezzo 20.94 valore 13,192 M
+2 PART I - FINANCIAL INFORMATION Item 1. Financial Statements ARES CAPITAL CORPORATION AND SUBSIDIARIES CONSOLIDATED BALANCE SHEET (in millions, except per share data)
+Cash and cash equivalents 601 535
+See accompanying notes to consolidated financial statements. 3 ARES CAPITAL CORPORATION AND SUBSIDIARIES CONSOLIDATED STATEMENT OF OPERATIONS (in millions, except per share data) (unaudited)
+See accompanying notes to consolidated financial statements. 4 ARES CAPITAL CORPORATION AND SUBSIDIARIES CONSOLIDATED SCHEDULE OF INVESTMENTS As of June 30, 2024 (dollar amounts in millions) (unaudited)
+See accompanying notes to consolidated financial statements 5 ARES CAPITAL CORPORATION AND SUBSIDIARIES CONSOLIDATED SCHEDULE OF INVESTMENTS As of June 30, 2024 (dollar amounts in millions) (unaudited)
+See accompanying notes to consolidated financial statements 6 ARES CAPITAL CORPORATION AND SUBSIDIARIES CONSOLIDATED SCHEDULE OF INVESTMENTS As of June 30, 2024 (dollar amounts in millions) (unaudited)
+See accompanying notes to consolidated financial statements 7 ARES CAPITAL CORPORATION AND SUBSIDIARIES CONSOLIDATED SCHEDULE OF INVESTMENTS As of June 30, 2024 (dollar amounts in millions) (unaudited)
+See accompanying notes to consolidated financial statements 8 ARES CAPITAL CORPORATION AND SUBSIDIARIES CONSOLIDATED SCHEDULE OF INVESTMENTS As of June 30, 2024 (dollar amounts in millions) (unaudited)
+See accompanying notes to consolidated financial statements 9 ARES CAPITAL CORPORATION AND SUBSIDIARIES CONSOLIDATED SCHEDULE OF INVESTMENTS As of June 30, 2024 (dollar amounts in millions) (unaudited)
+See accompanying notes to consolidated financial statements 10 ARES CAPITAL CORPORATION AND SUBSIDIARIES CONSOLIDATED SCHEDULE OF INVESTMENTS As of June 30, 2024 (dollar amounts in millions) (unaudited)
+See accompanying notes to consolidated financial statements 11 ARES CAPITAL CORPORATION AND SUBSIDIARIES CONSOLIDATED SCHEDULE OF INVESTMENTS As of June 30, 2024 (dollar amounts in millions) (unaudited)
+See accompanying notes to consolidated financial statements 12 ARES CAPITAL CORPORATION AND SUBSIDIARIES CONSOLIDATED SCHEDULE OF INVESTMENTS As of June 30, 2024 (dollar amounts in millions) (unaudited)
+See accompanying notes to consolidated financial statements 13 ARES CAPITAL CORPORATION AND SUBSIDIARIES CONSOLIDATED SCHEDULE OF INVESTMENTS As of June 30, 2024 (dollar amounts in millions) (unaudited)
+See accompanying notes to consolidated financial statements 14 ARES CAPITAL CORPORATION AND SUBSIDIARIES CONSOLIDATED SCHEDULE OF INVESTMENTS As of June 30, 2024 (dollar amounts in millions) (unaudited)
+See accompanying notes to consolidated financial statements 15 ARES CAPITAL CORPORATION AND SUBSIDIARIES CONSOLIDATED SCHEDULE OF INVESTMENTS As of June 30, 2024 (dollar amounts in millions) (unaudited)
+See accompanying notes to consolidated financial statements 16 ARES CAPITAL CORPORATION AND SUBSIDIARIES CONSOLIDATED SCHEDULE OF INVESTMENTS As of June 30, 2024 (dollar amounts in millions) (unaudited)
+See accompanying notes to consolidated financial statements 17 ARES CAPITAL CORPORATION AND SUBSIDIARIES CONSOLIDATED SCHEDULE OF INVESTMENTS As of June 30, 2024 (dollar amounts in millions) (unaudited)
+See accompanying notes to consolidated financial statements 18 ARES CAPITAL CORPORATION AND SUBSIDIARIES CONSOLIDATED SCHEDULE OF INVESTMENTS As of June 30, 2024 (dollar amounts in millions) (unaudited)
+See accompanying notes to consolidated financial statements 19 ARES CAPITAL CORPORATION AND SUBSIDIARIES CONSOLIDATED SCHEDULE OF INVESTMENTS As of June 30, 2024 (dollar amounts in millions) (unaudited)
+See accompanying notes to consolidated financial statements 20 ARES CAPITAL CORPORATION AND SUBSIDIARIES CONSOLIDATED SCHEDULE OF INVESTMENTS As of June 30, 2024 (dollar amounts in millions) (unaudited)
+See accompanying notes to consolidated financial statements 21 ARES CAPITAL CORPORATION AND SUBSIDIARIES CONSOLIDATED SCHEDULE OF INVESTMENTS As of June 30, 2024 (dollar amounts in millions) (unaudited)
+See accompanying notes to consolidated financial statements 22 ARES CAPITAL CORPORATION AND SUBSIDIARIES CONSOLIDATED SCHEDULE OF INVESTMENTS As of June 30, 2024 (dollar amounts in millions) (unaudited)
+See accompanying notes to consolidated financial statements 23 ARES CAPITAL CORPORATION AND SUBSIDIARIES CONSOLIDATED SCHEDULE OF INVESTMENTS As of June 30, 2024 (dollar amounts in millions) (unaudited)
+See accompanying notes to consolidated financial statements 24 ARES CAPITAL CORPORATION AND SUBSIDIARIES CONSOLIDATED SCHEDULE OF INVESTMENTS As of June 30, 2024 (dollar amounts in millions) (unaudited)
+See accompanying notes to consolidated financial statements 25 ARES CAPITAL CORPORATION AND SUBSIDIARIES CONSOLIDATED SCHEDULE OF INVESTMENTS As of June 30, 2024 (dollar amounts in millions) (unaudited)
+See accompanying notes to consolidated financial statements 26 ARES CAPITAL CORPORATION AND SUBSIDIARIES CONSOLIDATED SCHEDULE OF INVESTMENTS As of June 30, 2024 (dollar amounts in millions) (unaudited)
+See accompanying notes to consolidated financial statements 27 ARES CAPITAL CORPORATION AND SUBSIDIARIES CONSOLIDATED SCHEDULE OF INVESTMENTS As of June 30, 2024 (dollar amounts in millions) (unaudited)
+See accompanying notes to consolidated financial statements 28 ARES CAPITAL CORPORATION AND SUBSIDIARIES CONSOLIDATED SCHEDULE OF INVESTMENTS As of June 30, 2024 (dollar amounts in millions) (unaudited)
+See accompanying notes to consolidated financial statements 29 ARES CAPITAL CORPORATION AND SUBSIDIARIES CONSOLIDATED SCHEDULE OF INVESTMENTS As of June 30, 2024 (dollar amounts in millions) (unaudited)
+See accompanying notes to consolidated financial statements 30 ARES CAPITAL CORPORATION AND SUBSIDIARIES CONSOLIDATED SCHEDULE OF INVESTMENTS As of June 30, 2024 (dollar amounts in millions) (unaudited)
+See accompanying notes to consolidated financial statements 31 ARES CAPITAL CORPORATION AND SUBSIDIARIES CONSOLIDATED SCHEDULE OF INVESTMENTS As of June 30, 2024 (dollar amounts in millions) (unaudited)
+See accompanying notes to consolidated financial statements 32 ARES CAPITAL CORPORATION AND SUBSIDIARIES CONSOLIDATED SCHEDULE OF INVESTMENTS As of June 30, 2024 (dollar amounts in millions) (unaudited)
+See accompanying notes to consolidated financial statements 33 ARES CAPITAL CORPORATION AND SUBSIDIARIES CONSOLIDATED SCHEDULE OF INVESTMENTS As of June 30, 2024 (dollar amounts in millions) (unaudited)
+See accompanying notes to consolidated financial statements 34 ARES CAPITAL CORPORATION AND SUBSIDIARIES CONSOLIDATED SCHEDULE OF INVESTMENTS As of June 30, 2024 (dollar amounts in millions) (unaudited)
+See accompanying notes to consolidated financial statements 35 ARES CAPITAL CORPORATION AND SUBSIDIARIES CONSOLIDATED SCHEDULE OF INVESTMENTS As of June 30, 2024 (dollar amounts in millions) (unaudited)
+See accompanying notes to consolidated financial statements 36 ARES CAPITAL CORPORATION AND SUBSIDIARIES CONSOLIDATED SCHEDULE OF INVESTMENTS As of June 30, 2024 (dollar amounts in millions) (unaudited)
+See accompanying notes to consolidated financial statements 37 ARES CAPITAL CORPORATION AND SUBSIDIARIES CONSOLIDATED SCHEDULE OF INVESTMENTS As of June 30, 2024 (dollar amounts in millions) (unaudited)
+See accompanying notes to consolidated financial statements 38 ARES CAPITAL CORPORATION AND SUBSIDIARIES CONSOLIDATED SCHEDULE OF INVESTMENTS As of June 30, 2024 (dollar amounts in millions) (unaudited)
+See accompanying notes to consolidated financial statements 39 ARES CAPITAL CORPORATION AND SUBSIDIARIES CONSOLIDATED SCHEDULE OF INVESTMENTS As of June 30, 2024 (dollar amounts in millions) (unaudited)
+See accompanying notes to consolidated financial statements 40 ARES CAPITAL CORPORATION AND SUBSIDIARIES CONSOLIDATED SCHEDULE OF INVESTMENTS As of June 30, 2024 (dollar amounts in millions) (unaudited)
+See accompanying notes to consolidated financial statements 41 ARES CAPITAL CORPORATION AND SUBSIDIARIES CONSOLIDATED SCHEDULE OF INVESTMENTS As of June 30, 2024 (dollar amounts in millions) (unaudited)
+See accompanying notes to consolidated financial statements 42 ARES CAPITAL CORPORATION AND SUBSIDIARIES CONSOLIDATED SCHEDULE OF INVESTMENTS As of June 30, 2024 (dollar amounts in millions) (unaudited)
+See accompanying notes to consolidated financial statements 43 ARES CAPITAL CORPORATION AND SUBSIDIARIES CONSOLIDATED SCHEDULE OF INVESTMENTS As of June 30, 2024 (dollar amounts in millions) (unaudited)
+See accompanying notes to consolidated financial statements 44 ARES CAPITAL CORPORATION AND SUBSIDIARIES CONSOLIDATED SCHEDULE OF INVESTMENTS As of June 30, 2024 (dollar amounts in millions) (unaudited)
+See accompanying notes to consolidated financial statements 45 ARES CAPITAL CORPORATION AND SUBSIDIARIES CONSOLIDATED SCHEDULE OF INVESTMENTS As of June 30, 2024 (dollar amounts in millions) (unaudited)
+See accompanying notes to consolidated financial statements 46 ARES CAPITAL CORPORATION AND SUBSIDIARIES CONSOLIDATED SCHEDULE OF INVESTMENTS As of June 30, 2024 (dollar amounts in millions) (unaudited)
+See accompanying notes to consolidated financial statements 47 ARES CAPITAL CORPORATION AND SUBSIDIARIES CONSOLIDATED SCHEDULE OF INVESTMENTS As of June 30, 2024 (dollar amounts in millions) (unaudited)
+See accompanying notes to consolidated financial statements 48 ARES CAPITAL CORPORATION AND SUBSIDIARIES CONSOLIDATED SCHEDULE OF INVESTMENTS As of June 30, 2024 (dollar amounts in millions) (unaudited)
+See accompanying notes to consolidated financial statements 49 ARES CAPITAL CORPORATION AND SUBSIDIARIES CONSOLIDATED SCHEDULE OF INVESTMENTS As of June 30, 2024 (dollar amounts in millions) (unaudited)
+See accompanying notes to consolidated financial statements 50 ARES CAPITAL CORPORATION AND SUBSIDIARIES CONSOLIDATED SCHEDULE OF INVESTMENTS As of June 30, 2024 (dollar amounts in millions) (unaudited)
+See accompanying notes to consolidated financial statements 51 ARES CAPITAL CORPORATION AND SUBSIDIARIES CONSOLIDATED SCHEDULE OF INVESTMENTS As of June 30, 2024 (dollar amounts in millions) (unaudited)
+See accompanying notes to consolidated financial statements 52 ARES CAPITAL CORPORATION AND SUBSIDIARIES CONSOLIDATED SCHEDULE OF INVESTMENTS As of June 30, 2024 (dollar amounts in millions) (unaudited)
+See accompanying notes to consolidated financial statements 53 ARES CAPITAL CORPORATION AND SUBSIDIARIES CONSOLIDATED SCHEDULE OF INVESTMENTS As of June 30, 2024 (dollar amounts in millions) (unaudited)
+See accompanying notes to consolidated financial statements 54 ARES CAPITAL CORPORATION AND SUBSIDIARIES CONSOLIDATED SCHEDULE OF INVESTMENTS As of June 30, 2024 (dollar amounts in millions) (unaudited)
+See accompanying notes to consolidated financial statements 55 ARES CAPITAL CORPORATION AND SUBSIDIARIES CONSOLIDATED SCHEDULE OF INVESTMENTS As of June 30, 2024 (dollar amounts in millions) (unaudited)
+See accompanying notes to consolidated financial statements 56 ARES CAPITAL CORPORATION AND SUBSIDIARIES CONSOLIDATED SCHEDULE OF INVESTMENTS As of June 30, 2024 (dollar amounts in millions) (unaudited)
+See accompanying notes to consolidated financial statements 57 ARES CAPITAL CORPORATION AND SUBSIDIARIES CONSOLIDATED SCHEDULE OF INVESTMENTS As of June 30, 2024 (dollar amounts in millions) (unaudited)
+See accompanying notes to consolidated financial statements 58 ARES CAPITAL CORPORATION AND SUBSIDIARIES CONSOLIDATED SCHEDULE OF INVESTMENTS As of June 30, 2024 (dollar amounts in millions) (unaudited)
+See accompanying notes to consolidated financial statements 59 ARES CAPITAL CORPORATION AND SUBSIDIARIES CONSOLIDATED SCHEDULE OF INVESTMENTS As of June 30, 2024 (dollar amounts in millions) (unaudited)
+See accompanying notes to consolidated financial statements 60 ARES CAPITAL CORPORATION AND SUBSIDIARIES CONSOLIDATED SCHEDULE OF INVESTMENTS As of June 30, 2024 (dollar amounts in millions) (unaudited)

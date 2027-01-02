@@ -1,0 +1,488 @@
+=== CASO 1: AXDX ACCELERATE DIAGNOSTICS, INC | T 2016-08-31 | 10-Q periodo 2016-06-30 depositato 2016-08-08 | https://www.sec.gov/Archives/edgar/data/727207/000162828016018725/axdx-063016x10q.htm
+calcolato: cassa 37,519 invest 0 flusso12 -46,856 (migliaia) mesi 9.61
+Unaudited Audited
+June 30, December 31,
+2016 2015
+ASSETS
+Current assets:
+Cash and cash equivalents 37,519 120,585
+Investments 64,919 11,839
+Trade accounts receivable 169 77
+Prepaid expenses 1,564 1,638
+Other current assets 1,232 12
+Total current assets 105,403 134,151
+Property and equipment, net 4,960 5,016
+Intellectual property, net 152 157
+Total assets 110,515 139,324
+-- flusso
+Net cash used in operating activities (28,087) (16,357)
+Net cash used in operating activities (28,087) (16,357) (11,730)
+-- 10-K periodo 2015-12-31 https://www.sec.gov/Archives/edgar/data/727207/000162828016012510/axdx-123115x10k.htm
+Net cash used in operating activities (35,126) (18,785)
+Net cash used in operating activities (35,126) (18,785) (9,749)
+=== CASO 2: LGIH LGI HOMES, INC. | T 2016-08-31 | 10-Q periodo 2016-06-30 depositato 2016-08-09 | https://www.sec.gov/Archives/edgar/data/1580670/000158067016000222/a06301610q.htm
+calcolato: cassa 49,666 invest 0 flusso12 -121,779 (migliaia) mesi 4.89
+EXHIBIT INDEX
+2 Table of Contents PART I. FINANCIAL INFORMATION ITEM 1. FINANCIAL STATEMENTS LGI HOMES, INC. CONSOLIDATED BALANCE SHEETS (In thousands, except share data)
+June 30, December 31,
+2016 2015
+ASSETS (Unaudited)
+Cash and cash equivalents 49,666 37,568
+Accounts receivable 15,073 17,325
+Real estate inventory 609,925 531,228
+Pre-acquisition costs and deposits 12,718 7,001
+Property and equipment, net 1,950 2,108
+Other assets 6,005 11,238
+Goodwill and intangible assets, net 12,111 12,234
+Total assets 707,448 618,702
+-- flusso
+Net cash used in operating activities (34,465) (1,842)
+-- 10-K periodo 2015-12-31 https://www.sec.gov/Archives/edgar/data/1580670/000158067016000172/lgih12311510k.htm
+Net cash used in operating activities (89,156) (173,214) (54,489)
+=== CASO 3: HRTX HERON THERAPEUTICS, INC. /DE/ | T 2017-02-28 | 10-K periodo 2016-12-31 depositato 2017-02-23 | https://www.sec.gov/Archives/edgar/data/818033/000119312517054088/d347497d10k.htm
+calcolato: cassa 13,414 invest 37,724 flusso12 -134,097 (migliaia) mesi 4.58
+Net loss (173,143) (97,591) (76,367) (55,283) (23,348)
+Basic and diluted net loss per common share — loss from continuing operations (4.56) (2.95) (2.87) (3.42) (2.00)
+Basic and diluted net loss per common share — net loss (4.56) (2.95) (2.87) (3.42) (1.91)
+Weighted-average common shares outstanding used to calculate basic and diluted net loss per common share 37,925 33,081 26,569 16,163 12,223
+Balance Sheet Data:
+Cash and cash equivalents 13,414 75,180 72,675 72,287 53,506
+Short-term investments 37,724 55,986 — — —
+Working capital 23,410 115,016 60,112 65,933 49,936
+Total assets 67,482 137,845 76,682 75,937 55,972
+-- flusso
+Net cash used for operating activities (134,097) (78,526) (60,282)
+=== CASO 4: INSM INSMED INC | T 2017-08-31 | 10-Q periodo 2017-06-30 depositato 2017-08-03 | https://www.sec.gov/Archives/edgar/data/1104506/000110465917049121/a17-13313_110q.htm
+calcolato: cassa 91,064 invest 0 flusso12 -162,101 (migliaia) mesi 6.74
+EXHIBIT INDEX 27
+June 30, 2017 December 31, 2016
+(unaudited)
+Assets
+Current assets:
+Cash and cash equivalents 91,064 162,591
+Prepaid expenses and other current assets 5,470 5,816
+Total current assets 96,534 168,407
+In-process research and development 58,200 58,200
+Fixed assets, net 9,234 10,020
+Other assets 1,672 1,329
+Total assets 165,640 237,956
+-- flusso
+Net cash used in operating activities (73,158) (57,765)
+-- 10-K periodo 2016-12-31 https://www.sec.gov/Archives/edgar/data/1104506/000104746917000856/a2230968z10-k.htm
+Net cash used in operating activities (146,708) (100,700) (64,416)
+=== CASO 5: OMER OMEROS CORP | T 2017-11-30 | 10-Q periodo 2017-09-30 depositato 2017-11-09 | https://www.sec.gov/Archives/edgar/data/1285819/000162828017011326/omer-20170930x10q.htm
+calcolato: cassa 1,026 invest 0 flusso12 -42,918 (migliaia) mesi 0.29
+Signatures 40
+Table of Contents PART I—FINANCIAL INFORMATION ITEM 1. FINANCIAL STATEMENTS OMEROS CORPORATION CONDENSED CONSOLIDATED BALANCE SHEETS (In thousands, except share and per share data) (unaudited)
+September 30, 2017 December 31, 2016
+Assets
+Current assets:
+Cash and cash equivalents 1,026 2,224
+Short-term investments 85,787 43,107
+Receivables 24,571 12,037
+Inventory 822 1,128
+Prepaid expense 5,691 1,766
+Total current assets 117,897 60,262
+Property and equipment, net 1,785 1,181
+Restricted cash and investments 5,835 5,835
+Total assets 125,517 67,278
+-- flusso
+Net cash used in operating activities (32,055) (40,641)
+Operating activities (32,055) (40,641)
+-- 10-K periodo 2016-12-31 https://www.sec.gov/Archives/edgar/data/1285819/000128581917000004/omer-20161231x10k.htm
+Operating activities (51,504) (65,209) (58,044)
+Net cash used in operating activities (51,504) (65,209) (58,044)
+=== CASO 6: SRNE SORRENTO THERAPEUTICS, INC. | T 2018-01-31 | 10-Q periodo 2017-09-30 depositato 2017-11-09 | https://www.sec.gov/Archives/edgar/data/850261/000085026117000007/srne9301710-q.htm
+calcolato: cassa 38,323 invest 888 flusso12 -70,808 (migliaia) mesi 6.65
+Signatures 57
+PART I. FINANCIAL INFORMATION Item 1. Condensed Consolidated Financial Statements. SORRENTO THERAPEUTICS, INC. CONDENSED CONSOLIDATED BALANCE SHEETS (Unaudited) (In thousands, except for share amounts)
+September 30, 2017 December 31, 2016
+ASSETS
+Current assets:
+Cash and cash equivalents 38,323 82,398
+Marketable securities 888 1,106
+Grants and accounts receivables, net 1,693 1,696
+Income tax receivable 1,525 1,289
+Prepaid expenses and other, net 2,279 3,165
+Total current assets 44,708 89,654
+Property and equipment, net 18,969 12,707
+Intangibles, net 71,675 64,766
+Goodwill 38,298 41,548
+Cost method investments 237,008 112,008
+Equity method investments 70,686 76,994
+Other, net 3,440 3,909
+Total assets 484,784 401,586
+-- flusso
+Net cash used for operating activities (54,328) (54,412)
+-- 10-K periodo 2016-12-31 https://www.sec.gov/Archives/edgar/data/850261/000156459017004944/srne-10k_20161231.htm
+Net cash used for operating activities (70,892) (42,069) (28,764)
+=== CASO 7: LGIH LGI HOMES, INC. | T 2018-05-31 | 10-Q periodo 2018-03-31 depositato 2018-05-08 | https://www.sec.gov/Archives/edgar/data/1580670/000158067018000030/a03311810q.htm
+calcolato: cassa 52,024 invest 0 flusso12 -132,207 (migliaia) mesi 4.72
+SIGNATURES 32
+2 Table of Contents PART I. FINANCIAL INFORMATION ITEM 1. FINANCIAL STATEMENTS LGI HOMES, INC. CONSOLIDATED BALANCE SHEETS (Unaudited) (In thousands, except share data)
+March 31, December 31,
+2018 2017
+ASSETS
+Cash and cash equivalents 52,024 67,571
+Accounts receivable 21,660 44,706
+Real estate inventory 1,040,351 918,933
+Pre-acquisition costs and deposits 24,609 18,866
+Property and equipment, net 1,647 1,674
+Other assets 17,403 14,196
+Deferred tax assets, net 1,142 1,928
+Goodwill 12,018 12,018
+Total assets 1,170,854 1,079,892
+-- flusso
+Net cash used in operating activities (110,924) (47,184)
+-- 10-K periodo 2017-12-31 https://www.sec.gov/Archives/edgar/data/1580670/000158067018000011/a12311710k.htm
+Net cash used in operating activities (68,467) (108,183) (89,156)
+=== CASO 8: PBYI PUMA BIOTECHNOLOGY, INC. | T 2018-05-31 | 10-Q periodo 2018-03-31 depositato 2018-05-10 | https://www.sec.gov/Archives/edgar/data/1401667/000156459018013008/pbyi-10q_20180331.htm
+calcolato: cassa 78,552 invest 0 flusso12 -142,681 (migliaia) mesi 6.61
+• our intention and ability to vigorously defend against a securities class action lawsuit, derivative lawsuits and a defamation lawsuit;
+• our ability to attract and retain key personnel; and
+• our ability to obtain adequate financing.
+ASSETS
+Current assets:
+Cash and cash equivalents 78,552 81,698
+Accounts receivable, net 16,309 9,670
+Inventory 2,742 2,029
+Prepaid expenses and other, current 13,583 12,997
+Total current assets 111,186 106,394
+Property and equipment, net 4,320 4,470
+Prepaid expenses and other, long-term 2,448 1,989
+Intangible assets, net 47,368 48,355
+Restricted cash 4,317 4,317
+Total assets 169,639 165,525
+-- flusso
+Net cash used in operating activities (6,253) (36,042)
+Operating activities (6,253) (36,042)
+-- 10-K periodo 2017-12-31 https://www.sec.gov/Archives/edgar/data/1401667/000156459018005152/pbyi-10k_20171231.htm
+Net cash used in operating activities (172.5) (141.7) (154.5) (77.2) (55.0)
+Net cash used in operating activities (172,470) (141,690) (154,468)
+=== CASO 9: FLEX FLEX LTD. | T 2019-05-31 | 10-K periodo 2019-03-31 depositato 2019-05-21 | https://www.sec.gov/Archives/edgar/data/866374/000086637419000006/flex-exx210133119.htm
+calcolato: cassa 1,696,625 invest 0 flusso12 -2,971,024 (migliaia) mesi 6.85
+(stato patrimoniale non riconosciuto)
+-- flusso
+
+=== CASO 10: OVID OVID THERAPEUTICS INC. | T 2020-08-31 | 10-Q periodo 2020-06-30 depositato 2020-08-10 | https://www.sec.gov/Archives/edgar/data/1636651/000156459020038644/ovid-10q_20200630.htm
+calcolato: cassa 41,254 invest 0 flusso12 -61,988 (migliaia) mesi 7.99
+• developments relating to our competitors and our industry; and
+• the factors that may impact our financial results.
+2020 2019
+Assets (unaudited)
+Current assets:
+Cash and cash equivalents 41,253,898 41,897,144
+Short-term investments - 34,841,969
+Related party receivable 563,182 1,131,146
+Prepaid expenses and other current assets 2,293,524 1,942,933
+Total current assets 44,110,604 79,813,192
+Long-term prepaid expenses 599,045 359,539
+Security deposit 153,836 135,390
+Property and equipment, net 115,989 68,363
+Other assets 375,824 467,247
+Total assets 45,355,298 80,843,731
+-- flusso
+Net cash used in operating activities (35,605,105) (24,707,996)
+Operating activities (35,605) (24,708)
+-- 10-K periodo 2019-12-31 https://www.sec.gov/Archives/edgar/data/1636651/000156459020010108/ovid-10k_20191231.htm
+Operating activities (51,091) (45,558)
+Net cash used in operating activities (51,090,622) (45,558,480)
+=== CASO 11: GRTS GRITSTONE ONCOLOGY, INC. | T 2021-01-29 | 10-Q periodo 2020-09-30 depositato 2020-11-05 | https://www.sec.gov/Archives/edgar/data/1656634/000156459020050916/grts-10q_20200930.htm
+calcolato: cassa 57,648 invest 12,897 flusso12 -86,337 (migliaia) mesi 9.81
+SIGNATURES 87
+PART I. FINANCIAL INFORMATION ITEM 1. FINANCIAL STATEMENTS Gritstone Oncology, Inc. Condensed Consolidated Balance Sheets (Unaudited) (In thousands, except share amounts and par value) September 30, December 31,
+2020 2019
+Assets
+Current assets:
+Cash and cash equivalents 57,648 57,408
+Marketable securities 12,897 70,368
+Prepaid expenses and other current assets 3,202 3,497
+Total current assets 73,747 131,273
+Property and equipment, net 23,306 26,911
+Operating lease right-of-use assets 22,706 23,427
+Deposits and other long-term assets 2,749 2,778
+Total assets 122,508 184,389
+-- flusso
+Net cash used in operating activities (63,885) (62,559)
+Cash used in operating activities (63,885) (62,559)
+-- 10-K periodo 2019-12-31 https://www.sec.gov/Archives/edgar/data/1656634/000156459020009886/grts-10k_20191231.htm
+Cash used in operating activities (85,011) (38,162) (34,971)
+Net cash used in operating activities (85,011) (38,162) (34,971)
+=== CASO 12: EIX EDISON INTERNATIONAL | T 2021-07-30 | 10-Q periodo 2021-06-30 depositato 2021-07-29 | https://www.sec.gov/Archives/edgar/data/827052/000082705221000051/eix-20210630x10q.htm
+calcolato: cassa 84,000 invest 0 flusso12 -736,000 (migliaia) mesi 1.37
+Consolidated Balance Sheets Edison International
+​ ​ ​ ​ ​ ​ ​ ​ ​
+​ ​ June 30, ​ December 31,
+(in millions, unaudited) 2021 2020
+ASSETS ​ ​
+Cash and cash equivalents ​ 84 ​ 87
+Receivables, less allowances of 270 and 188 for uncollectible accounts at respective dates ​ 1,314 ​ 1,130
+Accrued unbilled revenue ​ 863 ​ 521
+Insurance receivable ​ — ​ 708
+Income tax receivables ​ ​ — ​ ​ 68
+Inventory ​ 406 ​ 405
+Prepaid expenses ​ 57 ​ 281
+Regulatory assets ​ 1,795 ​ 1,314
+Wildfire Insurance Fund contributions ​ 204 ​ 323
+Other current assets ​ 198 ​ 224
+Total current assets ​ 4,921 ​ 5,061
+Nuclear decommissioning trusts ​ 4,886 ​ 4,833
+Marketable securities ​ ​ 21 ​ ​ —
+Other investments ​ 58 ​ 53
+Total investments ​ 4,965 ​ 4,886
+Utility property, plant and equipment, less accumulated depreciation and amortization of 10,878 and 10,681 at respective dates ​ 48,800 ​ 47,653
+Nonutility property, plant and equipment, less accumulated depreciation of 96 and 94 at respective dates ​ 189 ​ 186
+Total property, plant and equipment ​ 48,989 ​ 47,839
+Regulatory assets (includes 329 at June 30, 2021 related to Variable Interest Entities "VIEs") ​ 7,810 ​ 7,120
+Wildfire Insurance Fund contributions ​ 2,462 ​ 2,443
+Operating lease right-of-use assets ​ 1,047 ​ 1,088
+Long-term insurance receivables ​ ​ 75 ​ ​ 75
+Other long-term assets ​ 893 ​ 860
+Total long-term assets ​ 12,287 ​ 11,586
+Total assets ​ 71,162 ​ 69,372
+-- flusso
+Net cash (used in) provided by operating activities ​ (1,283) ​ 683
+Net cash (used in) provided by operating activities ​ (1,283) ​ 683 ​ (1,966)
+Net cash used in operating activities ​ (91) ​ (58)
+Net cash (used in) provided by operating activities ​ (1,374) ​ 625
+-- 10-K periodo 2020-12-31 https://www.sec.gov/Archives/edgar/data/827052/000082705221000019/eix-20201231.htm
+Net cash provided by (used in) operating activities 1,427 (91) 3,191
+Net cash provided by (used in) operating activities 1,427 (91) 3,191 1,518 (3,282)
+Net cash used in operating activities: Net earnings from nuclear decommissioning trust investments 25 67 41
+Net cash used in operating activities (164) (216) (14)
+Net cash provided by (used in) operating activities 1,263 (307) 3,177
+Net cash provided by operating activities 1,171 181 785
+=== CASO 13: MDRX ALLSCRIPTS HEALTHCARE SOLUTIONS, INC. | T 2021-09-30 | 10-Q periodo 2021-06-30 depositato 2021-08-06 | https://www.sec.gov/Archives/edgar/data/1124804/000156459021042177/mdrx-10q_20210630.htm
+calcolato: cassa 229,254 invest 0 flusso12 -322,015 (migliaia) mesi 8.54
+SIGNATURES 41
+2 PART I. FINANCIAL INFORMATION Item 1. Financial Statements
+ALLSCRIPTS HEALTHCARE SOLUTIONS, INC. CONSOLIDATED BALANCE SHEETS (Unaudited) (In thousands, except per share amounts) June 30, 2021 December 31, 2020
+ASSETS
+Current assets:
+Cash and cash equivalents 229,254 531,104
+Restricted cash 2,129 6,361
+Accounts receivable, net of allowance of 31,991 and 31,596 as of June 30, 2021 and December 31, 2020, respectively 338,587 347,355
+Contract assets, net of allowance of 1,068 as of June 30, 2021 and December 31, 2020 120,051 106,717
+Income tax receivable 0 25,421
+Prepaid expenses and other current assets 150,968 136,264
+Total current assets 840,989 1,153,222
+Fixed assets, net 59,077 72,162
+Software development costs, net 182,848 193,202
+Intangible assets, net 261,258 286,602
+Goodwill 974,834 974,729
+Deferred taxes, net 5,872 5,790
+Contract assets - long-term, net of allowance of 4,273 as of June 30, 2021 and December 31, 2020 49,849 43,682
+Right-of-use assets - operating leases 75,052 96,601
+Other assets 90,521 91,628
+Total assets 2,540,300 2,917,618
+-- flusso
+Net cash provided by (used in) operating activities - continuing operations 125,155 (19,731)
+Net cash (used in) provided by operating activities - discontinued operations (321,517) 38,669
+Net cash (used in) provided by operating activities (196,362) 18,938
+Net cash provided by (used in) operating activities - continuing operations 125,155 (19,731) 144,886
+Net cash (used in) provided by operating activities - discontinued operations (321,517) 38,669 (360,186)
+Net cash (used in) provided by operating activities (196,362) 18,938 (215,300)
+-- 10-K periodo 2020-12-31 https://www.sec.gov/Archives/edgar/data/1124804/000156459021009410/mdrx-10k_20201231.htm
+Net cash provided by (used in) operating activities - continuing operations 12,333 15,395 (1,792) (3,062) 17,187
+Net cash (used in) provided by operating activities - discontinued operations (119,048) 30,859 69,683 (149,907) (38,824)
+Net cash (used in) provided by operating activities (106,715) 46,254 67,891 (152,969) (21,637)
+Net cash provided by (used in) operating activities - continuing operations 12,333 15,395 (1,792)
+Net cash (used in) provided by operating activities - discontinued operations (119,048) 30,859 69,683
+Net cash (used in) provided by operating activities (106,715) 46,254 67,891
+=== CASO 14: OGE OGE ENERGY CORP. | T 2021-11-30 | 10-Q periodo 2021-09-30 depositato 2021-11-04 | https://www.sec.gov/Archives/edgar/data/1021635/000102163521000159/oge-20210930.htm
+calcolato: cassa 1,500 invest 0 flusso12 -306,600 (migliaia) mesi 0.06
+The accompanying Combined Notes to Condensed Financial Statements are an integral part hereof. 5 OGE ENERGY CORP. CONDENSED CONSOLIDATED BALANCE SHEETS (Unaudited)
+September 30, December 31,
+(In millions) 2021 2020
+ASSETS
+CURRENT ASSETS
+Cash and cash equivalents 1.5 1.1
+Accounts receivable, less reserve of 2.4 and 2.6 , respectively 242.3 157.8
+Accrued unbilled revenues 82.5 67.6
+Income taxes receivable 0.5 8.1
+Fuel inventories 35.0 36.5
+Materials and supplies, at average cost 111.4 116.2
+Fuel clause under recoveries 98.2 —
+Other 55.6 41.2
+Total current assets 627.0 428.5
+OTHER PROPERTY AND INVESTMENTS
+Investment in unconsolidated affiliates 478.9 397.4
+Other 90.8 86.7
+Total other property and investments 569.7 484.1
+PROPERTY, PLANT AND EQUIPMENT
+In service 13,703.9 13,296.7
+Construction work in progress 249.3 145.5
+Total property, plant and equipment 13,953.2 13,442.2
+Less: accumulated depreciation 4,257.3 4,067.6
+Net property, plant and equipment 9,695.9 9,374.6
+DEFERRED CHARGES AND OTHER ASSETS
+Regulatory assets 1,264.9 415.6
+Other 20.0 16.0
+Total deferred charges and other assets 1,284.9 431.6
+TOTAL ASSETS 12,177.5 10,718.8
+-- flusso
+Net cash (used in) provided from operating activities (494.1) 525.3
+Net cash (used in) provided from operating activities (529.6) 478.4
+Net cash (used in) provided from operating activities (A) (494.1) 525.3 (1,019.4) *
+-- 10-K periodo 2020-12-31 https://www.sec.gov/Archives/edgar/data/1021635/000102163521000026/oge-20201231.htm
+Net cash provided from operating activities (A) 712.8 681.5 31.3 4.6 %
+Net cash provided from operating activities 712.8 681.5 951.1
+Net cash provided from operating activities 640.4 573.8 804.0
+=== CASO 15: HZN BLACK HILLS CORP /SD/ | T 2022-02-28 | 10-K periodo 2021-12-31 depositato 2022-02-15 | https://www.sec.gov/Archives/edgar/data/1130464/000113046422000004/bkh-20211231.htm
+calcolato: cassa 8,921 invest 0 flusso12 -64,565 (migliaia) mesi 1.66
+As of
+December 31, 2021 December 31, 2020
+(in thousands)
+ASSETS
+Current assets:
+Cash and cash equivalents 8,921 6,356
+Restricted cash and equivalents 4,889 4,383
+Accounts receivable, net 321,652 265,961
+Materials, supplies and fuel 150,979 117,400
+Derivative assets, current 4,373 1,848
+Income tax receivable, net 18,017 19,446
+Regulatory assets, current 270,290 51,676
+Other current assets 29,012 26,221
+Total current assets 808,133 493,291
+Property, plant and equipment 7,856,573 7,305,530
+Less accumulated depreciation and depletion (1,407,397) (1,285,816)
+Total property, plant and equipment, net 6,449,176 6,019,714
+Other assets:
+Goodwill 1,299,454 1,299,454
+Intangible assets, net 10,770 11,944
+Regulatory assets, non-current 526,309 226,582
+Other assets, non-current 38,054 37,801
+Total other assets, non-current 1,874,587 1,575,781
+TOTAL ASSETS 9,131,896 8,088,786
+-- flusso
+Operating activities (64,565) 541,863 505,513
+Net cash provided by (used in) operating activities (64,565) 541,863 505,513
+=== CASO 16: EVA ENVIVA INC. | T 2022-08-31 | 10-Q periodo 2022-06-30 depositato 2022-08-04 | https://www.sec.gov/Archives/edgar/data/1592057/000159205722000015/eva-20220630.htm
+calcolato: cassa 12,700 invest 0 flusso12 -97,672 (migliaia) mesi 1.56
+Item 6. Exhibits 37
+June 30, 2022 December 31, 2021
+(Unaudited)
+Assets
+Current assets:
+Cash and cash equivalents 12,700 16,801
+Restricted cash 156 1,717
+Accounts receivable, net 124,429 97,439
+Other accounts receivable 4,466 17,826
+Inventories 74,347 57,717
+Prepaid expenses and other current assets 10,763 7,230
+Total current assets 226,861 198,730
+Property, plant, and equipment, net 1,551,762 1,498,197
+Operating lease right-of-use assets 105,028 108,846
+Goodwill 103,928 103,928
+Long-term restricted cash 35,600 —
+Other long-term assets 32,953 14,446
+Total assets 2,056,132 1,924,147
+-- flusso
+Net cash (used in) provided by operating activities (68,891) 62,171
+Net cash provided by (used in) operating activities 111,438 (49,267) 62,171
+-- 10-K periodo 2021-12-31 https://www.sec.gov/Archives/edgar/data/1592057/000159205722000005/eva-20211231.htm
+Net cash provided by operating activities 33,390 14,399
+Net cash provided by (used in) operating activities 33,390 14,399 (55,353)
+Net cash provided by (used in) operating activities 119,335 (104,936) 14,399
+Net cash provided by (used in) operating activities 53,860 (109,213) (55,353)
+=== CASO 17: EVA ENVIVA INC. | T 2022-11-30 | 10-Q periodo 2022-09-30 depositato 2022-11-03 | https://www.sec.gov/Archives/edgar/data/1592057/000159205722000025/eva-20220930.htm
+calcolato: cassa 8,479 invest 0 flusso12 -50,519 (migliaia) mesi 2.01
+Item 6. Exhibits 38
+September 30, 2022 December 31, 2021
+(Unaudited)
+Assets
+Current assets:
+Cash and cash equivalents 8,479 16,801
+Restricted cash — 1,717
+Accounts receivable, net 118,886 97,439
+Other accounts receivable 6,190 17,826
+Inventories 86,059 57,717
+Prepaid expenses and other current assets 14,107 7,230
+Total current assets 233,721 198,730
+Property, plant, and equipment, net 1,566,698 1,498,197
+Operating lease right-of-use assets 103,616 108,846
+Goodwill 103,928 103,928
+Long-term restricted cash 221,226 —
+Other long-term assets 38,206 14,446
+Total assets 2,267,395 1,924,147
+-- flusso
+Net cash (used in) provided by operating activities (51,552) 32,357
+Net cash provided by (used in) operating activities 110,700 (78,343) 32,357
+Net cash (used in) provided by operating activities (52,510) 32,357
+-- 10-K periodo 2021-12-31 https://www.sec.gov/Archives/edgar/data/1592057/000159205722000005/eva-20211231.htm
+Net cash provided by operating activities 33,390 14,399
+Net cash provided by (used in) operating activities 33,390 14,399 (55,353)
+Net cash provided by (used in) operating activities 119,335 (104,936) 14,399
+Net cash provided by (used in) operating activities 53,860 (109,213) (55,353)
+=== CASO 18: BLUE BLUEBIRD BIO, INC. | T 2022-11-30 | 10-Q periodo 2022-09-30 depositato 2022-11-07 | https://www.sec.gov/Archives/edgar/data/1293971/000129397122000063/blue-20220930.htm
+calcolato: cassa 66,478 invest 73,155 flusso12 -436,405 (migliaia) mesi 3.84
+SIGNATURES 62
+Table of Contents PART I. FINANCIAL INFORMATION Item 1. Financial Statements bluebird bio, Inc. Condensed Consolidated Balance Sheets (unaudited) (in thousands, except par value amounts)
+As of September 30, 2022 As of December 31, 2021
+Assets
+Current assets:
+Cash and cash equivalents 66,478 161,160
+Marketable securities 73,155 138,343
+Prepaid expenses 8,270 25,628
+Receivables and other current assets 12,535 11,389
+Total current assets 160,438 336,520
+Marketable securities 1,407 97,114
+Property, plant and equipment, net 11,535 9,706
+Goodwill 5,646 5,646
+Operating lease right-of-use assets 288,684 91,532
+Restricted cash and other non-current assets 52,388 53,277
+Total assets 520,098 593,795
+-- flusso
+Net cash used in operating activities (296,680) (495,914)
+-- 10-K periodo 2021-12-31 https://www.sec.gov/Archives/edgar/data/1293971/000129397122000016/blue-20211231.htm
+Net cash used in operating activities (635,639) (470,351) (564,384)
+=== CASO 19: AAOI APPLIED OPTOELECTRONICS, INC. | T 2024-08-30 | 10-Q periodo 2024-06-30 depositato 2024-08-06 | https://www.sec.gov/Archives/edgar/data/1158114/000143774924024888/aaoi20240630_10q.htm
+calcolato: cassa 10,653 invest 0 flusso12 -44,267 (migliaia) mesi 2.89
+Signatures 30
+​ 2 Table of Contents Part I. Financial Information ​ Item 1. Condensed Consolidated Financial Statements ​ Applied Optoelectronics, Inc. and Subsidiaries CONDENSED CONSOLIDATED BALANCE SHEETS (Unaudited, in thousands) ​ June 30, December 31,
+​ 2024 2023
+ASSETS
+Current Assets
+Cash and cash equivalents 10,653 45,366
+Restricted cash 5,465 9,731
+Accounts receivable - trade, net of allowance of 1,839 and 3 , respectively 57,661 48,071
+Notes receivable 435 219
+Inventories 54,322 63,866
+Prepaid income tax 4 3
+Prepaid expenses and other current assets 4,429 5,349
+Total current assets 132,969 172,605
+Property, plant and equipment, net 197,781 200,317
+Land use rights, net 4,939 5,030
+Operating right of use asset 4,249 5,026
+Intangible assets, net 3,616 3,628
+Other assets, net 4,486 2,580
+TOTAL ASSETS 348,040 389,186
+-- flusso
+Net cash used in operating activities (30,470) 5,868
+Net cash provided by (used in) operating activities (30,470) 5,868
+-- 10-K periodo 2023-12-31 https://www.sec.gov/Archives/edgar/data/1158114/000143774924005367/aaoi20231231_10k.htm
+Net cash used in operating activities (7,929) (14,022) (11,644)
+=== CASO 20: NOVA SUNNOVA ENERGY INTERNATIONAL INC. | T 2024-11-29 | 10-Q periodo 2024-09-30 depositato 2024-10-31 | https://www.sec.gov/Archives/edgar/data/1772695/000177269524000092/nova-20240930.htm
+calcolato: cassa 208,913 invest 0 flusso12 -282,752 (migliaia) mesi 8.87
+Item 6. Exhibits 80
+Signatures 81
+Notes As of September 30, 2024 As of December 31, 2023
+Assets
+Current assets:
+Cash and cash equivalents 208,913 212,832
+Accounts receivable—trade, net 2 46,416 40,767
+Accounts receivable—other 2, 6 257,733 253,350
+Other current assets, net of allowance of 5,193 and 4,659 as of September 30, 2024 and December 31, 2023, respectively 2, 4, 6 401,530 429,299
+Total current assets 914,592 936,248
+Property and equipment, net 2, 3 6,980,352 5,638,794
+Customer notes receivable, net of allowance of 124,634 and 111,818 as of September 30, 2024 and December 31, 2023, respectively 2, 4, 6 3,930,847 3,735,986
+Intangible assets, net 112,322 134,058
+Other assets 2, 4, 6, 8, 14 944,199 895,885
+Total assets (1) 12,882,312 11,340,971
+-- flusso
+Net cash used in operating activities (239,981) (194,791)
+Net cash used in operating activities (239,981) (194,791) (45,190) 23 %
+-- 10-K periodo 2023-12-31 https://www.sec.gov/Archives/edgar/data/1772695/000177269524000008/nova-20231231.htm
+Net cash used in operating activities (237,562) (333,426) 95,864
+Net cash used in operating activities (237,562) (333,426) (209,230)
+Net cash provided by (used in) operating activities (13,605) 3,045 8,554

@@ -1,3 +1,5 @@
 dati/
 __pycache__/
 dati_chiuso/
+# pannello di passaggio da 8 MB con prezzi di Alpaca: si rifa con python3 -m stock.ricerca.prova_257.dati
+prova_257/universo.parquet
