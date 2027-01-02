@@ -69,3 +69,6 @@ Stesso codice e stesse società, cedole scaricate solo dopo l'apertura: guadagno
 
 ## Cosa la farebbe fallire
 Movimento medio prima delle spese sotto la spesa di un giro; guadagno tutto da una sola valuta o tutto dal dollaro; un anno in perdita.
+
+## Aggiunta della sessione principale (2 gennaio 2027, 10:33 UTC, prima di ogni rendimento)
+Il controllo 4 era fallito nel 2023 (17 entrate mancate su 34) per le ore che mancavano a HistData. Quelle ore ora sono riempite con una seconda fonte indipendente per euro e franco (`forex/ricerca/seconda_fonte.py`: stesso orologio, distanza mediana sotto 0,4 punti base); la corona svedese resta con i suoi buchi. **La soglia non cambia**: il controllo si rifà con i prezzi nuovi e, se fallisce ancora, la prova resta ferma. Segnale, entrate e uscite restano quelle scritte sopra. Le società dell'euro sono le 44 dell'elenco (il numero 45 era un errore di conto).

@@ -1,10 +1,10 @@
 versione,valuta,tentate_2023,mancate_2023,giorni_segnale_2023,giorni_segnale_con_prezzo,periodi_2023,periodi_con_entrata
-A,CHF,11,4,16,10,7,7
+A,CHF,7,0,16,16,7,7
 A,SEK,9,5,11,5,5,4
-A,EUR,14,8,18,9,7,6
-B,CHF,19,8,27,14,11,11
+A,EUR,7,0,18,18,7,7
+B,CHF,11,0,27,27,11,11
 B,SEK,12,5,24,13,8,7
-B,EUR,8,3,23,11,5,5
-C,CHF,7,2,16,10,7,5
+B,EUR,5,0,23,23,5,5
+C,CHF,5,0,16,16,7,5
 C,SEK,5,2,11,5,5,3
-C,EUR,3,1,18,9,7,2
+C,EUR,2,0,18,18,7,2

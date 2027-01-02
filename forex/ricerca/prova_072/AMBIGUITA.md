@@ -32,3 +32,8 @@ Scritte il 2 gennaio 2027 alle 10:22 UTC, prima di leggere un solo prezzo delle 
 | Guadagno in dollari | cambio della seconda valuta all'uscita (o la sera) diviso quello all'entrata |
 | Lira turca | nessuna regola qui vende lire (EURTRY si può solo vendere, cioè comprare lire): niente conto a parte |
 | Ordini a limite, protezioni, obiettivi | non ce ne sono |
+
+## Aggiunta delle 10:35 UTC, prima di ogni rendimento
+* Regole con l'aggiunta salvate in `9d25438b`. I prezzi sono quelli di `dati.minuti` con il 2023 riempito dalla seconda fonte (28 coppie principali e incroci); la corona svedese contro dollaro e le coppie emergenti restano con i buchi.
+* Controllo 4 rifatto con la lettura del punto 5 e la stessa soglia: A 21,7%, B 17,9%, C 16,7% (al massimo 35%). Passa. I file del primo controllo sono `primo_*`.
+17. **Cambio della seconda valuta** (coppie in più): ultimo prezzo prima dell'istante (entrata, uscita, 17:00 di New York).

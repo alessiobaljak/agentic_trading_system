@@ -1,0 +1,18 @@
+1 CHF: 20/20 simboli; cedole 219, scarti {'senza storia': 3}; resa mediana 0.0293, massima 0.0976
+2-3 CHF p95: giorni 131, periodi 61, quota primavera 92.4, minimo per anno 10 [17, 10, 14, 17, 15, 11, 17, 16, 14]
+2-3 CHF p90: giorni 244, periodi 94, quota primavera 85.7, minimo per anno 25 [28, 27, 26, 26, 30, 26, 25, 27, 29]
+1 SEK: 25/25 simboli; cedole 336, scarti {'senza storia': 6}; resa mediana 0.0237, massima 0.1324
+2-3 SEK p95: giorni 124, periodi 50, quota primavera 81.5, minimo per anno 11 [14, 15, 16, 12, 13, 19, 11, 11, 13]
+2-3 SEK p90: giorni 248, periodi 87, quota primavera 72.6, minimo per anno 24 [31, 26, 29, 27, 29, 29, 29, 24, 24]
+1 EUR: 44/44 simboli; cedole 669, scarti {'senza storia': 7}; resa mediana 0.0232, massima 0.1396
+2-3 EUR p95: giorni 146, periodi 57, quota primavera 82.2, minimo per anno 12 [18, 12, 18, 17, 14, 13, 19, 18, 17]
+2-3 EUR p90: giorni 255, periodi 87, quota primavera 70.6, minimo per anno 23 [28, 23, 29, 27, 31, 30, 37, 23, 27]
+4 A: entrate tentate 183, mancate 17; per anno % {2016: 0.0, 2017: 0.0, 2018: 0.0, 2019: 0.0, 2020: 0.0, 2021: 0.0, 2022: 0.0, 2023: 50.0, 2024: 0.0}; peggiore per valuta e anno 57.1 ('EUR', np.int32(2023))
+4 B: entrate tentate 283, mancate 16; per anno % {2016: 0.0, 2017: 0.0, 2018: 0.0, 2019: 0.0, 2020: 0.0, 2021: 0.0, 2022: 0.0, 2023: 41.0, 2024: 0.0}; peggiore per valuta e anno 42.1 ('CHF', np.int32(2023))
+4 C: entrate tentate 107, mancate 5; per anno % {2016: 0.0, 2017: 0.0, 2018: 0.0, 2019: 0.0, 2020: 0.0, 2021: 0.0, 2022: 0.0, 2023: 33.3, 2024: 0.0}; peggiore per valuta e anno 40.0 ('SEK', np.int32(2023))
+5 Svizzera NESN.SW: stacco 2019-04-15 (Monday), paga 2019-04-17 (Wednesday), segnale True, ora 15:00 UTC, primo prezzo 2019-04-17 15:00:00
+5 Svezia VOLV-B.ST: stacco 2019-04-04 (Thursday), paga 2019-04-10 (Wednesday), segnale True, ora 15:00 UTC, primo prezzo 2019-04-10 15:00:00
+5 Germania SIE.DE: stacco 2019-01-31 (Thursday), paga 2019-02-04 (Monday), segnale True, ora 16:00 UTC, primo prezzo 2019-02-04 16:00:00
+5 Francia TTE.PA: stacco 2019-03-19 (Tuesday), paga 2019-03-21 (Thursday), segnale False, ora 16:00 UTC, primo prezzo 2019-03-21 16:00:00
+5 Spagna IBE.MC: stacco 2019-01-09 (Wednesday), paga 2019-01-11 (Friday), segnale False, ora 16:00 UTC, primo prezzo 2019-01-11 16:00:00
+5 Italia ENI.MI: stacco 2019-05-20 (Monday), paga 2019-05-22 (Wednesday), segnale True, ora 15:00 UTC, primo prezzo 2019-05-22 15:00:00

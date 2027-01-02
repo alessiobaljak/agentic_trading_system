@@ -4,8 +4,12 @@
   candele(coppia, "h", prova=None)          candele più lunghe, indice = inizio; una candela si conosce solo alla sua fine
   giorni(coppia, prova=None)                giorno di scambio dalle 17:00 alle 17:00 di New York, data = giorno in cui finisce, lun-ven
   in_dollari(valuta, prova=None)            quanto vale in dollari un'unità della valuta, ogni giorno (chiusura)
-  calendario()                              i giorni di scambio comuni (lun-ven, senza Natale e Capodanno) per la serie dell'esame"""
+  calendario()                              i giorni di scambio comuni (lun-ven, senza Natale e Capodanno) per la serie dell'esame
+
+Dalla prova 69 le ore che mancavano nel 2023 sono riempite con una seconda fonte sulle 28 coppie principali e incroci (`seconda_fonte.py`). Le prove fino alla 68
+si rifanno identiche con la variabile d'ambiente FOREX_PREZZI=prima."""
 from __future__ import annotations
+import os
 from functools import lru_cache
 from pathlib import Path
 import numpy as np
@@ -33,6 +37,7 @@ def minuti(coppia: str, anni=None, prova: int | None = None) -> pd.DataFrame:
     if max(anni) > FINE_SVILUPPO.year and not libera: raise PeriodoChiuso("il 2025-2026 è chiuso (forex/VAULT.md)")
     pezzi = [pd.read_parquet(f) for a in anni for f in sorted((DATI / ("chiuso" if a > 2024 else "minuti")).glob(f"{coppia}_{a}*.parquet"))]
     if not pezzi: raise FileNotFoundError(f"{coppia} {anni}: python3 -m forex.ricerca.scarica minuti")
+    if 2023 in anni and os.environ.get("FOREX_PREZZI") != "prima" and (r := DATI / "riempiti" / f"{coppia}_2023.parquet").exists(): pezzi.append(pd.read_parquet(r))
     d = pulisci(pd.concat(pezzi)); return d[d.index < FINE_CHIUSO + pd.Timedelta(days=1)] if libera else taglia(d)
 
 
