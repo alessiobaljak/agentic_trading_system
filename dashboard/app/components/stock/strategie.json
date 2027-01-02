@@ -18149,9 +18149,18 @@
   {
    "numero": 376,
    "nome": "Le prove su SPY e Nasdaq che comprano e vendono spesso, rifatte con le spese vere",
-   "esito": "in corso",
-   "perche": "in calcolo",
-   "motivi": [],
+   "esito": "no",
+   "perche": "B, E (con le spese vere migliorano fino a 20 punti l'anno, ma nessuna batte la borsa: il guadagno prima delle spese era troppo piccolo)",
+   "motivi": [
+    {
+     "lettera": "B",
+     "frase": "Non c'è proprio un vantaggio"
+    },
+    {
+     "lettera": "E",
+     "frase": "Perde soldi in qualche anno"
+    }
+   ],
    "con_numeri": false,
    "riga_tabella": null,
    "versione": null,
