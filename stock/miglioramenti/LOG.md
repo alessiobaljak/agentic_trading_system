@@ -16,3 +16,5 @@
 | 2027-01-01 | voce D (prova 348) | calcolo fatto con i prezzi d'asta dello SPY (`../ricerca/prova_348/RISULTATI.md`) | non passa: 16,2% l'anno contro 23,2% dell'originale; l'originale resta; prossima la B |
 | 2027-01-01 | voce B (prova 350) | doppioni controllati per nome e scritte le regole della notte con più somma a VIX alto, 3 versioni, confronto a somma fissa | in attesa di salvataggio e riga nel registro; nessun calcolo |
 | 2027-01-01 | voce B (prova 350) | calcolo fatto (`../ricerca/prova_350/RISULTATI.md`), quattro parità passate | non passa (5 su 7): 34,1% l'anno contro 23,2%; l'originale resta; nel piano non restano voci |
+| 2027-01-02 | voce E (prova 361) | doppioni controllati per nome e scritte le regole della regola sul VIX con la variabilità misurata dentro la giornata, 3 versioni | in attesa di salvataggio e riga nel registro; nessun calcolo |
+| 2027-01-02 | voce E (prova 361) | calcolo fatto (`../ricerca/prova_361/RISULTATI.md`), tre parità passate | non passa (1 su 6): 16,5% l'anno contro 18,0% dell'originale; l'originale resta; nel piano non restano prove |

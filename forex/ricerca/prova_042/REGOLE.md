@@ -37,3 +37,10 @@ Ogni anno; la sola compra (versione A); le due metà 2000-2007 e 2008-2015; il 2
 
 ## Cosa la fa fallire
 L'orologio sbagliato di un anno; il guadagno tutto in pochi giorni; l'effetto solo nei primi anni; una differenza vera di quegli anni più larga del movimento.
+
+## Aggiunta del 2 gennaio 2027, 06:55 UTC, prima di ogni rendimento
+Chi calcola si è fermato: fino ad aprile 2009 gli archivi degli scambi hanno le due colonne invertite e la differenza usciva negativa. Nessun rendimento era stato calcolato.
+1. **Differenza di quegli anni**: larghezza senza segno, scambio per scambio, fino al 2009 (corretto in `scarica.differenze`). Le tabelle già pronte senza segno vanno bene se coincidono con lo strumento corretto.
+2. **Le quattro condizioni restano com'erano, con la differenza vera di quegli anni**, anche se ora si sa che era larga (da 2 a 4,7 punti base, contro 0,5-1,25 di oggi) e che per questo la 1 e la 4 sono difficili. Non si ammorbidiscono: le regole dicono già che una differenza di allora più larga del movimento la fa fallire.
+3. **Una lettura in più, dichiarata adesso, che non decide**: le stesse quattro condizioni con la differenza di oggi **raddoppiata** per prudenza (media 2016-2024 di `spese.differenza` senza commissione, per giorno della settimana e ora di New York, per 2), commissione 0,007% e scarto come sopra. Serve a separare due domande: «la spinta c'era anche allora?» e «si poteva guadagnare con le spese di allora?».
+4. Se le condizioni valgono con le spese di oggi raddoppiate ma non con quelle di allora, l'esito resta **non confermata**; al proprietario si mostrano tutte e due le letture, e decide lui.
