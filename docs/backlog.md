@@ -1499,6 +1499,10 @@ Rapporto `audits/reports/2027-01-01-REVISIONE_AGENTI.md`. Rimandate apposta (un 
 * quanto consumano gli agenti delle tre sessioni: un conto il lunedì, prima di aumentare i giri dello scout;
 * la prova della fuga una volta al mese: la prima (1° gennaio) dice che le pagine dei fatti sono pulite, ma una sessione già aperta passa ai suoi agenti la versione di `CLAUDE.md` che aveva in memoria: dopo ogni riassunto si ricontrolla.
 
+### P89 — Dal controllo sul capitale (2 gennaio 2027, `audits/reports/2027-01-02-CAPITALE.md`)
+Nessuna strategia è stata scartata per i 1.000 USDT. Restano tre cose, nessuna urgente: (1) **«Comprare i crolli» prima dei soldi veri**: sotto 937 USDT, o con il Bitcoin sopra 100.000, un conto da 1.000 non riesce a comprare la copertura; servono 2.000, e va misurato il minuto peggiore senza copertura (19 maggio 2021);
+(2) **monete di tendenza** con tutte le monete invece di dieci a sorte: servono 5.000 USDT; un conto paper in più accanto, quando la misura in avanti ha abbastanza casi; (3) **idea 314, opzioni sul Bitcoin**: messa da parte anche per il capitale, ma manca soprattutto il dato (niente prezzi prima del 21 novembre 2024).
+
 ### P88 — I conti paper al 200%, se il proprietario sceglie il 200% (progetto del 2 gennaio 2027, da fare entro domenica sera dopo la risposta)
 Tre conti nuovi nel gruppo `paper_mercato`, accanto agli altri: F5, F5 con la tendenza e il tetto, G1, con 1.000 USDT. Solo `bot/portafoglio/paper_come_demo.py`, niente in `demo_binance.py`:
 * una riga in `STRATEGIE` con la leva del conto; prima di ogni giro il conto scrive in `data/paper_mercato/` una copia della decisione alla sua leva e legge quella;

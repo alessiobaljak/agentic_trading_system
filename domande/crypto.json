@@ -1,6 +1,6 @@
 {
  "nota": "Le domande della sessione crypto per il proprietario, mostrate in dashboard («Domande per te»). Regole in domande/README.md.",
- "aggiornato": "2027-01-02T09:20:00Z",
+ "aggiornato": "2027-01-02T10:25:00Z",
  "domande": [
   {
    "id": "leva-conto-vero",
@@ -121,7 +121,7 @@
    "titolo": "F5 e «Comprare i crolli» sullo stesso conto: che cosa ne faccio?",
    "risposta": "Si misurala però mi hai fatto anche venire in idee, se ci sono strategie che richiudono più di 1000 per funzionare dovremmo saperlo e la domanda è non che che ci sono strategie scartate in passsto perché 1000 usdt non era abbastanza",
    "del": "2027-01-02",
-   "fatto": "Si misura ogni lunedì a tavolino, da lunedì 4 gennaio. La tua domanda è al calcolo: le prove scartate rifatte con 10.000 e 100.000 USDT, e il capitale minimo di ogni strategia in corso."
+   "fatto": "Si misura ogni lunedì, dal 4 gennaio. Sul capitale: nessuna strategia è stata scartata perché 1.000 USDT erano pochi. Le 41 prove bocciate con il conto da 1.000, rifatte con 10.000 e 100.000, restano bocciate. Il capitale minimo di ogni strategia ora è scritto nella sua scheda."
   },
   {
    "id": "idee-quasi",
