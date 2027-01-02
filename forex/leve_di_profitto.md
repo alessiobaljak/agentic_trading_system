@@ -147,5 +147,9 @@ Guadagno atteso = guadagno se riesce × probabilità di passare l'esame. **Sono 
 | 141 | Ricerca nei dati sulle candele da 1 a 4 ore, tutte le coppie, da poche ore a due settimane | in giornata e a settimana | da trovare; richiesta del proprietario, 2 gennaio 2027 | da trovare (si cercano almeno 10%) | prova 82 |
 | 142 | Ricerca nei dati sulle valute emergenti e scandinave, prezzo e interessi insieme | a settimana | da trovare; richiesta del proprietario, 2 gennaio 2027 | da trovare (si cercano almeno 10%) | prova 83 |
 | 143 | Ricerca nei dati sulle offerte di chi compra e di chi vende, con le quantità | in giornata e a settimana | dato mai usato; da trovare; richiesta del proprietario, 2 gennaio 2027 | da trovare (si cercano almeno 10%) | prova 84; se passa, per il paper serve il flusso in diretta dell'intermediario (registrazione: ok del proprietario) |
+| 144 | Ventuno segnali deboli insieme in un conto solo | ogni giorno | 21 motivi diversi, posizioni opposte compensate | 4-12%, 0,06 | prova 85 (dentro ci sono le idee 18, 19, 51, 56, 61, 67, 79, 98, 100, 101, 102, 106, 107, 118, 119, 124, 125, 127, 133, 134, 136) |
+| 145 | Segnali deboli in giornata insieme: petrolio e borsa a un minuto, mattina dello yen, Tokyo dopo un crollo | in giornata | chi aggiorna tardi; Seeck e idee nostre | 3-5%, 0,05 | da scrivere (unisce le idee 69, 72 e 78) |
+| 146 | Tasse del petrolio norvegese, corona comprata prima delle scadenze | a eventi | società obbligate a convertire; ente norvegese delle tasse | 0,5%, 0,10 | da scrivere, in fondo: la conversione non è confermata |
+| 147 | Ricerca nei dati sul calendario economico con i prezzi a un minuto: quali sorprese durano ore | in giornata | chi legge tardi; da trovare | 5%, 0,05 | terreno da scrivere |
 
 Il numero 46 non si usa: le regole scritte da un cercatore facevano la stessa domanda della 53 (la direzione degli ultimi 12 mesi, coppia per coppia), che la contiene tutta (2 gennaio 2027).
