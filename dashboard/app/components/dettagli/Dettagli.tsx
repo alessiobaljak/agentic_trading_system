@@ -268,7 +268,7 @@ function Una({ def }: { def: DefStrategia }) {
   return (
     <>
       <Ritratto nome={def.nome} colore={def.colore} tipo={def.finto ? 'paper' : def.tipo} etichetta={def.finto ? 'simulato, prezzi veri' : undefined}
-        descrizione={def.descrizione} valore={m.valore} unita={def.unita} inizio={m.dallInizio} frase={frase}>
+        descrizione={def.capitale ? `${def.descrizione} ${def.capitale}` : def.descrizione} valore={m.valore} unita={def.unita} inizio={m.dallInizio} frase={frase}>
         {conNumeri && (
           <Fatti voci={[
             !!s!.stato && s!.stato !== 'acceso' && { nome: 'Stato', valore: s!.stato, cls: 'cr-vecchio' },

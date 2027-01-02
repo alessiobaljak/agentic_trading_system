@@ -1,11 +1,14 @@
 name: pubblica-dashboard
 
-# La dashboard va online a orari fissi e solo se è cambiata, mai a ogni salvataggio (il proprietario, 2 gennaio 2027; REGOLE_COMUNI.md sezione 7).
+# La dashboard va online al massimo ogni due ore e solo se è cambiata, mai a ogni salvataggio (il proprietario, 2 gennaio 2027; REGOLE_COMUNI.md sezione 7).
 # Vercel accetta 100 pubblicazioni al giorno e conta anche quelle annullate: qui il tetto è 20 (scripts/pubblica_dashboard.py).
 # Urgenza (il proprietario aspetta di vederla): gh api -X POST repos/alessiobaljak/agentic_trading_system/actions/workflows/pubblica_dashboard.yml/dispatches -f ref=claude/brave-albattani-1b12fv
 on:
+  workflow_run:                    # quando finiscono i test di un salvataggio: qui dentro si decide se è ora (almeno 115 minuti dall'ultima, fra le 5 e le 22 UTC)
+    workflows: [tests]
+    types: [completed]
   schedule:
-    - cron: "35 5-21/2 * * *"      # ogni due ore, dalle 05:35 alle 21:35 UTC: al massimo 9 al giorno
+    - cron: "35 5-21/2 * * *"      # una seconda rete: gli orari di GitHub saltano spesso
   workflow_dispatch: {}
 
 permissions:
@@ -21,19 +24,24 @@ jobs:
   pubblica:
     runs-on: ubuntu-latest
     timeout-minutes: 15
+    env:
+      GH_TOKEN: ${{ github.token }}
     steps:
       - uses: actions/checkout@v4
         with:
           ref: claude/brave-albattani-1b12fv
-          fetch-depth: 0
           filter: blob:none
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
+      - name: È ora?
+        id: quando
+        if: github.event_name != 'workflow_dispatch'
+        run: python -m scripts.pubblica_dashboard --da-solo --prova
       - name: Pubblica se serve
-        env:
-          GH_TOKEN: ${{ github.token }}
+        if: github.event_name == 'workflow_dispatch' || steps.quando.outputs.ora == 'si'
         run: |
           git config user.name "github-actions"
           git config user.email "actions@github.com"
-          python -m scripts.pubblica_dashboard
+          git fetch -q --unshallow origin claude/brave-albattani-1b12fv
+          python -m scripts.pubblica_dashboard ${{ github.event_name != 'workflow_dispatch' && '--da-solo' || '' }}

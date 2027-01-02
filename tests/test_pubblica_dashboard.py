@@ -30,6 +30,14 @@ def test_il_conto_delle_24_ore_scorre():
 
 
 def test_il_lavoro_non_parte_a_ogni_salvataggio_e_resta_molto_sotto_il_limite_di_vercel():
-    assert "push:" not in LAVORO and "workflow_dispatch" in LAVORO and "concurrency" in LAVORO
-    m = re.search(r'cron: "35 (\d+)-(\d+)/(\d+) \* \* \*"', LAVORO)
-    assert len(range(int(m[1]), int(m[2]) + 1, int(m[3]))) <= 12 and p.TETTO <= 25 and p.LIMITE <= 80      # il limite di Vercel è 100 e vale per tutte le aree
+    assert "push:" not in LAVORO and "workflow_dispatch" in LAVORO and "concurrency" in LAVORO and "--da-solo" in LAVORO
+    nome = re.search(r"workflows: \[(.+)\]", LAVORO)[1]
+    assert f"name: {nome}\n" in (p.RADICE / ".github" / "workflows" / "tests.yml").read_text(encoding="utf-8")      # se i test cambiano nome, la pubblicazione non partirebbe più
+    assert p.PAUSA_MIN >= 90 and p.TETTO <= 25 and p.LIMITE <= 80      # il limite di Vercel è 100 e vale per tutte le aree
+
+
+def test_da_solo_aspetta_due_ore_e_la_mattina():
+    f = lambda h, m=0: datetime(2027, 1, 2, h, m, tzinfo=timezone.utc)
+    ultima = [{"created_at": "2027-01-02T08:30:08Z"}]
+    assert "minuti fa" in p.e_ora(ultima, f(9, 40)) and p.e_ora(ultima, f(10, 30)) == "" and p.e_ora([], f(12)) == ""
+    assert "notte" in p.e_ora(ultima, f(23)) and "notte" in p.e_ora(ultima, f(4))
