@@ -53,7 +53,7 @@ Chi calcola legge anche `research/programma7/CHI_CALCOLA.md` (errori di programm
 18. Un rendimento si calcola solo fra due candele di fila: un buco non deve sembrare un salto. **Togliere il mercato o il Bitcoin** = sottrazione semplice dei rendimenti dello stesso giorno, senza stimare sensibilità; il mercato è la media a pesi uguali delle monete dell'universo di quella decisione che hanno il dato quel giorno.
 19. **Volatilità**: 30 rendimenti giornalieri chiusi, scarto tipo campionario. Se ne manca uno, la moneta si salta e si conta. Vale per ogni indicatore su N giorni o N ore (media, massimo, escursione): li vuole tutti, altrimenti la moneta si salta e si conta. Correlazioni: almeno due terzi dei giorni in comune.
 20. **Primo giorno**: posizioni dal 1° gennaio 2021; il 2020 serve solo a preparare i segnali.
-21. **Ultimo giorno**: quello che è aperto si chiude all'ultima chiusura del 31 dicembre 2024, con le spese a mercato.
+21. **Ultimo giorno**: quello che è aperto si chiude all'ultima chiusura del 31 dicembre 2024, con le spese a mercato. Strategie del lunedì: 208 decisioni, dal 4 gennaio 2021 al 23 dicembre 2024, e il 30 dicembre si chiude senza aprire.
     Con decisioni solo il lunedì, l'ultima uscita è all'apertura del 30 dicembre 2024.
 
 ### Il conto e le quantità
@@ -64,7 +64,7 @@ Chi calcola legge anche `research/programma7/CHI_CALCOLA.md` (errori di programm
 26. Il nome `_prima_del_…` di una colonna si toglie prima di cercare i minimi. Moneta che non è nel file (124 su 392, tolte dal listino): minimo 5 USDT e nessun passo.
 27. **Sotto il minimo** aperture e ritocchi si saltano e si contano; le chiusure intere si eseguono sempre.
     Cambiare lato = chiusura intera più un'apertura soggetta al minimo.
-28. **Copertura in Bitcoin, quanto** (ordini a mercato; per quelli limite il punto 56): si decide insieme alla posizione, prima di mandare l'ordine, sulla somma di tutte le posizioni da coprire, e si arrotonda in giù al passo di 0,001 Bitcoin (circa 100 USDT quando vale 100.000: conta più del minimo di 50 USDT). Se anche la somma resta sotto un passo, la posizione nuova si salta, o si apre scoperta se le regole lo dicono, e si conta. Quello che resta scoperto si scrive.
+28. **Copertura in Bitcoin, quanto** (ordini a mercato; per quelli limite il punto 56): si decide insieme alla posizione, prima di mandare l'ordine, sulla somma di tutte le posizioni da coprire, e si arrotonda in giù al passo di 0,001 Bitcoin (circa 100 USDT quando vale 100.000: conta più del minimo di 50 USDT). Se anche la somma resta sotto un passo, la posizione nuova si salta, o si apre scoperta se le regole lo dicono, e si conta. Quello che resta scoperto si scrive. Se il Bitcoin è anche fra le monete scelte si tiene una posizione sola, netta, con spese e minimi sull'ordine netto.
 29. **Tetto per moneta**: si taglia senza ridistribuire.
 30. **Conto a zero o meno**: ci si ferma e si scrive il giorno. Se la liquidazione non è simulata, si dice.
 
@@ -91,7 +91,7 @@ Chi calcola legge anche `research/programma7/CHI_CALCOLA.md` (errori di programm
 44. **Prezzi peggiori**: posizioni comprate valutate al minimo e vendute al massimo della stessa candela. È solo una valutazione, non muove ordini.
 45. **Operazione**: una moneta su un lato, dall'apertura alla chiusura o al cambio di lato, netta di spese e funding. Se c'è una copertura, l'operazione è la moneta con la sua parte di Bitcoin, in proporzione al valore. Anche nei panieri l'operazione resta la singola moneta.
 46. **Ritardo**: stesse monete, stessi lati, stesso capitale. Entrate e uscite a orario partono un'ora dopo (una candela dopo se la prova usa candele più corte), con la quantità calcolata al prezzo di quell'ora; stop e obiettivi restano dove sono. Ora senza candela: l'entrata si salta, l'uscita va alla prima con scambi.
-47. **Controllo a caso**: almeno 200 estrazioni, seme uguale al numero della prova, stessi giorni, stesso numero di posizioni, stesse spese. Se le monete sono sempre le stesse, o l'ora è fissa, si sposta a caso il segnale nel tempo.
+47. **Controllo a caso**: almeno 200 estrazioni, seme uguale al numero della prova, stessi giorni, stesso numero di posizioni, stesse spese. Le monete si estraggono fra quelle con il segnale calcolabile quel giorno, tolte quelle che la strategia non può operare; in chi vende e si copre si estraggono solo le monete, la copertura segue. Se le monete sono sempre le stesse, o l'ora è fissa, si sposta il segnale nel tempo: scorrimenti circolari diversi fra loro della serie degli stati. Si riporta la posizione del vero per conto composto e per Sharpe.
 48. **Pochi casi**: se un anno ha meno di 30 operazioni si scrive «pochi casi» accanto al verdetto. Informa, non blocca, a meno che le regole della prova mettano un minimo.
 49. **File dei risultati**: prima colonna = giorno d'uscita (il lunedì per le settimane), in giorni interi dal 1° gennaio 1970: 18631 = 4 gennaio 2021, 20088 = 31 dicembre 2024.
 50. Una data scritta come testo fa fallire `tests/test_vault.py`, che guarda i file che cominciano con settimane, eventi, operazioni, giorni, picchi, mesi.
