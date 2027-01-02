@@ -333,3 +333,7 @@ Errori: `stock/ricerca/dati/p365/tmp/errori.txt`. Finito quando l'ultima riga de
 - 10:42:54 giro 5 fondi generazione 2/25: 2924 formule nuove in 20 s, totale 6012
 - 10:43:16 giro 5 fondi generazione 3/25: 2989 formule nuove in 22 s, totale 9001
 - 10:43:37 giro 5 fondi generazione 4/25: 3037 formule nuove in 21 s, totale 12038
+- 10:44:14 giro 5 fondi generazione 5/25: 3045 formule nuove in 37 s, totale 15083
+- 10:44:42 giro 5 fondi generazione 6/25: 3055 formule nuove in 29 s, totale 18138
+- 10:45:11 giro 5 fondi generazione 7/25: 3067 formule nuove in 28 s, totale 21205
+- 10:45:39 giro 5 fondi generazione 8/25: 3082 formule nuove in 28 s, totale 24287
