@@ -1,21 +1,21 @@
 # Il confronto dallo stesso giorno (21 dicembre 2026)
 
-11 giorni finiti, dal 21/12 al 31/12: il mercato è salito in 6 e sceso in 5. Bitcoin +6.3%, media di 100 monete -0.6%. Script `confronto_giorni.py`. Pochi giorni: servono a guardare, non a decidere.
+12 giorni finiti, dal 21/12 al 01/01: il mercato è salito in 6 e sceso in 6. Bitcoin +2.0%, media di 100 monete -2.7%. Script `confronto_giorni.py`. Pochi giorni: servono a guardare, non a decidere.
 
 | strategia | totale | giorni in guadagno | nei giorni in cui il mercato sale | nei giorni in cui scende | giorno peggiore | giorno migliore |
 |---|---|---|---|---|---|---|
-| F5 | +1.0% | 4 su 11 | +8.3% | -6.7% | -2.3% | +3.6% |
-| F5 tendenza | +7.0% | 5 su 11 | +15.4% | -7.3% | -5.2% | +5.3% |
-| F5 tendenza, tetto 30% | +7.4% | 5 su 11 | +15.8% | -7.3% | -5.2% | +5.6% |
-| F5 tendenza, tetto 50% | +7.3% | 5 su 11 | +15.9% | -7.4% | -5.2% | +5.4% |
-| Demo 2 (F5 tendenza, tetto 50%) | +1.0% | 5 su 11 | +9.1% | -7.4% | -5.0% | +3.8% |
-| G1 | +3.5% | 5 su 11 | +5.8% | -2.2% | -1.5% | +3.7% |
-| Demo 1 (G1) | +1.9% | 5 su 11 | +4.6% | -2.6% | -1.6% | +2.9% |
-| G1 neutra | +3.1% | 6 su 11 | +6.3% | -3.0% | -1.6% | +3.5% |
-| G1 tendenza | +2.6% | 4 su 11 | +11.4% | -7.9% | -4.2% | +6.4% |
-| G1 tendenza a metà | +2.8% | 4 su 11 | +7.1% | -4.0% | -1.9% | +4.7% |
-| G11 | -3.0% | 5 su 11 | +1.4% | -4.3% | -2.2% | +2.7% |
-| Eventi | +0.0% | 0 su 11 | +0.0% | +0.0% | +0.0% | +0.0% |
+| F5 | -1.8% | 4 su 12 | +8.3% | -9.4% | -2.8% | +3.6% |
+| F5 tendenza | +6.3% | 5 su 12 | +15.4% | -7.9% | -5.2% | +5.3% |
+| F5 tendenza, tetto 30% | +6.8% | 5 su 12 | +15.8% | -7.8% | -5.2% | +5.6% |
+| F5 tendenza, tetto 50% | +6.7% | 5 su 12 | +15.9% | -7.9% | -5.2% | +5.4% |
+| Demo 2 (F5 tendenza, tetto 50%) | -0.4% | 5 su 12 | +9.1% | -8.7% | -5.0% | +3.8% |
+| G1 | +1.8% | 5 su 12 | +5.8% | -3.7% | -1.6% | +3.7% |
+| Demo 1 (G1) | -0.3% | 5 su 12 | +4.6% | -4.7% | -2.2% | +2.9% |
+| G1 neutra | +0.4% | 6 su 12 | +6.3% | -5.5% | -2.6% | +3.5% |
+| G1 tendenza | -2.3% | 4 su 12 | +11.4% | -12.4% | -4.8% | +6.4% |
+| G1 tendenza a metà | +0.7% | 4 su 12 | +7.1% | -6.0% | -2.1% | +4.7% |
+| G11 | -4.9% | 5 su 12 | +1.4% | -6.2% | -2.2% | +2.7% |
+| Eventi | +0.0% | 0 su 12 | +0.0% | +0.0% | +0.0% | +0.0% |
 
 ## Giorno per giorno
 
@@ -32,25 +32,27 @@
 | 29/12 | -1.9% | +0.8% | 34 su 99 | +3.6% | +3.0% | +2.8% | +3.0% | +2.0% | +3.7% | +2.9% | +3.5% | +6.4% | +4.7% | +0.8% | +0.0% |
 | 30/12 | +4.0% | +0.9% | 66 su 99 | +2.1% | +5.3% | +5.6% | +5.3% | +1.9% | +1.1% | +0.9% | +1.3% | -2.7% | -0.3% | +0.9% | +0.0% |
 | 31/12 | -1.2% | -2.9% | 21 su 98 | -0.2% | -1.2% | -1.1% | -1.2% | -1.7% | +1.4% | +1.4% | +1.2% | -2.7% | +0.2% | +0.7% | +0.0% |
+| 01/01 | -4.0% | -2.1% | 19 su 96 | -2.8% | -0.6% | -0.5% | -0.5% | -1.4% | -1.6% | -2.2% | -2.6% | -4.8% | -2.1% | -2.0% | +0.0% |
 
 ## I conti paper sui dati del mercato vero (1.000 USDT, partiti insieme la mattina del 28 dicembre)
 
-4 giorni, dal 28/12 (dalle 08:10 UTC) al 31/12: il mercato è salito in 3 e sceso in 1. Bitcoin +0.2%, media di 100 monete -0.1%. I «gemelli» usano i dati del demo e sono partiti la notte prima: servono solo a misurare la copia.
+5 giorni, dal 28/12 (dalle 08:10 UTC) al 01/01: il mercato è salito in 3 e sceso in 2. Bitcoin -3.9%, media di 100 monete -2.2%. I «gemelli» usano i dati del demo e sono partiti la notte prima: servono solo a misurare la copia.
 
 | strategia | totale | giorni in guadagno | ultimo giorno | giorno peggiore | giorno migliore |
 |---|---|---|---|---|---|
-| F5 | +6.7% | 3 su 4 | -0.2% | -0.2% | +3.8% |
-| F5 con la tendenza | +12.8% | 3 su 4 | -1.2% | -1.2% | +5.2% |
-| F5 con la tendenza e il tetto al 30% | +13.1% | 3 su 4 | -1.2% | -1.2% | +5.5% |
-| F5 con la tendenza e il tetto al 50% | +12.8% | 3 su 4 | -1.2% | -1.2% | +5.2% |
-| F5 con la tendenza solo sulle comprate | +11.4% | 3 su 4 | -1.2% | -1.2% | +5.1% |
-| G1 | +7.9% | 4 su 4 | +1.7% | +1.5% | +3.1% |
-| G1 con la tendenza | +5.6% | 2 su 4 | -3.4% | -3.4% | +5.0% |
-| G1 con la tendenza a metà | +6.6% | 4 su 4 | +0.0% | +0.0% | +3.7% |
-| G11 | +3.9% | 4 su 4 | +1.3% | +0.6% | +1.3% |
-| G1 neutra | +7.4% | 4 su 4 | +1.3% | +1.3% | +2.9% |
-| Ordini sotto il prezzo, 4 ore | +0.0% | 0 su 4 | — | +0.0% | +0.0% |
-| Ordini sotto il prezzo, 24 ore | +0.0% | 0 su 4 | — | +0.0% | +0.0% |
-| Gemello sui dati del demo, F5 con la tendenza e il tetto al 50% | +3.5% | 3 su 4 | -1.7% | -1.7% | +1.9% |
-| Gemello sui dati del demo, G1 | +4.5% | 4 su 4 | +1.4% | +0.0% | +2.2% |
-| Monete di tendenza | +0.0% | 0 su 4 | — | — | — |
+| F5 | +3.7% | 3 su 5 | -2.8% | -2.8% | +3.8% |
+| F5 con la tendenza | +12.2% | 3 su 5 | -0.6% | -1.2% | +5.2% |
+| F5 con la tendenza e il tetto al 30% | +12.5% | 3 su 5 | -0.6% | -1.2% | +5.5% |
+| F5 con la tendenza e il tetto al 50% | +12.2% | 3 su 5 | -0.6% | -1.2% | +5.2% |
+| F5 con la tendenza solo sulle comprate | +7.5% | 3 su 5 | -3.5% | -3.5% | +5.1% |
+| G1 | +6.1% | 4 su 5 | -1.6% | -1.6% | +3.1% |
+| G1 con la tendenza | +1.0% | 2 su 5 | -4.3% | -4.3% | +5.0% |
+| G1 con la tendenza a metà | +4.4% | 4 su 5 | -2.1% | -2.1% | +3.7% |
+| G11 | +2.0% | 4 su 5 | -1.8% | -1.8% | +1.3% |
+| G1 neutra | +5.3% | 4 su 5 | -2.0% | -2.0% | +2.9% |
+| Ordini sotto il prezzo, 4 ore | +0.0% | 0 su 5 | — | +0.0% | +0.0% |
+| Ordini sotto il prezzo, 24 ore | +0.0% | 0 su 5 | — | +0.0% | +0.0% |
+| Gemello sui dati del demo, F5 con la tendenza e il tetto al 50% | +2.1% | 3 su 5 | -1.4% | -1.7% | +1.9% |
+| Gemello sui dati del demo, G1 | +2.2% | 4 su 5 | -2.2% | -2.2% | +2.2% |
+| Monete di tendenza | -0.6% | 0 su 5 | -0.6% | -0.6% | -0.6% |
+| Comprare i crolli | +0.0% | 0 su 5 | — | — | — |
