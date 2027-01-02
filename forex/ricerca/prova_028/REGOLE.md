@@ -45,3 +45,10 @@ Un anno in perdita (il 2022 dei rialzi forti è il banco di prova); media a gior
 * Dove le regole qui sopra non dicono altro valgono le «Scelte fisse» di `forex/README.md`. Accanto all'esame, `mesi_in_guadagno`. I rendimenti delle coppie da sole si scrivono **all'anno**, non sui nove anni.
 * **Coppia da sola**: versione A, `sharpe_versioni` = gli Sharpe di tutte le coppie calcolate nelle tre versioni; `per_coppia.csv`.
 * **Secondo controllo, che informa e non decide**: la stessa versione A sul 2013-2015 con i prezzi a un minuto già presenti e le differenze medie del 2016-2024; le date delle riunioni americane di quegli anni dal sito della banca.
+
+## Aggiunta del 2 gennaio 2027: cosa deve succedere nel 2025-2026 se il proprietario lo fa aprire
+Scritta prima di scaricare qualunque prezzo del 2025-2026. La versione A resta bocciata; nel 2016-2024 la **versione B** (solo le valute con il tasso più alto di quello americano) non ha anni in perdita e le manca un criterio solo, il t robusto da 3 (2,43 con la commissione vera). Togliere un criterio lo può fare solo il proprietario.
+* **Decide la B**, con lo stesso codice (`motore.py`, `calcolo.py`) e le spese vere dal 2 gennaio 2027 (commissione 0,007% a giro). La A si riporta accanto.
+* **Riunioni**: le 15 programmate e tenute dal 28-29 gennaio 2025 al 27-28 ottobre 2026, dal sito della banca (`federalreserve.gov/monetarypolicy/fomccalendars.htm`, letto il 2 gennaio 2027); il voto per iscritto del 22 agosto 2025 non è una riunione e resta fuori.
+* **Passa** solo se, dal 1° gennaio 2025 al 30 ottobre 2026: guadagno netto positivo; **né il 2025 né il 2026 in perdita**; Sharpe almeno 0,40 (la metà di 0,81); discesa non oltre 7,5% (una volta e mezza 5,0%). Se ne manca uno: «2025-2026: non passa» e l'idea si chiude.
+* Detto prima: 15 riunioni sono poche. Un passaggio non prova molto, una bocciatura nemmeno; conta che nessuno ha ancora visto quegli anni.
