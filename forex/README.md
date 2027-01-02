@@ -121,7 +121,7 @@ risultati delle altre, nemmeno di crypto e azioni; vede prima il **2016-2024** (
 * **Ore in cui la spesa va per 3**, ogni giorno, per 5 minuti (non abbiamo un calendario dei dati economici; per le banche centrali c'è `ricerca/banche_centrali.csv`): 8:30, 10:00 e 14:00 di New York; 7:00 (dal 2020), 9:30 (prima) e 12:00 di Londra; 13:45 (fino a giugno 2022) o 14:15 di Francoforte.
 * **Prezzo mancante**: si entra solo se c'è entro 5 minuti (30 per le candele di ore); si esce al primo prezzo dopo, e se nel frattempo passano le 17:00 di New York si conta la notte.
 * **Candele di ore**: cominciano dalle 17:00 di New York; valgono con almeno 15 minuti presenti per ogni ora.
-* **Guadagno in dollari** con il cambio del giorno prima. Posizioni aperte valutate ogni giorno alle 17:00 di New York.
+* **Guadagno in dollari**: il guadagno nasce nella seconda valuta e si converte al cambio del momento in cui si conta (l'uscita dell'operazione, o la sera per una posizione aperta). Fino alla prova 56 si usava il cambio del giorno prima: sulle coppie con il dollaro davanti dà un po' di più a chi è comprato e un po' di meno a chi è venduto, circa il quadrato del movimento del giorno (prova 45, 2 gennaio 2027). Posizioni aperte valutate ogni giorno alle 17:00 di New York.
 * **Coppia da sola**: posizione pari a 1 volta il conto; `sharpe_versioni` = gli Sharpe di tutte le coppie provate.
 * **Controllo a mano** prima del calcolo intero: almeno un acquisto, una vendita, una protezione e una notte di interessi, quando ci sono.
 * **Nei file salvati niente prezzi** (il repository è pubblico); operazioni sempre compresse (`.csv.gz`).

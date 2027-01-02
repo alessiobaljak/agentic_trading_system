@@ -1,0 +1,9 @@
+ora,versione,esame,rendimento_annuo,sharpe,t_robusto,probabilita,discesa_max,operazioni
+2027-01-02 09:23 UTC,A,"esame intero: no (netto non positivo; anni in perdita 2017, 2020, 2021, 2023, 2024; t robusto -0.51 sotto 3; probabilità 0.25 sotto 0,80)",-0.010067,-0.1691,-0.507,0.2495,-0.225,574
+2027-01-02 09:23 UTC,B,"esame intero: no (netto non positivo; anni in perdita 2017, 2019, 2021, 2023, 2024; t robusto -0.32 sotto 3; probabilità 0.31 sotto 0,80)",-0.007261,-0.1061,-0.318,0.3127,-0.1783,781
+2027-01-02 09:23 UTC,C,"esame intero: no (netto non positivo; anni in perdita 2017, 2020, 2021, 2023, 2024; t robusto -0.72 sotto 3; probabilità 0.19 sotto 0,80)",-0.012095,-0.2394,-0.718,0.1878,-0.2275,972
+2027-01-02 09:23 UTC,"lettura per coppia (42, non decide per il gruppo)",0 coppie su 42 passano,-0.012967,-0.0728,,,,4488
+2027-01-02 09:26 UTC,"A, seconda lettura (cambio dello stesso giorno)","esame intero: no (netto non positivo; anni in perdita 2017, 2020, 2021, 2023; t robusto -0.51 sotto 3; probabilità 0.25 sotto 0,80)",-0.010058,-0.1691,-0.507,0.2545,-0.2183,
+2027-01-02 09:26 UTC,"B, seconda lettura (cambio dello stesso giorno)","esame intero: no (netto non positivo; anni in perdita 2017, 2019, 2021, 2023, 2024; t robusto -0.34 sotto 3; probabilità 0.31 sotto 0,80)",-0.007702,-0.1148,-0.344,0.3092,-0.1709,
+2027-01-02 09:26 UTC,"C, seconda lettura (cambio dello stesso giorno)","esame intero: no (netto non positivo; anni in perdita 2017, 2020, 2021, 2023, 2024; t robusto -0.71 sotto 3; probabilità 0.20 sotto 0,80)",-0.011909,-0.2355,-0.706,0.1953,-0.2192,
+2027-01-02 09:26 UTC,"lettura per coppia, seconda lettura",0 coppie su 42 passano,-0.013322,,,,,

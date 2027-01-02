@@ -1,0 +1,132 @@
+{
+ "A": {
+  "esame": {
+   "passa": false,
+   "motivi": [
+    "netto non positivo",
+    "anni in perdita 2017, 2020, 2021, 2023",
+    "t robusto -0.51 sotto 3",
+    "probabilit\u00e0 0.25 sotto 0,80"
+   ],
+   "scritta": "esame intero: no (netto non positivo; anni in perdita 2017, 2020, 2021, 2023; t robusto -0.51 sotto 3; probabilit\u00e0 0.25 sotto 0,80)",
+   "sharpe": -0.16910261356317965,
+   "t_robusto": -0.5068740587883357,
+   "probabilita": 0.254523704044221,
+   "versioni": 3,
+   "giorni": 2336,
+   "giorni_efficaci": 2336,
+   "rendimento_annuo": -0.010058426554856448,
+   "discesa_max": -0.21826574529247955,
+   "per_anno": {
+    "2016": 0.041051336463413746,
+    "2017": -0.0329725820376664,
+    "2018": 0.05313222028369391,
+    "2019": 0.012046631982046696,
+    "2020": -0.07430729434299166,
+    "2021": -0.0467341833929944,
+    "2022": 0.04201650549533298,
+    "2023": -0.07498322928872536,
+    "2024": 0.0005854654405155202
+   },
+   "anni_in_perdita": [
+    2017,
+    2020,
+    2021,
+    2023
+   ],
+   "mesi_in_guadagno": 50.92592592592593
+  },
+  "lordo_anno": 0.004437189966019176,
+  "giorni_oltre_2_05": 43,
+  "finale": 9131.741604586103
+ },
+ "B": {
+  "esame": {
+   "passa": false,
+   "motivi": [
+    "netto non positivo",
+    "anni in perdita 2017, 2019, 2021, 2023, 2024",
+    "t robusto -0.34 sotto 3",
+    "probabilit\u00e0 0.31 sotto 0,80"
+   ],
+   "scritta": "esame intero: no (netto non positivo; anni in perdita 2017, 2019, 2021, 2023, 2024; t robusto -0.34 sotto 3; probabilit\u00e0 0.31 sotto 0,80)",
+   "sharpe": -0.11476870657327451,
+   "t_robusto": -0.3440117151172749,
+   "probabilita": 0.30917710110456,
+   "versioni": 3,
+   "giorni": 2336,
+   "giorni_efficaci": 2336,
+   "rendimento_annuo": -0.007702489098219467,
+   "discesa_max": -0.17086764668888765,
+   "per_anno": {
+    "2016": 0.005704662010042494,
+    "2017": -0.017267180077956912,
+    "2018": 0.020794451443256312,
+    "2019": -0.011304991187610192,
+    "2020": 0.03270215178654978,
+    "2021": -0.02265187460309248,
+    "2022": 0.007749759416634916,
+    "2023": -0.06677659361291122,
+    "2024": -0.01472032863212347
+   },
+   "anni_in_perdita": [
+    2017,
+    2019,
+    2021,
+    2023,
+    2024
+   ],
+   "mesi_in_guadagno": 44.44444444444444
+  },
+  "lordo_anno": 0.01920033288565981,
+  "giorni_oltre_2_05": 36,
+  "finale": 9328.864406523244
+ },
+ "C": {
+  "esame": {
+   "passa": false,
+   "motivi": [
+    "netto non positivo",
+    "anni in perdita 2017, 2020, 2021, 2023, 2024",
+    "t robusto -0.71 sotto 3",
+    "probabilit\u00e0 0.20 sotto 0,80"
+   ],
+   "scritta": "esame intero: no (netto non positivo; anni in perdita 2017, 2020, 2021, 2023, 2024; t robusto -0.71 sotto 3; probabilit\u00e0 0.20 sotto 0,80)",
+   "sharpe": -0.23547276539132192,
+   "t_robusto": -0.7058142616076113,
+   "probabilita": 0.19527238050308338,
+   "versioni": 3,
+   "giorni": 2336,
+   "giorni_efficaci": 2336,
+   "rendimento_annuo": -0.011908566351198857,
+   "discesa_max": -0.21920955535041764,
+   "per_anno": {
+    "2016": 0.05079466479045047,
+    "2017": -0.01617004187339599,
+    "2018": 0.036921167834721214,
+    "2019": 0.007887340909833895,
+    "2020": -0.05047729804022705,
+    "2021": -0.044523108172975,
+    "2022": 0.03153144896535576,
+    "2023": -0.087465213587124,
+    "2024": -0.026802071694368657
+   },
+   "anni_in_perdita": [
+    2017,
+    2020,
+    2021,
+    2023,
+    2024
+   ],
+   "mesi_in_guadagno": 50.0
+  },
+  "lordo_anno": 0.0025283359306906296,
+  "giorni_oltre_2_05": 2,
+  "finale": 8979.543351426642
+ },
+ "coppie": {
+  "passano": 0,
+  "in_guadagno": 15,
+  "mediana": -0.013322295550106555
+ }
+}
