@@ -540,3 +540,13 @@ Errori: `stock/ricerca/dati/p365/tmp/errori.txt`. Finito quando l'ultima riga de
 - 12:19:06 giro 8 az1: formule valutate 8916, rimaste 11
 - 12:19:49 giro 8 az2 generazione 1/8: 1176 formule nuove in 43 s, totale 1176
 - 12:20:35 giro 8 az2 generazione 2/8: 1074 formule nuove in 47 s, totale 2250
+- 12:21:13 giro 8 az2 generazione 3/8: 1091 formule nuove in 38 s, totale 3341
+- 12:21:38 giro 8 az2 generazione 4/8: 1095 formule nuove in 26 s, totale 4436
+- 12:22:01 giro 8 az2 generazione 5/8: 1091 formule nuove in 22 s, totale 5527
+- 12:22:30 giro 8 az2 generazione 6/8: 1099 formule nuove in 29 s, totale 6626
+- 12:22:56 giro 8 az2 generazione 7/8: 1100 formule nuove in 26 s, totale 7726
+- 12:23:23 giro 8 az2 generazione 8/8: 1100 formule nuove in 27 s, totale 8826
+- 12:23:29 giro 8 az2: formule valutate 9004, rimaste 25
+- 12:24:15 giro 8 az3 generazione 1/8: 1169 formule nuove in 46 s, totale 1169
+- 12:25:10 giro 8 az3 generazione 2/8: 1078 formule nuove in 55 s, totale 2247
+- 12:26:10 giro 8 az3 generazione 3/8: 1075 formule nuove in 60 s, totale 3322
