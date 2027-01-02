@@ -39,3 +39,6 @@ Versioni provate prima della 224: **26**. Con la 224: **29**. (La 76, direttore 
 Conti giusti. Il vantaggio di A sulle parti uguali viene dalla scelta delle tre a turno; nel 2008 la stessa costruzione con 8 strategie su 11 scende quasi come lo SPY (−48,4%), con moltiplicatore fermo a 1 −38,3%. La 56 usa un indice corretto dopo
 (con i valori di allora A fa 20,7% e −19,0%). Le frazioni di azione non si possono ordinare alle aste: servono ordini alle 15:50 e alle 9:35 (20,6% e −18,7%). Il 2025-2026 si apre solo se il proprietario fa un'eccezione.
 * **Apertura del 2025-2026** (31 dicembre 2026, eccezione decisa dal proprietario; `APERTURA_224.md`, in fondo a `RISULTATI_224.md`): A 17,5% l'anno, -15,4% (SPY 13,6%, -18,8%; U 16,5%, -16,1%): passa le tre condizioni. Vantaggio su U di 1 punto, non distinguibile dal caso; nessun revisore sull'apertura.
+
+## Prova 374 (2 gennaio 2027): regole scritte, in attesa del salvataggio
+`REGOLE_374.md`: A fissata = VIX, 20, 35, 88 intere (tetto 1,9, precedenza 88, 35, 20, VIX); B = A più le altre sette nello spazio libero; C = 88, 35, 20 al limite. Solo SPY, QQQ, IEF in A. Nessun rendimento calcolato. Versioni di conti insieme con la 374: 35.

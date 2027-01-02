@@ -1,23 +1,22 @@
 {
  "nota": "Le domande della sessione «trading stock» per il proprietario, mostrate in dashboard («Domande per te»). Regole in domande/README.md. La tiene la sessione delle azioni.",
- "aggiornato": "2027-01-02T15:28:09Z",
+ "aggiornato": "2027-01-02T16:11:11Z",
  "domande": [
   {
-   "id": "quattro-accese",
-   "titolo": "Spengo le quattro strategie con un anno in perdita, o le lascio accese?",
+   "id": "spegni-feste-insieme",
+   "titolo": "Spengo le feste a leva 2 e il conto tutte insieme?",
    "del": "2027-01-02",
-   "testo": "Le vedi ancora perché il 31 dicembre hai scelto di tenerle. Ognuna ha un solo anno in perdita dal 2016.",
+   "testo": "Sono le due strategie accese che non rispettano la tua base: nel 2022 hanno perso l'8,9% e il 10,3%.",
    "punti": [
-    "A favore di tenerle: rendono tutte più della borsa e scendono meno, e sono soldi finti.",
-    "Contro: nessuna rispetta la tua regola «ogni anno in guadagno».",
-    "Se le spegni, le azioni restano senza strategie accese finché una nuova non passa tutti gli esami.",
-    "Per spegnere la regola sul VIX serve anche un comando tuo sulla macchina."
+    "A favore di spegnerle: la regola è una sola per tutte, e si libera il secondo conto demo per una strategia nuova.",
+    "Contro: rendono più della borsa (16,8% e 20,8% l'anno) e scendono meno, e i soldi sono finti.",
+    "La notte con il modello e la regola sul VIX restano accese: dal 2021 non hanno anni in perdita."
    ],
-   "consiglio": "Tenerle accese: i soldi sono finti e ci fanno vedere come si comportano dal vivo.",
+   "consiglio": "Sì, spegnile: non rispettano la tua base.",
    "seNo": "Restano accese, come hai deciso il 31 dicembre.",
    "opzioni": [
-    "Lascia accese le quattro strategie",
-    "Spegni tutte e quattro le strategie"
+    "Sì, spegni le feste e il conto tutte insieme",
+    "No, lascia accese le feste e il conto tutte insieme"
    ]
   },
   {
@@ -74,6 +73,13 @@
   }
  ],
  "risposte": [
+  {
+   "id": "quattro-accese",
+   "titolo": "Spengo le quattro strategie con un anno in perdita, o le lascio accese?",
+   "del": "2027-01-02",
+   "risposta": "Ti ho detto di non perdere negli ultimi 6 anni, meglio ancora se dal 2018: se dal 2021 a oggi zero anni in rosso si porta in paper o demo, è la base di partenza (in chat)",
+   "fatto": "È la regola nuova delle azioni. Due delle quattro la rispettano (notte con il modello e regola sul VIX) e restano accese; per le altre due c'è una domanda nuova."
+  },
   {
    "id": "regole-capitale",
    "titolo": "Approvi le sei regole sul capitale delle azioni?",
@@ -135,12 +141,6 @@
    "del": "2026-12-31",
    "risposta": "Sì correggi (detto nella chat crypto)",
    "fatto": "Corretto dalla sessione crypto il 31 dicembre. Riprendo le due prove che erano ferme: le società che finiscono la cassa e i fondi di settore a pesi uguali."
-  },
-  {
-   "titolo": "Apro il 2025-2026 per il conto che unisce le strategie?",
-   "del": "2026-12-30",
-   "risposta": "Sì, apri il 2025-2026 per il conto insieme delle azioni",
-   "fatto": "Aperto il 31 dicembre: 17,5% l'anno contro 13,6% della borsa nel 2025-2026, scendendo meno. Il revisore ha confermato: entra nel paper dalla chiusura del 31 dicembre."
   }
  ]
 }
