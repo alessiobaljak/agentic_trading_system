@@ -33,3 +33,12 @@
 10:29:01 UTC   rimescolati 400/1000
 10:30:06 UTC   rimescolati 500/1000
 10:31:05 UTC   rimescolati 600/1000
+10:32:04 UTC   rimescolati 700/1000
+10:33:05 UTC   rimescolati 800/1000
+10:34:01 UTC   rimescolati 900/1000
+10:34:54 UTC   rimescolati 1000/1000
+10:34:54 UTC passo 4: procedimento senza le misure D (solo correlazione)
+10:35:32 UTC anno 2019, durata 5: righe imparate 90769, previste 49909, 37s
+10:36:10 UTC anno 2019, durata 21: righe imparate 87773, previste 49909, 38s
+10:37:09 UTC anno 2020, durata 5: righe imparate 140677, previste 50915, 59s
+10:38:15 UTC anno 2020, durata 21: righe imparate 137680, previste 50915, 67s

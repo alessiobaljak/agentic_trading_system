@@ -657,6 +657,7 @@ Video: due ricerche su youtube.com, nessuna regola completa.
 * 282 (comprare dopo la pausa di borsa per crollo) **non misurabile** prima del 2020: nessun rendimento calcolato. Motivo in `REGISTRO.md`.
 * 287 (vendere le azioni ferme prima dei conti) **non passa il 2016-2024**: il segnale va al contrario. Numeri in `REGISTRO.md`.
 * 318 (chi cerca un compratore) **non misurabile**: il segnale cercato nei testi è sbagliato più di una volta su due.
+* 364 (fiammate vendute allo scoperto con un ordine più in alto) **non passa il 2016-2024**: 0,1% l'anno, discesa −97,7%. Numeri in `REGISTRO.md`.
 * 363 (azioni appena crollate comprate con un ordine molto sotto) **non passa il 2016-2024**: 0,9% l'anno, discesa −56,3%. Numeri in `REGISTRO.md`.
 * 361 (regola sul VIX con la variabilità misurata dentro la giornata) **non passa**: 16,5% l'anno contro 18,0% dell'originale. Numeri in `REGISTRO.md`.
 * 359 (matricole comprate prima dei fondi indice) **non passa il 2016-2024**: −8,9% l'anno. Numeri in `REGISTRO.md`.
