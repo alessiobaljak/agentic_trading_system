@@ -8,9 +8,25 @@
    "scelta": "No, Eventi resta accesa",
    "ora": "2026-12-31T12:30:27Z"
   },
+  "idee-quasi": {
+   "scelta": "Sì, lasciale da parte",
+   "ora": "2027-01-02T06:32:17Z"
+  },
+  "insieme-quasi": {
+   "scelta": "Si misurala però mi hai fatto anche venire in idee, se ci sono strategie che richiudono più di 1000 per funzionare dovremmo saperlo e la domanda è non che che ci sono strategie scartate in passsto perché 1000 usdt non era abbastanza",
+   "ora": "2027-01-02T06:35:17Z"
+  },
+  "nove-scelte": {
+   "scelta": "Non capisco il punto 9 sopra i mille si cresce un passo alla volta … io vorrei che non ci fossero regole fisse sul valore di partenza .. se decido di mettere 1000-2000 o 10k per il bot non deve cambiare",
+   "ora": "2027-01-02T06:33:31Z"
+  },
   "ramo-dashboard": {
    "scelta": "No, lasciamo un ramo solo",
    "ora": "2026-12-31T06:59:09Z"
+  },
+  "soglie-approvate": {
+   "scelta": "Sì, approvo",
+   "ora": "2027-01-02T06:31:47Z"
   },
   "soglie-soldi-veri": {
    "scelta": "Spiegami cosa sono e cosa servono ?",
