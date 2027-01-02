@@ -8,13 +8,17 @@ fatte), rese uguali fra loro:
 * un anno è in perdita se il conto finisce più basso di come è partito; «sopra lo SPY» sugli stessi giorni; un anno con meno di 200 giorni si salta;
 * «mesi in guadagno su cento» (l'obiettivo del proprietario dal 1° gennaio 2027): mesi con almeno 10 sedute, guadagno composto; fra parentesi lo SPY negli stessi mesi. Per le righe a leva 2 i giorni sono ricostruiti
   (due volte il giorno a leva 1 meno il debito, quando è investita): il conto dei mesi è una buona stima, non il numero esatto;
-* i numeri a leva 2 del secondo demo vengono da `prova_118/risultati/singole_leva2.csv` (debito al 6,75% l'anno).
+* i numeri a leva 2 del secondo demo vengono da `prova_118/risultati/singole_leva2.csv` (debito al 6,75% l'anno);
+* le feste (20) dal 2 gennaio 2027: la serie «completa», con le feste di fine 2024 (Natale e Capodanno) che l'esame fermo al 31/12/2024 lasciava fuori; a leva 2 il conto
+  è lo stesso della dashboard (`azioni_dati.secondo_demo`), dove i soldi fermi non rendono, come sul demo: i mesi senza feste valgono zero e non contano come guadagno.
+Scrive anche `passato_176.csv`: i giorni della notte con il modello con ogni spesa dentro, che la dashboard mostra mese per mese.
 Il 2025-2026 della 13 è una stima: la commissione è quella media del 2024. Serve `stock/ricerca/dati/p217/` (`python3 -m stock.ricerca.prova_217.commissione`).
 
     python3 -W ignore -m stock.paper.confronto_spy          scrive confronto_spy.csv e CONFRONTO_SPY.md
 """
 from __future__ import annotations
 
+import sys
 from pathlib import Path
 
 import pandas as pd
@@ -100,6 +104,7 @@ def serie() -> tuple[dict, pd.Series, pd.Series]:
     prima["34"] = leggi(VIX[0], next(x for x in colonne if x.startswith("B premio") and "R=10" in x and "positivo" in x and "lungo_o_fuori" in x)).loc["2016-01-01":]
     dopo = {k: leggi(f, col).loc[INI:FIN] for k, (_, _, f, col) in PAPER.items() if f}
     dopo["34"] = leggi(VIX[1], "netto").loc[INI:FIN]
+    prima["20"] = leggi(PAPER["20"][2], "netto").loc["2016-01-01":"2024-12-31"]
     # 13: nel 2025-2026 la commissione per azione è quella media del 2024
     senza, con = leggi("prova_013/risultati/serie_1.csv", "netto").loc["2024"], prima["13"].loc["2024"]
     dopo["13"] = dopo["13"] - float((senza - con).mean())
@@ -110,6 +115,14 @@ def serie() -> tuple[dict, pd.Series, pd.Series]:
     y = pd.Series(z["rendimento"].to_numpy(float), index=pd.to_datetime(z["data"])).loc[INI:FIN]
     fuori["176"] = pd.concat([sul_conto("176", prima["176"], c1, False), y])
     return fuori, pd.concat([spy, s2]), pd.concat([c1, c2])
+
+
+def feste_a_leva_due() -> pd.Series:
+    """Le feste come girano sul secondo demo: la stessa serie della dashboard."""
+    sys.path.insert(0, str(QUI.parents[1] / "dashboard" / "strumenti"))
+    import azioni_dati as A
+    x = A.secondo_demo(A.serie_passate(), A.contanti(), dal="2016-01-01", parti=("20-vigilia",))
+    return pd.Series(list(x.values()), index=pd.to_datetime(list(x))).loc[:FIN]
 
 
 def riga(posto: str, nome: str, leva: str, a: pd.Series, s: pd.Series, medio: float, spy_medio: float, giu: float, spy_giu: float, mesi: int, spy_mesi: int) -> dict:
@@ -133,6 +146,9 @@ def tabella() -> pd.DataFrame:
     d = pd.read_csv(RIC / "prova_118/risultati/singole_leva2.csv")
     d = d[d["leva"] == 2]
     for k, nome in DEMO2.items():
+        if k == "20":
+            una("demo 2", nome, "2", feste_a_leva_due())
+            continue
         r1, r2 = (d[(d["strategia"] == k) & (d["periodo"] == p)].iloc[0] for p in ("2016-2024", "2025-2026"))
         a = pd.Series({f"{y}": float(r1[f"anno_{y}"] if y < 2025 else r2[f"anno_{y}"]) for y in range(2016, 2027)})
         n1, n2 = r1["giorni"], r2["giorni"]
@@ -145,6 +161,7 @@ def tabella() -> pd.DataFrame:
 
 
 def main() -> None:
+    serie()[0]["176"].rename("rendimento").rename_axis("data").to_csv(QUI / "passato_176.csv", float_format="%.8f")          # prima della tabella: la legge azioni_dati
     t = tabella()
     t.to_csv(QUI / "confronto_spy.csv", index=False, float_format="%.4f")
     p = lambda v: f"{v * 100:+.1f}%".replace(".", ",")          # noqa: E731

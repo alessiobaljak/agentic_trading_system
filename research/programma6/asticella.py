@@ -908,6 +908,7 @@ FUORI_DAL_MAZZO = {
 # mazzo prova per prova).
 DIFFERENZE_DAL_REGISTRO = {
     356: "una miscela della 349 A, già nel mazzo, con le basi: nessuna serie nuova",
+    374: "una miscela della 370 A, già nel mazzo, con le basi: nessuna serie nuova",
     89: "il registro conta 2 (F5C e il controllo col fattore mescolato, VENTISETTESIMA.md); nel mazzo solo F5C: un controllo non e' "
         "una strategia provata",
     273: "il registro conta le 36 coppie di soglie cercate e le 3 serie (research/trials/duecentosettantatreesima.csv); nel mazzo le 3 serie in "

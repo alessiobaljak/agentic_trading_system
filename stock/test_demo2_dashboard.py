@@ -197,3 +197,28 @@ def test_tutte_chiuse_la_pagina_regge(tmp_path, monkeypatch):
     d = D.costruisci(tmp_path, oggi=date(2027, 1, 5))
     assert d["conto"]["quante"] == 0 and d["conto"]["parti"] == 0 and d["conto"]["debito_parti"] == 0
     assert all("non compra più" in p["prossima"]["testo"] and p["valore"] == 9_950.0 for p in d["parti"])
+
+
+def test_le_strategie_accese_dicono_il_loro_anno_in_perdita():
+    """2 gennaio 2027: il passato in dashboard parte dal 2021 e il proprietario credeva che la notte e la regola sul VIX non avessero mai perso. Ogni descrizione porta
+    l'anno in perdita con il numero del confronto (stock/paper/confronto_spy.csv), e i mesi della notte hanno le commissioni dentro."""
+    import csv
+    import json
+    from pathlib import Path
+    radice = Path(__file__).resolve().parents[1]
+    with open(radice / "stock" / "paper" / "confronto_spy.csv", encoding="utf-8") as h:
+        righe = {(r["posto"], r["strategia"]): r for r in csv.DictReader(h)}
+    elenco = (radice / "dashboard" / "app" / "components" / "stock" / "elenco.ts").read_text(encoding="utf-8")
+    for chiave, anno in ((("demo 1", "La regola sul VIX"), "2018"), (("demo 2", "Le feste di borsa"), "2022"), (("paper", "La notte con il modello"), "2018")):
+        r = righe[chiave]
+        assert r["in_perdita"] == anno and f"il {anno} (−{abs(float(r[f'anno_{anno}'])) * 100:.1f}%)".replace(".", ",") in elenco, chiave
+    mesi = json.loads((radice / "dashboard" / "app" / "data" / "azioni_mesi.json").read_text(encoding="utf-8"))["strategie"]
+
+    def anno_di(linea: str, a: int) -> float:
+        p = 1.0
+        for k, v in {**mesi[linea]["mesi"], **mesi[linea]["giorni"]}.items():
+            p *= 1 + v if k.startswith(str(a)) else 1
+        return p - 1
+    notte = righe[("paper", "La notte con il modello")]
+    assert all(abs(anno_di("176-notte", a) - float(notte[f"anno_{a}"])) < 1e-3 for a in range(2021, 2027))
+    assert f"il 2022 (−{abs(anno_di('224-insieme', 2022)) * 100:.1f}%)".replace(".", ",") in elenco
