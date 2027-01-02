@@ -27,3 +27,8 @@
 26. **Due fonti che sono la stessa**: dal 2019 gli scambi di HistData sono quelli di Dukascopy. Una conferma fra loro non vale; FXCM è indipendente. I suoi due prezzi a volte sono rovesciati (11% dei casi alle 9:55): mettere un minimo.
 27. **Dati cinesi delle 10:00 di Pechino = 11:00 di Tokyo** (fra il 13 e il 21): mancano fra le ore con la spesa per 3.
 28. **Giorni senza prezzi riempiti con la spesa media**: il 25 dicembre la differenza vera può essere 10 volte la tabella; contare a parte i giorni di ripiego.
+29. **Dato scaricato oggi che parla del passato** (quote dei fondi, serie corrette dopo): l'archivio di allora da qui non si raggiunge. Misurare quanto può pesare: ritardo uguale per tutti (1-21 giorni), ritardo a caso per ogni fonte, un terzo delle fonti tolto (`p087_esami`, `p087_altri`).
+30. **Esame su anni visti e anni nuovi insieme** (ricerca nei dati): t e probabilità sul 2016-2024 comprendono gli anni su cui si è scelto. Riportare sempre davanti la misura dei soli anni nuovi.
+31. **Ricetta a più gambe giudicata solo intera**: una gamba può non funzionare negli anni nuovi e un'altra coprirla (prova 087: Europa giù, America su). Rifare il conto gamba per gamba e contro una posizione fissa dalla stessa parte.
+32. **Feste spostate** (Natale inglese di sabato o domenica, 3 gennaio): mancano nelle regole usuali, il dato risulta noto un giorno prima. Confronto con `p087_conti.feste`.
+33. **Programma che riscarica solo se il file manca** (`flussi.fondo`): va bene sul passato, dal vivo resterebbe fermo al primo giorno.

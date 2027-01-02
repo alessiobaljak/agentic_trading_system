@@ -13,6 +13,7 @@ Che cosa c'è, da quando e con quali buchi: `research/programma7/METODO_PROVE.md
 """
 from __future__ import annotations
 
+import gzip
 import json
 import re
 import zipfile
@@ -253,19 +254,67 @@ def _con_i_nomi_dei_file(pan: dict, leggi, per_giorno: int) -> np.ndarray:
 
 
 def premio_orario(pan: dict) -> np.ndarray:
-    """Ore x monete: il premio del perpetuo sull'indice a pronti, alla chiusura dell'ora."""
+    """Ore x monete: il premio del perpetuo sull'indice a pronti, alla chiusura dell'ora. **Solo delle monete passate fra le 100 più scambiate**, scelte con tutta la storia: resta per le prove vecchie, le nuove usano `premio_completo`."""
     from research.programma6 import diciannovesima as m
     return _con_i_nomi_dei_file(pan, m.premio_orario, 24)
 
 
 def volume_a_pronti(pan: dict) -> np.ndarray:
-    """Giorni x monete: il volume a pronti in USDT."""
+    """Giorni x monete: il volume a pronti in USDT. **Solo delle monete passate fra le 100 più scambiate**, scelte con tutta la storia: resta per le prove vecchie, le nuove usano `pronti_completi`."""
     from research.programma6 import ventesima as m
     return _con_i_nomi_dei_file(pan, m.volume_a_pronti, 1)
 
 
+class DatiIncompleti(RuntimeError):
+    """In casa manca un file che nell'archivio pubblico esiste: il vuoto direbbe qualcosa che allora non si sapeva. Ci si ferma e si rilancia lo scarico."""
+
+
+@lru_cache(maxsize=1)
+def _archivio_premio_pronti() -> dict:
+    """{simbolo: {premio_mesi: [mesi], spot: [mesi], nome_spot}}: che cosa c'era nell'archivio di Binance il giorno dello scarico."""
+    from research.dati_nuovi import premio_pronti as pp
+    return json.loads(gzip.decompress(pp.ELENCO.read_bytes()))
+
+
+def _completo(pan: dict, tipo: str, per_giorno: int, colonna: str) -> np.ndarray:
+    """Il dato di tutti i contratti del pannello, dai file di casa e da quelli di `research/dati_nuovi/premio_pronti.py`; si ferma se ne manca uno che l'archivio ha."""
+    from research.dati_nuovi import premio_pronti as pp
+    from research.programma5.strumenti import motore5 as m5
+    T, N = _sul_pannello(pan)["close"].shape
+    t0, arch, mancano = int(pan["t0"]), _archivio_premio_pronti(), []
+    out = np.full((T * per_giorno, N), np.nan)
+    a, b = (str(np.datetime64(g, "D")) for g in (t0, t0 + T - 1))                           # i pronti si leggono anche prima che nasca il perpetuo, come `volume_a_pronti`
+    serve = lambda m: a[:len(m)] <= m <= b[:len(m)]  # noqa: E731
+    for j, n in enumerate(pan["simboli"]):
+        base, dal, al = _base(n)
+        file = pp.file_di(base, tipo)
+        voce = arch.get(base)
+        if voce is None or any(serve(m) and m not in file for m in voce[tipo]):
+            mancano.append(n)
+            continue
+        for m in sorted(filter(serve, file)):
+            d = m5._csv_da_zip(file[m], m5.KLINE)
+            g = (m5._ms(d["open_time"]).to_numpy() // (86_400_000 // per_giorno)).astype(np.int64)
+            k = (g >= max(dal, t0) * per_giorno) & (g < min(al, t0 + T) * per_giorno)
+            out[g[k] - t0 * per_giorno, j] = d[colonna].to_numpy(float)[k]
+    if mancano:
+        raise DatiIncompleti(f"{tipo}: {len(mancano)} contratti senza un file che nell'archivio c'è, o mai cercati ({', '.join(mancano[:8])}): python3 -m research.dati_nuovi.premio_pronti")
+    return out
+
+
+def premio_completo(pan: dict) -> np.ndarray:
+    """Come `premio_orario`, ma di **tutti** i contratti: chi non ce l'ha non ce l'ha nemmeno nell'archivio di Binance. Da usare in ogni prova nuova."""
+    return _completo(pan, "premio_mesi", 24, "close").astype(np.float32)
+
+
+def pronti_completi(pan: dict) -> np.ndarray:
+    """Come `volume_a_pronti`, ma di **tutti** i contratti: il vuoto vuol dire che su Binance la coppia a pronti quel giorno non c'era. Da usare in ogni prova nuova."""
+    return _completo(pan, "spot", 1, "quote_volume")
+
+
 def posizioni(pan: dict) -> dict:
-    """Giorni x monete: interesse aperto in USDT, ultimo valore del giorno (``oi``); rapporto comprati/venduti dei conti grandi (``grandi``) e di tutti (``tutti``), media del giorno."""
+    """Giorni x monete: interesse aperto in USDT, ultimo valore del giorno (``oi``); rapporto comprati/venduti dei conti grandi (``grandi``) e di tutti (``tutti``), media del giorno.
+    **Fuori dalle prime 100 il dato c'è soprattutto per chi sta per entrarci** (2022: 51% contro 5% entro 30 giorni): si usa solo per le monete che in quella decisione sono fra le prime 100, e che manchi non è mai un segnale."""
     from research.programma6 import undicesima as m
     return m.pannello_metrics(_sul_pannello(pan))
 

@@ -22,7 +22,7 @@ def test_il_periodo_chiuso_si_rifiuta():
     with pytest.raises(vault.PeriodoChiuso):
         le.minuti("BTCUSDT", "2025-01")
     lungo = {"t0": vault.GIORNO_FINE - 1, "close": np.ones((5, 1)), "simboli": ["BTCUSDT"]}
-    for f in (le.premio_orario, le.volume_a_pronti, le.posizioni):
+    for f in (le.premio_orario, le.volume_a_pronti, le.premio_completo, le.pronti_completi, le.posizioni):
         with pytest.raises(vault.PeriodoChiuso):
             f(lungo)
     with pytest.raises(vault.PeriodoChiuso):
@@ -171,3 +171,21 @@ def test_i_dati_nuovi_finiscono_con_il_2024():
 def test_i_pronti_vecchi_non_danno_massimi_finti():
     p = le.pronti_2018_2020()
     assert not {"high", "low"} & set(p) and p["close"].shape[1] == len(p["simboli"]) > 250
+
+
+@con_i_dati
+def test_premio_e_pronti_completi(monkeypatch):
+    """Di tutti i contratti, uguali a quelli di casa dove c'erano; e se manca un file che nell'archivio esiste ci si ferma (prova 383, 2 gennaio 2027)."""
+    pan = le.giornaliere()
+    k = [pan["simboli"].index(n) for n in ("BTCUSDT", "BNXUSDT_prima_del_2023-02-22", "BNXUSDT", "1000PEPEUSDT", "NEIROUSDT")]
+    pan = {a: (v[:, k] if isinstance(v, np.ndarray) and v.ndim == 2 else v) for a, v in pan.items()}
+    pan["simboli"] = [pan["simboli"][j] for j in k]
+    for casa, completo in ((le.premio_orario, le.premio_completo), (le.volume_a_pronti, le.pronti_completi)):
+        v, c = casa(pan), completo(pan)
+        e = np.isfinite(v)
+        assert c.shape == v.shape and c.dtype == v.dtype and (c[e] == v[e]).all()
+        assert not e[:, 4].any() and np.isfinite(c[:, 4]).any()                            # NEIRO: in casa mancava
+    finto = {**le._archivio_premio_pronti(), "BTCUSDT": {"premio_mesi": ["2020-13", "2024-02-30"], "spot": [], "nome_spot": "BTCUSDT"}}
+    monkeypatch.setattr(le, "_archivio_premio_pronti", lambda: finto)
+    with pytest.raises(le.DatiIncompleti, match="BTCUSDT"):
+        le.premio_completo(pan)

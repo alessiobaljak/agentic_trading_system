@@ -52,3 +52,28 @@ Il premio del perpetuo e il volume a pronti in casa erano stati scaricati solo p
 * Il premio e i pronti mancanti sono stati scaricati (dove la coppia a pronti esiste). Ricette e programma restano identici: cambia solo il dato letto.
 * **Il voto che conta è quello con i dati completi**, su tutto il 2021-2024 e sul 2023-2024 da solo, per A e per B, con le stesse soglie. Se con i dati completi una ricetta non passa, si ferma, anche se con i dati di casa passava. C resta fuori.
 * Il 2025-2026, se si apre, si calcola con i dati completi.
+
+(L'ora giusta del paragrafo qui sopra è 16:28 UTC, quella del salvataggio; il calcolo con i dati completi è finito alle 17:40.)
+
+## L'apertura del 2025-2026 (scritto il 2 gennaio 2027, prima di aprirlo)
+Con i dati completi A e B passano l'esame e la revisione (`audits/reports/2027-01-02-PROVA_383.md`: PASS per tutte e due). Ogni ricetta va avanti da sola: si aprono A e B insieme, **una volta sola**, con il programma congelato (`3a4e3a8d`) e senza toccare un numero. Le serie di riferimento del 2021-2024 sono i file `completi_*` in `risultati_trecentottantatreesima/`.
+
+**I dati**
+* Premio del perpetuo e volume a pronti si leggono con `lettori.premio_completo` e `lettori.pronti_completi`: tutti i contratti dell'archivio, senza nessun elenco scelto guardando la storia. Le due funzioni si fermano se in casa manca un file che nell'archivio c'è.
+* Candele a 1 ora e funding di tutti i contratti del pannello, fino al 31 dicembre 2026.
+* **I contratti che non sono monete** (azioni, fondi, indici, metalli, valute) non entrano nelle 150: li toglie il pannello, dal giorno in cui il contratto lo diventa, come nel 2021-2024. Prima di guardare un rendimento si scrive l'elenco dei contratti entrati nelle 150 dal 2025 e si controlla che siano tutti monete.
+
+**Prima di leggere il 2025**: le 208 settimane del 2021-2024 devono tornare uguali alle serie di riferimento (entro un milionesimo). Dove non tornano si spiega quale dato è cambiato; se non si spiega ci si ferma.
+
+**Il conto**: nuovo, 1.000 USDT il 1° gennaio 2025, fino al 31 dicembre 2026. I modelli si riallenano ogni trimestre come sempre, su tutto il passato già noto.
+
+**Che cosa deve succedere per passare**, per ogni ricetta da sola (punto 12 del metodo): conto composto positivo; Sharpe settimanale almeno la metà di quello del 2021-2024 (A 5,05, quindi da 2,53; B 4,73, quindi da 2,36); discesa a fine ora non oltre 1,5 volte quella del 2021-2024 (A 61%, B 57%). Si scrive accanto se il 2025 e il 2026 sono tutti e due in guadagno.
+Il guadagno è sceso ogni anno (lo Sharpe del solo 2024 è 2,84 per A e 1,81 per B), quindi il secondo punto è il più difficile. Resta com'è. Se manca solo quello, decide il proprietario.
+
+**Calcolato accanto, nella stessa apertura** (informa, non cambia l'esito):
+1. entrando 1 e 2 minuti dopo, con i minuti veri di tutte le monete usate. Il numero da mostrare al proprietario è quello di 1 minuto dopo;
+2. posizioni × 0,75 e × 0,5;
+3. scarto 0,10%; mai oltre lo 0,5% del volume di un giorno; conto da 10.000;
+4. senza i cinque giorni migliori; solo le 50 monete più scambiate; comprate e vendute separate; mese per mese.
+
+Chi calcola è un ricercatore che non ha scritto la ricetta. I risultati vanno in file `vault_*`.

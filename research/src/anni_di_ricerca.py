@@ -4,7 +4,7 @@ Chi cerca è libero di guardare tutto quello che passa di qui. Il 2023-2024 sono
 
     from research.src import anni_di_ricerca as ar
     pan = ar.giornaliere()            # pannello giornaliero 2020-2022; le monete nate dopo non ci sono
-    ore = ar.ore("BTCUSDT")           # e così funding, minuti, cinque_minuti, premio_orario, volume_a_pronti, posizioni, pronti_2018_2020...
+    ore = ar.ore("BTCUSDT")           # e così funding, minuti, cinque_minuti, premio_completo, pronti_completi, posizioni, pronti_2018_2020...
 """
 from __future__ import annotations
 
@@ -95,6 +95,14 @@ def premio_orario(pan: dict) -> np.ndarray:
 
 def volume_a_pronti(pan: dict) -> np.ndarray:
     return le.volume_a_pronti(_con_i_nomi_veri(pan))
+
+
+def premio_completo(pan: dict) -> np.ndarray:
+    return le.premio_completo(_con_i_nomi_veri(pan))
+
+
+def pronti_completi(pan: dict) -> np.ndarray:
+    return le.pronti_completi(_con_i_nomi_veri(pan))
 
 
 def posizioni(pan: dict) -> dict:

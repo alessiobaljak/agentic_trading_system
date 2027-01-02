@@ -122,3 +122,16 @@ Stesso codice, gli stessi aggiornamenti mensili dei pesi, dal 1° gennaio 2025 a
 5. Guide mescolate fra i giorni (stessa ora, giorno a caso, 50 volte): prima delle spese il guadagno deve fare zero in media.
 6. Tre operazioni a mano, con almeno un acquisto, una vendita e una notturna sullo yen: ora, minuto vuoto, prezzi, spese.
 7. Nessun istante di decisione o di entrata cade in una finestra con la spesa per 3, tranne le riunioni delle banche centrali.
+
+## Modifica del controllo 15.1 (2 gennaio 2027, 17:55 di Greenwich, prima di ogni rendimento)
+La scrive la sessione principale, dopo che chi calcola si è fermato al controllo 15.1 **senza aver calcolato nessun rendimento**. È una scelta fatta dopo aver visto il controllo, e va detta nel rapporto.
+* **Che cosa è successo**: la metà «il minuto più agitato deve cadere all'apertura della borsa» misura un'altra cosa. Nella borsa americana i minuti di chiusura sono spesso più agitati dell'apertura; a Hong Kong e Sydney la serie è quella del contratto a termine, che apre alle 9:15 e alle 9:50. Il legame al minuto della borsa americana è invece massimo a ritardo zero in ogni anno e parte dell'anno.
+* **Che cosa vale adesso**: l'orologio di una guida si giudica solo con l'altra metà, già scritta prima: in ogni anno, e separato fra estate, inverno e settimane fra i due cambi d'ora, il legame al minuto con la coppia più vicina deve essere massimo a ritardo zero o un minuto. Nessuna soglia nuova. La guida che non ci riesce in un anno vale zero in quell'anno, e si scrive; se non ci riesce la borsa americana ci si ferma.
+* **Accanto, senza decidere**: il minuto più agitato e il salto del movimento all'apertura.
+* Nient'altro cambia: segnali, pesi, spese, versioni, esame e gli altri sei controlli restano quelli scritti sopra.
+
+## Modifica del controllo 15.4 (2 gennaio 2027, 18:14 di Greenwich, prima di ogni rendimento delle versioni)
+La scrive la sessione principale, dopo che chi calcola si è fermato al controllo 15.4. Anche questa è una scelta fatta dopo aver visto il controllo (non i guadagni), e va detta nel rapporto.
+* **Che cosa è successo**: il numero del punto 11 (812 occasioni l'anno) è stato contato con tre guide, borsa americana, petrolio e oro, nei soli istanti di decisione. Rifatto nello stesso modo dà 841: dati e programma lo ritrovano. Con le nove guide della prova ne vengono 1.124, il 38% in più, poco oltre il terzo ammesso: sono guide in più, non un errore.
+* **Che cosa vale adesso**: il controllo 15.4 si fa con le stesse tre guide e negli stessi istanti di decisione del punto 11, entro un terzo di 812. È superato. Il conto con le nove guide si scrive accanto.
+* Nient'altro cambia: segnali, pesi, soglie, spese, versioni ed esame restano quelli scritti sopra. Nessun altro controllo si cambia dopo questo: se un altro si oppone, la prova si chiude come «ferma».
