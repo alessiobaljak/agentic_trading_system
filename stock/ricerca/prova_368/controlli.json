@@ -1,0 +1,198 @@
+{
+ "futuro: tutti i titoli cambiati dopo": {
+  "data": "2022-03-08",
+  "righe_prima": 256491,
+  "righe_uguali": true,
+  "celle": 119011824,
+  "celle_diverse_oltre_0002": 0,
+  "diff_max": 0.0,
+  "misure_peggiori": {},
+  "E_diff_max": 0.0,
+  "b_diff_max": 3.1086244689504383e-15,
+  "gruppo_diversi": 0,
+  "dopo_cambiano": 0.983642349137931,
+  "secondi": 559.1843066215515
+ },
+ "distacco": {
+  "minimo_sedute": 21,
+  "tolte_per_buco": 0,
+  "righe_imparate_2019": 90769,
+  "righe_imparate_2024": 342284
+ },
+ "conto": {
+  "a caso": {
+   "annuo": -0.08663503963928199,
+   "identita_dollari": -2.9103830456733704e-11,
+   "posizioni_vs_conto": -2.7284841053187847e-12,
+   "aperture": 13550,
+   "lunghe_medie": 24.822944297082227,
+   "corte_medie": 24.83289124668435,
+   "lunghi": 0.8196954142705318,
+   "corti": 0.8212986621511971,
+   "lordo_max": 2.0782413241591673,
+   "ricambio": 149.88704303451587,
+   "spese_scarto": 2987.19890688613,
+   "prestito": 1047.9836702974887,
+   "tasse": 78.81322550511784,
+   "non_apribili": 1708,
+   "saltate_201": 61,
+   "margine": 0,
+   "senza_barra": 4,
+   "serie_finite": 7
+  },
+  "a caso senza spese": {
+   "annuo": 0.019223971382652527,
+   "identita_dollari": 9.458744898438454e-11,
+   "posizioni_vs_conto": 0.0,
+   "aperture": 13553,
+   "lunghe_medie": 24.825596816976127,
+   "corte_medie": 24.83554376657825,
+   "lunghi": 0.8431848909203061,
+   "corti": 0.8426040828847535,
+   "lordo_max": 2.119287023087074,
+   "ricambio": 153.7770919897578,
+   "spese_scarto": 0.0,
+   "prestito": 0.0,
+   "tasse": 116.63967961597915,
+   "non_apribili": 675,
+   "saltate_201": 61,
+   "margine": 0,
+   "senza_barra": 3,
+   "serie_finite": 9
+  },
+  "segnale finto (esito a 5 sedute pi\u00f9 rumore)": {
+   "annuo": 42.72368999558748,
+   "identita_dollari": -0.0234375,
+   "posizioni_vs_conto": 0.0078125,
+   "aperture": 13543,
+   "lunghe_medie": 24.912466843501328,
+   "corte_medie": 24.90053050397878,
+   "lunghi": 0.9269260731579285,
+   "corti": 0.8798137456797562,
+   "lordo_max": 2.0100630879889447,
+   "ricambio": 166.71270784697919,
+   "spese_scarto": 1392768651571.476,
+   "prestito": 487654843625.2739,
+   "tasse": 31793865554.356087,
+   "non_apribili": 20,
+   "saltate_201": 51,
+   "margine": 0,
+   "senza_barra": 2,
+   "serie_finite": 14
+  },
+  "B a caso": {
+   "identita_dollari": 7.09405867382884e-11,
+   "lunghi": 0.8356976625273426,
+   "corti": 0.9367809317735708,
+   "lordo_max": 1.9564356507394327,
+   "debito": 0.0011528184539788527,
+   "margine": 0
+  },
+  "C a caso": {
+   "identita_dollari": 1.0913936421275139e-11,
+   "lunghi": 1.4205217592673585,
+   "corti": 0.4357946959393001,
+   "lordo_max": 1.9980004186398703,
+   "debito": 2556.98794498777,
+   "margine": 0
+  }
+ },
+ "futuro: met\u00e0 dei titoli a caso cambiata dopo": {
+  "data": "2024-11-26",
+  "righe_prima": 393281,
+  "righe_uguali": true,
+  "celle": 182482384,
+  "celle_diverse_oltre_0002": 0,
+  "diff_max": 0.0,
+  "misure_peggiori": {},
+  "E_diff_max": 0.0,
+  "b_diff_max": 0.0,
+  "gruppo_diversi": 0,
+  "dopo_cambiano": null,
+  "secondi": 504.82182240486145
+ },
+ "futuro: dati tagliati dopo": {
+  "data": "2020-07-22",
+  "righe_prima": 174640,
+  "righe_uguali": true,
+  "celle": 81032960,
+  "celle_diverse_oltre_0002": 0,
+  "diff_max": 0.0,
+  "misure_peggiori": {},
+  "E_diff_max": 0.0,
+  "b_diff_max": 3.9968028886505635e-15,
+  "gruppo_diversi": 0,
+  "secondi": 209.44695854187012
+ },
+ "mercato m rifatto": {
+  "diff_max": 0.0
+ },
+ "dieci righe a mano": {
+  "controlli": 100,
+  "diff_max": 0.00011691241197181457,
+  "oltre_0005": 0,
+  "peggiori": [
+   {
+    "data": "2023-02-28",
+    "simbolo": "MOH",
+    "misura": "sma21",
+    "a_mano": -0.3873239436619718,
+    "file": -0.38720703125
+   },
+   {
+    "data": "2018-06-06",
+    "simbolo": "TCOM",
+    "misura": "gem_meno21",
+    "a_mano": 0.44884653961885657,
+    "file": 0.44873046875
+   },
+   {
+    "data": "2018-06-06",
+    "simbolo": "TCOM",
+    "misura": "rsi14",
+    "a_mano": 0.4117352056168505,
+    "file": 0.41162109375
+   },
+   {
+    "data": "2021-10-27",
+    "simbolo": "LMND",
+    "misura": "notte",
+    "a_mano": -0.271859296482412,
+    "file": -0.27197265625
+   }
+  ]
+ },
+ "stessa costruzione due volte": {
+  "celle_diverse": 0,
+  "E_diff_max": 0.0
+ },
+ "buchi e valori": {
+  "righe": 397279,
+  "misure": 464,
+  "quota_vuota_media": 0.005200267058041638,
+  "misure_vuote_oltre_20pc": 2,
+  "misure_vuote_oltre_5pc": 2,
+  "peggiori": {
+   "cm_diff": 0.242,
+   "c20_diff": 0.242,
+   "stessi": 0.045,
+   "cl252": 0.013,
+   "cvw252": 0.013,
+   "pos252": 0.013,
+   "hlc252": 0.013,
+   "cvw126": 0.013,
+   "cl126": 0.013,
+   "pos126": 0.013
+  },
+  "vuote_D_media": 0.007074882506226132,
+  "senza_rete": 1657,
+  "r_giorno_oltre_50pc": 8,
+  "R5_oltre_100pc": 14,
+  "R21_oltre_200pc": 15,
+  "y5_vuoti": 57,
+  "y21_vuoti": 57,
+  "beta_vuoti": 0,
+  "beta_oltre_4": 72,
+  "senza_minimo": 5191
+ }
+}
