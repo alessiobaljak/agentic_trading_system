@@ -377,5 +377,10 @@
   "data": "2026-12-31T00:37:31.188643+00:00",
   "revisione": "stock/revisioni/2026-12-30-prova-224.md",
   "decisione": "«Sì, apri il 2025-2026 per il conto insieme delle azioni» (il proprietario, dalla dashboard, 30 dicembre 2026, 21:57 UTC; domande/risposte.json)"
+ },
+ "374": {
+  "motivo": "versione A del conto insieme di soli fondi (REGOLE_374.md sezione 8 e nota), stesso codice, dal 2/1/2025 al 30/11/2026; tre condizioni su tre nel 2016-2024, esame intero: passa",
+  "data": "2027-01-02T16:36:28.071629+00:00",
+  "revisione": "stock/revisioni/2027-01-02-prova-374.md"
  }
 }
