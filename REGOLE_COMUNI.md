@@ -175,6 +175,8 @@ Il proprietario: «senza tasto nella Dashboard voglio che le faccia tu in autono
   Firebase sotto `/<area>`. I mattoni comuni (grafici, tabelle, stile) li cambia solo il custode.
 * **Le stesse viste per ogni strategia**: il profitto con i periodi 7 giorni, 30 giorni e dall'inizio; giorno per giorno; paper, demo e
   ricerca sugli stessi giorni; posizioni e ordini del giorno. In italiano semplice, ogni numero con la sua fonte e l'ora.
+* **Ogni strategia dice con quanti soldi funziona** (il proprietario, 2 gennaio 2027: «se ci sono strategie che richiedono più di 1000 per funzionare dovremmo saperlo»): il capitale minimo sta nella sua scheda, misurato con gli ordini minimi veri della borsa; ogni prova nuova si calcola
+  anche con un conto dieci volte più grande, e se passa solo con quello si dice in cima al rapporto. Una strategia non si scarta mai perché il conto è piccolo senza scriverlo.
 * **La dashboard va online a orari fissi, non a ogni salvataggio** (il proprietario, 2 gennaio 2027: «un'altra regola generale è ogni quanto pubblicare o come pubblicare su Vercel [...] l'obiettivo è evitare che saturiamo Vercel»). Vercel accetta 100 pubblicazioni al giorno per
   tutte le aree insieme e conta anche quelle annullate: con 300-400 salvataggi al giorno ci ha bloccati il 19, 24 e 30 dicembre e il 2 gennaio. Da oggi:
   1. le pubblicazioni sono **spente** in `dashboard/vercel.json`: salvare e spingere non arriva più a Vercel, in nessuna area;
