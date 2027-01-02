@@ -8,7 +8,7 @@ from concurrent.futures import ProcessPoolExecutor
 
 import pandas as pd
 
-from forex.ricerca import dati, esame as E, vault
+from forex.ricerca import dati, esame as E, scarica, vault
 from forex.ricerca.prova_028 import calcolo as C, motore as M
 
 PROVA = 28
@@ -31,6 +31,7 @@ def una(a):
 
 def principale(apri: bool):
     giorni = prepara(apri)
+    if apri: scarica.controlla_completo(M.GRUPPO)                   # si ferma se a una coppia manca un pezzo (revisore, 2 gennaio 2027)
     with ProcessPoolExecutor(3) as ex: r = list(ex.map(una, [(c, apri) for c in M.GRUPPO]))
     t = pd.concat([x for x, _ in r], ignore_index=True); saltate = [s for _, y in r for s in y]; da = "2025-01-01" if apri else "2016-01-01"; fuori = {}
     for v in "BA":
@@ -43,6 +44,7 @@ def principale(apri: bool):
             x.rename("netto").rename_axis("giorno").to_csv(M.QUI / f"chiuso_serie_{v}.csv", float_format="%.8f")
             q[["entrata", "uscita", "coppia", "lato", "peso", "lordo", "differenza", "scarto", "notte", "netto"]].to_csv(M.QUI / f"chiuso_operazioni_{v}.csv", index=False, float_format="%.8f")
     b = fuori["B"]; cond = dict(netto_positivo=b["netto"] > 0, nessun_anno_in_perdita=min(b["anni"].values()) > 0, sharpe=b["sharpe"] >= CRITERI["sharpe"], discesa=b["discesa"] >= CRITERI["discesa"])
+    tardi = t[(t.ritardo > 5) | (t.notti > 1)][["coppia", "entrata", "uscita", "notti", "ritardo"]]; print("uscite in ritardo o piu' di una notte:", len(tardi)); print(tardi.to_string() if apri else "")
     for v, d in fuori.items(): print(v, {k: ({a: round(z * 100, 2) for a, z in w.items()} if isinstance(w, dict) else round(w * 100, 3) if k in ("netto", "discesa", "lordo_medio", "netto_medio", "differenza_doppia") else w) for k, w in d.items()})
     print("riunioni", len(giorni), "saltate", saltate, "condizioni sulla B", cond, "tutte", all(cond.values()))
 

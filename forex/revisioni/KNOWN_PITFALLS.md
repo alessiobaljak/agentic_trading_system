@@ -17,3 +17,6 @@
 16. **Riunione annullata o spostata**: 18 marzo 2020 (annullata il 15) e 18 marzo 2009 (era il 17, spostata il 13 febbraio) valgono −8,5% e +8,7% del conto a 3 volte. Controllare quando si è saputo, non solo se la data è giusta.
 17. **Controllo dell'ora solo in inverno ed estate** (`orologio_bce.py`): non vede le settimane fra i due cambi d'ora, dove un orologio sbagliato si nota. Usare `p028_orologio`.
 18. **Verifica che copia la regola ma cambia la divisione delle quote**: prova 029, versione B (divide fra le valute con il prezzo, la 028 fra tutte). Confrontare le funzioni dei pesi, non solo quelle delle operazioni.
+19. **Coppia o giorno che manca nel periodo nuovo e calcolo che va avanti**: `dati.minuti` con più anni usa quelli che trova; l'uscita scivola al primo prezzo dopo, anche di giorni (apertura 028). Togliere apposta un file e il giorno di una decisione, guardare saltate e durata massima.
+20. **Permesso che controlla la presenza e non il senso**: una risposta «no» vale come sì, un PASS su un'altra cosa vale come PASS su questa (`vault.eccezione`, `segna_apertura`). Provare sempre la risposta contraria e il rapporto sbagliato (`apertura_028_blocco`).
+21. **Una fonte che si ferma per una sola colonna** (tassi, `ffill`): pesa di più dove quella colonna sceglie le posizioni. Guardare l'ultimo giorno di ogni valuta.
