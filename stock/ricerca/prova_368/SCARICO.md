@@ -46,3 +46,15 @@
 10:41:42 UTC anno 2021, durata 21: righe imparate 188581, previste 49904, 107s
 10:43:27 UTC anno 2022, durata 5: righe imparate 241479, previste 50906, 105s
 10:45:35 UTC anno 2022, durata 21: righe imparate 238482, previste 50906, 128s
+10:48:00 UTC anno 2023, durata 5: righe imparate 292374, previste 49915, 145s
+10:50:12 UTC anno 2023, durata 21: righe imparate 288376, previste 49915, 132s
+10:52:20 UTC anno 2024, durata 5: righe imparate 342284, previste 49952, 128s
+10:55:11 UTC anno 2024, durata 21: righe imparate 338298, previste 49952, 171s
+10:55:16 UTC passo 5: 20 giri riallenati contro il caso
+10:55:16 UTC   giro 1 partito (insieme: 1)
+11:08:44 UTC programma partito, numero 11984
+11:08:44 UTC passo 1: procedimento vero
+11:08:46 UTC memoria massima fin qui 0.4 GB
+11:08:47 UTC passo 3: 1000 giri con i punteggi rimescolati
+11:08:47 UTC passo 5: 20 giri riallenati contro il caso
+11:08:47 UTC   giro 1 partito (insieme: 1)
