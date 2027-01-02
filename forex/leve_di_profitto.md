@@ -164,5 +164,12 @@ Guadagno atteso = guadagno se riesce × probabilità di passare l'esame. **Sono 
 | 158 | Sedici segnali deboli in giornata, si scambia solo sopra 1,5 volte la spesa | in giornata | chi aggiorna tardi; Basnarkov 2019, Zhang e altri 2016, Seeck 2026 | 3-5%, 0,07 | prova 89 (dentro ci sono le idee 69, 72, 78 e 145) |
 | 159 | Tassi più previsione del cambio, 70 indicatori che imparano ogni mese | al mese | chi si adegua tardi; Filippou, Rapach, Taylor e Zhou 2021 | 6-9%, 0,08 | da scrivere, con l'idea 154 |
 | 160 | Valute con prezzo sbagliato, più indicatori noti insieme | al mese | chi segue previsioni distorte; Bartram, Djuranovik, Garratt e Xu 2025 | 3-5%, 0,05 | da scrivere |
+| 161 | Il movimento che le opzioni pagano si segue, quello che non pagano si vende | a settimana | chi si copre tardi; Ornelas e Mauad 2019 | 5-18%, 0,07 | prova 90, ferma: il sito vieta lo scarico con programmi |
+| 162 | I risparmiatori giapponesi remano contro, poi devono uscire | a settimana | chi tiene le perdite, chi è chiuso di forza; Banca del Giappone 2018 | 5-17%, 0,06 | prova 91 |
+| 163 | Ricerca nei dati sulle notizie giapponesi al minuto | in giornata | chi legge tardi; da trovare | 18%, 0,08 | prova 92, ferma: il sito vieta lo scarico con programmi |
+| 164 | Zone della garanzia di Chicago: si va contro quando il prezzo ha mangiato la garanzia | a settimana | chi è chiuso di forza; scuola russa (ATAS, LiteFinance) | 5-10%, 0,03 | da scrivere, manca lo storico delle garanzie |
+| 165 | Ferro di Dalian che guida il dollaro australiano | in giornata | chi reagisce tardi; commenti cinesi | 3-5%, 0,03 | da scrivere, minuti gratis da cercare |
+| 166 | Zloty comprato contro euro per gli interessi | a settimana | chi si indebita in zloty; siti giapponesi | 2-4%, 0,03 | da scrivere |
+| 167 | Pendenza della volatilità attesa fra valute | al mese | chi si assicura; Ornelas e Mauad 2019 | 2-3%, 0,03 | da scrivere, stesso dato della prova 90 |
 
 Il numero 46 non si usa: le regole scritte da un cercatore facevano la stessa domanda della 53 (la direzione degli ultimi 12 mesi, coppia per coppia), che la contiene tutta (2 gennaio 2027).
