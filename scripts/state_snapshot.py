@@ -903,7 +903,7 @@ def sezione_paper_come_demo(fb, http=None) -> list:
             st = fb.get_rtdb(f"/{ramo}/{n}/stato")
             r = righe_ordini(fb, f"/{ramo}/{n}", st if isinstance(st, dict) else {})
             out += [f"{nome}, gli ordini:", *r] if r else []
-    return out + [""] + tabella_giorni_paper(fb, [(r, n) for r, n, _ in conti if r == RAMO_MERCATO])
+    return out + [""] + tabella_giorni_paper(fb, [(r, n) for r, n, _ in conti if r == RAMO_MERCATO] + [("paper_mercato", "crolli")])
 
 
 def sezione_demo_binance(fb) -> list:
