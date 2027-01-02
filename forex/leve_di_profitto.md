@@ -43,11 +43,11 @@ Guadagno atteso = guadagno se riesce × probabilità di passare l'esame. **Sono 
 | 37 | Ritorno dentro le bande quando la tendenza è debole, 1-4 ore | in giornata | chi ha fretta; Bollinger 2001, LeBaron | 15% se l'ipotesi è vera, 0,03 | prova 19 |
 | 38 | Indicatore di forza a 2 candele nel verso della tendenza | a settimana | chi vende il ritorno; Connors, Alvarez 2009 | 2%, 0,06 | prova 59 |
 | 39 | Incrocio di medie sulle 4 ore | a settimana | chi frena la tendenza; Schulmeister 2008 | 0-2%, 0,04 | prova 44 |
-| 40 | Rottura della prima candela di 4 ore di New York | in giornata | chi è dal lato sbagliato; video | 1%, 0,04 | da scrivere |
+| 40 | Rottura della prima candela di 4 ore di New York | in giornata | chi è dal lato sbagliato; video | 1%, 0,04 | regole in scrittura, prova 68 |
 | 41 | Candela che ingloba la precedente, su un livello e con la tendenza | a settimana | chi è intrappolato; Nison 1991 | 1%, 0,04 | prova 44 |
 | 42 | Candela interna rotta nel verso della tendenza | a settimana | ordini di protezione; forum e video | 1%, 0,04 | prova 44 |
 | 43 | Dopo la decisione di una banca centrale la valuta continua | a eventi | chi deve aspettare comitati e limiti; International Journal of Central Banking, vol. 14 | 6%, 0,07 | prova 21 |
-| 44 | Interessi fra valute solo di giorno, senza la notte | in giornata | chi si copre di giorno; Krohn, Mueller, Whelan 2018 | 3%, 0,05 | da scrivere, controllare se è un doppione della prova 3 |
+| 44 | Interessi fra valute solo di giorno, senza la notte | in giornata | chi si copre di giorno; Krohn, Mueller, Whelan 2018 | 3%, 0,05 | regole in scrittura, prova 69 |
 | 45 | Petrolio e oro che guidano corona norvegese, dollaro canadese e australiano | ogni giorno | chi reagisce tardi; Ferraro, Rogoff, Rossi 2015 | 1%, 0,02 | prova 38 |
 | 46 | Inversione oraria nelle ore di New York | in giornata | chi ha fretta; LeBaron | circa 0, 0,02 | da scrivere |
 | 47 | Un programma che impara dalle candele di 4 ore e di 1 ora | in giornata | chi scambia per necessità a ore fisse; idea nostra | 0-20%, 0,07 | prova 22 |
@@ -87,7 +87,7 @@ Guadagno atteso = guadagno se riesce × probabilità di passare l'esame. **Sono 
 | 81 | Il vuoto fra tre candele di 1 o 4 ore, al ritorno | in giornata | ordini grossi non finiti; video e comunità | 4%, 0,05 | prova 39 |
 | 82 | Scossa della borsa americana, yen e franco in ritardo | in giornata | chi si copre tardi; idea nostra, dato SPXUSD mai usato | 3%, 0,06 | prova 51 |
 | 83 | Cambio fissato ogni mattina dalla Cina che guida australiano e neozelandese | in giornata | chi reagisce tardi; idea nostra, dato non verificato | 3%, 0,05 | prova 52 |
-| 84 | Festa in Giappone, il movimento dello yen torna indietro | a eventi | chi converte con pochi scambi; idea nostra | 1-2%, 0,05 | da scrivere |
+| 84 | Festa in Giappone, il movimento dello yen torna indietro | a eventi | chi converte con pochi scambi; idea nostra | 1-2%, 0,05 | regole in scrittura, prova 67 |
 | 85 | Mesi e giorni che si ripetono | a eventi | flussi di calendario; Keloharju, Linnainmaa, Nyberg 2016 | 1-3%, 0,03 | prova 55 |
 | 86 | Sistema HLHB, medie 5 e 10 con l'indicatore di forza a 1 ora | in giornata | chi va contro la tendenza; Huck, Babypips | 0-3%, 0,02 | coperta dalla prova 44 |
 | 87 | Giorno di schianto di Larry Williams | ogni giorno | chi vende sulla chiusura sotto il minimo; video | 0-3%, 0,02 | da scrivere |

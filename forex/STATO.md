@@ -8,6 +8,11 @@
 4. **Il revisore sugli strumenti comuni** (approvato dal proprietario il 1° gennaio, «Fai tutte e 5»): primo passaggio il 1° gennaio: i calcoli sul 2016-2024 reggono e nessuna prova è da rifare; errori sul 2025-2026 e sulle spese del 2020 e della lira corretti lo stesso giorno; **PASS al secondo passaggio** (commit `ad5619c9`). Corretti dopo anche i suoi quattro punti minori sull'apertura (orologio della fonte, file mancanti, esame e ultimo giorno del periodo chiuso): li riguarda il revisore della prima prova che si apre.
 5. Dopo la prima prova che passa esame e revisore: il 2025-2026, poi il servizio del paper (regole in `REGOLE_COMUNI.md`, sezione 6), poi la scheda in dashboard. La sezione «Forex» in dashboard c'è dal 1° gennaio (strategie, agenti, domande, archivio; l'ha fatta la sessione custode): con la prima strategia nel paper i conti e la pagina Dettagli vanno in `dashboard/app/components/forex/`, la cornice la collega il custode.
 
+## La proposta del giorno (2 gennaio 2027)
+1. **Cosa**: nei prossimi giri dare la precedenza alle idee con pochi ordini l'anno, lasciando comunque in corso quelle sulle candele chieste dal proprietario.
+2. **Perché**: con tutti gli indicatori provati insieme le candele di un giorno perdono in media l'1,5% l'anno dopo le spese, quelle di 4 ore il 5,5%, quelle di 1 ora il 23% (`ricerca/prova_044/RISULTATI.md`).
+3. **Cosa ci aspettiamo**: nessuna promessa di guadagno; 51 prove e nessuna promossa (`REGISTRO.md`). È un ordine di lavoro per la sessione principale: agli incarichi di chi cerca non si aggiunge.
+
 ## Cosa abbiamo capito
 * **1° gennaio 2027**: HistData dichiara un'ora sbagliata. Con l'ora dichiarata l'apertura della domenica d'estate veniva alle 18 invece che alle 17: ogni strategia legata a un'ora sarebbe stata spostata per otto mesi l'anno. Corretto in `scarica.ora_vera`.
 * **1° gennaio 2027**: la differenza fra acquisto e vendita del passato non va stimata: gli archivi tick di HistData hanno i due prezzi.
