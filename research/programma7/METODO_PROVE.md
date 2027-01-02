@@ -33,7 +33,7 @@ Chi calcola legge anche `research/programma7/CHI_CALCOLA.md` (errori di programm
 6. Non si toglie la colonna intera per il nome: ANTUSDT, MDTUSDT e NUUSDT oggi sono azioni, ma fino al 2024 erano monete vere.
 7. Fuori anche le **stabili** (USDC, BUSD, TUSD, FDUSD, USDP, DAI, USDE, UST, EUR, GBP e simili) e le copie di un'altra moneta (WBTC, WBETH).
    USTCUSDT resta: non è più stabile. Il pannello di `lettori` non ha già più stabili, copie, oro e indici: nelle regole l'elenco non serve.
-8. **Parità** in classifica: valori arrotondati a 12 decimali, poi ordine alfabetico del nome.
+8. **Parità** in classifica: valori arrotondati a 12 decimali, poi ordine alfabetico del nome. Una classifica sola, crescente: le prime sono il gruppo basso, le ultime il gruppo alto.
 9. **Moneta saltata**: nessuna sostituta; la sua quota resta in contanti.
 
 ### La vita di un contratto
