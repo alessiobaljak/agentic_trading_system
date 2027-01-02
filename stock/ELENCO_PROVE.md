@@ -393,6 +393,7 @@ proprietario del 21 dicembre: rendere più della borsa senza scendere di più, i
 | 373 | Ricerca libera nei dati: tutti i dati del giorno insieme | in corso | in calcolo | non aperto |
 | 374 | Le strategie di fondi usate insieme, eseguibili con 10.000 $ | no | D (31,2% contro 14,4% l'anno senza anni in perdita, ma nel 2025-2026 scende più della borsa) | rende di più ma scende di più (15,4% contro 13,6% l'anno, discesa 23,7% contro 18,8%) |
 | 375 | Misura: quanto costa davvero comprare e vendere i fondi che usiamo | — | misura: su SPY, QQQ e titoli di Stato il costo vero è da 7 a 11 volte più basso di quello usato nei conti | — |
+| 376 | Le prove su SPY e Nasdaq che comprano e vendono spesso, rifatte con le spese vere | in corso | in calcolo | non aperto |
 
 
 ## I numeri della versione migliore di ogni prova (2016-2024)
