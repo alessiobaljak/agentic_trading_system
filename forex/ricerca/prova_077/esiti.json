@@ -1,0 +1,724 @@
+{
+ "A": {
+  "passa": false,
+  "motivi": [
+   "netto non positivo",
+   "anni in perdita 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024",
+   "t robusto -1.54 sotto 3",
+   "probabilità 0.03 sotto 0,80"
+  ],
+  "scritta": "esame intero: no (netto non positivo; anni in perdita 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024; t robusto -1.54 sotto 3; probabilità 0.03 sotto 0,80)",
+  "sharpe": -0.5153208761770771,
+  "t_robusto": -1.5446407277948224,
+  "probabilita": 0.03161880962705893,
+  "versioni": 2,
+  "giorni": 2336,
+  "giorni_efficaci": 2336,
+  "rendimento_annuo": -0.0377645966497967,
+  "discesa_max": -0.3582502150420629,
+  "per_anno": {
+   "2016": 0.010290856276972793,
+   "2017": -0.06908873144969185,
+   "2018": -0.0327419866523635,
+   "2019": -0.0744624494508811,
+   "2020": -0.09417922574692128,
+   "2021": -0.008102595859425521,
+   "2022": -0.014848624974101332,
+   "2023": -0.03843458656180476,
+   "2024": -0.012567824365420255
+  },
+  "anni_in_perdita": [
+   2017,
+   2018,
+   2019,
+   2020,
+   2021,
+   2022,
+   2023,
+   2024
+  ],
+  "mesi_in_guadagno": 45.370370370370374,
+  "sharpe_versioni": [
+   -0.5153208761770771,
+   -0.23228120406721936
+  ],
+  "operazioni": 1148,
+  "somma_annua": -0.03604631333692703,
+  "leva_massima": 3.0000000000000004,
+  "dollaro_massimo": 0.5,
+  "conti": {
+   "prezzo_lordo": -0.025262296697160944,
+   "differenza": 0.015025748653591485,
+   "scarto": 0.002556180553898594,
+   "interessi_incassati": 0.01737986348934551,
+   "interessi_pagati": -0.0005617241010273972,
+   "margine": -0.01026871075913242,
+   "netto": -0.036294797275465335
+  },
+  "finestre": {
+   "finestre": 219,
+   "per_finestra_prezzo": -0.0010364019157809616,
+   "per_finestra_prima": -0.0003464269665166293,
+   "per_finestra_dopo": -0.001489017324121655,
+   "finestre_in_guadagno": 0.4748858447488584,
+   "per_operazione_prezzo": -0.00039542163685719623,
+   "per_operazione_prima": -0.00013217335482080446,
+   "per_operazione_dopo": -0.0005681093971823039
+  },
+  "peggiore_dentro_il_giorno": [
+   -0.03931574977012098,
+   "2020-03-16"
+  ],
+  "dollari_totali": -2923.977645188488,
+  "per_coppia": {
+   "AUDUSD": 590.9,
+   "EURUSD": -1088.8,
+   "GBPUSD": 109.2,
+   "NZDUSD": -95.6,
+   "USDCAD": -494.2,
+   "USDCHF": -1354.6,
+   "USDJPY": 423.2,
+   "USDNOK": -334.1,
+   "USDSEK": -680.0
+  },
+  "per_valuta": {
+   "AUD": 590.9,
+   "CAD": -494.2,
+   "CHF": -1354.6,
+   "EUR": -1088.8,
+   "GBP": 109.2,
+   "JPY": 423.2,
+   "NOK": -334.1,
+   "NZD": -95.6,
+   "SEK": -680.0
+  },
+  "giorni_brutti": {
+   "2016-10-07": -0.006728874125858431,
+   "2019-01-03": 0.0017021390398752612,
+   "2024-08-05": -0.018365112228770464
+  },
+  "peggiore_giorno": [
+   "2020-03-16",
+   -0.03528339100949596
+  ],
+  "saltate": 7,
+  "saltate_per_anno": {
+   "2016": 5,
+   "2023": 1,
+   "2024": 1
+  },
+  "uscite_in_ritardo": 12,
+  "ritardo_massimo_ore": 4.0,
+  "netto_uscite_in_ritardo": -0.035466219061073646,
+  "sere_con_prezzo_vecchio": 23,
+  "annunci_vicini": 0,
+  "differenza_doppia": {
+   "passa": false,
+   "motivi": [
+    "netto non positivo",
+    "anni in perdita 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024",
+    "t robusto -2.18 sotto 3",
+    "probabilità 0.01 sotto 0,80"
+   ],
+   "scritta": "esame intero: no (netto non positivo; anni in perdita 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024; t robusto -2.18 sotto 3; probabilità 0.01 sotto 0,80)",
+   "sharpe": -0.7281686315523586,
+   "t_robusto": -2.182637997013534,
+   "probabilita": 0.006306290791063676,
+   "versioni": 2,
+   "giorni": 2336,
+   "giorni_efficaci": 2336,
+   "rendimento_annuo": -0.052137843009647744,
+   "discesa_max": -0.43112053884753565,
+   "per_anno": {
+    "2016": -0.006815861415271907,
+    "2017": -0.08315414597088189,
+    "2018": -0.04721703965417767,
+    "2019": -0.08849343757930161,
+    "2020": -0.10669791698226494,
+    "2021": -0.020626693041608246,
+    "2022": -0.03231845644883813,
+    "2023": -0.05166791863581355,
+    "2024": -0.026479647252595995
+   },
+   "anni_in_perdita": [
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024
+   ],
+   "mesi_in_guadagno": 39.81481481481482,
+   "sharpe_versioni": [
+    -0.5153208761770771,
+    -0.23228120406721936
+   ],
+   "operazioni": 1148,
+   "somma_annua": -0.051079614647039334
+  }
+ },
+ "B": {
+  "passa": false,
+  "motivi": [
+   "netto non positivo",
+   "anni in perdita 2017, 2019, 2020, 2021, 2022",
+   "t robusto -0.70 sotto 3",
+   "probabilità 0.16 sotto 0,80"
+  ],
+  "scritta": "esame intero: no (netto non positivo; anni in perdita 2017, 2019, 2020, 2021, 2022; t robusto -0.70 sotto 3; probabilità 0.16 sotto 0,80)",
+  "sharpe": -0.23228120406721936,
+  "t_robusto": -0.6962477646260887,
+  "probabilita": 0.1559174718459087,
+  "versioni": 2,
+  "giorni": 2336,
+  "giorni_efficaci": 2336,
+  "rendimento_annuo": -0.01322515989868922,
+  "discesa_max": -0.19426112871396428,
+  "per_anno": {
+   "2016": 0.010268221822626433,
+   "2017": -0.034045582256286955,
+   "2018": 0.047519766790101725,
+   "2019": -0.032156824753169055,
+   "2020": -0.051915243756208596,
+   "2021": -0.023010556524896253,
+   "2022": -0.04891352450411768,
+   "2023": 0.014839086181717587,
+   "2024": 0.003082817872825272
+  },
+  "anni_in_perdita": [
+   2017,
+   2019,
+   2020,
+   2021,
+   2022
+  ],
+  "mesi_in_guadagno": 49.074074074074076,
+  "sharpe_versioni": [
+   -0.5153208761770771,
+   -0.23228120406721936
+  ],
+  "operazioni": 735,
+  "somma_annua": -0.011981554949724511,
+  "leva_massima": 3.0000000000000004,
+  "dollaro_massimo": 0.5,
+  "conti": {
+   "prezzo_lordo": -0.00466669734184514,
+   "differenza": 0.009538286417617543,
+   "scarto": 0.0016367770457908287,
+   "interessi_incassati": 0.010071730522260272,
+   "interessi_pagati": -0.0003259816162480973,
+   "margine": -0.005956942066210045,
+   "netto": -0.012052953965451375
+  },
+  "finestre": {
+   "finestre": 140,
+   "per_finestra_prezzo": -0.00029948914809203983,
+   "per_finestra_prima": 0.00032595232016192823,
+   "per_finestra_dopo": -0.0007735082544861107,
+   "finestre_in_guadagno": 0.4857142857142857,
+   "per_operazione_prezzo": -0.00011409110403506275,
+   "per_operazione_prima": 0.00012417231244263942,
+   "per_operazione_dopo": -0.00029466981123280387
+  },
+  "peggiore_dentro_il_giorno": [
+   -0.033957952292512306,
+   "2024-08-05"
+  ],
+  "dollari_totali": -1127.3865295580454,
+  "per_coppia": {
+   "AUDUSD": 296.4,
+   "EURUSD": -709.0,
+   "GBPUSD": 209.0,
+   "NZDUSD": 408.3,
+   "USDCAD": -130.3,
+   "USDCHF": -1153.2,
+   "USDJPY": 437.1,
+   "USDNOK": 51.0,
+   "USDSEK": -536.8
+  },
+  "per_valuta": {
+   "AUD": 296.4,
+   "CAD": -130.3,
+   "CHF": -1153.2,
+   "EUR": -709.0,
+   "GBP": 209.0,
+   "JPY": 437.1,
+   "NOK": 51.0,
+   "NZD": 408.3,
+   "SEK": -536.8
+  },
+  "giorni_brutti": {
+   "2016-10-07": -0.006728874125858431,
+   "2019-01-03": 0.0017021390398752612,
+   "2024-08-05": -0.017838093627703056
+  },
+  "peggiore_giorno": [
+   "2020-06-11",
+   -0.02446936582508763
+  ],
+  "saltate": 6,
+  "saltate_per_anno": {
+   "2016": 5,
+   "2023": 1
+  },
+  "uscite_in_ritardo": 6,
+  "ritardo_massimo_ore": 1.0666666666666667,
+  "netto_uscite_in_ritardo": -0.03320335160056791,
+  "sere_con_prezzo_vecchio": 12,
+  "annunci_vicini": 0,
+  "differenza_doppia": {
+   "passa": false,
+   "motivi": [
+    "netto non positivo",
+    "anni in perdita 2016, 2017, 2019, 2020, 2021, 2022, 2024",
+    "t robusto -1.25 sotto 3",
+    "probabilità 0.06 sotto 0,80"
+   ],
+   "scritta": "esame intero: no (netto non positivo; anni in perdita 2016, 2017, 2019, 2020, 2021, 2022, 2024; t robusto -1.25 sotto 3; probabilità 0.06 sotto 0,80)",
+   "sharpe": -0.41611456128929664,
+   "t_robusto": -1.2472762670982076,
+   "probabilita": 0.05850039268267556,
+   "versioni": 2,
+   "giorni": 2336,
+   "giorni_efficaci": 2336,
+   "rendimento_annuo": -0.02259911280200977,
+   "discesa_max": -0.24113100766910744,
+   "per_anno": {
+    "2016": -0.000992846245928547,
+    "2017": -0.043379421836628906,
+    "2018": 0.03770956923473512,
+    "2019": -0.04217699179278611,
+    "2020": -0.05895095531624306,
+    "2021": -0.031008236163650116,
+    "2022": -0.059713631602861916,
+    "2023": 0.005798958834216883,
+    "2024": -0.005890513940101316
+   },
+   "anni_in_perdita": [
+    2016,
+    2017,
+    2019,
+    2020,
+    2021,
+    2022,
+    2024
+   ],
+   "mesi_in_guadagno": 46.2962962962963,
+   "sharpe_versioni": [
+    -0.5153208761770771,
+    -0.23228120406721936
+   ],
+   "operazioni": 735,
+   "somma_annua": -0.021519038496462323
+  }
+ },
+ "fuori": {
+  "passa": false,
+  "motivi": [
+   "anni in perdita 2017, 2018, 2022",
+   "t robusto 0.77 sotto 3",
+   "probabilità 0.75 sotto 0,80"
+  ],
+  "scritta": "esame intero: no (anni in perdita 2017, 2018, 2022; t robusto 0.77 sotto 3; probabilità 0.75 sotto 0,80)",
+  "sharpe": 0.2566817788816385,
+  "t_robusto": 0.7693868967325961,
+  "probabilita": 0.7541691190198472,
+  "versioni": 2,
+  "giorni": 2336,
+  "giorni_efficaci": 2336,
+  "rendimento_annuo": 0.015223680022828479,
+  "discesa_max": -0.13131062784638337,
+  "per_anno": {
+   "2016": 0.02873929039642431,
+   "2017": -0.05119831238860029,
+   "2018": -0.010562220731553218,
+   "2019": 0.09244445615813812,
+   "2020": 0.0034461534244902836,
+   "2021": 0.04327959254624947,
+   "2022": -0.04516281273124889,
+   "2023": 0.021770423411933804,
+   "2024": 0.06293971909238172
+  },
+  "anni_in_perdita": [
+   2017,
+   2018,
+   2022
+  ],
+  "mesi_in_guadagno": 57.407407407407405,
+  "sharpe_versioni": [
+   0.2566817788816385,
+   0.19059643458654008
+  ],
+  "operazioni": 1141,
+  "somma_annua": 0.017421977957227584,
+  "leva_massima": 3.0000000000000004,
+  "dollaro_massimo": 1.0000000000000002,
+  "conti": {
+   "prezzo_lordo": 0.028866337223365308,
+   "differenza": 0.014814967465308339,
+   "scarto": 0.002538520613408737,
+   "interessi_incassati": 0.015644528277207,
+   "interessi_pagati": -0.0005035614060121765,
+   "margine": -0.009334243007990867,
+   "netto": 0.017319573007852185
+  },
+  "finestre": {
+   "finestre": 219,
+   "per_finestra_prezzo": 0.0011842599886508845,
+   "per_finestra_prima": 0.0018054278602896462,
+   "per_finestra_dopo": 0.0007105465849375257,
+   "finestre_in_guadagno": 0.5662100456621004,
+   "per_operazione_prezzo": 0.0004546063760114701,
+   "per_operazione_prima": 0.0006930564441777958,
+   "per_operazione_dopo": 0.0002727602140250975
+  },
+  "peggiore_dentro_il_giorno": null,
+  "dollari_totali": 1453.934678459898,
+  "per_coppia": {
+   "AUDUSD": -165.2,
+   "EURUSD": 989.3,
+   "GBPUSD": -1226.4,
+   "NZDUSD": -732.7,
+   "USDCAD": 29.1,
+   "USDCHF": 945.9,
+   "USDJPY": 1294.2,
+   "USDNOK": -644.0,
+   "USDSEK": 963.8
+  },
+  "per_valuta": {
+   "AUD": -165.2,
+   "CAD": 29.1,
+   "CHF": 945.9,
+   "EUR": 989.3,
+   "GBP": -1226.4,
+   "JPY": 1294.2,
+   "NOK": -644.0,
+   "NZD": -732.7,
+   "SEK": 963.8
+  },
+  "giorni_brutti": {
+   "2016-10-07": 0.0,
+   "2019-01-03": 0.0,
+   "2024-08-05": 0.0008794886511926947
+  },
+  "peggiore_giorno": [
+   "2020-03-09",
+   -0.05988656795390568
+  ],
+  "saltate": 12,
+  "saltate_per_anno": {
+   "2018": 1,
+   "2021": 5,
+   "2023": 5,
+   "2024": 1
+  },
+  "uscite_in_ritardo": 6,
+  "ritardo_massimo_ore": 2.066666666666667,
+  "netto_uscite_in_ritardo": -0.02379654406269229,
+  "sere_con_prezzo_vecchio": 26,
+  "annunci_vicini": 0
+ },
+ "sempre": {
+  "passa": false,
+  "motivi": [
+   "anni in perdita 2017, 2018, 2020, 2022",
+   "t robusto 0.57 sotto 3",
+   "probabilità 0.69 sotto 0,80"
+  ],
+  "scritta": "esame intero: no (anni in perdita 2017, 2018, 2020, 2022; t robusto 0.57 sotto 3; probabilità 0.69 sotto 0,80)",
+  "sharpe": 0.19059643458654008,
+  "t_robusto": 0.5713003859243756,
+  "probabilita": 0.6904083635220287,
+  "versioni": 2,
+  "giorni": 2336,
+  "giorni_efficaci": 2336,
+  "rendimento_annuo": 0.013891405235607612,
+  "discesa_max": -0.2171431211687742,
+  "per_anno": {
+   "2016": 0.0698198827292904,
+   "2017": -0.07134029572860767,
+   "2018": -0.018226342646143312,
+   "2019": 0.05737065892074633,
+   "2020": -0.06056639144663223,
+   "2021": 0.07053878587882556,
+   "2022": -0.026987654938231298,
+   "2023": 0.008693240560234683,
+   "2024": 0.11193382305611799
+  },
+  "anni_in_perdita": [
+   2017,
+   2018,
+   2020,
+   2022
+  ],
+  "mesi_in_guadagno": 60.18518518518518,
+  "sharpe_versioni": [
+   0.2566817788816385,
+   0.19059643458654008
+  ],
+  "operazioni": 35,
+  "somma_annua": 0.018528171420082912,
+  "leva_massima": 3.1902604570816697,
+  "dollaro_massimo": 1.0099763080099309,
+  "conti": {
+   "prezzo_lordo": 0.003977060795277285,
+   "differenza": 0.0007059212556657649,
+   "scarto": 7.78355580890949e-05,
+   "interessi_incassati": 0.03262556185787671,
+   "interessi_pagati": -0.00045216181506849314,
+   "margine": -0.019731645976027397,
+   "netto": 0.015635058048303247
+  },
+  "finestre": null,
+  "peggiore_dentro_il_giorno": null,
+  "dollari_totali": 1319.5926359582884,
+  "per_coppia": {
+   "AUDUSD": 617.9,
+   "EURUSD": 18.9,
+   "GBPUSD": -1031.2,
+   "NZDUSD": -322.6,
+   "USDCAD": -356.4,
+   "USDCHF": 68.8,
+   "USDJPY": 2024.9,
+   "USDNOK": -752.8,
+   "USDSEK": 1052.2
+  },
+  "per_valuta": {
+   "AUD": 617.9,
+   "CAD": -356.4,
+   "CHF": 68.8,
+   "EUR": 18.9,
+   "GBP": -1031.2,
+   "JPY": 2024.9,
+   "NOK": -752.8,
+   "NZD": -322.6,
+   "SEK": 1052.2
+  },
+  "giorni_brutti": {
+   "2016-10-07": -0.006598228218866686,
+   "2019-01-03": 0.001598691369093963,
+   "2024-08-05": -0.013582422091199642
+  },
+  "peggiore_giorno": [
+   "2020-03-09",
+   -0.05911328486164147
+  ],
+  "saltate": 1,
+  "saltate_per_anno": {
+   "2023": 1
+  },
+  "uscite_in_ritardo": 1,
+  "ritardo_massimo_ore": 1.0,
+  "netto_uscite_in_ritardo": -0.002056203259516833,
+  "sere_con_prezzo_vecchio": 65,
+  "annunci_vicini": 0
+ },
+ "28 principali e incroci": {
+  "passa": false,
+  "motivi": [
+   "netto non positivo",
+   "anni in perdita 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024",
+   "t robusto -1.65 sotto 3",
+   "probabilità 0.02 sotto 0,80"
+  ],
+  "scritta": "esame intero: no (netto non positivo; anni in perdita 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024; t robusto -1.65 sotto 3; probabilità 0.02 sotto 0,80)",
+  "sharpe": -0.5842214800078787,
+  "t_robusto": -1.6528250514231486,
+  "probabilita": 0.024327351878917675,
+  "versioni": 3,
+  "giorni": 2336,
+  "giorni_efficaci": 2081,
+  "rendimento_annuo": -0.011318815771841129,
+  "discesa_max": -0.12694164988686918,
+  "per_anno": {
+   "2016": 0.00709807862016576,
+   "2017": -0.006291171101832638,
+   "2018": -0.011605522406997859,
+   "2019": -0.019347496062484537,
+   "2020": -0.0247549042820292,
+   "2021": -0.0005487811766056172,
+   "2022": -0.023695461106976068,
+   "2023": -0.012803703120253473,
+   "2024": -0.009300580109002698
+  },
+  "anni_in_perdita": [
+   2017,
+   2018,
+   2019,
+   2020,
+   2021,
+   2022,
+   2023,
+   2024
+  ],
+  "mesi_in_guadagno": 46.2962962962963,
+  "sharpe_versioni": [
+   -0.5842214800078787,
+   -0.35814916421034015,
+   -0.5699602442391719
+  ],
+  "operazioni": 2973,
+  "somma_annua": -0.011199374271485454,
+  "finestre": {
+   "finestre": 221,
+   "per_finestra_prezzo": -0.012363010715123959,
+   "per_finestra_prima": -0.0062026411826956,
+   "per_finestra_dopo": -0.012710765559130775,
+   "finestre_in_guadagno": 0.4796380090497738,
+   "per_operazione_prezzo": -0.0009190129054969374,
+   "per_operazione_prima": -0.00046107759884820985,
+   "per_operazione_dopo": -0.0009448635010319209
+  },
+  "conti": {
+   "prezzo_lordo": -0.010860729508485547,
+   "differenza": 0.003345844420469829,
+   "scarto": 0.00047278495213441424,
+   "interessi_incassati": 0.005411797231735161,
+   "interessi_pagati": 0.0,
+   "margine": -0.0018986655556914548,
+   "netto": -0.011166227205046083
+  }
+ },
+ "altre 20": {
+  "passa": false,
+  "motivi": [
+   "netto non positivo",
+   "anni in perdita 2017, 2018, 2019, 2020, 2021, 2024",
+   "t robusto -1.07 sotto 3",
+   "probabilità 0.08 sotto 0,80"
+  ],
+  "scritta": "esame intero: no (netto non positivo; anni in perdita 2017, 2018, 2019, 2020, 2021, 2024; t robusto -1.07 sotto 3; probabilità 0.08 sotto 0,80)",
+  "sharpe": -0.35814916421034015,
+  "t_robusto": -1.0735287686557256,
+  "probabilita": 0.08100963697226093,
+  "versioni": 3,
+  "giorni": 2336,
+  "giorni_efficaci": 2336,
+  "rendimento_annuo": -0.008735945079081375,
+  "discesa_max": -0.11914253402197839,
+  "per_anno": {
+   "2016": 0.021439552267282558,
+   "2017": -0.009160371452202165,
+   "2018": -0.029295874039145575,
+   "2019": -0.02095273872710879,
+   "2020": -0.025399268139709608,
+   "2021": -0.014428420459427826,
+   "2022": 0.00398152029906651,
+   "2023": 0.003930825049065945,
+   "2024": -0.007542621935155314
+  },
+  "anni_in_perdita": [
+   2017,
+   2018,
+   2019,
+   2020,
+   2021,
+   2024
+  ],
+  "mesi_in_guadagno": 41.66666666666667,
+  "sharpe_versioni": [
+   -0.5842214800078787,
+   -0.35814916421034015,
+   -0.5699602442391719
+  ],
+  "operazioni": 2194,
+  "somma_annua": -0.008493068597420975,
+  "finestre": {
+   "finestre": 219,
+   "per_finestra_prezzo": -0.004923202978634438,
+   "per_finestra_prima": 0.007171883906195597,
+   "per_finestra_dopo": -0.0070231702448173144,
+   "finestre_in_guadagno": 0.5159817351598174,
+   "per_operazione_prezzo": -0.0004914227221152877,
+   "per_operazione_prima": 0.0007158808456959143,
+   "per_operazione_dopo": -0.0007010365923495863
+  },
+  "conti": {
+   "prezzo_lordo": -0.006000153630210719,
+   "differenza": 0.009752569096234367,
+   "scarto": 0.0021988107559062302,
+   "interessi_incassati": 0.014740887140886606,
+   "interessi_pagati": 0.0,
+   "margine": -0.005348842394406393,
+   "netto": -0.008559488735871104
+  }
+ },
+ "tutte le 48": {
+  "passa": false,
+  "motivi": [
+   "netto non positivo",
+   "anni in perdita 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024",
+   "t robusto -1.68 sotto 3",
+   "probabilità 0.02 sotto 0,80"
+  ],
+  "scritta": "esame intero: no (netto non positivo; anni in perdita 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024; t robusto -1.68 sotto 3; probabilità 0.02 sotto 0,80)",
+  "sharpe": -0.5699602442391719,
+  "t_robusto": -1.6811411945802277,
+  "probabilita": 0.02195351388384378,
+  "versioni": 3,
+  "giorni": 2336,
+  "giorni_efficaci": 2262,
+  "rendimento_annuo": -0.010175951102140202,
+  "discesa_max": -0.12150652694827635,
+  "per_anno": {
+   "2016": 0.013130666156685455,
+   "2017": -0.007411778923400614,
+   "2018": -0.01892619359995218,
+   "2019": -0.019983819822781412,
+   "2020": -0.02498108230361995,
+   "2021": -0.006273719108863651,
+   "2022": -0.01216830169141292,
+   "2023": -0.005796406441317958,
+   "2024": -0.008522779457587837
+  },
+  "anni_in_perdita": [
+   2017,
+   2018,
+   2019,
+   2020,
+   2021,
+   2022,
+   2023,
+   2024
+  ],
+  "mesi_in_guadagno": 44.44444444444444,
+  "sharpe_versioni": [
+   -0.5842214800078787,
+   -0.35814916421034015,
+   -0.5699602442391719
+  ],
+  "operazioni": 5167,
+  "somma_annua": -0.010071746907291923,
+  "finestre": {
+   "finestre": 221,
+   "per_finestra_prezzo": -0.017241659820648583,
+   "per_finestra_prima": 0.0009043387967470987,
+   "per_finestra_dopo": -0.019670377702185035,
+   "finestre_in_guadagno": 0.5339366515837104,
+   "per_operazione_prezzo": -0.0007374505168111741,
+   "per_operazione_prima": 3.867986725006938e-05,
+   "per_operazione_dopo": -0.0008413302636312935
+  },
+  "conti": {
+   "prezzo_lordo": -0.00883548955920437,
+   "differenza": 0.00601531303537172,
+   "scarto": 0.001191962370372671,
+   "interessi_incassati": 0.00929891802721493,
+   "interessi_pagati": 0.0,
+   "margine": -0.0033362392384893454,
+   "netto": -0.010080086176223175
+  }
+ },
+ "lira": {
+  "EURTRY": {
+   "operazioni_che_vendono_lire": 0
+  },
+  "USDTRY": {
+   "operazioni_che_vendono_lire": 0
+  }
+ },
+ "saltate_sole": 258
+}
