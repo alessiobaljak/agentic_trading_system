@@ -1,5 +1,5 @@
 # Difetti e cose da fare (forex)
-* **Buchi del 2023** nei prezzi (circa il 13% dei minuti): cercare una seconda fonte gratuita per le ore mancanti.
+* **Buchi del 2023** nei prezzi (circa il 13% dei minuti): cercare una seconda fonte gratuita per le ore mancanti. Il 2 gennaio 2027 l'archivio pubblico di Dukascopy (`datafeed.dukascopy.com`) ha chiuso la connessione a tre richieste da questa macchina: da riprovare in un altro giorno. Nessun esito dipende dal 2023: le prove bocciate perdono anche altri anni.
 * **Controllo settimanale di parità**: `scripts/parita_aree.py` e `.claude/hooks/prove_indipendenti.py` sono delle altre aree. Il primo non guarda ancora il forex: proposta da portare al custode quando ci sarà una prova finita.
 * **Scarto degli ordini e margine degli interessi** sono stime prudenti: si misurano nel paper.
 * **Il blocco delle prove indipendenti ferma lo scout anche quando non deve** (1° gennaio 2027: 4 comandi, fra cui la lettura della tabella delle spese). Proposta per il custode: permettere `forex/ricerca/differenze.csv` e `tassi.csv`, che non contengono risultati.
