@@ -175,8 +175,14 @@ Il proprietario: «senza tasto nella Dashboard voglio che le faccia tu in autono
   Firebase sotto `/<area>`. I mattoni comuni (grafici, tabelle, stile) li cambia solo il custode.
 * **Le stesse viste per ogni strategia**: il profitto con i periodi 7 giorni, 30 giorni e dall'inizio; giorno per giorno; paper, demo e
   ricerca sugli stessi giorni; posizioni e ordini del giorno. In italiano semplice, ogni numero con la sua fonte e l'ora.
-* **Vercel pubblica al massimo 100 volte al giorno**: una routine che salva spesso non tocca `dashboard/` (il 28 novembre i salvataggi di
-  un'area hanno bloccato la dashboard di tutte).
+* **La dashboard va online a orari fissi, non a ogni salvataggio** (il proprietario, 2 gennaio 2027: «un'altra regola generale è ogni quanto pubblicare o come pubblicare su Vercel [...] l'obiettivo è evitare che saturiamo Vercel»). Vercel accetta 100 pubblicazioni al giorno per
+  tutte le aree insieme e conta anche quelle annullate: con 300-400 salvataggi al giorno ci ha bloccati il 19, 24 e 30 dicembre e il 2 gennaio. Da oggi:
+  1. le pubblicazioni sono **spente** in `dashboard/vercel.json`: salvare e spingere non arriva più a Vercel, in nessuna area;
+  2. un lavoro di GitHub (`.github/workflows/pubblica_dashboard.yml`, `scripts/pubblica_dashboard.py`) pubblica **ogni due ore, dalle 05:35 alle 21:35 UTC**, e solo se `dashboard/` è cambiata: al massimo 9 volte al giorno;
+  3. **subito** si pubblica solo quando il proprietario aspetta di vedere una cosa o c'è un errore in vista: `gh api -X POST repos/alessiobaljak/agentic_trading_system/actions/workflows/pubblica_dashboard.yml/dispatches -f ref=claude/brave-albattani-1b12fv`.
+     Ci vogliono circa due minuti, e si controlla l'esito. In tutto mai più di 20 in 24 ore: il programma si ferma da solo;
+  4. nessuno cambia a mano l'interruttore in `vercel.json` e nessuno crea altri modi di pubblicare; prima di dire «è online» si guarda che l'ultima pubblicazione riuscita contenga il proprio commit;
+  5. quello che cambia spesso (prezzi, conti, domande) la pagina lo legge da sola da Firebase o da GitHub, senza pubblicazioni. Nessun agente serve: lo fa il lavoro di GitHub, controllato da `tests/test_pubblica_dashboard.py`.
 
 ## 8. Le routine e i limiti d'uso
 * Ogni area ha **le sue routine**, legate alla sua sessione; nessuna lancia quelle di un'altra.
