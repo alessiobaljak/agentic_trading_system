@@ -3,7 +3,7 @@
 Terreno scritto dalla sessione principale il 2 gennaio 2027, prima di ogni calcolo. Non c'è un'idea da verificare: la regola la trova chi cerca, guardando i dati («l'obiettivo è trovare, non andare a indovinare ma a trovare», il proprietario, 2 gennaio 2027). Nessun risultato di altre prove in questo file.
 
 ## Dove si cerca
-Dove si muovono i soldi da un minuto all'altro: candele a 1 e a 5 minuti di tutte le monete che le hanno, con volumi, numero di scambi e acquisti a mercato se ci sono, funding e premio del perpetuo come contorno, e le prime ore e i primi giorni delle monete appena quotate. Tenute da un minuto a dodici ore. Le spese pesano più che altrove: una ricetta che opera poco e solo quando vale vince su una che opera sempre.
+Dove si muovono i soldi da un minuto all'altro: candele a 1 e a 5 minuti di tutte le monete che le hanno, con volumi, numero di scambi e acquisti a mercato se ci sono, funding e premio del perpetuo come contorno, e le prime ore e i primi giorni delle monete appena quotate. Tenute da un minuto a dodici ore. I minuti in casa non ci sono per tutte le monete e tutti i mesi: prima di cercare si guarda quali mancano, perché possono non mancare a caso.
 
 ## Gli anni
 * **Ricerca**: 2021-2022, più il 2020 dei perpetui da quando ci sono e il 2018-2020 a pronti dove bastano apertura, chiusura e volume. I dati si leggono solo con `research/src/anni_di_ricerca.py`, che si ferma al 31 dicembre 2022.
