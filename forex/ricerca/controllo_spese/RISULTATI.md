@@ -39,7 +39,16 @@ Lo scarto vero degli ordini; la differenza media di Dukascopy contro quella di H
 
 ## Secondo controllo (2 gennaio 2027, mattina): i prezzi veri di un intermediario
 L'archivio pubblico di FXCM dà vendita **e** acquisto minuto per minuto (`../seconda_fonte.py`). Due cose:
-1. **La differenza misurata su HistData è in media il doppio di quella di FXCM** (25 coppie, 2023, media nelle ore 3-15 di New York: 1,46 punti base contro 0,76; da 1,2 volte su dollaro-yen e sterlina-yen a 4 volte sul dollaro australiano). Con la commissione il giro intero passa in media da circa 2,2 a 1,5 punti base, scarto escluso. Le prove 1-41 erano già state rifatte con le spese di prezzo al 40%: nessuna passa tranne la B della 1. Dalla 42 alla 68 le perdite sono molto più grandi di questa differenza o stanno in più anni (`../../REGISTRO.md`).
+1. **La nostra differenza è quella giusta, FXCM è più stretto.** Su 25 coppie nel 2023 la nostra tabella è in media il doppio di FXCM (1,46 punti base contro 0,76, ore 3-15 di New York). Ma la commissione che usiamo è di Dukascopy, e gli scambi veri di Dukascopy negli stessi minuti (`dukascopy.py`, copia pubblica su Hugging Face) dicono:
+
+| | Dukascopy | FXCM | la nostra |
+|---|---|---|---|
+| AUDUSD, agosto 2018 | 1,13 | 0,27 | 1,28 |
+| EURUSD, agosto 2018 e aprile 2023 | 0,26 e 0,26 | 0,11 e 0,20 | 0,36 e 0,31 |
+| GBPUSD, agosto 2018 e aprile 2023 | 0,55 e 0,74 | 0,24 e 0,38 | 0,65 e 0,75 |
+| USDJPY, agosto 2018 | 0,22 | 0,15 | 0,47 |
+
+Differenza e commissione vanno prese dallo stesso intermediario: **la tabella resta**, al massimo un po' prudente (molto su dollaro-yen). Non è confrontata sugli incroci, che la copia pubblica di Dukascopy non ha. Le prove 1-41 rifatte con le spese di prezzo al 40% coprono comunque anche il caso FXCM: nessuna passa tranne la B della 1.
 2. **La prova 1 con i prezzi di FXCM al minuto esatto di ogni ordine** (`prova_uno_fxcm.py`, `prova_uno_fxcm.csv`; 1.232 operazioni su 1.248 con il prezzo di FXCM), 5 volte il conto, 2016-2024:
 
 | Scarto per ordine | Versione A (fissata) | Versione B |
