@@ -69,3 +69,16 @@ Tutto: quali fondi, come si sommano per valuta, flussi in dollari o in rapporto 
 
 ## 10. Cosa la farebbe fallire
 I flussi inseguono il prezzo e non dicono niente di più del prezzo stesso (controllo obbligato: la ricetta rifatta mettendo al posto del flusso il rendimento passato della valuta); i due giorni di ritardo cancellano l'effetto; i fondi sono troppo piccoli rispetto al mercato dei cambi e il segnale vive solo nelle valute care da scambiare.
+
+## Ricette congelate
+Congelate il 2 gennaio 2027, prima che qualcuno legga il 2021-2024 (prezzi e flussi). Valgono per intero le regole scritte in testa a `ricette.py`; i file che contano sono sette, `ricette.py`, `impara.py`, `segnali.py`, `flussi.py`, `base.py`, `prezzi.py` e `motore.py`, e non si cambiano più. Comando: `FOREX_GIUDIZIO=87 PYTHONPATH=. python3 -m forex.ricerca.prova_087.ricette N`.
+
+1. **Ricetta 1, imparata**: undici coppie (euro, sterlina, corona svedese e norvegese, australiano, neozelandese e canadese contro dollaro; euro contro australiano, canadese, yen e neozelandese); segni e pesi dei flussi li decide un programma all'inizio di ogni anno, solo con gli anni già finiti dal 2006.
+2. **Ricetta 2, tre gambe**, segni e pesi scritti a mano: si seguono i soldi americani nei fondi sull'Europa meno quelli europei nei fondi sull'America (euro, sterlina e corone contro dollaro); si seguono i soldi americani nei fondi sull'Europa meno quelli nei fondi dell'altro paese (euro contro australiano, canadese, yen, neozelandese); si va contro i soldi americani nei fondi sulla Cina (australiano, neozelandese, canadese).
+3. **Ricetta 3, due gambe**: la 2 senza la Cina.
+
+* **Flusso**: variazione delle quote di ogni fondo in rapporto alle quote del giorno prima, sommata su 5-126 giorni; noto dalle 8:05 di Londra del secondo giorno lavorativo dopo.
+* **Ordini**: a mercato alle 8:05 di Londra, solo se la quota si sposta di oltre 0,05 volte il conto.
+* **Quote**: segnale diviso per l'oscillazione della coppia (120 giorni); tutte insieme al massimo 5 volte il conto.
+
+Il numero di ricette contate nell'esame è 3.
