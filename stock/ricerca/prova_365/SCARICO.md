@@ -321,3 +321,22 @@ Errori: `stock/ricerca/dati/p365/tmp/errori.txt`. Finito quando l'ultima riga de
 - 10:37:25 giro 4 az3 generazione 4/8: 1094 formule nuove in 58 s, totale 4438
 - 10:38:26 giro 4 az3 generazione 5/8: 1100 formule nuove in 60 s, totale 5538
 - 10:39:26 giro 4 az3 generazione 6/8: 1095 formule nuove in 60 s, totale 6633
+- 10:40:34 giro 4 az3 generazione 7/8: 1095 formule nuove in 69 s, totale 7728
+- 10:41:46 giro 4 az3 generazione 8/8: 1111 formule nuove in 72 s, totale 8839
+- 10:41:57 giro 4 az3: formule valutate 9009, rimaste 20
+- 10:41:57 giro 4: elenco scritto, impronta 1ebd9fe37466d427
+- 10:41:58 fine ricerca_4
+- 10:41:58 inizio esame_4 (tentativo 1)
+- 10:42:10 fine esame_4
+- 10:42:10 inizio ricerca_5 (tentativo 1)
+- 10:42:35 giro 5 fondi generazione 1/25: 3088 formule nuove in 22 s, totale 3088
+- 10:42:54 giro 5 fondi generazione 2/25: 2924 formule nuove in 20 s, totale 6012
+- 10:43:16 giro 5 fondi generazione 3/25: 2989 formule nuove in 22 s, totale 9001
+- 10:43:37 giro 5 fondi generazione 4/25: 3037 formule nuove in 21 s, totale 12038
+- 10:44:14 giro 5 fondi generazione 5/25: 3045 formule nuove in 37 s, totale 15083
+- 10:44:42 giro 5 fondi generazione 6/25: 3055 formule nuove in 29 s, totale 18138
+- 10:45:11 giro 5 fondi generazione 7/25: 3067 formule nuove in 28 s, totale 21205
+- 10:45:39 giro 5 fondi generazione 8/25: 3082 formule nuove in 28 s, totale 24287
+- 10:46:08 giro 5 fondi generazione 9/25: 3084 formule nuove in 29 s, totale 27371
+- 10:46:35 giro 5 fondi generazione 10/25: 3080 formule nuove in 27 s, totale 30451
+- 10:47:10 giro 5 fondi generazione 11/25: 3091 formule nuove in 35 s, totale 33542

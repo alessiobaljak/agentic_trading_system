@@ -1,6 +1,6 @@
 {
  "nota": "Le domande della sessione «trading stock» per il proprietario, mostrate in dashboard («Domande per te»). Regole in domande/README.md. La tiene la sessione delle azioni.",
- "aggiornato": "2027-01-02T08:59:22Z",
+ "aggiornato": "2027-01-02T10:43:48Z",
  "domande": [
   {
    "id": "regole-capitale-2",
@@ -20,6 +20,23 @@
    "opzioni": [
     "Approvo le regole sul capitale delle azioni, corrette",
     "No, le riguardo più avanti"
+   ]
+  },
+  {
+   "id": "prova-apre-giu",
+   "titolo": "Faccio partire la prova su chi apre molto giù e poi risale?",
+   "del": "2027-01-02",
+   "testo": "Il controllo automatico ha fermato il programma della prova, scritto da un ricercatore, e per ripartire serve il tuo sì. L'ho letto: legge prezzi storici da Alpaca e scrive solo nelle cartelle della prova. Non manda ordini e non tocca conti.",
+   "punti": [
+    "L'idea: comprare i titoli che aprono sotto il minimo di ieri, quando ci risalgono sopra.",
+    "Tempo di calcolo: circa 2-3 ore, è una stima.",
+    "Costi: nessuno."
+   ],
+   "consiglio": "Sì, è una prova come le altre.",
+   "seNo": "La prova resta ferma, le altre vanno avanti.",
+   "opzioni": [
+    "Sì, fai partire la prova su chi apre molto giù",
+    "No, lasciala ferma"
    ]
   }
  ],
