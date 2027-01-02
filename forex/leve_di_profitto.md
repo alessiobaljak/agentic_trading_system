@@ -47,7 +47,7 @@ Guadagno atteso = guadagno se riesce × probabilità di passare l'esame. **Sono 
 | 41 | Candela che ingloba la precedente, su un livello e con la tendenza | a settimana | chi è intrappolato; Nison 1991 | 1%, 0,04 | prova 44 |
 | 42 | Candela interna rotta nel verso della tendenza | a settimana | ordini di protezione; forum e video | 1%, 0,04 | prova 44 |
 | 43 | Dopo la decisione di una banca centrale la valuta continua | a eventi | chi deve aspettare comitati e limiti; International Journal of Central Banking, vol. 14 | 6%, 0,07 | prova 21 |
-| 44 | Interessi fra valute solo di giorno, senza la notte | in giornata | chi si copre di giorno; Krohn, Mueller, Whelan 2018 | 3%, 0,05 | da scrivere: domanda diversa dalla prova 3 (paniere secondo la differenza dei tassi tenuto solo di giorno); controllare lo studio «Uncovered interest parity in high frequency» |
+| 44 | Interessi fra valute solo di giorno, senza la notte | in giornata | chi si copre di giorno; Krohn, Mueller, Whelan 2018 | 3%, 0,05 | prova 69 |
 | 45 | Petrolio e oro che guidano corona norvegese, dollaro canadese e australiano | ogni giorno | chi reagisce tardi; Ferraro, Rogoff, Rossi 2015 | 1%, 0,02 | prova 38 |
 | 46 | Inversione oraria nelle ore di New York | in giornata | chi ha fretta; LeBaron | circa 0, 0,02 | da scrivere |
 | 47 | Un programma che impara dalle candele di 4 ore e di 1 ora | in giornata | chi scambia per necessità a ore fisse; idea nostra | 0-20%, 0,07 | prova 22 |
@@ -119,5 +119,10 @@ Guadagno atteso = guadagno se riesce × probabilità di passare l'esame. **Sono 
 | 113 | Rottura del campo dei primi giorni del mese | al mese | ordini di protezione appena oltre; Fisher, «The Logical Trader» | 1-4%, 0,04 | da scrivere, vicina alla prova 50 |
 | 114 | Rettangoli di settimane rotti sul giornaliero | ogni giorno | chi si adegua tardi; Brandt | 1-3%, 0,03 | da scrivere, vicina alla prova 15 |
 | 115 | Salto del prezzo al cambio della data di regolamento del mercoledì | a settimana | nessuno di chiaro; idea nostra | sotto le spese, 0,01 | da scrivere, in fondo |
+| 116 | Giorni delle cedole più grosse, si vende la valuta delle società che pagano | a eventi | fondi indice obbligati; Zheng 2023 | 1%, 0,02 | prova 72 |
+| 117 | Chiusure forzate dei risparmiatori giapponesi la mattina di Tokyo dopo un crollo delle coppie con lo yen | a eventi | chi è costretto a chiudere; Banca del Giappone 2016 | 1-3%, 0,05 | da scrivere, vicina alle idee 72 e 112 |
+| 118 | Premio pensione svedese a dicembre, corone vendute per fondi esteri | a eventi | fondi pensione obbligati; Nordea 2026 | sotto 1%, 0,02 | da scrivere, in fondo: una volta l'anno |
+| 119 | Cedole e rimborsi del Tesoro americano riportati in yen a metà trimestre | a eventi | investitori giapponesi; commento di Monex | sotto 1%, 0,02 | da scrivere, in fondo: 36 casi |
+| 120 | Rimesse messicane prima della festa della mamma e a dicembre | a eventi | chi manda soldi a casa; idea nostra | sotto 1%, 0,01 | da scrivere, in fondo |
 
 Il numero 46 non si usa: le regole scritte da un cercatore facevano la stessa domanda della 53 (la direzione degli ultimi 12 mesi, coppia per coppia), che la contiene tutta (2 gennaio 2027).
