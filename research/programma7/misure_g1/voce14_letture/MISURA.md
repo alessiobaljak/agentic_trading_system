@@ -1,6 +1,6 @@
 # La misura della voce 14 di G1
 
-Regole: `VOCE14_REGOLE.md`, punti 6-9. Script: `research/programma7/misure_g1/voce14_misura.py`. Generato il 2027-01-01T04:26:18+00:00 UTC. Prezzi mark a un'ora da data.binance.vision (impronte dei file in `misura.json`).
+Regole: `VOCE14_REGOLE.md`, punti 6-9. Script: `research/programma7/misure_g1/voce14_misura.py`. Generato il 2027-01-02T04:30:56+00:00 UTC. Prezzi mark a un'ora da data.binance.vision (impronte dei file in `misura.json`).
 
 **Esito: IN CORSO.** Mattine lette 38; mattine con almeno un «sì» e misura completa 16; «sì» con la misura completa 19. Media delle differenze (sì meno le altre) -0.69 punti, t -1.13, soglia del t di oggi 2.04 (f = 0.95; da 10 mattine con un «sì» e 10 «sì»). Prima di 20 mattine e 20 «sì» non si dice mai «non serve».
 

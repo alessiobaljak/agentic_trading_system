@@ -1,15 +1,15 @@
 {
  "regole": "research/programma7/DUECENTOCINQUANTACINQUESIMA.md",
  "seme": 0,
- "generato": "2027-01-01T04:28:07+00:00",
+ "generato": "2027-01-02T04:31:00+00:00",
  "fonte_ora_commit": "storia vera del repository (gh api)",
  "giudizio": "IN CORSO (30 casi o più, nessun verso serve ancora; prima di 150 non si dice «non serve»)",
- "finiti_senza_file": 4,
- "eventi_validi_dal_18_dicembre": 101,
- "scartati_dalla_lettura": 34,
- "ammessi": 43,
+ "finiti_senza_file": 1,
+ "eventi_validi_dal_18_dicembre": 108,
+ "scartati_dalla_lettura": 37,
+ "ammessi": 48,
  "scartati_volume_o_non_attivi": 17,
- "in_attesa_dei_file_del_volume": 7,
+ "in_attesa_dei_file_del_volume": 6,
  "in_attesa_commit": 0,
  "soglie_t": {
   "30": 2.76,
@@ -20,80 +20,80 @@
  "per_orizzonte_ore": {
   "24": {
    "su": {
-    "n": 41,
-    "media": 0.003915446803919347,
-    "dev": 0.16765547213582727,
-    "t": 0.14953936194962628,
+    "n": 43,
+    "media": -0.005843269500232435,
+    "dev": 0.16684232860475892,
+    "t": -0.22965922886076368,
     "giuste": 17,
-    "quota_giuste": 0.4146341463414634,
-    "giorni": 12,
-    "t_giorni": -0.03142666057266442,
-    "t_minimo": -0.03142666057266442,
-    "soglia_t": 2.554097848804111
+    "quota_giuste": 0.3953488372093023,
+    "giorni": 13,
+    "t_giorni": -0.4216550614011778,
+    "t_minimo": -0.4216550614011778,
+    "soglia_t": 2.52075506545876
    },
    "giù": {
-    "n": 41,
-    "media": -0.006715446803919344,
-    "dev": 0.16765547213582727,
-    "t": -0.2564774036157334,
-    "giuste": 24,
-    "quota_giuste": 0.5853658536585366,
-    "giorni": 12,
-    "t_giorni": -0.04169770467043105,
-    "t_minimo": -0.2564774036157334,
-    "soglia_t": 2.554097848804111
+    "n": 43,
+    "media": 0.003043269500232432,
+    "dev": 0.1668423286047589,
+    "t": 0.11961025015379839,
+    "giuste": 26,
+    "quota_giuste": 0.6046511627906976,
+    "giorni": 13,
+    "t_giorni": 0.34730034988265807,
+    "t_minimo": 0.11961025015379839,
+    "soglia_t": 2.52075506545876
    }
   },
   "72": {
    "su": {
-    "n": 36,
-    "media": 0.257036910794126,
-    "dev": 1.849583862884035,
-    "t": 0.8338207829949315,
-    "giuste": 11,
-    "quota_giuste": 0.3055555555555556,
-    "giorni": 10,
-    "t_giorni": 0.8957795515719167,
-    "t_minimo": 0.8338207829949315,
-    "soglia_t": 2.6433917785453342
+    "n": 40,
+    "media": 0.23483935352499033,
+    "dev": 1.7539089220397708,
+    "t": 0.8468253192039146,
+    "giuste": 12,
+    "quota_giuste": 0.3,
+    "giorni": 11,
+    "t_giorni": 0.9035940872079288,
+    "t_minimo": 0.8468253192039146,
+    "soglia_t": 2.571245948075627
    },
    "giù": {
-    "n": 36,
-    "media": -0.259836910794126,
-    "dev": 1.849583862884035,
-    "t": -0.8429039072247266,
-    "giuste": 25,
-    "quota_giuste": 0.6944444444444444,
-    "giorni": 10,
-    "t_giorni": -0.9007927422796302,
-    "t_minimo": -0.9007927422796302,
-    "soglia_t": 2.6433917785453342
+    "n": 40,
+    "media": -0.23763935352499038,
+    "dev": 1.753908922039771,
+    "t": -0.8569220549433896,
+    "giuste": 28,
+    "quota_giuste": 0.7,
+    "giorni": 11,
+    "t_giorni": -0.9091167165182278,
+    "t_minimo": -0.9091167165182278,
+    "soglia_t": 2.571245948075627
    }
   },
   "168": {
    "su": {
-    "n": 23,
-    "media": -0.056469696769790044,
-    "dev": 0.1700194920613869,
-    "t": -1.5928711972782985,
-    "giuste": 3,
-    "quota_giuste": 0.13043478260869565,
-    "giorni": 6,
-    "t_giorni": -0.6287766077876417,
-    "t_minimo": -1.5928711972782985,
-    "soglia_t": 2.9336207243289247
+    "n": 29,
+    "media": -0.062333967792240555,
+    "dev": 0.16007276755219593,
+    "t": -2.097038083222823,
+    "giuste": 4,
+    "quota_giuste": 0.13793103448275862,
+    "giorni": 7,
+    "t_giorni": -0.8870316776971497,
+    "t_minimo": -2.097038083222823,
+    "soglia_t": 2.7866051585428857
    },
    "giù": {
-    "n": 23,
-    "media": 0.05366969676979005,
-    "dev": 0.17001949206138686,
-    "t": 1.5138900869216865,
-    "giuste": 20,
-    "quota_giuste": 0.8695652173913043,
-    "giorni": 6,
-    "t_giorni": 0.5756466435313641,
-    "t_minimo": 0.5756466435313641,
-    "soglia_t": 2.9336207243289247
+    "n": 29,
+    "media": 0.05953396779224057,
+    "dev": 0.1600727675521959,
+    "t": 2.002840539877046,
+    "giuste": 25,
+    "quota_giuste": 0.8620689655172413,
+    "giorni": 7,
+    "t_giorni": 0.825438155787758,
+    "t_minimo": 0.825438155787758,
+    "soglia_t": 2.7866051585428857
    }
   }
  },
@@ -101,209 +101,209 @@
   "posizione 1-3": {
    "su": {
     "n": 7,
-    "media": -0.04380239104273481,
-    "dev": 0.09383939568606199,
-    "t": -1.2349848662366518,
+    "media": -0.04863206693559196,
+    "dev": 0.1009891531748097,
+    "t": -1.2740809365130694,
     "giuste": 1,
     "quota_giuste": 0.14285714285714285,
     "giorni": 4,
-    "t_giorni": -0.7103810975711906,
-    "t_minimo": -1.2349848662366518,
+    "t_giorni": -0.7038985566997363,
+    "t_minimo": -1.2740809365130694,
     "soglia_t": 3.606518006406527
    },
    "giù": {
     "n": 7,
-    "media": 0.0410023910427348,
-    "dev": 0.09383939568606199,
-    "t": 1.1560403715836325,
+    "media": 0.04583206693559195,
+    "dev": 0.1009891531748097,
+    "t": 1.2007254974575736,
     "giuste": 6,
     "quota_giuste": 0.8571428571428571,
     "giorni": 4,
-    "t_giorni": 0.6386255165778921,
-    "t_minimo": 0.6386255165778921,
+    "t_giorni": 0.6462929517406807,
+    "t_minimo": 0.6462929517406807,
     "soglia_t": 3.606518006406527
    }
   },
   "posizione 4-15": {
    "su": {
-    "n": 29,
-    "media": 0.3296532939961269,
-    "dev": 2.0606372998113,
-    "t": 0.8614991670520918,
-    "giuste": 10,
-    "quota_giuste": 0.3448275862068966,
-    "giorni": 10,
-    "t_giorni": 0.8999272693260223,
-    "t_minimo": 0.8614991670520918,
-    "soglia_t": 2.7866051585428857
+    "n": 33,
+    "media": 0.29496965483481086,
+    "dev": 1.9302579331712968,
+    "t": 0.877847272070192,
+    "giuste": 11,
+    "quota_giuste": 0.3333333333333333,
+    "giorni": 11,
+    "t_giorni": 0.9090193420471803,
+    "t_minimo": 0.877847272070192,
+    "soglia_t": 2.7017770158502326
    },
    "giù": {
-    "n": 29,
-    "media": -0.3324532939961269,
-    "dev": 2.0606372998113,
-    "t": -0.8688165447688581,
-    "giuste": 19,
-    "quota_giuste": 0.6551724137931034,
-    "giorni": 10,
-    "t_giorni": -0.9049426423727863,
-    "t_minimo": -0.9049426423727863,
-    "soglia_t": 2.7866051585428857
+    "n": 33,
+    "media": -0.2977696548348109,
+    "dev": 1.9302579331712968,
+    "t": -0.8861802389415573,
+    "giuste": 22,
+    "quota_giuste": 0.6666666666666666,
+    "giorni": 11,
+    "t_giorni": -0.9145449298978671,
+    "t_minimo": -0.9145449298978671,
+    "soglia_t": 2.7017770158502326
    }
   },
   "rango sotto 300": {
    "su": {
-    "n": 20,
-    "media": -0.016072065664265396,
-    "dev": 0.060674201366693735,
-    "t": -1.1846297290981909,
-    "giuste": 7,
-    "quota_giuste": 0.35,
-    "giorni": 9,
-    "t_giorni": -1.3774049225976936,
-    "t_minimo": -1.3774049225976936,
-    "soglia_t": 3.0193313033240003
+    "n": 23,
+    "media": -0.008299392137344775,
+    "dev": 0.06664377351804829,
+    "t": -0.5972423879303983,
+    "giuste": 8,
+    "quota_giuste": 0.34782608695652173,
+    "giorni": 10,
+    "t_giorni": -0.9525762992291564,
+    "t_minimo": -0.9525762992291564,
+    "soglia_t": 2.9336207243289247
    },
    "giù": {
-    "n": 20,
-    "media": 0.013272065664265392,
-    "dev": 0.06067420136669374,
-    "t": 0.9782490863877848,
-    "giuste": 13,
-    "quota_giuste": 0.65,
-    "giorni": 9,
-    "t_giorni": 1.1874219828243726,
-    "t_minimo": 0.9782490863877848,
-    "soglia_t": 3.0193313033240003
+    "n": 23,
+    "media": 0.005499392137344775,
+    "dev": 0.0666437735180483,
+    "t": 0.39574827142994234,
+    "giuste": 15,
+    "quota_giuste": 0.6521739130434783,
+    "giorni": 10,
+    "t_giorni": 0.7625279194108197,
+    "t_minimo": 0.39574827142994234,
+    "soglia_t": 2.9336207243289247
    }
   },
   "rango 300 o più": {
    "su": {
-    "n": 16,
-    "media": 0.5984231313671152,
-    "dev": 2.7845668412749705,
-    "t": 0.8596283235106184,
+    "n": 17,
+    "media": 0.5637917741269732,
+    "dev": 2.7004017059091825,
+    "t": 0.8608249026406379,
     "giuste": 4,
-    "quota_giuste": 0.25,
-    "giorni": 10,
-    "t_giorni": 0.9183851823602475,
-    "t_minimo": 0.8596283235106184,
-    "soglia_t": 3.1520413106369882
+    "quota_giuste": 0.23529411764705882,
+    "giorni": 11,
+    "t_giorni": 0.9228090886514712,
+    "t_minimo": 0.8608249026406379,
+    "soglia_t": 3.1164651173654225
    },
    "giù": {
-    "n": 16,
-    "media": -0.6012231313671152,
-    "dev": 2.784566841274971,
-    "t": -0.8636504930753724,
-    "giuste": 12,
-    "quota_giuste": 0.75,
-    "giorni": 10,
-    "t_giorni": -0.9209018722384332,
-    "t_minimo": -0.9209018722384332,
-    "soglia_t": 3.1520413106369882
+    "n": 17,
+    "media": -0.5665917741269731,
+    "dev": 2.700401705909183,
+    "t": -0.8651000798213018,
+    "giuste": 13,
+    "quota_giuste": 0.7647058823529411,
+    "giorni": 11,
+    "t_giorni": -0.9255800849296764,
+    "t_minimo": -0.9255800849296764,
+    "soglia_t": 3.1164651173654225
    }
   },
   "salita 24 ore prima oltre +15%": {
    "su": {
     "n": 10,
-    "media": 1.0073564151105199,
-    "dev": 3.5237203450843806,
-    "t": 0.90402766830664,
+    "media": 1.0046289367355201,
+    "dev": 3.5251862194288504,
+    "t": 0.9012050557465785,
     "giuste": 2,
     "quota_giuste": 0.2,
     "giorni": 7,
-    "t_giorni": 0.9446603316211184,
-    "t_minimo": 0.90402766830664,
+    "t_giorni": 0.9442404210801099,
+    "t_minimo": 0.9012050557465785,
     "soglia_t": 3.4169223831282705
    },
    "giù": {
     "n": 10,
-    "media": -1.01015641511052,
-    "dev": 3.523720345084381,
-    "t": -0.9065404606344487,
+    "media": -1.00742893673552,
+    "dev": 3.5251862194288504,
+    "t": -0.9037168031826914,
     "giuste": 8,
     "quota_giuste": 0.8,
     "giorni": 7,
-    "t_giorni": -0.9464224696998004,
-    "t_minimo": -0.9464224696998004,
+    "t_giorni": -0.946002214016767,
+    "t_minimo": -0.946002214016767,
     "soglia_t": 3.4169223831282705
    }
   },
   "salita 24 ore prima non oltre +15%": {
    "su": {
-    "n": 26,
-    "media": -0.03154751394294859,
-    "dev": 0.08696478836499193,
-    "t": -1.8497301289954131,
-    "giuste": 9,
-    "quota_giuste": 0.34615384615384615,
-    "giorni": 9,
-    "t_giorni": -1.638683573508544,
-    "t_minimo": -1.8497301289954131,
-    "soglia_t": 2.8566532030899787
+    "n": 30,
+    "media": -0.02175717421185289,
+    "dev": 0.08870902942914258,
+    "t": -1.3433688971786437,
+    "giuste": 10,
+    "quota_giuste": 0.3333333333333333,
+    "giorni": 10,
+    "t_giorni": -1.1656521616394575,
+    "t_minimo": -1.3433688971786437,
+    "soglia_t": 2.764557844665999
    },
    "giù": {
-    "n": 26,
-    "media": 0.02874751394294858,
-    "dev": 0.08696478836499193,
-    "t": 1.6855573079435398,
-    "giuste": 17,
-    "quota_giuste": 0.6538461538461539,
-    "giorni": 9,
-    "t_giorni": 1.4405177739332131,
-    "t_minimo": 1.4405177739332131,
-    "soglia_t": 2.8566532030899787
+    "n": 30,
+    "media": 0.018957174211852886,
+    "dev": 0.08870902942914258,
+    "t": 1.1704864780062565,
+    "giuste": 20,
+    "quota_giuste": 0.6666666666666666,
+    "giorni": 10,
+    "t_giorni": 0.9712692161174552,
+    "t_minimo": 0.9712692161174552,
+    "soglia_t": 2.764557844665999
    }
   },
   "con articoli nelle 24 ore prima": {
    "su": {
     "n": 10,
-    "media": -0.040369586126293516,
-    "dev": 0.07260196171051728,
-    "t": -1.7583524928215302,
+    "media": -0.038730540001293515,
+    "dev": 0.07575621749883506,
+    "t": -1.6167217088713763,
     "giuste": 2,
     "quota_giuste": 0.2,
     "giorni": 7,
-    "t_giorni": -1.8198831459994858,
-    "t_minimo": -1.8198831459994858,
+    "t_giorni": -1.7433419825274898,
+    "t_minimo": -1.7433419825274898,
     "soglia_t": 3.4169223831282705
    },
    "giù": {
     "n": 10,
-    "media": 0.03756958612629351,
-    "dev": 0.07260196171051728,
-    "t": 1.6363946663405302,
+    "media": 0.03593054000129352,
+    "dev": 0.07575621749883506,
+    "t": 1.4998418310104258,
     "giuste": 8,
     "quota_giuste": 0.8,
     "giorni": 7,
-    "t_giorni": 1.7098213760738419,
-    "t_minimo": 1.6363946663405302,
+    "t_giorni": 1.635560453749084,
+    "t_minimo": 1.4998418310104258,
     "soglia_t": 3.4169223831282705
    }
   },
   "senza articoli nelle 24 ore prima": {
    "su": {
-    "n": 26,
-    "media": 0.3714240249942874,
-    "dev": 2.176800183273258,
-    "t": 0.8700377580891175,
-    "giuste": 9,
-    "quota_giuste": 0.34615384615384615,
-    "giorni": 10,
-    "t_giorni": 0.9577669098429413,
-    "t_minimo": 0.8700377580891175,
-    "soglia_t": 2.8566532030899787
+    "n": 30,
+    "media": 0.3260293180337516,
+    "dev": 2.0250341808094983,
+    "t": 0.8818301122390321,
+    "giuste": 10,
+    "quota_giuste": 0.3333333333333333,
+    "giorni": 11,
+    "t_giorni": 0.9609258407551279,
+    "t_minimo": 0.8818301122390321,
+    "soglia_t": 2.764557844665999
    },
    "giù": {
-    "n": 26,
-    "media": -0.3742240249942874,
-    "dev": 2.1768001832732584,
-    "t": -0.8765965845481409,
-    "giuste": 17,
-    "quota_giuste": 0.6538461538461539,
-    "giorni": 10,
-    "t_giorni": -0.9602936682720172,
-    "t_minimo": -0.9602936682720172,
-    "soglia_t": 2.8566532030899787
+    "n": 30,
+    "media": -0.3288293180337517,
+    "dev": 2.0250341808094983,
+    "t": -0.8894034321145586,
+    "giuste": 20,
+    "quota_giuste": 0.6666666666666666,
+    "giorni": 11,
+    "t_giorni": -0.9637067611117256,
+    "t_minimo": -0.9637067611117256,
+    "soglia_t": 2.764557844665999
    }
   }
  },
@@ -326,52 +326,52 @@
     "24": {
      "moneta": 0.04036594034375485,
      "bitcoin": 0.03929337829572721,
-     "funding_moneta": 0.00030000000000000003,
-     "funding_bitcoin": 0.00011644249999999997,
-     "funding_stimato": true,
+     "funding_moneta": 0.00026421,
+     "funding_bitcoin": 0.00013861,
+     "funding_stimato": false,
      "su": {
       "lordo": 0.0010725620480276365,
-      "netto": -0.0005109954519723635,
-      "netto_senza_funding_bitcoin": -0.0006274379519723635
+      "netto": -0.00045303795197236345,
+      "netto_senza_funding_bitcoin": -0.0005916479519723634
      },
      "giù": {
       "lordo": -0.0010725620480276365,
-      "netto": -0.0022890045480276366,
-      "netto_senza_funding_bitcoin": -0.002172562048027637
+      "netto": -0.0023469620480276367,
+      "netto_senza_funding_bitcoin": -0.002208352048027637
      }
     },
     "72": {
      "moneta": 0.05538473184943671,
      "bitcoin": 0.018577220637443936,
-     "funding_moneta": -0.0006695512499999999,
-     "funding_bitcoin": 0.0003324475,
-     "funding_stimato": true,
+     "funding_moneta": 0.00028068000000000006,
+     "funding_bitcoin": 0.00046005,
+     "funding_stimato": false,
      "su": {
       "lordo": 0.03680751121199277,
-      "netto": 0.03640950996199277,
-      "netto_senza_funding_bitcoin": 0.03607706246199277
+      "netto": 0.03558688121199277,
+      "netto_senza_funding_bitcoin": 0.035126831211992775
      },
      "giù": {
       "lordo": -0.03680751121199277,
-      "netto": -0.03920950996199277,
-      "netto_senza_funding_bitcoin": -0.03887706246199277
+      "netto": -0.03838688121199277,
+      "netto_senza_funding_bitcoin": -0.03792683121199277
      }
     },
     "168": {
      "moneta": -0.03324872744308771,
      "bitcoin": 0.09514727717119009,
-     "funding_moneta": -0.0008451799999999991,
-     "funding_bitcoin": 0.0011348375000000003,
-     "funding_stimato": true,
+     "funding_moneta": 0.0003111800000000002,
+     "funding_bitcoin": 0.00127775,
+     "funding_stimato": false,
      "su": {
       "lordo": -0.1283960046142778,
-      "netto": -0.12781598711427783,
-      "netto_senza_funding_bitcoin": -0.12895082461427781
+      "netto": -0.12882943461427782,
+      "netto_senza_funding_bitcoin": -0.1301071846142778
      },
      "giù": {
       "lordo": 0.1283960046142778,
-      "netto": 0.1250159871142778,
-      "netto_senza_funding_bitcoin": 0.1261508246142778
+      "netto": 0.1260294346142778,
+      "netto_senza_funding_bitcoin": 0.12730718461427779
      }
     }
    },
@@ -424,52 +424,52 @@
     "24": {
      "moneta": 0.0619381837515951,
      "bitcoin": 0.059561291497407076,
-     "funding_moneta": -0.02210026875,
-     "funding_bitcoin": 2.9449999999999984e-05,
-     "funding_stimato": true,
+     "funding_moneta": -0.01660195,
+     "funding_bitcoin": 0.00021800999999999998,
+     "funding_stimato": false,
      "su": {
       "lordo": 0.0023768922541880233,
-      "netto": 0.023106611004188024,
-      "netto_senza_funding_bitcoin": 0.023077161004188024
+      "netto": 0.017796852254188027,
+      "netto_senza_funding_bitcoin": 0.017578842254188026
      },
      "giù": {
       "lordo": -0.0023768922541880233,
-      "netto": -0.02590661100418802,
-      "netto_senza_funding_bitcoin": -0.02587716100418802
+      "netto": -0.020596852254188024,
+      "netto_senza_funding_bitcoin": -0.020378842254188026
      }
     },
     "72": {
      "moneta": 0.07901243726074014,
      "bitcoin": 0.020411388634192562,
-     "funding_moneta": -0.040455714999999996,
-     "funding_bitcoin": 0.00020735125000000002,
-     "funding_stimato": true,
+     "funding_moneta": -0.03583552,
+     "funding_bitcoin": 0.0004874,
+     "funding_stimato": false,
      "su": {
       "lordo": 0.05860104862654758,
-      "netto": 0.09786411487654759,
-      "netto_senza_funding_bitcoin": 0.09765676362654757
+      "netto": 0.09352396862654758,
+      "netto_senza_funding_bitcoin": 0.09303656862654758
      },
      "giù": {
       "lordo": -0.05860104862654758,
-      "netto": -0.10066411487654758,
-      "netto_senza_funding_bitcoin": -0.10045676362654757
+      "netto": -0.09632396862654757,
+      "netto_senza_funding_bitcoin": -0.09583656862654757
      }
     },
     "168": {
      "moneta": 0.07401105912377703,
      "bitcoin": 0.13355427811423448,
-     "funding_moneta": -0.05403520749999999,
-     "funding_bitcoin": 0.0010703050000000003,
-     "funding_stimato": true,
+     "funding_moneta": -0.04803510000000001,
+     "funding_bitcoin": 0.00139247,
+     "funding_stimato": false,
      "su": {
       "lordo": -0.05954321899045745,
-      "netto": -0.005837706490457457,
-      "netto_senza_funding_bitcoin": -0.006908011490457458
+      "netto": -0.011515648990457435,
+      "netto_senza_funding_bitcoin": -0.012908118990457434
      },
      "giù": {
       "lordo": 0.05954321899045745,
-      "netto": 0.0030377064904574605,
-      "netto_senza_funding_bitcoin": 0.004108011490457461
+      "netto": 0.008715648990457438,
+      "netto_senza_funding_bitcoin": 0.010108118990457438
      }
     }
    },
@@ -494,52 +494,52 @@
     "24": {
      "moneta": 0.10291676547308515,
      "bitcoin": 0.07257969813293808,
-     "funding_moneta": 0.00015838124999999995,
-     "funding_bitcoin": 2.9449999999999984e-05,
-     "funding_stimato": true,
+     "funding_moneta": 0.00015072000000000002,
+     "funding_bitcoin": 0.00021800999999999998,
+     "funding_stimato": false,
      "su": {
       "lordo": 0.030337067340147073,
-      "netto": 0.028808136090147075,
-      "netto_senza_funding_bitcoin": 0.028778686090147075
+      "netto": 0.029004357340147075,
+      "netto_senza_funding_bitcoin": 0.028786347340147074
      },
      "giù": {
       "lordo": -0.030337067340147073,
-      "netto": -0.03160813609014707,
-      "netto_senza_funding_bitcoin": -0.03157868609014707
+      "netto": -0.03180435734014707,
+      "netto_senza_funding_bitcoin": -0.03158634734014707
      }
     },
     "72": {
      "moneta": 0.031023689826891188,
      "bitcoin": 0.024343437525631062,
-     "funding_moneta": 0.00032672624999999987,
-     "funding_bitcoin": 0.00020735125000000002,
-     "funding_stimato": true,
+     "funding_moneta": 0.00046383,
+     "funding_bitcoin": 0.0004874,
+     "funding_stimato": false,
      "su": {
       "lordo": 0.006680252301260126,
-      "netto": 0.005160877301260126,
-      "netto_senza_funding_bitcoin": 0.004953526051260125
+      "netto": 0.005303822301260125,
+      "netto_senza_funding_bitcoin": 0.004816422301260125
      },
      "giù": {
       "lordo": -0.006680252301260126,
-      "netto": -0.007960877301260126,
-      "netto_senza_funding_bitcoin": -0.007753526051260126
+      "netto": -0.008103822301260126,
+      "netto_senza_funding_bitcoin": -0.007616422301260126
      }
     },
     "168": {
      "moneta": 0.06924353806023231,
      "bitcoin": 0.12843175107486227,
-     "funding_moneta": 0.00038474249999999994,
-     "funding_bitcoin": 0.0010703050000000003,
-     "funding_stimato": true,
+     "funding_moneta": 0.0012271399999999998,
+     "funding_bitcoin": 0.00139247,
+     "funding_stimato": false,
      "su": {
       "lordo": -0.05918821301462995,
-      "netto": -0.05990265051462995,
-      "netto_senza_funding_bitcoin": -0.06097295551462995
+      "netto": -0.060422883014629954,
+      "netto_senza_funding_bitcoin": -0.06181535301462995
      },
      "giù": {
       "lordo": 0.05918821301462995,
-      "netto": 0.057102650514629955,
-      "netto_senza_funding_bitcoin": 0.058172955514629955
+      "netto": 0.05762288301462996,
+      "netto_senza_funding_bitcoin": 0.059015353014629957
      }
     }
    },
@@ -564,52 +564,52 @@
     "24": {
      "moneta": -0.020550414613628165,
      "bitcoin": 0.025612396229109047,
-     "funding_moneta": -0.0021593475000000004,
-     "funding_bitcoin": 1.3490000000000008e-05,
-     "funding_stimato": true,
+     "funding_moneta": -0.00244562,
+     "funding_bitcoin": 0.00019669000000000002,
+     "funding_stimato": false,
      "su": {
       "lordo": -0.04616281084273721,
-      "netto": -0.04538997334273721,
-      "netto_senza_funding_bitcoin": -0.04540346334273721
+      "netto": -0.04492050084273721,
+      "netto_senza_funding_bitcoin": -0.04511719084273721
      },
      "giù": {
       "lordo": 0.04616281084273721,
-      "netto": 0.04258997334273721,
-      "netto_senza_funding_bitcoin": 0.042603463342737215
+      "netto": 0.04212050084273721,
+      "netto_senza_funding_bitcoin": 0.04231719084273721
      }
     },
     "72": {
      "moneta": -0.11168529423546847,
      "bitcoin": -0.02435744663287731,
-     "funding_moneta": -0.0035576275000000004,
-     "funding_bitcoin": 0.00014818625,
-     "funding_stimato": true,
+     "funding_moneta": -0.004321299999999999,
+     "funding_bitcoin": 0.00047112,
+     "funding_stimato": false,
      "su": {
       "lordo": -0.08732784760259116,
-      "netto": -0.08502203385259116,
-      "netto_senza_funding_bitcoin": -0.08517022010259115
+      "netto": -0.08393542760259115,
+      "netto_senza_funding_bitcoin": -0.08440654760259116
      },
      "giù": {
       "lordo": 0.08732784760259116,
-      "netto": 0.08222203385259116,
-      "netto_senza_funding_bitcoin": 0.08237022010259115
+      "netto": 0.08113542760259115,
+      "netto_senza_funding_bitcoin": 0.08160654760259116
      }
     },
     "168": {
      "moneta": -0.10667788326723548,
      "bitcoin": 0.08203602813291311,
-     "funding_moneta": -0.024101605,
-     "funding_bitcoin": 0.0010995425000000004,
-     "funding_stimato": true,
+     "funding_moneta": -0.023719349999999997,
+     "funding_bitcoin": 0.0014317600000000002,
+     "funding_stimato": false,
      "su": {
       "lordo": -0.1887139114001486,
-      "netto": -0.1649127639001486,
-      "netto_senza_funding_bitcoin": -0.1660123064001486
+      "netto": -0.1649628014001486,
+      "netto_senza_funding_bitcoin": -0.1663945614001486
      },
      "giù": {
       "lordo": 0.1887139114001486,
-      "netto": 0.1621127639001486,
-      "netto_senza_funding_bitcoin": 0.16321230640014858
+      "netto": 0.16216280140014858,
+      "netto_senza_funding_bitcoin": 0.16359456140014858
      }
     }
    },
@@ -634,52 +634,52 @@
     "24": {
      "moneta": -0.016338213770718535,
      "bitcoin": -0.012338344781416155,
-     "funding_moneta": 0.00014676125000000003,
-     "funding_bitcoin": 0.00015463500000000003,
-     "funding_stimato": true,
+     "funding_moneta": 8.266e-05,
+     "funding_bitcoin": 0.00020407,
+     "funding_stimato": false,
      "su": {
       "lordo": -0.00399986898930238,
-      "netto": -0.00539199523930238,
-      "netto_senza_funding_bitcoin": -0.00554663023930238
+      "netto": -0.00527845898930238,
+      "netto_senza_funding_bitcoin": -0.00548252898930238
      },
      "giù": {
       "lordo": 0.00399986898930238,
-      "netto": 0.0025919952393023797,
-      "netto_senza_funding_bitcoin": 0.0027466302393023795
+      "netto": 0.0024784589893023794,
+      "netto_senza_funding_bitcoin": 0.0026825289893023796
      }
     },
     "72": {
      "moneta": -0.013472599521497486,
      "bitcoin": -0.04764292688858185,
-     "funding_moneta": 0.0007467612500000002,
-     "funding_bitcoin": 0.00023162000000000004,
-     "funding_stimato": true,
+     "funding_moneta": 0.0006414800000000002,
+     "funding_bitcoin": 0.00036945,
+     "funding_stimato": false,
      "su": {
       "lordo": 0.03417032736708436,
-      "netto": 0.03225518611708436,
-      "netto_senza_funding_bitcoin": 0.032023566117084366
+      "netto": 0.032498297367084365,
+      "netto_senza_funding_bitcoin": 0.032128847367084365
      },
      "giù": {
       "lordo": -0.03417032736708436,
-      "netto": -0.03505518611708436,
-      "netto_senza_funding_bitcoin": -0.03482356611708436
+      "netto": -0.03529829736708436,
+      "netto_senza_funding_bitcoin": -0.03492884736708436
      }
     },
     "168": {
      "moneta": 0.008727539816699936,
      "bitcoin": 0.04137959119519463,
-     "funding_moneta": 0.0019467612500000007,
-     "funding_bitcoin": 0.0012406875000000005,
-     "funding_stimato": true,
+     "funding_moneta": 0.0018414799999999989,
+     "funding_bitcoin": 0.0013589600000000004,
+     "funding_stimato": false,
      "su": {
       "lordo": -0.032652051378494695,
-      "netto": -0.034758125128494695,
-      "netto_senza_funding_bitcoin": -0.03599881262849469
+      "netto": -0.034534571378494694,
+      "netto_senza_funding_bitcoin": -0.03589353137849469
      },
      "giù": {
       "lordo": 0.032652051378494695,
-      "netto": 0.0319581251284947,
-      "netto_senza_funding_bitcoin": 0.033198812628494695
+      "netto": 0.0317345713784947,
+      "netto_senza_funding_bitcoin": 0.033093531378494696
      }
     }
    },
@@ -732,52 +732,52 @@
     "24": {
      "moneta": -0.029501782349340533,
      "bitcoin": -0.012978127910480142,
-     "funding_moneta": 0.0003,
-     "funding_bitcoin": 0.0002548025,
-     "funding_stimato": true,
+     "funding_moneta": 0.00016562,
+     "funding_bitcoin": 0.00022223000000000002,
+     "funding_stimato": false,
      "su": {
       "lordo": -0.01652365443886039,
-      "netto": -0.01796885193886039,
-      "netto_senza_funding_bitcoin": -0.01822365443886039
+      "netto": -0.01786704443886039,
+      "netto_senza_funding_bitcoin": -0.018089274438860388
      },
      "giù": {
       "lordo": 0.01652365443886039,
-      "netto": 0.015168851938860391,
-      "netto_senza_funding_bitcoin": 0.015423654438860391
+      "netto": 0.01506704443886039,
+      "netto_senza_funding_bitcoin": 0.015289274438860391
      }
     },
     "72": {
      "moneta": -0.06171609635488562,
      "bitcoin": -0.03601633040948893,
-     "funding_moneta": -0.0014081324999999998,
-     "funding_bitcoin": 0.00030752500000000006,
-     "funding_stimato": true,
+     "funding_moneta": -0.0008742,
+     "funding_bitcoin": 0.00033742000000000006,
+     "funding_stimato": false,
      "su": {
       "lordo": -0.02569976594539669,
-      "netto": -0.02538410844539669,
-      "netto_senza_funding_bitcoin": -0.02569163344539669
+      "netto": -0.02588814594539669,
+      "netto_senza_funding_bitcoin": -0.02622556594539669
      },
      "giù": {
       "lordo": 0.02569976594539669,
-      "netto": 0.022584108445396694,
-      "netto_senza_funding_bitcoin": 0.022891633445396693
+      "netto": 0.023088145945396692,
+      "netto_senza_funding_bitcoin": 0.023425565945396694
      }
     },
     "168": {
      "moneta": -0.056014978935871484,
      "bitcoin": 0.03743386209740818,
-     "funding_moneta": -0.0008680099999999994,
-     "funding_bitcoin": 0.0013198562500000004,
-     "funding_stimato": true,
+     "funding_moneta": -0.00029498999999999997,
+     "funding_bitcoin": 0.0013835100000000006,
+     "funding_stimato": false,
      "su": {
       "lordo": -0.09344884103327966,
-      "netto": -0.09266097478327966,
-      "netto_senza_funding_bitcoin": -0.09398083103327966
+      "netto": -0.09317034103327966,
+      "netto_senza_funding_bitcoin": -0.09455385103327967
      },
      "giù": {
       "lordo": 0.09344884103327966,
-      "netto": 0.08986097478327966,
-      "netto_senza_funding_bitcoin": 0.09118083103327966
+      "netto": 0.09037034103327966,
+      "netto_senza_funding_bitcoin": 0.09175385103327967
      }
     }
    },
@@ -802,52 +802,52 @@
     "24": {
      "moneta": -0.3278336982090514,
      "bitcoin": -0.004593702557773582,
-     "funding_moneta": -0.00546708625,
-     "funding_bitcoin": 0.0002548025,
-     "funding_stimato": true,
+     "funding_moneta": -0.0086686,
+     "funding_bitcoin": 0.00022223000000000002,
+     "funding_stimato": false,
      "su": {
       "lordo": -0.3232399956512778,
-      "netto": -0.3189181069012778,
-      "netto_senza_funding_bitcoin": -0.31917290940127785
+      "netto": -0.3157491656512778,
+      "netto_senza_funding_bitcoin": -0.3159713956512778
      },
      "giù": {
       "lordo": 0.3232399956512778,
-      "netto": 0.3161181069012778,
-      "netto_senza_funding_bitcoin": 0.3163729094012778
+      "netto": 0.3129491656512778,
+      "netto_senza_funding_bitcoin": 0.3131713956512778
      }
     },
     "72": {
      "moneta": -0.32982634769598307,
      "bitcoin": -0.04533065633001343,
-     "funding_moneta": -0.02125582375,
-     "funding_bitcoin": 0.00030752500000000006,
-     "funding_stimato": true,
+     "funding_moneta": -0.023828050000000003,
+     "funding_bitcoin": 0.00033742000000000006,
+     "funding_stimato": false,
      "su": {
       "lordo": -0.28449569136596964,
-      "netto": -0.26433234261596966,
-      "netto_senza_funding_bitcoin": -0.26463986761596964
+      "netto": -0.26173022136596963,
+      "netto_senza_funding_bitcoin": -0.26206764136596966
      },
      "giù": {
       "lordo": 0.28449569136596964,
-      "netto": 0.26153234261596964,
-      "netto_senza_funding_bitcoin": 0.2618398676159696
+      "netto": 0.2589302213659696,
+      "netto_senza_funding_bitcoin": 0.25926764136596964
      }
     },
     "168": {
      "moneta": -0.25954690181785556,
      "bitcoin": 0.045437910089378475,
-     "funding_moneta": -0.0216480925,
-     "funding_bitcoin": 0.0013198562500000004,
-     "funding_stimato": true,
+     "funding_moneta": -0.02405457999999998,
+     "funding_bitcoin": 0.0013835100000000006,
+     "funding_stimato": false,
      "su": {
       "lordo": -0.30498481190723403,
-      "netto": -0.283416863157234,
-      "netto_senza_funding_bitcoin": -0.28473671940723405
+      "netto": -0.2809467219072341,
+      "netto_senza_funding_bitcoin": -0.28233023190723405
      },
      "giù": {
       "lordo": 0.30498481190723403,
-      "netto": 0.280616863157234,
-      "netto_senza_funding_bitcoin": 0.281936719407234
+      "netto": 0.27814672190723405,
+      "netto_senza_funding_bitcoin": 0.27953023190723403
      }
     }
    },
@@ -886,52 +886,52 @@
     "24": {
      "moneta": 0.01590647478723195,
      "bitcoin": -0.002718364803723561,
-     "funding_moneta": 0.00030000000000000003,
-     "funding_bitcoin": 0.00012966124999999997,
-     "funding_stimato": true,
+     "funding_moneta": 0.00024649000000000003,
+     "funding_bitcoin": 0.00016725,
+     "funding_stimato": false,
      "su": {
       "lordo": 0.01862483959095551,
-      "netto": 0.017054500840955514,
-      "netto_senza_funding_bitcoin": 0.01692483959095551
+      "netto": 0.01714559959095551,
+      "netto_senza_funding_bitcoin": 0.016978349590955514
      },
      "giù": {
       "lordo": -0.01862483959095551,
-      "netto": -0.01985450084095551,
-      "netto_senza_funding_bitcoin": -0.019724839590955508
+      "netto": -0.019945599590955508,
+      "netto_senza_funding_bitcoin": -0.01977834959095551
      }
     },
     "72": {
      "moneta": -0.13521099214637355,
      "bitcoin": -0.03811599350096684,
-     "funding_moneta": 0.0006846437500000002,
-     "funding_bitcoin": 0.00035272250000000004,
-     "funding_stimato": true,
+     "funding_moneta": 0.0007599800000000003,
+     "funding_bitcoin": 0.00038106,
+     "funding_stimato": false,
      "su": {
       "lordo": -0.09709499864540672,
-      "netto": -0.09882691989540672,
-      "netto_senza_funding_bitcoin": -0.09917964239540672
+      "netto": -0.09887391864540672,
+      "netto_senza_funding_bitcoin": -0.09925497864540671
      },
      "giù": {
       "lordo": 0.09709499864540672,
-      "netto": 0.09602691989540672,
-      "netto_senza_funding_bitcoin": 0.09637964239540672
+      "netto": 0.09607391864540672,
+      "netto_senza_funding_bitcoin": 0.09645497864540671
      }
     },
     "168": {
      "moneta": -0.0822066712434224,
      "bitcoin": 0.054241151982085345,
-     "funding_moneta": 0.0018846437500000008,
-     "funding_bitcoin": 0.0012536475000000003,
-     "funding_stimato": true,
+     "funding_moneta": 0.001953839999999999,
+     "funding_bitcoin": 0.0013631200000000002,
+     "funding_stimato": false,
      "su": {
       "lordo": -0.13644782322550775,
-      "netto": -0.13847881947550775,
-      "netto_senza_funding_bitcoin": -0.13973246697550776
+      "netto": -0.13843854322550775,
+      "netto_senza_funding_bitcoin": -0.13980166322550777
      },
      "giù": {
       "lordo": 0.13644782322550775,
-      "netto": 0.13567881947550772,
-      "netto_senza_funding_bitcoin": 0.13693246697550773
+      "netto": 0.13563854322550772,
+      "netto_senza_funding_bitcoin": 0.13700166322550775
      }
     }
    },
@@ -956,52 +956,52 @@
     "24": {
      "moneta": 0.11146126173554438,
      "bitcoin": -0.019550353052272818,
-     "funding_moneta": 7.747000000000006e-05,
-     "funding_bitcoin": 6.136999999999999e-05,
-     "funding_stimato": true,
+     "funding_moneta": 5.8859999999999995e-05,
+     "funding_bitcoin": 0.00011737,
+     "funding_stimato": false,
      "su": {
       "lordo": 0.1310116147878172,
-      "netto": 0.1295955147878172,
-      "netto_senza_funding_bitcoin": 0.1295341447878172
+      "netto": 0.1296701247878172,
+      "netto_senza_funding_bitcoin": 0.1295527547878172
      },
      "giù": {
       "lordo": -0.1310116147878172,
-      "netto": -0.13239551478781722,
-      "netto_senza_funding_bitcoin": -0.13233414478781722
+      "netto": -0.13247012478781722,
+      "netto_senza_funding_bitcoin": -0.13235275478781722
      }
     },
     "72": {
      "moneta": -0.02560094761779419,
      "bitcoin": 0.004843965155800767,
-     "funding_moneta": 0.0017601887499999998,
-     "funding_bitcoin": 0.00035272250000000004,
-     "funding_stimato": true,
+     "funding_moneta": 0.0017659499999999994,
+     "funding_bitcoin": 0.00038105999999999996,
+     "funding_stimato": false,
      "su": {
       "lordo": -0.030444912773594957,
-      "netto": -0.03325237902359496,
-      "netto_senza_funding_bitcoin": -0.03360510152359496
+      "netto": -0.033229802773594955,
+      "netto_senza_funding_bitcoin": -0.03361086277359496
      },
      "giù": {
       "lordo": 0.030444912773594957,
-      "netto": 0.030452379023594957,
-      "netto_senza_funding_bitcoin": 0.030805101523594957
+      "netto": 0.030429802773594958,
+      "netto_senza_funding_bitcoin": 0.030810862773594957
      }
     },
     "168": {
      "moneta": 0.09530253575502323,
      "bitcoin": 0.04838644455937158,
-     "funding_moneta": 0.0032043062499999986,
-     "funding_bitcoin": 0.0012289025000000004,
-     "funding_stimato": true,
+     "funding_moneta": 0.002965950000000002,
+     "funding_bitcoin": 0.0013287800000000001,
+     "funding_stimato": false,
      "su": {
       "lordo": 0.046916091195651655,
-      "netto": 0.043540687445651656,
-      "netto_senza_funding_bitcoin": 0.04231178494565166
+      "netto": 0.043878921195651656,
+      "netto_senza_funding_bitcoin": 0.042550141195651654
      },
      "giù": {
       "lordo": -0.046916091195651655,
-      "netto": -0.04634068744565165,
-      "netto_senza_funding_bitcoin": -0.045111784945651656
+      "netto": -0.04667892119565165,
+      "netto_senza_funding_bitcoin": -0.04535014119565165
      }
     }
    },
@@ -1026,52 +1026,52 @@
     "24": {
      "moneta": -0.030361635261895392,
      "bitcoin": -0.019550353052272818,
-     "funding_moneta": -0.010263831250000001,
-     "funding_bitcoin": 6.136999999999999e-05,
-     "funding_stimato": true,
+     "funding_moneta": -0.012622330000000001,
+     "funding_bitcoin": 0.00011737,
+     "funding_stimato": false,
      "su": {
       "lordo": -0.010811282209622575,
-      "netto": -0.0018860809596225742,
-      "netto_senza_funding_bitcoin": -0.001947450959622574
+      "netto": 0.0005284177903774265,
+      "netto_senza_funding_bitcoin": 0.00041104779037742616
      },
      "giù": {
       "lordo": 0.010811282209622575,
-      "netto": -0.0009139190403774262,
-      "netto_senza_funding_bitcoin": -0.0008525490403774264
+      "netto": -0.003328417790377427,
+      "netto_senza_funding_bitcoin": -0.0032110477903774266
      }
     },
     "72": {
      "moneta": -0.00041631831159205657,
      "bitcoin": 0.004843965155800767,
-     "funding_moneta": -0.01653594875,
-     "funding_bitcoin": 0.00035272250000000004,
-     "funding_stimato": true,
+     "funding_moneta": -0.01993896,
+     "funding_bitcoin": 0.00038105999999999996,
+     "funding_stimato": false,
      "su": {
       "lordo": -0.005260283467392823,
-      "netto": 0.010228387782607177,
-      "netto_senza_funding_bitcoin": 0.009875665282607178
+      "netto": 0.013659736532607174,
+      "netto_senza_funding_bitcoin": 0.013278676532607175
      },
      "giù": {
       "lordo": 0.005260283467392823,
-      "netto": -0.013028387782607178,
-      "netto_senza_funding_bitcoin": -0.012675665282607178
+      "netto": -0.016459736532607176,
+      "netto_senza_funding_bitcoin": -0.016078676532607174
      }
     },
     "168": {
      "moneta": -0.021253486238915098,
      "bitcoin": 0.04838644455937158,
-     "funding_moneta": -0.011946120000000005,
-     "funding_bitcoin": 0.0012289025000000004,
-     "funding_stimato": true,
+     "funding_moneta": -0.015182629999999989,
+     "funding_bitcoin": 0.0013287800000000001,
+     "funding_stimato": false,
      "su": {
       "lordo": -0.06963993079828668,
-      "netto": -0.057864908298286666,
-      "netto_senza_funding_bitcoin": -0.05909381079828667
+      "netto": -0.054528520798286684,
+      "netto_senza_funding_bitcoin": -0.055857300798286685
      },
      "giù": {
       "lordo": 0.06963993079828668,
-      "netto": 0.05506490829828667,
-      "netto_senza_funding_bitcoin": 0.05629381079828667
+      "netto": 0.05172852079828669,
+      "netto_senza_funding_bitcoin": 0.05305730079828669
      }
     }
    },
@@ -1096,52 +1096,52 @@
     "24": {
      "moneta": -0.04089026915113869,
      "bitcoin": -0.015002475281166938,
-     "funding_moneta": -0.0005880249999999999,
-     "funding_bitcoin": 6.136999999999999e-05,
-     "funding_stimato": true,
+     "funding_moneta": -0.00041698,
+     "funding_bitcoin": 0.00011737,
+     "funding_stimato": false,
      "su": {
       "lordo": -0.025887793869971754,
-      "netto": -0.02663839886997175,
-      "netto_senza_funding_bitcoin": -0.026699768869971753
+      "netto": -0.026753443869971753,
+      "netto_senza_funding_bitcoin": -0.02687081386997175
      },
      "giù": {
       "lordo": 0.025887793869971754,
-      "netto": 0.023838398869971755,
-      "netto_senza_funding_bitcoin": 0.023899768869971756
+      "netto": 0.023953443869971756,
+      "netto_senza_funding_bitcoin": 0.024070813869971754
      }
     },
     "72": {
      "moneta": 0.005175983436852993,
      "bitcoin": 0.013803576201161905,
-     "funding_moneta": -0.0027576074999999998,
-     "funding_bitcoin": 0.00035272250000000004,
-     "funding_stimato": true,
+     "funding_moneta": -0.0021925300000000003,
+     "funding_bitcoin": 0.00038105999999999996,
+     "funding_stimato": false,
      "su": {
       "lordo": -0.008627592764308911,
-      "netto": -0.006917262764308912,
-      "netto_senza_funding_bitcoin": -0.007269985264308911
+      "netto": -0.007454002764308911,
+      "netto_senza_funding_bitcoin": -0.007835062764308912
      },
      "giù": {
       "lordo": 0.008627592764308911,
-      "netto": 0.004117262764308911,
-      "netto_senza_funding_bitcoin": 0.004469985264308911
+      "netto": 0.00465400276430891,
+      "netto_senza_funding_bitcoin": 0.005035062764308911
      }
     },
     "168": {
      "moneta": -0.03329503105590059,
      "bitcoin": 0.059799540188976597,
-     "funding_moneta": -0.0031583687500000013,
-     "funding_bitcoin": 0.0012289025000000004,
-     "funding_stimato": true,
+     "funding_moneta": -0.002272620000000001,
+     "funding_bitcoin": 0.0013287800000000001,
+     "funding_stimato": false,
      "su": {
       "lordo": -0.09309457124487719,
-      "netto": -0.09010729999487718,
-      "netto_senza_funding_bitcoin": -0.09133620249487719
+      "netto": -0.09089317124487718,
+      "netto_senza_funding_bitcoin": -0.09222195124487718
      },
      "giù": {
       "lordo": 0.09309457124487719,
-      "netto": 0.08730729999487719,
-      "netto_senza_funding_bitcoin": 0.08853620249487719
+      "netto": 0.08809317124487719,
+      "netto_senza_funding_bitcoin": 0.08942195124487719
      }
     }
    },
@@ -1166,52 +1166,52 @@
     "24": {
      "moneta": 0.01631701631701632,
      "bitcoin": -0.015002475281166938,
-     "funding_moneta": -0.00247155875,
-     "funding_bitcoin": 6.136999999999999e-05,
-     "funding_stimato": true,
+     "funding_moneta": -0.00178654,
+     "funding_bitcoin": 0.00011737,
+     "funding_stimato": false,
      "su": {
       "lordo": 0.03131949159818326,
-      "netto": 0.032452420348183256,
-      "netto_senza_funding_bitcoin": 0.03239105034818326
+      "netto": 0.03182340159818326,
+      "netto_senza_funding_bitcoin": 0.03170603159818326
      },
      "giù": {
       "lordo": -0.03131949159818326,
-      "netto": -0.03525242034818325,
-      "netto_senza_funding_bitcoin": -0.035191050348183255
+      "netto": -0.03462340159818326,
+      "netto_senza_funding_bitcoin": -0.03450603159818326
      }
     },
     "72": {
      "moneta": -0.10044500953591873,
      "bitcoin": 0.013803576201161905,
-     "funding_moneta": -0.0030449125,
-     "funding_bitcoin": 0.00035272250000000004,
-     "funding_stimato": true,
+     "funding_moneta": -0.00196752,
+     "funding_bitcoin": 0.00038105999999999996,
+     "funding_stimato": false,
      "su": {
       "lordo": -0.11424858573708063,
-      "netto": -0.11225095073708063,
-      "netto_senza_funding_bitcoin": -0.11260367323708063
+      "netto": -0.11330000573708063,
+      "netto_senza_funding_bitcoin": -0.11368106573708063
      },
      "giù": {
       "lordo": 0.11424858573708063,
-      "netto": 0.10945095073708064,
-      "netto_senza_funding_bitcoin": 0.10980367323708064
+      "netto": 0.11050000573708063,
+      "netto_senza_funding_bitcoin": 0.11088106573708063
      }
     },
     "168": {
      "moneta": -0.09599491417673245,
      "bitcoin": 0.059799540188976597,
-     "funding_moneta": -0.00340773875,
-     "funding_bitcoin": 0.0012289025000000004,
-     "funding_stimato": true,
+     "funding_moneta": -0.00151179,
+     "funding_bitcoin": 0.0013287800000000001,
+     "funding_stimato": false,
      "su": {
       "lordo": -0.15579445436570905,
-      "netto": -0.15255781311570907,
-      "netto_senza_funding_bitcoin": -0.15378671561570906
+      "netto": -0.15435388436570907,
+      "netto_senza_funding_bitcoin": -0.15568266436570904
      },
      "giù": {
       "lordo": 0.15579445436570905,
-      "netto": 0.14975781311570904,
-      "netto_senza_funding_bitcoin": 0.15098671561570903
+      "netto": 0.15155388436570905,
+      "netto_senza_funding_bitcoin": 0.15288266436570902
      }
     }
    },
@@ -1236,52 +1236,52 @@
     "24": {
      "moneta": -0.277593207825766,
      "bitcoin": -0.012302452160708133,
-     "funding_moneta": 0.0003,
-     "funding_bitcoin": 6.136999999999999e-05,
-     "funding_stimato": true,
+     "funding_moneta": 0.00030000000000000003,
+     "funding_bitcoin": 0.00011737,
+     "funding_stimato": false,
      "su": {
       "lordo": -0.2652907556650579,
-      "netto": -0.2669293856650579,
+      "netto": -0.2668733856650579,
       "netto_senza_funding_bitcoin": -0.2669907556650579
      },
      "giù": {
       "lordo": 0.2652907556650579,
-      "netto": 0.2641293856650579,
+      "netto": 0.2640733856650579,
       "netto_senza_funding_bitcoin": 0.2641907556650579
      }
     },
     "72": {
      "moneta": -0.2990033222591363,
      "bitcoin": 0.019282480971663407,
-     "funding_moneta": 0.0016189025000000001,
-     "funding_bitcoin": 0.00035272250000000004,
-     "funding_stimato": true,
+     "funding_moneta": 0.0017651400000000001,
+     "funding_bitcoin": 0.00038105999999999996,
+     "funding_stimato": false,
      "su": {
       "lordo": -0.3182858032307997,
-      "netto": -0.3209519832307997,
-      "netto_senza_funding_bitcoin": -0.3213047057307997
+      "netto": -0.3210698832307997,
+      "netto_senza_funding_bitcoin": -0.3214509432307997
      },
      "giù": {
       "lordo": 0.3182858032307997,
-      "netto": 0.3181519832307997,
-      "netto_senza_funding_bitcoin": 0.3185047057307997
+      "netto": 0.3182698832307997,
+      "netto_senza_funding_bitcoin": 0.3186509432307997
      }
     },
     "168": {
      "moneta": -0.2734034699150979,
      "bitcoin": 0.06550966134734493,
-     "funding_moneta": 0.003958836249999998,
-     "funding_bitcoin": 0.0012289025000000004,
-     "funding_stimato": true,
+     "funding_moneta": 0.0034822300000000024,
+     "funding_bitcoin": 0.0013287800000000001,
+     "funding_stimato": false,
      "su": {
       "lordo": -0.3389131312624428,
-      "netto": -0.34304306501244286,
-      "netto_senza_funding_bitcoin": -0.3442719675124428
+      "netto": -0.34246658126244284,
+      "netto_senza_funding_bitcoin": -0.3437953612624428
      },
      "giù": {
       "lordo": 0.3389131312624428,
-      "netto": 0.34024306501244284,
-      "netto_senza_funding_bitcoin": 0.3414719675124428
+      "netto": 0.3396665812624428,
+      "netto_senza_funding_bitcoin": 0.3409953612624428
      }
     }
    },
@@ -1306,52 +1306,52 @@
     "24": {
      "moneta": -0.15528455284552845,
      "bitcoin": -0.0003753439141812587,
-     "funding_moneta": 0.00194854125,
-     "funding_bitcoin": 0.00012962375000000003,
-     "funding_stimato": true,
+     "funding_moneta": 0.0004565900000000001,
+     "funding_bitcoin": 6.803000000000001e-05,
+     "funding_stimato": false,
      "su": {
       "lordo": -0.1549092089313472,
-      "netto": -0.1581281264313472,
-      "netto_senza_funding_bitcoin": -0.1582577501813472
+      "netto": -0.1566977689313472,
+      "netto_senza_funding_bitcoin": -0.1567657989313472
      },
      "giù": {
       "lordo": 0.1549092089313472,
-      "netto": 0.15532812643134716,
-      "netto_senza_funding_bitcoin": 0.15545775018134717
+      "netto": 0.15389776893134718,
+      "netto_senza_funding_bitcoin": 0.15396579893134718
      }
     },
     "72": {
      "moneta": 0.0911924119241192,
      "bitcoin": 0.07541056284089098,
-     "funding_moneta": 0.004033802499999999,
-     "funding_bitcoin": 0.0006852787499999999,
-     "funding_stimato": true,
+     "funding_moneta": 0.00228508,
+     "funding_bitcoin": 0.0006466600000000001,
+     "funding_stimato": false,
      "su": {
       "lordo": 0.015781849083228217,
-      "netto": 0.011033325333228216,
-      "netto_senza_funding_bitcoin": 0.010348046583228217
+      "netto": 0.012743429083228217,
+      "netto_senza_funding_bitcoin": 0.012096769083228216
      },
      "giù": {
       "lordo": -0.015781849083228217,
-      "netto": -0.013833325333228216,
-      "netto_senza_funding_bitcoin": -0.013148046583228216
+      "netto": -0.015543429083228215,
+      "netto_senza_funding_bitcoin": -0.014896769083228215
      }
     },
     "168": {
      "moneta": 0.6119241192411924,
      "bitcoin": 0.07640945463601212,
-     "funding_moneta": 0.0082313975,
-     "funding_bitcoin": 0.0012536887500000005,
-     "funding_stimato": true,
+     "funding_moneta": 0.005894509999999998,
+     "funding_bitcoin": 0.00128791,
+     "funding_stimato": false,
      "su": {
       "lordo": 0.5355146646051803,
-      "netto": 0.5271369558551803,
-      "netto_senza_funding_bitcoin": 0.5258832671051803
+      "netto": 0.5295080646051803,
+      "netto_senza_funding_bitcoin": 0.5282201546051803
      },
      "giù": {
       "lordo": -0.5355146646051803,
-      "netto": -0.5299369558551802,
-      "netto_senza_funding_bitcoin": -0.5286832671051802
+      "netto": -0.5323080646051802,
+      "netto_senza_funding_bitcoin": -0.5310201546051803
      }
     }
    },
@@ -1390,52 +1390,52 @@
     "24": {
      "moneta": -0.034782608695652084,
      "bitcoin": 0.004262918627750301,
-     "funding_moneta": -4.4933750000000024e-05,
-     "funding_bitcoin": 0.00021802625000000005,
-     "funding_stimato": true,
+     "funding_moneta": -3.638e-05,
+     "funding_bitcoin": 0.00010663,
+     "funding_stimato": false,
      "su": {
       "lordo": -0.039045527323402385,
-      "netto": -0.040182567323402384,
-      "netto_senza_funding_bitcoin": -0.04040059357340239
+      "netto": -0.040302517323402384,
+      "netto_senza_funding_bitcoin": -0.04040914732340238
      },
      "giù": {
       "lordo": 0.039045527323402385,
-      "netto": 0.03738256732340239,
-      "netto_senza_funding_bitcoin": 0.03760059357340239
+      "netto": 0.03750251732340239,
+      "netto_senza_funding_bitcoin": 0.037609147323402384
      }
     },
     "72": {
      "moneta": 0.041300666666666874,
      "bitcoin": 0.10535562596010428,
-     "funding_moneta": -0.00081113125,
-     "funding_bitcoin": 0.0007699512500000001,
-     "funding_stimato": true,
+     "funding_moneta": -6.851999999999997e-05,
+     "funding_bitcoin": 0.0007022300000000001,
+     "funding_stimato": false,
      "su": {
       "lordo": -0.06405495929343741,
-      "netto": -0.06387387679343741,
-      "netto_senza_funding_bitcoin": -0.0646438280434374
+      "netto": -0.0646842092934374,
+      "netto_senza_funding_bitcoin": -0.0653864392934374
      },
      "giù": {
       "lordo": 0.06405495929343741,
-      "netto": 0.06107387679343741,
-      "netto_senza_funding_bitcoin": 0.06184382804343741
+      "netto": 0.06188420929343741,
+      "netto_senza_funding_bitcoin": 0.06258643929343741
      }
     },
     "168": {
      "moneta": -0.06173913043478252,
      "bitcoin": 0.08341229691495777,
-     "funding_moneta": -0.0016160462499999995,
-     "funding_bitcoin": 0.0013038650000000004,
-     "funding_stimato": true,
+     "funding_moneta": -0.00017796999999999998,
+     "funding_bitcoin": 0.00128341,
+     "funding_stimato": false,
      "su": {
       "lordo": -0.1451514273497403,
-      "netto": -0.14363151609974031,
-      "netto_senza_funding_bitcoin": -0.1449353810997403
+      "netto": -0.1450900473497403,
+      "netto_senza_funding_bitcoin": -0.1463734573497403
      },
      "giù": {
       "lordo": 0.1451514273497403,
-      "netto": 0.1408315160997403,
-      "netto_senza_funding_bitcoin": 0.14213538109974028
+      "netto": 0.14229004734974027,
+      "netto_senza_funding_bitcoin": 0.14357345734974028
      }
     }
    },
@@ -1474,52 +1474,52 @@
     "24": {
      "moneta": -0.14932885906040272,
      "bitcoin": 0.047693755186998255,
-     "funding_moneta": 0.008710227499999999,
-     "funding_bitcoin": 0.00027573750000000003,
-     "funding_stimato": true,
+     "funding_moneta": 0.00887693,
+     "funding_bitcoin": 0.00021568,
+     "funding_stimato": false,
      "su": {
       "lordo": -0.19702261424740097,
-      "netto": -0.20685710424740097,
-      "netto_senza_funding_bitcoin": -0.207132841747401
+      "netto": -0.207083864247401,
+      "netto_senza_funding_bitcoin": -0.207299544247401
      },
      "giù": {
       "lordo": 0.19702261424740097,
-      "netto": 0.20405710424740095,
-      "netto_senza_funding_bitcoin": 0.20433284174740096
+      "netto": 0.20428386424740097,
+      "netto_senza_funding_bitcoin": 0.20449954424740097
      }
     },
     "72": {
      "moneta": -0.05486577181208052,
      "bitcoin": 0.0991060273087967,
-     "funding_moneta": 0.027394086249999998,
-     "funding_bitcoin": 0.0007867750000000002,
-     "funding_stimato": true,
+     "funding_moneta": 0.027883949999999998,
+     "funding_bitcoin": 0.0007696900000000001,
+     "funding_stimato": false,
      "su": {
       "lordo": -0.15397179912087722,
-      "netto": -0.18197911037087722,
-      "netto_senza_funding_bitcoin": -0.18276588537087723
+      "netto": -0.18248605912087723,
+      "netto_senza_funding_bitcoin": -0.18325574912087722
      },
      "giù": {
       "lordo": 0.15397179912087722,
-      "netto": 0.1791791103708772,
-      "netto_senza_funding_bitcoin": 0.1799658853708772
+      "netto": 0.1796860591208772,
+      "netto_senza_funding_bitcoin": 0.1804557491208772
      }
     },
     "168": {
      "moneta": -0.08489932885906026,
      "bitcoin": 0.08605424213240553,
-     "funding_moneta": 0.0523465375,
-     "funding_bitcoin": 0.0013100450000000006,
-     "funding_stimato": true,
+     "funding_moneta": 0.051699779999999994,
+     "funding_bitcoin": 0.00135067,
+     "funding_stimato": false,
      "su": {
       "lordo": -0.1709535709914658,
-      "netto": -0.2233900634914658,
-      "netto_senza_funding_bitcoin": -0.22470010849146582
+      "netto": -0.2227026809914658,
+      "netto_senza_funding_bitcoin": -0.2240533509914658
      },
      "giù": {
       "lordo": 0.1709535709914658,
-      "netto": 0.2205900634914658,
-      "netto_senza_funding_bitcoin": 0.2219001084914658
+      "netto": 0.2199026809914658,
+      "netto_senza_funding_bitcoin": 0.22125335099146579
      }
     }
    },
@@ -1544,52 +1544,52 @@
     "24": {
      "moneta": 0.019356227994953512,
      "bitcoin": 0.05138602569103368,
-     "funding_moneta": 8.26249999999999e-06,
-     "funding_bitcoin": 0.00027573750000000003,
-     "funding_stimato": true,
+     "funding_moneta": -0.00015076,
+     "funding_bitcoin": 0.00021568,
+     "funding_stimato": false,
      "su": {
       "lordo": -0.032029797696080164,
-      "netto": -0.03316232269608016,
-      "netto_senza_funding_bitcoin": -0.033438060196080165
+      "netto": -0.03306335769608016,
+      "netto_senza_funding_bitcoin": -0.03327903769608016
      },
      "giù": {
       "lordo": 0.032029797696080164,
-      "netto": 0.030362322696080166,
-      "netto_senza_funding_bitcoin": 0.030638060196080168
+      "netto": 0.030263357696080167,
+      "netto_senza_funding_bitcoin": 0.030479037696080166
      }
     },
     "72": {
      "moneta": 0.08407095078452564,
      "bitcoin": 0.1090068623092213,
-     "funding_moneta": 0.00020390750000000006,
-     "funding_bitcoin": 0.0007867750000000002,
-     "funding_stimato": true,
+     "funding_moneta": 0.00014892000000000003,
+     "funding_bitcoin": 0.0007696900000000001,
+     "funding_stimato": false,
      "su": {
       "lordo": -0.024935911524695653,
-      "netto": -0.02575304402469565,
-      "netto_senza_funding_bitcoin": -0.02653981902469565
+      "netto": -0.025715141524695652,
+      "netto_senza_funding_bitcoin": -0.026484831524695652
      },
      "giù": {
       "lordo": 0.024935911524695653,
-      "netto": 0.022953044024695654,
-      "netto_senza_funding_bitcoin": 0.023739819024695654
+      "netto": 0.022915141524695655,
+      "netto_senza_funding_bitcoin": 0.023684831524695655
      }
     },
     "168": {
      "moneta": 0.04083929641454587,
      "bitcoin": 0.09443196997182501,
-     "funding_moneta": 0.0008226975000000002,
-     "funding_bitcoin": 0.0013100450000000006,
-     "funding_stimato": true,
+     "funding_moneta": 0.00060481,
+     "funding_bitcoin": 0.00135067,
+     "funding_stimato": false,
      "su": {
       "lordo": -0.05359267355727915,
-      "netto": -0.054505326057279146,
-      "netto_senza_funding_bitcoin": -0.05581537105727914
+      "netto": -0.054246813557279144,
+      "netto_senza_funding_bitcoin": -0.05559748355727914
      },
      "giù": {
       "lordo": 0.05359267355727915,
-      "netto": 0.05170532605727915,
-      "netto_senza_funding_bitcoin": 0.053015371057279145
+      "netto": 0.05144681355727915,
+      "netto_senza_funding_bitcoin": 0.052797483557279146
      }
     }
    },
@@ -1628,52 +1628,52 @@
     "24": {
      "moneta": 0.022321428571428603,
      "bitcoin": 0.05539271620940811,
-     "funding_moneta": 0.00019813874999999998,
-     "funding_bitcoin": 0.00027573750000000003,
-     "funding_stimato": true,
+     "funding_moneta": -0.00013527000000000002,
+     "funding_bitcoin": 0.00021568,
+     "funding_stimato": false,
      "su": {
       "lordo": -0.03307128763797951,
-      "netto": -0.03439368888797951,
-      "netto_senza_funding_bitcoin": -0.034669426387979506
+      "netto": -0.0341203376379795,
+      "netto_senza_funding_bitcoin": -0.034336017637979506
      },
      "giù": {
       "lordo": 0.03307128763797951,
-      "netto": 0.03159368888797951,
-      "netto_senza_funding_bitcoin": 0.03186942638797951
+      "netto": 0.031320337637979506,
+      "netto_senza_funding_bitcoin": 0.03153601763797951
      }
     },
     "72": {
      "moneta": 0.07078372847011138,
      "bitcoin": 0.10852483749869268,
-     "funding_moneta": 0.00033745,
-     "funding_bitcoin": 0.0007867750000000002,
-     "funding_stimato": true,
+     "funding_moneta": 8.152999999999999e-05,
+     "funding_bitcoin": 0.0007696900000000001,
+     "funding_stimato": false,
      "su": {
       "lordo": -0.0377411090285813,
-      "netto": -0.0386917840285813,
-      "netto_senza_funding_bitcoin": -0.0394785590285813
+      "netto": -0.0384529490285813,
+      "netto_senza_funding_bitcoin": -0.0392226390285813
      },
      "giù": {
       "lordo": 0.0377411090285813,
-      "netto": 0.0358917840285813,
-      "netto_senza_funding_bitcoin": 0.0366785590285813
+      "netto": 0.0356529490285813,
+      "netto_senza_funding_bitcoin": 0.036422639028581304
      }
     },
     "168": {
      "moneta": 0.005853171225937093,
      "bitcoin": 0.07909464368208718,
-     "funding_moneta": 0.0010372500000000002,
-     "funding_bitcoin": 0.0013100450000000006,
-     "funding_stimato": true,
+     "funding_moneta": 0.0007591900000000003,
+     "funding_bitcoin": 0.00135067,
+     "funding_stimato": false,
      "su": {
       "lordo": -0.07324147245615009,
-      "netto": -0.07436867745615008,
-      "netto_senza_funding_bitcoin": -0.0756787224561501
+      "netto": -0.07404999245615008,
+      "netto_senza_funding_bitcoin": -0.0754006624561501
      },
      "giù": {
       "lordo": 0.07324147245615009,
-      "netto": 0.07156867745615009,
-      "netto_senza_funding_bitcoin": 0.0728787224561501
+      "netto": 0.07124999245615009,
+      "netto_senza_funding_bitcoin": 0.0726006624561501
      }
     }
    },
@@ -1698,52 +1698,52 @@
     "24": {
      "moneta": 0.06136724433884577,
      "bitcoin": 0.05539271620940811,
-     "funding_moneta": -0.0007843025,
-     "funding_bitcoin": 0.00027573750000000003,
-     "funding_stimato": true,
+     "funding_moneta": -0.00060429,
+     "funding_bitcoin": 0.00021568,
+     "funding_stimato": false,
      "su": {
       "lordo": 0.005974528129437662,
-      "netto": 0.0056345681294376615,
-      "netto_senza_funding_bitcoin": 0.005358830629437662
+      "netto": 0.005394498129437661,
+      "netto_senza_funding_bitcoin": 0.005178818129437662
      },
      "giù": {
       "lordo": -0.005974528129437662,
-      "netto": -0.008434568129437662,
-      "netto_senza_funding_bitcoin": -0.008158830629437662
+      "netto": -0.008194498129437662,
+      "netto_senza_funding_bitcoin": -0.007978818129437662
      }
     },
     "72": {
      "moneta": 0.13098503044802157,
      "bitcoin": 0.10852483749869268,
-     "funding_moneta": -0.00038376499999999983,
-     "funding_bitcoin": 0.0007867750000000002,
-     "funding_stimato": true,
+     "funding_moneta": -4.28999999999992e-06,
+     "funding_bitcoin": 0.0007696900000000001,
+     "funding_stimato": false,
      "su": {
       "lordo": 0.022460192949328883,
-      "netto": 0.022230732949328886,
-      "netto_senza_funding_bitcoin": 0.021443957949328886
+      "netto": 0.021834172949328885,
+      "netto_senza_funding_bitcoin": 0.021064482949328885
      },
      "giù": {
       "lordo": -0.022460192949328883,
-      "netto": -0.025030732949328883,
-      "netto_senza_funding_bitcoin": -0.024243957949328883
+      "netto": -0.024634172949328882,
+      "netto_senza_funding_bitcoin": -0.023864482949328882
      }
     },
     "168": {
      "moneta": 0.04906669415481946,
      "bitcoin": 0.07909464368208718,
-     "funding_moneta": 0.00012768250000000012,
-     "funding_bitcoin": 0.0013100450000000006,
-     "funding_stimato": true,
+     "funding_moneta": 0.0003304600000000001,
+     "funding_bitcoin": 0.00135067,
+     "funding_stimato": false,
      "su": {
       "lordo": -0.030027949527267728,
-      "netto": -0.030245587027267727,
-      "netto_senza_funding_bitcoin": -0.03155563202726772
+      "netto": -0.030407739527267726,
+      "netto_senza_funding_bitcoin": -0.031758409527267724
      },
      "giù": {
       "lordo": 0.030027949527267728,
-      "netto": 0.02744558702726773,
-      "netto_senza_funding_bitcoin": 0.02875563202726773
+      "netto": 0.02760773952726773,
+      "netto_senza_funding_bitcoin": 0.02895840952726773
      }
     }
    },
@@ -1769,51 +1769,51 @@
      "moneta": 0.07776827831279465,
      "bitcoin": -0.0025630473604172366,
      "funding_moneta": 0.00030000000000000003,
-     "funding_bitcoin": 0.000255655,
-     "funding_stimato": true,
+     "funding_bitcoin": 0.00030000000000000003,
+     "funding_stimato": false,
      "su": {
       "lordo": 0.08033132567321188,
-      "netto": 0.07888698067321188,
+      "netto": 0.07893132567321189,
       "netto_senza_funding_bitcoin": 0.07863132567321189
      },
      "giù": {
       "lordo": -0.08033132567321188,
-      "netto": -0.08168698067321188,
+      "netto": -0.08173132567321188,
       "netto_senza_funding_bitcoin": -0.08143132567321189
      }
     },
     "72": {
      "moneta": 0.18670989067880495,
      "bitcoin": 0.05878141818405158,
-     "funding_moneta": 0.0009000000000000002,
-     "funding_bitcoin": 0.0007333300000000001,
-     "funding_stimato": true,
+     "funding_moneta": 0.0007908000000000002,
+     "funding_bitcoin": 0.0007738300000000001,
+     "funding_stimato": false,
      "su": {
       "lordo": 0.12792847249475336,
-      "netto": 0.12636180249475334,
-      "netto_senza_funding_bitcoin": 0.12562847249475334
+      "netto": 0.12651150249475335,
+      "netto_senza_funding_bitcoin": 0.12573767249475334
      },
      "giù": {
       "lordo": -0.12792847249475336,
-      "netto": -0.12916180249475337,
-      "netto_senza_funding_bitcoin": -0.12842847249475337
+      "netto": -0.12931150249475337,
+      "netto_senza_funding_bitcoin": -0.12853767249475337
      }
     },
     "168": {
      "moneta": 0.1668400368510421,
      "bitcoin": 0.019970813679869748,
-     "funding_moneta": 0.0016777587500000006,
-     "funding_bitcoin": 0.00110651125,
-     "funding_stimato": true,
+     "funding_moneta": 0.0017044699999999992,
+     "funding_bitcoin": 0.0013096400000000004,
+     "funding_stimato": false,
      "su": {
       "lordo": 0.14686922317117235,
-      "netto": 0.14489797567117232,
-      "netto_senza_funding_bitcoin": 0.14379146442117233
+      "netto": 0.14507439317117232,
+      "netto_senza_funding_bitcoin": 0.14376475317117235
      },
      "giù": {
       "lordo": -0.14686922317117235,
-      "netto": -0.14769797567117235,
-      "netto_senza_funding_bitcoin": -0.14659146442117235
+      "netto": -0.14787439317117235,
+      "netto_senza_funding_bitcoin": -0.14656475317117237
      }
     }
    },
@@ -1838,52 +1838,52 @@
     "24": {
      "moneta": 0.011484266981120372,
      "bitcoin": 0.013367763198409932,
-     "funding_moneta": 6.010000000000032e-06,
-     "funding_bitcoin": 0.000255655,
-     "funding_stimato": true,
+     "funding_moneta": 9.376e-05,
+     "funding_bitcoin": 0.00030000000000000003,
+     "funding_stimato": false,
      "su": {
       "lordo": -0.0018834962172895597,
-      "netto": -0.00303385121728956,
-      "netto_senza_funding_bitcoin": -0.00328950621728956
+      "netto": -0.00307725621728956,
+      "netto_senza_funding_bitcoin": -0.00337725621728956
      },
      "giù": {
       "lordo": 0.0018834962172895597,
-      "netto": 0.0002338512172895598,
-      "netto_senza_funding_bitcoin": 0.0004895062172895598
+      "netto": 0.00027725621728955975,
+      "netto_senza_funding_bitcoin": 0.0005772562172895598
      }
     },
     "72": {
      "moneta": 0.011534635789753445,
      "bitcoin": 0.040032833815238034,
-     "funding_moneta": 0.00012179125000000003,
-     "funding_bitcoin": 0.0007333300000000001,
-     "funding_stimato": true,
+     "funding_moneta": 0.00027072,
+     "funding_bitcoin": 0.0007738300000000001,
+     "funding_stimato": false,
      "su": {
       "lordo": -0.02849819802548459,
-      "netto": -0.029286659275484586,
-      "netto_senza_funding_bitcoin": -0.030019989275484587
+      "netto": -0.029395088025484586,
+      "netto_senza_funding_bitcoin": -0.030168918025484586
      },
      "giù": {
       "lordo": 0.02849819802548459,
-      "netto": 0.02648665927548459,
-      "netto_senza_funding_bitcoin": 0.02721998927548459
+      "netto": 0.02659508802548459,
+      "netto_senza_funding_bitcoin": 0.02736891802548459
      }
     },
     "168": {
      "moneta": -0.015843490894230317,
      "bitcoin": 0.033316415698149804,
-     "funding_moneta": -0.0006141737499999998,
-     "funding_bitcoin": 0.00110651125,
-     "funding_stimato": true,
+     "funding_moneta": -0.0005856799999999999,
+     "funding_bitcoin": 0.0013096400000000004,
+     "funding_stimato": false,
      "su": {
       "lordo": -0.04915990659238012,
-      "netto": -0.04883922159238012,
-      "netto_senza_funding_bitcoin": -0.04994573284238012
+      "netto": -0.04866458659238012,
+      "netto_senza_funding_bitcoin": -0.04997422659238012
      },
      "giù": {
       "lordo": 0.04915990659238012,
-      "netto": 0.04603922159238012,
-      "netto_senza_funding_bitcoin": 0.04714573284238012
+      "netto": 0.04586458659238012,
+      "netto_senza_funding_bitcoin": 0.047174226592380124
      }
     }
    },
@@ -1908,52 +1908,52 @@
     "24": {
      "moneta": 0.13316623765794233,
      "bitcoin": 0.02289192537786411,
-     "funding_moneta": -0.18862847625,
-     "funding_bitcoin": 0.0003,
-     "funding_stimato": true,
+     "funding_moneta": -0.20525307999999998,
+     "funding_bitcoin": 0.00029560000000000003,
+     "funding_stimato": false,
      "su": {
       "lordo": 0.11027431228007822,
-      "netto": 0.29780278853007824,
-      "netto_senza_funding_bitcoin": 0.2975027885300782
+      "netto": 0.3144229922800782,
+      "netto_senza_funding_bitcoin": 0.3141273922800782
      },
      "giù": {
       "lordo": -0.11027431228007822,
-      "netto": -0.3006027885300782,
-      "netto_senza_funding_bitcoin": -0.30030278853007825
+      "netto": -0.3172229922800782,
+      "netto_senza_funding_bitcoin": -0.3169273922800782
      }
     },
     "72": {
      "moneta": -0.15286890348577065,
      "bitcoin": 0.035411667881448894,
-     "funding_moneta": -0.25482574,
-     "funding_bitcoin": 0.00075667625,
-     "funding_stimato": true,
+     "funding_moneta": -0.27375594,
+     "funding_bitcoin": 0.0007630600000000002,
+     "funding_stimato": false,
      "su": {
       "lordo": -0.18828057136721954,
-      "netto": 0.06590184488278045,
-      "netto_senza_funding_bitcoin": 0.06514516863278047
+      "netto": 0.0848384286327804,
+      "netto_senza_funding_bitcoin": 0.08407536863278042
      },
      "giù": {
       "lordo": 0.18828057136721954,
-      "netto": -0.06870184488278047,
-      "netto_senza_funding_bitcoin": -0.0679451686327805
+      "netto": -0.08763842863278043,
+      "netto_senza_funding_bitcoin": -0.08687536863278045
      }
     },
     "168": {
      "moneta": -0.155816471671276,
      "bitcoin": 0.03160774073101069,
-     "funding_moneta": -0.31798571375,
-     "funding_bitcoin": 0.00115085625,
-     "funding_stimato": true,
+     "funding_moneta": -0.3333667099999995,
+     "funding_bitcoin": 0.0013096400000000004,
+     "funding_stimato": false,
      "su": {
       "lordo": -0.18742421240228668,
-      "netto": 0.1303123575977133,
-      "netto_senza_funding_bitcoin": 0.12916150134771331
+      "netto": 0.14585213759771282,
+      "netto_senza_funding_bitcoin": 0.14454249759771282
      },
      "giù": {
       "lordo": 0.18742421240228668,
-      "netto": -0.13311235759771334,
-      "netto_senza_funding_bitcoin": -0.13196150134771334
+      "netto": -0.14865213759771284,
+      "netto_senza_funding_bitcoin": -0.14734249759771284
      }
     }
    },
@@ -1979,50 +1979,50 @@
      "moneta": 0.02002174908424914,
      "bitcoin": 0.02289192537786411,
      "funding_moneta": 0.00030000000000000003,
-     "funding_bitcoin": 0.0003,
-     "funding_stimato": true,
+     "funding_bitcoin": 0.00029560000000000003,
+     "funding_stimato": false,
      "su": {
       "lordo": -0.0028701762936149677,
-      "netto": -0.004270176293614968,
+      "netto": -0.004274576293614968,
       "netto_senza_funding_bitcoin": -0.004570176293614968
      },
      "giù": {
       "lordo": 0.0028701762936149677,
-      "netto": 0.0014701762936149677,
+      "netto": 0.0014745762936149679,
       "netto_senza_funding_bitcoin": 0.0017701762936149679
      }
     },
     "72": {
      "moneta": -0.015338827838827784,
      "bitcoin": 0.035411667881448894,
-     "funding_moneta": 0.0009000000000000002,
-     "funding_bitcoin": 0.00075667625,
-     "funding_stimato": true,
+     "funding_moneta": 0.0009000000000000003,
+     "funding_bitcoin": 0.0007630600000000002,
+     "funding_stimato": false,
      "su": {
       "lordo": -0.05075049572027668,
-      "netto": -0.05229381947027668,
+      "netto": -0.05228743572027668,
       "netto_senza_funding_bitcoin": -0.053050495720276675
      },
      "giù": {
       "lordo": 0.05075049572027668,
-      "netto": 0.04949381947027668,
+      "netto": 0.04948743572027668,
       "netto_senza_funding_bitcoin": 0.05025049572027668
      }
     },
     "168": {
      "moneta": 0.015603250915750877,
      "bitcoin": 0.03160774073101069,
-     "funding_moneta": 0.0021000000000000003,
-     "funding_bitcoin": 0.00115085625,
-     "funding_stimato": true,
+     "funding_moneta": 0.002099999999999999,
+     "funding_bitcoin": 0.0013096400000000004,
+     "funding_stimato": false,
      "su": {
       "lordo": -0.016004489815259815,
-      "netto": -0.018353633565259812,
-      "netto_senza_funding_bitcoin": -0.019504489815259814
+      "netto": -0.01819484981525981,
+      "netto_senza_funding_bitcoin": -0.01950448981525981
      },
      "giù": {
       "lordo": 0.016004489815259815,
-      "netto": 0.015553633565259815,
+      "netto": 0.015394849815259813,
       "netto_senza_funding_bitcoin": 0.016704489815259814
      }
     }
@@ -2048,38 +2048,54 @@
     "24": {
      "moneta": 0.004481940416556807,
      "bitcoin": 0.05176758138441495,
-     "funding_moneta": -0.0004612899999999999,
-     "funding_bitcoin": 0.0002553825,
-     "funding_stimato": true,
+     "funding_moneta": -0.00066436,
+     "funding_bitcoin": 0.00025401,
+     "funding_stimato": false,
      "su": {
       "lordo": -0.047285640967858145,
-      "netto": -0.04796896846785814,
-      "netto_senza_funding_bitcoin": -0.04822435096785814
+      "netto": -0.04776727096785814,
+      "netto_senza_funding_bitcoin": -0.04802128096785814
      },
      "giù": {
       "lordo": 0.047285640967858145,
-      "netto": 0.045168968467858145,
-      "netto_senza_funding_bitcoin": 0.04542435096785814
+      "netto": 0.044967270967858144,
+      "netto_senza_funding_bitcoin": 0.04522128096785814
      }
     },
     "72": {
      "moneta": -0.016214078565779166,
      "bitcoin": 0.04601356020051539,
-     "funding_moneta": -0.00177754125,
-     "funding_bitcoin": 0.000620525,
-     "funding_stimato": true,
+     "funding_moneta": -0.0018607699999999999,
+     "funding_bitcoin": 0.0006477200000000001,
+     "funding_stimato": false,
      "su": {
       "lordo": -0.06222763876629456,
-      "netto": -0.06122957251629456,
-      "netto_senza_funding_bitcoin": -0.061850097516294555
+      "netto": -0.061119148766294554,
+      "netto_senza_funding_bitcoin": -0.06176686876629456
      },
      "giù": {
       "lordo": 0.06222763876629456,
-      "netto": 0.05842957251629456,
-      "netto_senza_funding_bitcoin": 0.05905009751629456
+      "netto": 0.05831914876629456,
+      "netto_senza_funding_bitcoin": 0.05896686876629456
      }
     },
-    "168": null
+    "168": {
+     "moneta": 0.024387028737147265,
+     "bitcoin": 0.07982651437675625,
+     "funding_moneta": -0.0026160499999999995,
+     "funding_bitcoin": 0.00127024,
+     "funding_stimato": false,
+     "su": {
+      "lordo": -0.05543948563960899,
+      "netto": -0.052953195639608985,
+      "netto_senza_funding_bitcoin": -0.054223435639608984
+     },
+     "giù": {
+      "lordo": 0.05543948563960899,
+      "netto": 0.05015319563960899,
+      "netto_senza_funding_bitcoin": 0.05142343563960899
+     }
+    }
    },
    "rend_24h_prima": 0.011062241769958847,
    "articoli": false
@@ -2102,38 +2118,54 @@
     "24": {
      "moneta": -0.06339779005524859,
      "bitcoin": 0.04089026915113858,
-     "funding_moneta": -0.0235317225,
-     "funding_bitcoin": 0.0002553825,
-     "funding_stimato": true,
+     "funding_moneta": -0.02177862,
+     "funding_bitcoin": 0.00025401,
+     "funding_stimato": false,
      "su": {
       "lordo": -0.10428805920638717,
-      "netto": -0.08190095420638717,
-      "netto_senza_funding_bitcoin": -0.08215633670638717
+      "netto": -0.08365542920638717,
+      "netto_senza_funding_bitcoin": -0.08390943920638717
      },
      "giù": {
       "lordo": 0.10428805920638717,
-      "netto": 0.07910095420638717,
-      "netto_senza_funding_bitcoin": 0.07935633670638717
+      "netto": 0.08085542920638718,
+      "netto_senza_funding_bitcoin": 0.08110943920638718
      }
     },
     "72": {
      "moneta": -0.07044198895027631,
      "bitcoin": 0.03157978558436225,
-     "funding_moneta": -0.0334661775,
-     "funding_bitcoin": 0.000620525,
-     "funding_stimato": true,
+     "funding_moneta": -0.024268779999999997,
+     "funding_bitcoin": 0.0006477200000000001,
+     "funding_stimato": false,
      "su": {
       "lordo": -0.10202177453463857,
-      "netto": -0.06933507203463857,
-      "netto_senza_funding_bitcoin": -0.06995559703463856
+      "netto": -0.07850527453463857,
+      "netto_senza_funding_bitcoin": -0.07915299453463856
      },
      "giù": {
       "lordo": 0.10202177453463857,
-      "netto": 0.06653507203463857,
-      "netto_senza_funding_bitcoin": 0.06715559703463857
+      "netto": 0.07570527453463857,
+      "netto_senza_funding_bitcoin": 0.07635299453463856
      }
     },
-    "168": null
+    "168": {
+     "moneta": -0.006215469613259583,
+     "bitcoin": 0.07708361606880909,
+     "funding_moneta": -0.02398439999999997,
+     "funding_bitcoin": 0.00127024,
+     "funding_stimato": false,
+     "su": {
+      "lordo": -0.08329908568206867,
+      "netto": -0.059444445682068706,
+      "netto_senza_funding_bitcoin": -0.0607146856820687
+     },
+     "giù": {
+      "lordo": 0.08329908568206867,
+      "netto": 0.05664444568206871,
+      "netto_senza_funding_bitcoin": 0.0579146856820687
+     }
+    }
    },
    "rend_24h_prima": 0.14647664291369744,
    "articoli": false
@@ -2171,37 +2203,53 @@
      "moneta": 0.07303011271520621,
      "bitcoin": 0.04209594855520726,
      "funding_moneta": 0.00030000000000000003,
-     "funding_bitcoin": 0.0002553825,
-     "funding_stimato": true,
+     "funding_bitcoin": 0.00025401,
+     "funding_stimato": false,
      "su": {
       "lordo": 0.030934164159998945,
-      "netto": 0.029489546659998946,
+      "netto": 0.029488174159998947,
       "netto_senza_funding_bitcoin": 0.029234164159998945
      },
      "giù": {
       "lordo": -0.030934164159998945,
-      "netto": -0.03228954665999895,
+      "netto": -0.03228817415999894,
       "netto_senza_funding_bitcoin": -0.03203416415999894
      }
     },
     "72": {
      "moneta": 0.056007476865536976,
      "bitcoin": 0.03714434540308398,
-     "funding_moneta": 0.0009000000000000002,
-     "funding_bitcoin": 0.000620525,
-     "funding_stimato": true,
+     "funding_moneta": 0.0009000000000000003,
+     "funding_bitcoin": 0.0006477200000000001,
+     "funding_stimato": false,
      "su": {
       "lordo": 0.018863131462452998,
-      "netto": 0.017183656462452998,
+      "netto": 0.017210851462453,
       "netto_senza_funding_bitcoin": 0.016563131462452998
      },
      "giù": {
       "lordo": -0.018863131462452998,
-      "netto": -0.019983656462452995,
+      "netto": -0.020010851462452996,
       "netto_senza_funding_bitcoin": -0.019363131462452995
      }
     },
-    "168": null
+    "168": {
+     "moneta": 0.17177813302099554,
+     "bitcoin": 0.07233693280233133,
+     "funding_moneta": 0.0018036599999999988,
+     "funding_bitcoin": 0.00127024,
+     "funding_stimato": false,
+     "su": {
+      "lordo": 0.0994412002186642,
+      "netto": 0.09750778021866421,
+      "netto_senza_funding_bitcoin": 0.09623754021866421
+     },
+     "giù": {
+      "lordo": -0.0994412002186642,
+      "netto": -0.10030778021866421,
+      "netto_senza_funding_bitcoin": -0.0990375402186642
+     }
+    }
    },
    "rend_24h_prima": 0.003930998890975257,
    "articoli": false
@@ -2224,38 +2272,54 @@
     "24": {
      "moneta": -0.10522118728368368,
      "bitcoin": 0.024366601375384933,
-     "funding_moneta": -0.0006937799999999999,
-     "funding_bitcoin": 0.00017767500000000008,
-     "funding_stimato": true,
+     "funding_moneta": 0.00017322,
+     "funding_bitcoin": 0.00025841,
+     "funding_stimato": false,
      "su": {
       "lordo": -0.12958778865906861,
-      "netto": -0.13011633365906863,
-      "netto_senza_funding_bitcoin": -0.13029400865906862
+      "netto": -0.13090259865906861,
+      "netto_senza_funding_bitcoin": -0.13116100865906863
      },
      "giù": {
       "lordo": 0.12958778865906861,
-      "netto": 0.1273163336590686,
-      "netto_senza_funding_bitcoin": 0.1274940086590686
+      "netto": 0.1281025986590686,
+      "netto_senza_funding_bitcoin": 0.1283610086590686
      }
     },
     "72": {
      "moneta": -0.15097131676518216,
      "bitcoin": 0.020774788639619013,
-     "funding_moneta": 4.985625000000012e-05,
-     "funding_bitcoin": 0.0005241375,
-     "funding_stimato": true,
+     "funding_moneta": 0.0003766000000000001,
+     "funding_bitcoin": 0.00060279,
+     "funding_stimato": false,
      "su": {
       "lordo": -0.17174610540480117,
-      "netto": -0.1726718241548012,
-      "netto_senza_funding_bitcoin": -0.1731959616548012
+      "netto": -0.1729199154048012,
+      "netto_senza_funding_bitcoin": -0.1735227054048012
      },
      "giù": {
       "lordo": 0.17174610540480117,
-      "netto": 0.16987182415480118,
-      "netto_senza_funding_bitcoin": 0.17039596165480117
+      "netto": 0.17011991540480118,
+      "netto_senza_funding_bitcoin": 0.17072270540480117
      }
     },
-    "168": null
+    "168": {
+     "moneta": -0.15931568000394603,
+     "bitcoin": 0.04914813644914595,
+     "funding_moneta": -0.0012170500000000012,
+     "funding_bitcoin": 0.0012746399999999998,
+     "funding_stimato": false,
+     "su": {
+      "lordo": -0.20846381645309198,
+      "netto": -0.207372126453092,
+      "netto_senza_funding_bitcoin": -0.208646766453092
+     },
+     "giù": {
+      "lordo": 0.20846381645309198,
+      "netto": 0.20457212645309197,
+      "netto_senza_funding_bitcoin": 0.20584676645309197
+     }
+    }
    },
    "rend_24h_prima": 0.3131706790456654,
    "articoli": false
@@ -2279,37 +2343,53 @@
      "moneta": -0.0028224736636753844,
      "bitcoin": 0.025212886861133432,
      "funding_moneta": 0.00030000000000000003,
-     "funding_bitcoin": 0.00018140500000000004,
-     "funding_stimato": true,
+     "funding_bitcoin": 0.00025841,
+     "funding_stimato": false,
      "su": {
       "lordo": -0.028035360524808817,
-      "netto": -0.029553955524808814,
+      "netto": -0.029476950524808816,
       "netto_senza_funding_bitcoin": -0.029735360524808817
      },
      "giù": {
       "lordo": 0.028035360524808817,
-      "netto": 0.026753955524808817,
+      "netto": 0.02667695052480882,
       "netto_senza_funding_bitcoin": 0.02693536052480882
      }
     },
     "72": {
      "moneta": -0.0689957081545064,
      "bitcoin": 0.021832227035396112,
-     "funding_moneta": 0.0009000000000000002,
-     "funding_bitcoin": 0.00040021125,
-     "funding_stimato": true,
+     "funding_moneta": 0.0008962900000000002,
+     "funding_bitcoin": 0.0004884299999999999,
+     "funding_stimato": false,
      "su": {
       "lordo": -0.09082793518990251,
-      "netto": -0.0927277239399025,
-      "netto_senza_funding_bitcoin": -0.0931279351899025
+      "netto": -0.0926357951899025,
+      "netto_senza_funding_bitcoin": -0.0931242251899025
      },
      "giù": {
       "lordo": 0.09082793518990251,
-      "netto": 0.0899277239399025,
-      "netto_senza_funding_bitcoin": 0.09032793518990251
+      "netto": 0.0898357951899025,
+      "netto_senza_funding_bitcoin": 0.0903242251899025
      }
     },
-    "168": null
+    "168": {
+     "moneta": -0.05852516582130318,
+     "bitcoin": 0.017151543689366333,
+     "funding_moneta": 0.0018487199999999988,
+     "funding_bitcoin": 0.00127464,
+     "funding_stimato": false,
+     "su": {
+      "lordo": -0.07567670951066952,
+      "netto": -0.07765078951066952,
+      "netto_senza_funding_bitcoin": -0.07892542951066951
+     },
+     "giù": {
+      "lordo": 0.07567670951066952,
+      "netto": 0.07485078951066952,
+      "netto_senza_funding_bitcoin": 0.07612542951066952
+     }
+    }
    },
    "rend_24h_prima": 0.021522518931845314,
    "articoli": false
@@ -2333,37 +2413,53 @@
      "moneta": 0.022691666904910868,
      "bitcoin": 0.025212886861133432,
      "funding_moneta": 0.00030000000000000003,
-     "funding_bitcoin": 0.00018140500000000004,
-     "funding_stimato": true,
+     "funding_bitcoin": 0.00025841,
+     "funding_stimato": false,
      "su": {
       "lordo": -0.0025212199562225646,
-      "netto": -0.004039814956222565,
+      "netto": -0.003962809956222565,
       "netto_senza_funding_bitcoin": -0.004221219956222565
      },
      "giù": {
       "lordo": 0.0025212199562225646,
-      "netto": 0.0012398149562225646,
+      "netto": 0.0011628099562225646,
       "netto_senza_funding_bitcoin": 0.0014212199562225647
      }
     },
     "72": {
      "moneta": -0.12457382250869542,
      "bitcoin": 0.021832227035396112,
-     "funding_moneta": 0.0009000000000000002,
-     "funding_bitcoin": 0.00040021125,
-     "funding_stimato": true,
+     "funding_moneta": 0.0009000000000000003,
+     "funding_bitcoin": 0.0004884299999999999,
+     "funding_stimato": false,
      "su": {
       "lordo": -0.14640604954409153,
-      "netto": -0.14830583829409155,
+      "netto": -0.14821761954409154,
       "netto_senza_funding_bitcoin": -0.14870604954409156
      },
      "giù": {
       "lordo": 0.14640604954409153,
-      "netto": 0.14550583829409153,
+      "netto": 0.14541761954409152,
       "netto_senza_funding_bitcoin": 0.14590604954409153
      }
     },
-    "168": null
+    "168": {
+     "moneta": -0.20428908826366343,
+     "bitcoin": 0.017151543689366333,
+     "funding_moneta": 0.002099999999999999,
+     "funding_bitcoin": 0.00127464,
+     "funding_stimato": false,
+     "su": {
+      "lordo": -0.22144063195302977,
+      "netto": -0.22366599195302977,
+      "netto_senza_funding_bitcoin": -0.22494063195302977
+     },
+     "giù": {
+      "lordo": 0.22144063195302977,
+      "netto": 0.22086599195302975,
+      "netto_senza_funding_bitcoin": 0.22214063195302974
+     }
+    }
    },
    "rend_24h_prima": 0.22798929578493565,
    "articoli": false
@@ -2401,34 +2497,34 @@
      "moneta": -0.22870079298020962,
      "bitcoin": -0.00018744592250119485,
      "funding_moneta": 0.00030000000000000003,
-     "funding_bitcoin": 0.00016759499999999998,
-     "funding_stimato": true,
+     "funding_bitcoin": 0.00012805,
+     "funding_stimato": false,
      "su": {
       "lordo": -0.22851334705770843,
-      "netto": -0.23004575205770844,
+      "netto": -0.23008529705770844,
       "netto_senza_funding_bitcoin": -0.23021334705770843
      },
      "giù": {
       "lordo": 0.22851334705770843,
-      "netto": 0.22724575205770842,
+      "netto": 0.22728529705770842,
       "netto_senza_funding_bitcoin": 0.2274133470577084
      }
     },
     "72": {
      "moneta": -0.18229098332694815,
      "bitcoin": -0.015880906223802782,
-     "funding_moneta": 0.0009000000000000002,
-     "funding_bitcoin": 0.00035250875,
-     "funding_stimato": true,
+     "funding_moneta": 0.0006428500000000003,
+     "funding_bitcoin": 0.00032277,
+     "funding_stimato": false,
      "su": {
       "lordo": -0.16641007710314537,
-      "netto": -0.1683575683531454,
-      "netto_senza_funding_bitcoin": -0.1687100771031454
+      "netto": -0.16813015710314538,
+      "netto_senza_funding_bitcoin": -0.16845292710314538
      },
      "giù": {
       "lordo": 0.16641007710314537,
-      "netto": 0.16555756835314536,
-      "netto_senza_funding_bitcoin": 0.16591007710314537
+      "netto": 0.16533015710314536,
+      "netto_senza_funding_bitcoin": 0.16565292710314536
      }
     },
     "168": null
@@ -2482,35 +2578,35 @@
     "24": {
      "moneta": -0.13322671368175454,
      "bitcoin": 0.007588966988862023,
-     "funding_moneta": -0.11665009750000001,
-     "funding_bitcoin": 0.00014284999999999998,
-     "funding_stimato": true,
+     "funding_moneta": -0.07892542000000002,
+     "funding_bitcoin": 0.00017389,
+     "funding_stimato": false,
      "su": {
       "lordo": -0.14081568067061656,
-      "netto": -0.025422733170616565,
-      "netto_senza_funding_bitcoin": -0.025565583170616565
+      "netto": -0.06311637067061655,
+      "netto_senza_funding_bitcoin": -0.06329026067061655
      },
      "giù": {
       "lordo": 0.14081568067061656,
-      "netto": 0.02262273317061654,
-      "netto_senza_funding_bitcoin": 0.02276558317061654
+      "netto": 0.06031637067061653,
+      "netto_senza_funding_bitcoin": 0.060490260670616525
      }
     },
     "72": {
      "moneta": -0.22562591868465587,
      "bitcoin": -0.014478699184509614,
-     "funding_moneta": -0.13012204750000003,
-     "funding_bitcoin": 0.0003009775,
-     "funding_stimato": true,
+     "funding_moneta": -0.08987896000000004,
+     "funding_bitcoin": 0.00036115999999999996,
+     "funding_stimato": false,
      "su": {
       "lordo": -0.21114721950014625,
-      "netto": -0.08212419450014624,
-      "netto_senza_funding_bitcoin": -0.08242517200014624
+      "netto": -0.12230709950014623,
+      "netto_senza_funding_bitcoin": -0.12266825950014623
      },
      "giù": {
       "lordo": 0.21114721950014625,
-      "netto": 0.07932419450014622,
-      "netto_senza_funding_bitcoin": 0.07962517200014621
+      "netto": 0.11950709950014621,
+      "netto_senza_funding_bitcoin": 0.11986825950014621
      }
     },
     "168": null
@@ -2536,35 +2632,35 @@
     "24": {
      "moneta": -0.07900108857711574,
      "bitcoin": 0.0028177341819424218,
-     "funding_moneta": -0.05387889625,
-     "funding_bitcoin": 6.746124999999997e-05,
-     "funding_stimato": true,
+     "funding_moneta": -0.0559947,
+     "funding_bitcoin": 0.00013533000000000002,
+     "funding_stimato": false,
      "su": {
       "lordo": -0.08181882275905816,
-      "netto": -0.02927246525905816,
-      "netto_senza_funding_bitcoin": -0.02933992650905816
+      "netto": -0.027088792759058157,
+      "netto_senza_funding_bitcoin": -0.02722412275905816
      },
      "giù": {
       "lordo": 0.08181882275905816,
-      "netto": 0.026472465259058164,
-      "netto_senza_funding_bitcoin": 0.026539926509058162
+      "netto": 0.02428879275905816,
+      "netto_senza_funding_bitcoin": 0.024424122759058163
      }
     },
     "72": {
      "moneta": -0.2170600969955363,
      "bitcoin": -0.023935284607899288,
-     "funding_moneta": -0.09306681875,
-     "funding_bitcoin": 0.00021442624999999996,
-     "funding_stimato": true,
+     "funding_moneta": -0.08144088000000001,
+     "funding_bitcoin": 0.00030464,
+     "funding_stimato": false,
      "su": {
       "lordo": -0.193124812387637,
-      "netto": -0.10124356738763703,
-      "netto_senza_funding_bitcoin": -0.10145799363763702
+      "netto": -0.11277929238763702,
+      "netto_senza_funding_bitcoin": -0.11308393238763702
      },
      "giù": {
       "lordo": 0.193124812387637,
-      "netto": 0.098443567387637,
-      "netto_senza_funding_bitcoin": 0.098657993637637
+      "netto": 0.109979292387637,
+      "netto_senza_funding_bitcoin": 0.110283932387637
      }
     },
     "168": null
@@ -2590,35 +2686,35 @@
     "24": {
      "moneta": 0.005585968921389295,
      "bitcoin": 0.0028177341819424218,
-     "funding_moneta": 0.0003,
-     "funding_bitcoin": 6.746124999999997e-05,
-     "funding_stimato": true,
+     "funding_moneta": 0.00030000000000000003,
+     "funding_bitcoin": 0.00013533000000000002,
+     "funding_stimato": false,
      "su": {
       "lordo": 0.002768234739446873,
-      "netto": 0.0011356959894468731,
-      "netto_senza_funding_bitcoin": 0.0010682347394468732
+      "netto": 0.0012035647394468732,
+      "netto_senza_funding_bitcoin": 0.001068234739446873
      },
      "giù": {
       "lordo": -0.002768234739446873,
-      "netto": -0.003935695989446874,
+      "netto": -0.004003564739446873,
       "netto_senza_funding_bitcoin": -0.0038682347394468734
      }
     },
     "72": {
      "moneta": 0.007588893967093169,
      "bitcoin": -0.023935284607899288,
-     "funding_moneta": 0.0006915075,
-     "funding_bitcoin": 0.00021442624999999996,
-     "funding_stimato": true,
+     "funding_moneta": 0.0008543700000000001,
+     "funding_bitcoin": 0.00030464,
+     "funding_stimato": false,
      "su": {
       "lordo": 0.031524178574992456,
-      "netto": 0.029647097324992457,
-      "netto_senza_funding_bitcoin": 0.029432671074992457
+      "netto": 0.029574448574992456,
+      "netto_senza_funding_bitcoin": 0.029269808574992458
      },
      "giù": {
       "lordo": -0.031524178574992456,
-      "netto": -0.03244709732499246,
-      "netto_senza_funding_bitcoin": -0.032232671074992454
+      "netto": -0.03237444857499246,
+      "netto_senza_funding_bitcoin": -0.032069808574992455
      }
     },
     "168": null
@@ -2644,35 +2740,35 @@
     "24": {
      "moneta": -0.001420903062835488,
      "bitcoin": 0.008700742032449638,
-     "funding_moneta": -0.0001898825,
-     "funding_bitcoin": 5.1211249999999985e-05,
-     "funding_stimato": true,
+     "funding_moneta": 0.00013641,
+     "funding_bitcoin": 0.00010197,
+     "funding_stimato": false,
      "su": {
       "lordo": -0.010121645095285126,
-      "netto": -0.011280551345285127,
-      "netto_senza_funding_bitcoin": -0.011331762595285125
+      "netto": -0.011556085095285126,
+      "netto_senza_funding_bitcoin": -0.011658055095285126
      },
      "giù": {
       "lordo": 0.010121645095285126,
-      "netto": 0.008480551345285126,
-      "netto_senza_funding_bitcoin": 0.008531762595285125
+      "netto": 0.008756085095285126,
+      "netto_senza_funding_bitcoin": 0.008858055095285125
      }
     },
     "72": {
      "moneta": -0.035977265550994675,
      "bitcoin": -0.022089774265030115,
-     "funding_moneta": -9.97500000000012e-07,
-     "funding_bitcoin": 0.00022449999999999998,
-     "funding_stimato": true,
+     "funding_moneta": 0.0003092,
+     "funding_bitcoin": 0.00036671999999999996,
+     "funding_stimato": false,
      "su": {
       "lordo": -0.01388749128596456,
-      "netto": -0.01506199378596456,
-      "netto_senza_funding_bitcoin": -0.015286493785964559
+      "netto": -0.01522997128596456,
+      "netto_senza_funding_bitcoin": -0.01559669128596456
      },
      "giù": {
       "lordo": 0.01388749128596456,
-      "netto": 0.01226199378596456,
-      "netto_senza_funding_bitcoin": 0.012486493785964559
+      "netto": 0.012429971285964559,
+      "netto_senza_funding_bitcoin": 0.01279669128596456
      }
     },
     "168": null
@@ -2712,35 +2808,35 @@
     "24": {
      "moneta": 0.5211785078067694,
      "bitcoin": -0.0321128693603856,
-     "funding_moneta": 0.00659078875,
-     "funding_bitcoin": -1.5097500000000002e-05,
-     "funding_stimato": true,
+     "funding_moneta": 0.00402919,
+     "funding_bitcoin": 6.454e-05,
+     "funding_stimato": false,
      "su": {
       "lordo": 0.553291377167155,
-      "netto": 0.5452854909171551,
-      "netto_senza_funding_bitcoin": 0.5453005884171551
+      "netto": 0.5479267271671551,
+      "netto_senza_funding_bitcoin": 0.5478621871671551
      },
      "giù": {
       "lordo": -0.553291377167155,
-      "netto": -0.548085490917155,
-      "netto_senza_funding_bitcoin": -0.548100588417155
+      "netto": -0.550726727167155,
+      "netto_senza_funding_bitcoin": -0.550662187167155
      }
     },
     "72": {
      "moneta": 11.040527087917846,
      "bitcoin": -0.01962955567254232,
-     "funding_moneta": 0.02649573875,
-     "funding_bitcoin": 0.00023033125000000005,
-     "funding_stimato": true,
+     "funding_moneta": 0.025452829999999996,
+     "funding_bitcoin": 0.00036192,
+     "funding_stimato": false,
      "su": {
       "lordo": 11.060156643590389,
-      "netto": 11.032491236090388,
-      "netto_senza_funding_bitcoin": 11.032260904840388
+      "netto": 11.03366573359039,
+      "netto_senza_funding_bitcoin": 11.033303813590388
      },
      "giù": {
       "lordo": -11.060156643590389,
-      "netto": -11.035291236090389,
-      "netto_senza_funding_bitcoin": -11.035060904840389
+      "netto": -11.03646573359039,
+      "netto_senza_funding_bitcoin": -11.036103813590389
      }
     },
     "168": null
@@ -2766,35 +2862,35 @@
     "24": {
      "moneta": -0.00930617921133825,
      "bitcoin": -0.019442037494287856,
-     "funding_moneta": 0.0022744262500000003,
-     "funding_bitcoin": 4.427249999999999e-05,
-     "funding_stimato": true,
+     "funding_moneta": 0.00277596,
+     "funding_bitcoin": 3.846e-05,
+     "funding_stimato": false,
      "su": {
       "lordo": 0.010135858282949606,
-      "netto": 0.006505704532949606,
-      "netto_senza_funding_bitcoin": 0.006461432032949605
+      "netto": 0.005998358282949605,
+      "netto_senza_funding_bitcoin": 0.0059598982829496055
      },
      "giù": {
       "lordo": -0.010135858282949606,
-      "netto": -0.009305704532949606,
-      "netto_senza_funding_bitcoin": -0.009261432032949605
+      "netto": -0.008798358282949606,
+      "netto_senza_funding_bitcoin": -0.008759898282949607
      }
     },
     "72": {
      "moneta": 0.010396055160023288,
      "bitcoin": -0.01563030259621878,
-     "funding_moneta": 0.00851843,
-     "funding_bitcoin": 0.00032671875,
-     "funding_stimato": true,
+     "funding_moneta": 0.009383149999999998,
+     "funding_bitcoin": 0.00041125,
+     "funding_stimato": false,
      "su": {
       "lordo": 0.02602635775624207,
-      "netto": 0.01643464650624207,
-      "netto_senza_funding_bitcoin": 0.01610792775624207
+      "netto": 0.015654457756242073,
+      "netto_senza_funding_bitcoin": 0.015243207756242072
      },
      "giù": {
       "lordo": -0.02602635775624207,
-      "netto": -0.019234646506242067,
-      "netto_senza_funding_bitcoin": -0.018907927756242067
+      "netto": -0.01845445775624207,
+      "netto_senza_funding_bitcoin": -0.018043207756242068
      }
     },
     "168": null
@@ -2834,21 +2930,37 @@
     "24": {
      "moneta": -0.022125567322239137,
      "bitcoin": 0.0030845157310301907,
-     "funding_moneta": -0.0005736062499999999,
-     "funding_bitcoin": 0.00017322500000000005,
-     "funding_stimato": true,
+     "funding_moneta": -0.00046359,
+     "funding_bitcoin": 0.00012272999999999999,
+     "funding_stimato": false,
      "su": {
       "lordo": -0.025210083053269328,
-      "netto": -0.025863251803269326,
-      "netto_senza_funding_bitcoin": -0.026036476803269325
+      "netto": -0.026023763053269325,
+      "netto_senza_funding_bitcoin": -0.026146493053269326
      },
      "giù": {
       "lordo": 0.025210083053269328,
-      "netto": 0.02306325180326933,
-      "netto_senza_funding_bitcoin": 0.02323647680326933
+      "netto": 0.023223763053269328,
+      "netto_senza_funding_bitcoin": 0.02334649305326933
      }
     },
-    "72": null,
+    "72": {
+     "moneta": 0.029971577155824436,
+     "bitcoin": 0.042220967783104246,
+     "funding_moneta": -0.00099023,
+     "funding_bitcoin": 0.00055798,
+     "funding_stimato": false,
+     "su": {
+      "lordo": -0.01224939062727981,
+      "netto": -0.012101180627279811,
+      "netto_senza_funding_bitcoin": -0.01265916062727981
+     },
+     "giù": {
+      "lordo": 0.01224939062727981,
+      "netto": 0.00930118062727981,
+      "netto_senza_funding_bitcoin": 0.00985916062727981
+     }
+    },
     "168": null
    },
    "rend_24h_prima": -0.017465626161278225,
@@ -2872,21 +2984,37 @@
     "24": {
      "moneta": 0.011070857142857271,
      "bitcoin": 0.0030845157310301907,
-     "funding_moneta": 4.385125e-05,
-     "funding_bitcoin": 0.00017322500000000005,
-     "funding_stimato": true,
+     "funding_moneta": 8.410000000000001e-05,
+     "funding_bitcoin": 0.00012272999999999999,
+     "funding_stimato": false,
      "su": {
       "lordo": 0.00798634141182708,
-      "netto": 0.00671571516182708,
-      "netto_senza_funding_bitcoin": 0.00654249016182708
+      "netto": 0.00662497141182708,
+      "netto_senza_funding_bitcoin": 0.00650224141182708
      },
      "giù": {
       "lordo": -0.00798634141182708,
-      "netto": -0.00951571516182708,
-      "netto_senza_funding_bitcoin": -0.009342490161827081
+      "netto": -0.00942497141182708,
+      "netto_senza_funding_bitcoin": -0.00930224141182708
      }
     },
-    "72": null,
+    "72": {
+     "moneta": 0.038426557142857254,
+     "bitcoin": 0.042220967783104246,
+     "funding_moneta": 0.0006020600000000001,
+     "funding_bitcoin": 0.00055798,
+     "funding_stimato": false,
+     "su": {
+      "lordo": -0.0037944106402469924,
+      "netto": -0.005238490640246993,
+      "netto_senza_funding_bitcoin": -0.005796470640246992
+     },
+     "giù": {
+      "lordo": 0.0037944106402469924,
+      "netto": 0.0024384906402469923,
+      "netto_senza_funding_bitcoin": 0.0029964706402469924
+     }
+    },
     "168": null
    },
    "rend_24h_prima": -0.009200283085633476,
@@ -2910,21 +3038,37 @@
     "24": {
      "moneta": 0.5516271595018079,
      "bitcoin": 0.006828410936756679,
-     "funding_moneta": -0.06064330375,
-     "funding_bitcoin": 0.00010269249999999999,
-     "funding_stimato": true,
+     "funding_moneta": -0.0264345,
+     "funding_bitcoin": 0.00013085,
+     "funding_stimato": false,
      "su": {
       "lordo": 0.5447987485650512,
-      "netto": 0.6041447448150512,
-      "netto_senza_funding_bitcoin": 0.6040420523150513
+      "netto": 0.5699640985650513,
+      "netto_senza_funding_bitcoin": 0.5698332485650512
      },
      "giù": {
       "lordo": -0.5447987485650512,
-      "netto": -0.6069447448150511,
-      "netto_senza_funding_bitcoin": -0.6068420523150512
+      "netto": -0.5727640985650512,
+      "netto_senza_funding_bitcoin": -0.5726332485650512
      }
     },
-    "72": null,
+    "72": {
+     "moneta": 0.02775588589795097,
+     "bitcoin": 0.053122912613252415,
+     "funding_moneta": -0.06805827,
+     "funding_bitcoin": 0.0006333900000000001,
+     "funding_stimato": false,
+     "su": {
+      "lordo": -0.025367026715301444,
+      "netto": 0.04192463328469856,
+      "netto_senza_funding_bitcoin": 0.04129124328469856
+     },
+     "giù": {
+      "lordo": 0.025367026715301444,
+      "netto": -0.044724633284698556,
+      "netto_senza_funding_bitcoin": -0.04409124328469856
+     }
+    },
     "168": null
    },
    "rend_24h_prima": 0.1375086130059051,
@@ -2949,20 +3093,36 @@
      "moneta": 0.12604233631206108,
      "bitcoin": -0.0073792784198910555,
      "funding_moneta": 0.00030000000000000003,
-     "funding_bitcoin": 0.00010269249999999999,
-     "funding_stimato": true,
+     "funding_bitcoin": 0.00013085,
+     "funding_stimato": false,
      "su": {
       "lordo": 0.13342161473195213,
-      "netto": 0.13182430723195213,
+      "netto": 0.1318524647319521,
       "netto_senza_funding_bitcoin": 0.13172161473195212
      },
      "giù": {
       "lordo": -0.13342161473195213,
-      "netto": -0.13462430723195215,
+      "netto": -0.13465246473195214,
       "netto_senza_funding_bitcoin": -0.13452161473195215
      }
     },
-    "72": null,
+    "72": {
+     "moneta": 0.20657116564146083,
+     "bitcoin": 0.04817454274755595,
+     "funding_moneta": 0.0009000000000000003,
+     "funding_bitcoin": 0.0006333900000000001,
+     "funding_stimato": false,
+     "su": {
+      "lordo": 0.15839662289390488,
+      "netto": 0.15673001289390487,
+      "netto_senza_funding_bitcoin": 0.15609662289390486
+     },
+     "giù": {
+      "lordo": -0.15839662289390488,
+      "netto": -0.1595300128939049,
+      "netto_senza_funding_bitcoin": -0.15889662289390488
+     }
+    },
     "168": null
    },
    "rend_24h_prima": -0.02839967210904515,
@@ -3014,18 +3174,18 @@
     "24": {
      "moneta": 0.014087593379149776,
      "bitcoin": 0.011350347964656171,
-     "funding_moneta": 0.0003,
-     "funding_bitcoin": 0.00017975375000000004,
-     "funding_stimato": true,
+     "funding_moneta": 0.00021861,
+     "funding_bitcoin": 0.00024194,
+     "funding_stimato": false,
      "su": {
       "lordo": 0.0027372454144936054,
-      "netto": 0.0012169991644936054,
-      "netto_senza_funding_bitcoin": 0.0010372454144936055
+      "netto": 0.0013605754144936054,
+      "netto_senza_funding_bitcoin": 0.0011186354144936054
      },
      "giù": {
       "lordo": -0.0027372454144936054,
-      "netto": -0.004016999164493606,
-      "netto_senza_funding_bitcoin": -0.0038372454144936056
+      "netto": -0.004160575414493606,
+      "netto_senza_funding_bitcoin": -0.003918635414493605
      }
     },
     "72": null,
@@ -3077,7 +3237,23 @@
    "nota_volume": "ok",
    "ingresso": "2026-12-30T14:00:00+00:00",
    "misure": {
-    "24": null,
+    "24": {
+     "moneta": -0.24804333579103177,
+     "bitcoin": 0.04411573893187981,
+     "funding_moneta": -0.05499071,
+     "funding_bitcoin": 0.0002606,
+     "funding_stimato": false,
+     "su": {
+      "lordo": -0.2921590747229116,
+      "netto": -0.2383077647229116,
+      "netto_senza_funding_bitcoin": -0.2385683647229116
+     },
+     "giù": {
+      "lordo": 0.2921590747229116,
+      "netto": 0.23550776472291157,
+      "netto_senza_funding_bitcoin": 0.23576836472291157
+     }
+    },
     "72": null,
     "168": null
    },
@@ -3099,7 +3275,23 @@
    "nota_volume": "ok",
    "ingresso": "2026-12-30T22:00:00+00:00",
    "misure": {
-    "24": null,
+    "24": {
+     "moneta": -0.13033707865168542,
+     "bitcoin": 0.011122745346090923,
+     "funding_moneta": -0.02065689,
+     "funding_bitcoin": 0.00026369,
+     "funding_stimato": false,
+     "su": {
+      "lordo": -0.14145982399777635,
+      "netto": -0.12193924399777636,
+      "netto_senza_funding_bitcoin": -0.12220293399777636
+     },
+     "giù": {
+      "lordo": 0.14145982399777635,
+      "netto": 0.11913924399777634,
+      "netto_senza_funding_bitcoin": 0.11940293399777634
+     }
+    },
     "72": null,
     "168": null
    },
@@ -3117,8 +3309,16 @@
    "ora_vera": "2026-12-31T04:24:55+00:00",
    "simbolo": "ACUUSDT",
    "motivo": "abbinata",
-   "volume_24h": null,
-   "nota_volume": "file delle candele del 2026-12-31 non disponibile (perpetuo non attivo o file non ancora uscito)"
+   "volume_24h": 118793727.36602001,
+   "nota_volume": "ok",
+   "ingresso": "2026-12-31T06:00:00+00:00",
+   "misure": {
+    "24": null,
+    "72": null,
+    "168": null
+   },
+   "rend_24h_prima": 0.2712493416327506,
+   "articoli": false
   },
   {
    "posizione": 5,
@@ -3131,8 +3331,16 @@
    "ora_vera": "2026-12-31T06:18:26+00:00",
    "simbolo": "POPCATUSDT",
    "motivo": "abbinata",
-   "volume_24h": null,
-   "nota_volume": "file delle candele del 2026-12-31 non disponibile (perpetuo non attivo o file non ancora uscito)"
+   "volume_24h": 31008063.180290002,
+   "nota_volume": "ok",
+   "ingresso": "2026-12-31T08:00:00+00:00",
+   "misure": {
+    "24": null,
+    "72": null,
+    "168": null
+   },
+   "rend_24h_prima": 0.1178975650713685,
+   "articoli": true
   },
   {
    "posizione": 11,
@@ -3145,8 +3353,16 @@
    "ora_vera": "2026-12-31T08:23:10+00:00",
    "simbolo": "MINAUSDT",
    "motivo": "abbinata",
-   "volume_24h": null,
-   "nota_volume": "file delle candele del 2026-12-31 non disponibile (perpetuo non attivo o file non ancora uscito)"
+   "volume_24h": 40896870.67264,
+   "nota_volume": "ok",
+   "ingresso": "2026-12-31T10:00:00+00:00",
+   "misure": {
+    "24": null,
+    "72": null,
+    "168": null
+   },
+   "rend_24h_prima": 0.23280987365967798,
+   "articoli": false
   },
   {
    "posizione": 15,
@@ -3159,8 +3375,16 @@
    "ora_vera": "2026-12-31T12:23:44+00:00",
    "simbolo": "DASHUSDT",
    "motivo": "abbinata",
-   "volume_24h": null,
-   "nota_volume": "file delle candele del 2026-12-31 non disponibile (perpetuo non attivo o file non ancora uscito)"
+   "volume_24h": 60563852.415750004,
+   "nota_volume": "ok",
+   "ingresso": "2026-12-31T14:00:00+00:00",
+   "misure": {
+    "24": null,
+    "72": null,
+    "168": null
+   },
+   "rend_24h_prima": 0.08722017948281113,
+   "articoli": true
   },
   {
    "posizione": 14,
@@ -3173,8 +3397,16 @@
    "ora_vera": "2026-12-31T20:24:50+00:00",
    "simbolo": "XLMUSDT",
    "motivo": "abbinata",
-   "volume_24h": null,
-   "nota_volume": "file delle candele del 2026-12-31 non disponibile (perpetuo non attivo o file non ancora uscito)"
+   "volume_24h": 34481759.01534999,
+   "nota_volume": "ok",
+   "ingresso": "2026-12-31T22:00:00+00:00",
+   "misure": {
+    "24": null,
+    "72": null,
+    "168": null
+   },
+   "rend_24h_prima": -0.0011719858156029606,
+   "articoli": false
   },
   {
    "posizione": 8,
@@ -3188,7 +3420,63 @@
    "simbolo": "1000LUNCUSDT",
    "motivo": "abbinata",
    "volume_24h": null,
-   "nota_volume": "file delle candele del 2026-12-31 non disponibile (perpetuo non attivo o file non ancora uscito)"
+   "nota_volume": "file delle candele del 2027-01-01 non disponibile (perpetuo non attivo o file non ancora uscito)"
+  },
+  {
+   "posizione": 15,
+   "id": "virtual-protocol",
+   "sigla": "VIRTUAL",
+   "nome": "Virtuals Protocol",
+   "rango": 147,
+   "ora_scritta": "2027-01-01T06:14:00+00:00",
+   "prima_apparizione": false,
+   "ora_vera": "2027-01-01T06:17:53+00:00",
+   "simbolo": "VIRTUALUSDT",
+   "motivo": "abbinata",
+   "volume_24h": null,
+   "nota_volume": "file delle candele del 2027-01-01 non disponibile (perpetuo non attivo o file non ancora uscito)"
+  },
+  {
+   "posizione": 11,
+   "id": "cardano",
+   "sigla": "ADA",
+   "nome": "Cardano",
+   "rango": 19,
+   "ora_scritta": "2027-01-01T08:20:00+00:00",
+   "prima_apparizione": false,
+   "ora_vera": "2027-01-01T08:23:19+00:00",
+   "simbolo": "ADAUSDT",
+   "motivo": "abbinata",
+   "volume_24h": null,
+   "nota_volume": "file delle candele del 2027-01-01 non disponibile (perpetuo non attivo o file non ancora uscito)"
+  },
+  {
+   "posizione": 13,
+   "id": "turbo",
+   "sigla": "TURBO",
+   "nome": "Turbo",
+   "rango": 447,
+   "ora_scritta": "2027-01-01T08:20:00+00:00",
+   "prima_apparizione": false,
+   "ora_vera": "2027-01-01T08:23:19+00:00",
+   "simbolo": "TURBOUSDT",
+   "motivo": "abbinata",
+   "volume_24h": null,
+   "nota_volume": "file delle candele del 2027-01-01 non disponibile (perpetuo non attivo o file non ancora uscito)"
+  },
+  {
+   "posizione": 6,
+   "id": "fartcoin",
+   "sigla": "FARTCOIN",
+   "nome": "Fartcoin",
+   "rango": 292,
+   "ora_scritta": "2027-01-01T16:20:00+00:00",
+   "prima_apparizione": false,
+   "ora_vera": "2027-01-01T16:24:04+00:00",
+   "simbolo": "FARTCOINUSDT",
+   "motivo": "abbinata",
+   "volume_24h": null,
+   "nota_volume": "file delle candele del 2027-01-01 non disponibile (perpetuo non attivo o file non ancora uscito)"
   }
  ],
  "impronte_file_usati": {
@@ -3243,10 +3531,10 @@
   "JTOUSDT-1h-2026-12-22.zip": "24913ed13b9ce91b499366deb4d9eaa2f53023fa4ad22136d2a06ad88e252c9d",
   "POLUSDT-1h-2026-12-22.zip": "a2a6d17254080b0449ab267dd28af1e7facb2976e1d37484b1e63d127af55e69",
   "POLUSDT-1h-2026-12-23.zip": "6d23dd86e18a1bb75ae26183cf48ede3b073e7e6e74e781d49b345e724300cf4",
-  "DIAUSDT-1h-2026-12-22.zip": "3ecd7a9f5ffb5fa569a97c8cbe99fa7197586002ff48c194ae821366be91edf6",
-  "DIAUSDT-1h-2026-12-23.zip": "dde000587cd49b6dba2e09715108132563df8d96a96d0c7dc7b0a99f37eecc87",
-  "SKYUSDT-1h-2026-12-22.zip": "d844bc26972bc8c95a967bb4ae141fb58f16e7d50874021a33aa850165ed6230",
-  "SKYUSDT-1h-2026-12-23.zip": "766aac4cb2cd0338f7d3ea605e6540bcf6044462c17e1dc485c07a7b5608070a",
+  "DIAUSDT-1h-2026-12-22.zip": "4b8546809baa972e4b182c7ff0a4551f82049d4db03763aac63c1fd34dc49e9c",
+  "DIAUSDT-1h-2026-12-23.zip": "70b2a3c0be2f9b8de5cf94b2ff0c4ce9bc6eefc759e308090a1fdc25e9d17ba9",
+  "SKYUSDT-1h-2026-12-22.zip": "9a1b3a0a3e9d7349119e07ba8bcd4e7fc04eb1030321bf6d28f0f52e7b1cbe0a",
+  "SKYUSDT-1h-2026-12-23.zip": "a9d4822ec716d7e8e3ad140c7add59c57d602e6fe9c597786e62a9b739441b47",
   "TRUMPUSDT-1h-2026-12-23.zip": "c32fdd974893cfbcc38f372fc99b709bc36c5b9051514433148fe34b6d88c63c",
   "TOSHIUSDT-1h-2026-12-23.zip": "42956e0f403e945c9ec2c5e1a69e54b130889a7bd0fcc9e751a1743dd1f70793",
   "TOSHIUSDT-1h-2026-12-24.zip": "066cd0cc97fc0d29ccbccedac767b561da4d9819aa0c54d598ad11c721d228d0",
@@ -3277,10 +3565,10 @@
   "1000SHIBUSDT-1h-2026-12-25.zip": "c6ee167d5cf954ab60b98b2609e093b366f4b1b6407087ad21280fe924484497",
   "1000SHIBUSDT-1h-2026-12-26.zip": "2fd1e0958bc65a9606e1b701cd14f7bbb6c6574f39a9608477dbb122b85e88ab",
   "PNUTUSDT-1h-2026-12-26.zip": "61f151d1bddf2e1a0c9d9eb4d52f6c7365bb43d3423e41d53e50f9e0b85145a1",
-  "MAGMAUSDT-1h-2026-12-26.zip": "0be76adc8efec4f6ef782da5095823a9e4e8024b9e1c8c6039423b15a4f67df2",
-  "MAGMAUSDT-1h-2026-12-27.zip": "76c40c8f0533c647ae494ff99a9396b0059eb8f39dade80303dedbe2a6a9571e",
-  "PIEVERSEUSDT-1h-2026-12-26.zip": "31af16d0f57e128221f7670a3066ae72c1cf282d92e52d13aa7af78ae1e727c6",
-  "PIEVERSEUSDT-1h-2026-12-27.zip": "0fe526b0ec2eee8c2ef0087f5a88e2cd1d72fb5076d941ad0d07a87babb1726f",
+  "MAGMAUSDT-1h-2026-12-26.zip": "58d7031b21b6d52515d7ea9122019f4f32ebed4906388682329ba299a3a222f4",
+  "MAGMAUSDT-1h-2026-12-27.zip": "ec310c41e6150cf5beb7408331f3fc2421ce24625a1489f91779a660e221f205",
+  "PIEVERSEUSDT-1h-2026-12-26.zip": "8bcef6de529869e066ef59a056f006e37a70f10a53e21c7487b0f0c7d80a82a5",
+  "PIEVERSEUSDT-1h-2026-12-27.zip": "84ea523db28547dc111dd4c4a0b837f0de22935622093eba5a32e61a5f0f4922",
   "ARUSDT-1h-2026-12-26.zip": "9fd5ea907b27f7d1e3fe4801315defb0557f26a482c0ff68391e16f151a6584f",
   "ARUSDT-1h-2026-12-27.zip": "9b9e0b9f5d045c6ec3dc9f8893472e87d430898eaaafd6e23c3c222c4244cfef",
   "DOTUSDT-1h-2026-12-27.zip": "53b73c667dd522a45b9895682bfeb39dca48678545e88aeb690258763a6f5d96",
@@ -3293,8 +3581,8 @@
   "PHAUSDT-1h-2026-12-29.zip": "631fb7406a5182d9b986c4a3118b5c634c69b9af6e606d855b3b77bd031da834",
   "CAKEUSDT-1h-2026-12-28.zip": "42007b0b13986d8eb8883900751ce9d78cf7df99ee7617f9c10fa6376cc82d90",
   "CAKEUSDT-1h-2026-12-29.zip": "6d4894c77141b8ee70530f131bf48e7c5d1cecd717803a34f1066aff46058bb6",
-  "MMTUSDT-1h-2026-12-28.zip": "586f6997a55fee9a0abb384120027fed488d538c418b23285e0b1cc30f80d07f",
-  "MMTUSDT-1h-2026-12-29.zip": "f9c1f2fcb383e0e8ff602b3528123353adc60b00ee808bad7bb6b3679201a8a6",
+  "MMTUSDT-1h-2026-12-28.zip": "98b144fd562293a95ea4dfc04c3631c27a74b529a5c1db18128798a56bda3f36",
+  "MMTUSDT-1h-2026-12-29.zip": "a3f53ac26e4ea1e70911314f84b0fa29ba9a3b3038c9f3b3ae1774fb964a8d34",
   "AKTUSDT-1h-2026-12-28.zip": "911a639499634b168d80ca67e66099614bc244ba80ab4c1408d0261e7dd2b62e",
   "AKTUSDT-1h-2026-12-29.zip": "205ea55f0bf392a54449c2ff43a6e94698cf7f3c175ac7857cecfd8af70ec391",
   "XTZUSDT-1h-2026-12-28.zip": "d2b596606672fdd56661cb79c5d0fc6d449fb16d9cffd09fb17e52bc93fb30b5",
@@ -3304,39 +3592,61 @@
   "ENJUSDT-1h-2026-12-29.zip": "08de5acbe3e82757f3814f9effca0f41ca6b8a8e2ea3b551ae2ed7f73154605c",
   "ENJUSDT-1h-2026-12-30.zip": "91d26dab354ab63eb326385098bc80559d9a1999e2bc5067e9ee00840166d589",
   "ACUUSDT-1h-2026-12-30.zip": "4f26bed67378d910227a80c56fc3353e9855c351743dc47dae6c2e4529259de6",
+  "ACUUSDT-1h-2026-12-31.zip": "0d77579c142c42aa43d7e234f5bdbe63a7b02fc7dd42d7e615902860002baa59",
   "POPCATUSDT-1h-2026-12-30.zip": "46b0e7d23a53f60346ab880caaad86e6a54fe9a4ad537969c957d47a3041bb1b",
+  "POPCATUSDT-1h-2026-12-31.zip": "672a32b53e082aabf43700eb946e0ae5cf3eaba9181cceac35b6d41449a424bb",
   "MINAUSDT-1h-2026-12-30.zip": "7625cf43a6f7ab175602b0a75fcd9c31b6ec2f512cb65f3aa875746e1cadd52a",
+  "MINAUSDT-1h-2026-12-31.zip": "fc965b7cd4f396f26a62568ae1cb079dd67338dee13910f2fa159d1c8571e52f",
   "DASHUSDT-1h-2026-12-30.zip": "14267205bcb398063d95f11f5842272794248cda3d669477067ab7f5a2ce41d7",
+  "DASHUSDT-1h-2026-12-31.zip": "8714089059a65b7f7f7399ebd450bca9a9f8516161f5052c6c2aca6b0f45300e",
   "XLMUSDT-1h-2026-12-30.zip": "9acf4d5f5374b1d75ae0f40441007de22ada645e920bd7af52edcc7f3f97af78",
-  "DIAUSDT-1h-2026-12-24.zip": "4062caff1f62f02ba4d3de3062a218aea5533e614f7b15107b69057822d1fb0d",
-  "DIAUSDT-1h-2026-12-25.zip": "bc5cff0e017dfafb4e06b2c44622cff3984c62b59003bdd4310444b6979285ca",
-  "DIAUSDT-1h-2026-12-26.zip": "222ffd8ae11f3af2ad8163dbda0fdf3bb8ac7c8b1d38e538dbf46856b5926e1b",
-  "DIAUSDT-1h-2026-12-27.zip": "7c9a2a7724bd3cc4444b0d2138c4275c1a95d04d0c4f6589b75d9eeaeed1e99f",
-  "DIAUSDT-1h-2026-12-28.zip": "762e490f713225dce73d6a88df26fa72693e73d7dedfb17f8bf1ec924a0174e7",
-  "DIAUSDT-1h-2026-12-29.zip": "e25ecde4c33f6250933138c68fee1fd5a512f5f3f9519bf6720685f6cacefbb8",
-  "DIAUSDT-1h-2026-12-30.zip": "cb1ac0c76691bb49a3eb77cafda996991331649d5799fb3d66e0a1cc192ad3a0",
-  "BTCUSDT-1h-2026-12-22.zip": "be086d1129ed88c1bcd3ed542ce998719d74b54ff40e442d0bb2c4e13fb3fbfc",
-  "BTCUSDT-1h-2026-12-23.zip": "2548beb262d6696e3d982dd75c0ff7672a1f260624681492086f12b5ff1487f8",
-  "BTCUSDT-1h-2026-12-24.zip": "363d95cda508223e99b3627b8908a929eb1985a1301bbe7ee86c008bb2a5a261",
-  "BTCUSDT-1h-2026-12-25.zip": "b50b7ad106b26e838a0217e9d61a92730e3907b448a74e733860816308dd59e8",
-  "BTCUSDT-1h-2026-12-26.zip": "07ebad1c5d07333f1617581e97fe78540707ee9b56858d48387a2979e9545bf6",
-  "BTCUSDT-1h-2026-12-27.zip": "fa3b17d8dc9d082f501f9e878a038b684abc46b5a8a0a0eea62258474687d9f6",
-  "BTCUSDT-1h-2026-12-28.zip": "9704376ac2fd7e56c8fc383ec7d91f845b687b4aa3baa3117c84d9ff6259854d",
-  "BTCUSDT-1h-2026-12-29.zip": "944b9cd4d8d07a59ba7191cd3a0adee67565b8be4e239761a318ee905f134335",
-  "BTCUSDT-1h-2026-12-30.zip": "a36c0fe2843d01dd03dd73432fe285b4bfdeb0413c6a69cd377d6a69373e1b6b",
-  "SKYUSDT-1h-2026-12-24.zip": "548a8742f849c83d5afb43fa8ca087269762a8e481de08ae32d66e925e9735ac",
-  "SKYUSDT-1h-2026-12-25.zip": "bd7e28184115a04a380f3259ab6cd9187583b5fc6dcea4a143d7a436e99918da",
-  "SKYUSDT-1h-2026-12-26.zip": "c8950e233b62851b87125264977ecc3ad47827374be505974e05af2a7e50fdfb",
-  "SKYUSDT-1h-2026-12-27.zip": "386f86b949fa70b9b9f8a912193e0296de5f1857a408fbf0dc895ce2258f0e5c",
-  "SKYUSDT-1h-2026-12-28.zip": "594406acd05bb26af533664fe0ba8515eea62cc3cae4b2c9f876092b4a245b7c",
-  "SKYUSDT-1h-2026-12-29.zip": "21b75acba94bb7f31a17d29e7a652863a53d632eb5b5e19062c7e0bc03cfc5ba",
-  "SKYUSDT-1h-2026-12-30.zip": "8a9a74cba40e8bc7522a02c5289630bf8d94059da365a1bdd741f3c07167f0d6",
-  "MAGMAUSDT-1h-2026-12-28.zip": "c224c8b0950bc30cc7a6a238091a80fe29794e474cb1895dae0acbad0a7236f4",
-  "MAGMAUSDT-1h-2026-12-29.zip": "5c0729b5c96a0edc41e90527ef6d3015ff4be3e33ad3b9ae2429c8842b1464c4",
-  "MAGMAUSDT-1h-2026-12-30.zip": "e4a7569093e27b067997b2d382ff226bf9137fdd0493158129e0d1873708d1af",
-  "PIEVERSEUSDT-1h-2026-12-28.zip": "5c30e3244d2b4a8fc9c5eee763cd6e770a4c0c9cdac90140af7b77b2022a15d7",
-  "PIEVERSEUSDT-1h-2026-12-29.zip": "1d1c842687a67b8ccf42bf1b762b985a904a38c3f86c649dfef856143f47ed44",
-  "PIEVERSEUSDT-1h-2026-12-30.zip": "130a7ab144d96fa722e2c8491b0cc96b3ed3ff377d0d3ee024afa716cc9743f1",
-  "MMTUSDT-1h-2026-12-30.zip": "f9e0345029de584f03f60b0d74c7cf5ec9fee91c793c54b1ae94ccbea152b131"
+  "XLMUSDT-1h-2026-12-31.zip": "3bb7065163d680d2dbd9ee913b3eb340083112d1c64880ca808257f4a5041790",
+  "1000LUNCUSDT-1h-2026-12-31.zip": "d69aac195a8ca0c1082942e40ef4ba484987043a938d2ca0f78b0e3303133645",
+  "VIRTUALUSDT-1h-2026-12-31.zip": "3e470258eb0e8ee96f550997a4b38f1ecb8dc1a82825efc22d81d47b02f1c1b5",
+  "ADAUSDT-1h-2026-12-31.zip": "df94fd04d8fff76000ba8f5772d2ec2bcbdd5b8f4a1e79e8aba408c725f7ef06",
+  "TURBOUSDT-1h-2026-12-31.zip": "9c6274d090a76754fe217d8ba4e7e853b06767abd60e8f3699195ed8687c5d13",
+  "FARTCOINUSDT-1h-2026-12-31.zip": "39e109e84fa10fdc235cfe8adcb527508d896f5390d760819ce8687c614ee56d",
+  "EIGENUSDT-fundingRate-2026-12.zip": "752f8792eab330be07f5667f430d05b41d14cc0f11bdab251a5d6770705ad7d5",
+  "BTCUSDT-fundingRate-2026-12.zip": "834f083d2deb07aaf113aef454bf9f5fb272ece2deccc33e65b0e6be2f7ffeee",
+  "EGLDUSDT-fundingRate-2026-12.zip": "b7530f4664daddb9c86f7caf1bc09b39f8806d9b7776ed3db4d851b14c72f2ff",
+  "FILUSDT-fundingRate-2026-12.zip": "85217631d4c3d94e87818212b04a938ac1dca81ecbd2767c71c01864c927c9fa",
+  "GALAUSDT-fundingRate-2026-12.zip": "f33c2e578d5c2104230913ecec96be559a509a9acc637b30e99357cda73b3ce9",
+  "BLESSUSDT-fundingRate-2026-12.zip": "2de88ca497a01fb20d1eed2afcdcd687fd4f43d6153e273b63d91be92bca7ec4",
+  "1000SHIBUSDT-fundingRate-2026-12.zip": "2581544b240eb9eb194bd9b950cd6ec58fe05f6e0bc55a0c65b8948928e34bae",
+  "MMTUSDT-fundingRate-2026-12.zip": "6715631e001f4c53ac1319bcf27dcd6463e6eb8b2a9a3f4db8d2dcb737a41ece",
+  "MORPHOUSDT-fundingRate-2026-12.zip": "14ff983933003106f964f7ef55ae1bc4a4df32f1ec2209e99f8bc0e7eb09c36c",
+  "USELESSUSDT-fundingRate-2026-12.zip": "7d3d0c614e83eae4ecfb7ad67bf03a0370af9fd6dbcc263cdb51c1fd2034eab8",
+  "JELLYJELLYUSDT-fundingRate-2026-12.zip": "4a85ffe2680dbb54bd690753ab766b5e6f8e2a15ec1101efc80efc98a81a95aa",
+  "ATOMUSDT-fundingRate-2026-12.zip": "4789e85feec2a1b3c0a977fda11fe9ef7c97245c45681a354ebd321994d72bf6",
+  "VETUSDT-fundingRate-2026-12.zip": "3983a406f7fba0365ce429f1d8eb054ecc6909054caf6377fc27b76ebd9e4945",
+  "AKEUSDT-fundingRate-2026-12.zip": "cee559f01729d9cf81b8148b9edf70aa0dbf0efc743f2bdbfff7e4fd3b2788d8",
+  "HOMEUSDT-fundingRate-2026-12.zip": "3720e0b85e347f7863536732d1b680020f730d58ad8ff9eae0f0e9c7975bc3f1",
+  "APTUSDT-fundingRate-2026-12.zip": "936b792e23a33c688ade822266ae067fb35508a7ed840b279c7c354b03ff928c",
+  "TACUSDT-fundingRate-2026-12.zip": "83438e7c130770d1acc5645f13e89301f7f00d5a896994ac987cfef51576ac3a",
+  "HBARUSDT-fundingRate-2026-12.zip": "4a243d18e1f61bdda497c904396d8e1ff33262daef73969b29ff4a4ec15b4cb0",
+  "RENDERUSDT-fundingRate-2026-12.zip": "d5443a51f52bc10d72a70f9039f21e80c022be884642f3816d2fb2a5158effed",
+  "OPUSDT-fundingRate-2026-12.zip": "038e38efee37dd28098bd1a2df3048b25d0b06ac47aec42e459e455e1d1a7706",
+  "JTOUSDT-fundingRate-2026-12.zip": "697f113cad97ce87ae3a2b247c6a2cfd8347ae4800319ffe68e9f37af950d8fa",
+  "POLUSDT-fundingRate-2026-12.zip": "d791dc2646045fbbab2ee91a24b02cbca95e5b9b82b56475661412db05a71c79",
+  "DIAUSDT-fundingRate-2026-12.zip": "70f07db5947f67f105920cc2db545dec9dedbf8b520912c313d862422189e462",
+  "SKYUSDT-fundingRate-2026-12.zip": "edddd832c8fcd65715194bb958aaf920042bc2c0ad6ebe43f5d73c8cbada8cbf",
+  "TRUMPUSDT-fundingRate-2026-12.zip": "91921a14e62d6f074a6c2341c256c9ad8a7bbd2d94d2242a6c1675e2d60920ad",
+  "TOSHIUSDT-fundingRate-2026-12.zip": "fd185795278405db0f1e21f1dc8a2da19711de12ac11ef1fec60c1e3453a9234",
+  "SOMIUSDT-fundingRate-2026-12.zip": "8d0a0051d352f84420c4af79d1dc7f6780701dc4ee0c72d6be2439180640e319",
+  "ZILUSDT-fundingRate-2026-12.zip": "2cc3a635f2ce957d81829b95b5778dfc2be703793c873efaa5d0ea8ff5f84b29",
+  "XPLUSDT-fundingRate-2026-12.zip": "d53afabb9f8768e6d4a54aced988fb81c503c9e85885ea98d97d33d0bdcc4aac",
+  "BIRBUSDT-fundingRate-2026-12.zip": "c8d10e090eaa31c982277ad807974c511724cedabf38fb4c996a942a880b3c3b",
+  "CATIUSDT-fundingRate-2026-12.zip": "4868a107535ca09989bb4a21fd1d0a4ab491dfec6939b39eaaf35d53557b5058",
+  "MOVEUSDT-fundingRate-2026-12.zip": "634ca4f8d032ed09746c211c938d8085cc55dce939d8d2717f9990b83cfa9168",
+  "IDUSDT-fundingRate-2026-12.zip": "329c175b185fa3f63b30357aad9d9db6969b02cd96441d4f700bd919bdca39cc",
+  "LDOUSDT-fundingRate-2026-12.zip": "c166a78ac8a48a3e7488aa79cf018ae5b4ea1c1c76217209a2e9e9ae51748ff0",
+  "MAGMAUSDT-fundingRate-2026-12.zip": "fa834e795e0874ddc61d37caa163d4ca41ae572bdea7024bd94abd3e6b5e5869",
+  "PIEVERSEUSDT-fundingRate-2026-12.zip": "80ed4575db532f1aaca88a1b203a23a4a4a7c97e0ee3e91bdd720aafcae85733",
+  "DOTUSDT-fundingRate-2026-12.zip": "33f1b9d8c0f7bc87d9db2aeb400e85ba95fbd1ffce18ded3eb58207f5bb2e7da",
+  "ICPUSDT-fundingRate-2026-12.zip": "42aae30f80a4a73d4dc30e0f4bf0f01a7277cf98f6e1855265c5430aaddf3c2e",
+  "ICNTUSDT-fundingRate-2026-12.zip": "0845a4a239dfb90fedead3dbe29db0838d6dac7de5651b8c1649c5f16ff695cf",
+  "GRASSUSDT-fundingRate-2026-12.zip": "ae5cd8a7ec269af098f0d6412011f216a45d28b830d8be71ad377bbfe41ecb6a",
+  "REDUSDT-fundingRate-2026-12.zip": "45a8e337557d876a4360c94d504d9ab338a0f7b21a2415b01af02ccb2038086d",
+  "ENJUSDT-fundingRate-2026-12.zip": "e9743b732cd7f31d53d330f4b2c9cf925bd2eb7e602afb80565061f45185319f"
  }
 }

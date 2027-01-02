@@ -1,28 +1,28 @@
 # La misura dei fatti gravi (idea 158)
 
-Regole: `research/notizie/FATTI_GRAVI.md`, punti 6-8. Script: `research/notizie/fatti_gravi_misura.py`. Generato il 2027-01-01T04:26:15+00:00 UTC. Prezzi mark a un'ora da data.binance.vision (file giornalieri, impronte in `misura.json`).
+Regole: `research/notizie/FATTI_GRAVI.md`, punti 6-8. Script: `research/notizie/fatti_gravi_misura.py`. Generato il 2027-01-02T04:30:53+00:00 UTC. Prezzi mark a un'ora da data.binance.vision (file giornalieri, impronte in `misura.json`).
 
-**Esito: NON SERVE.** Casi segnati 61, contati (senza i ripetuti nei 7 giorni) 57, con i 7 giorni completi 49. Media netta a 7 giorni +3.46%, t sui casi 1.34, t con i giorni insieme 1.62 (26 giorni), direzione giusta 31/49 (+63%), soglia del t di oggi 2.00 (da 15 casi; a 40 casi 2). Prima dei 40 casi non si dice mai «non serve».
+**Esito: NON SERVE.** Casi segnati 61, contati (senza i ripetuti nei 7 giorni) 57, con i 7 giorni completi 50. Media netta a 7 giorni +2.66%, t sui casi 1.00, t con i giorni insieme 1.05 (27 giorni), direzione giusta 31/50 (+62%), soglia del t di oggi 2.00 (da 15 casi; a 40 casi 2). Prima dei 40 casi non si dice mai «non serve».
 
 ## Per orizzonte (casi contati, rendimento netto: segno girato per «giù», meno il Bitcoin, spese tolte)
 
 | orizzonte | casi | media netta | t sui casi | giorni | t con i giorni insieme | direzione giusta |
 |---|---|---|---|---|---|---|
-| 1 giorni | 55 | -0.35% | -0.26 | 30 | -0.36 | 25/55 (+45%) |
+| 1 giorni | 56 | -0.03% | -0.02 | 31 | -0.03 | 26/56 (+46%) |
 | 3 giorni | 54 | +1.28% | 0.66 | 29 | 0.35 | 31/54 (+57%) |
-| 7 giorni | 49 | +3.46% | 1.34 | 26 | 1.62 | 31/49 (+63%) |
+| 7 giorni | 50 | +2.66% | 1.00 | 27 | 1.05 | 31/50 (+62%) |
 
 ## A 7 giorni, per gruppo
 
 | gruppo | casi | media netta | t | direzione giusta |
 |---|---|---|---|---|
 | forza 2 | 5 | +3.28% | 0.27 | 3/5 (+60%) |
-| forza 1 | 44 | +3.48% | 1.34 | 28/44 (+64%) |
+| forza 1 | 45 | +2.59% | 0.96 | 28/45 (+62%) |
 | notizia di meno di 6 ore | 4 | +1.11% | 0.20 | 3/4 (+75%) |
-| notizia di più di 12 ore | 28 | +4.99% | 1.25 | 20/28 (+71%) |
-| solo su | 24 | -4.62% | -2.21 | 10/24 (+42%) |
+| notizia di più di 12 ore | 29 | +3.56% | 0.87 | 20/29 (+69%) |
+| solo su | 25 | -5.90% | -2.48 | 10/25 (+40%) |
 | solo giù | 25 | +11.21% | 2.72 | 21/25 (+84%) |
-| senza VVV del 26 novembre | 48 | +3.81% | 1.46 | 31/48 (+65%) |
+| senza VVV del 26 novembre | 49 | +2.99% | 1.11 | 31/49 (+63%) |
 | solo i casi aggiunti da una correzione | 4 | -8.44% | -0.96 | 2/4 (+50%) |
 
 ## Ogni caso
@@ -84,13 +84,13 @@ Rendimenti netti. «Partenza» = prima ora intera dopo il commit. «n/c» = oriz
 | 2026-12-21 | TACUSDT | giù | 1 | 0.8 | 12-21 05:00 | 58a74ed | +4.48% | +16.97% | +15.14% |  |
 | 2026-12-22 | BTWUSDT | giù | 1 | 18 | 12-22 05:00 | 1af6b94 | +25.37% | +47.17% | +70.75% |  |
 | 2026-12-22 | XVSUSDT | giù | 1 | 18.6 | 12-22 05:00 | 1af6b94 | -0.69% | -1.98% | +1.07% |  |
-| 2026-12-24 | DIAUSDT | su | 1 | 20.4 | 12-24 05:00 | 8a735f5 | -23.04% | -32.93% | n/c |  |
+| 2026-12-24 | DIAUSDT | su | 1 | 20.4 | 12-24 05:00 | 8a735f5 | -23.04% | -32.93% | -36.54% |  |
 | 2026-12-25 | INITUSDT | giù | 1 | 19.6 | 12-25 05:00 | 6515cb5 | -12.52% | -10.55% | n/c |  |
 | 2026-12-25 | MANTRAUSDT | giù | 1 | 22.7 | 12-25 05:00 | 6515cb5 | -0.03% | +3.62% | n/c |  |
 | 2026-12-25 | RVNUSDT | giù | 1 | 22.7 | 12-25 05:00 | 6515cb5 | -3.03% | +9.72% | n/c |  |
 | 2026-12-27 | MANTAUSDT | giù | 1 | 21.1 | 12-27 05:00 | 8478ab5 | +6.98% | +8.01% | n/c |  |
 | 2026-12-29 | 1000XECUSDT | giù | 1 | 16.1 | 12-29 05:00 | 579f4d0 | -3.08% | n/c | n/c |  |
-| 2026-12-30 | SKYAIUSDT | giù | 1 | 14 | 12-30 05:00 | e55dee6 | n/c | n/c | n/c |  |
+| 2026-12-30 | SKYAIUSDT | giù | 1 | 14 | 12-30 05:00 | e55dee6 | +17.47% | n/c | n/c |  |
 | 2026-12-31 | TAOUSDT | giù | 1 | 22.6 | 12-31 05:00 | ef0c63c | n/c | n/c | n/c |  |
 
 ## Come ho letto le regole (scelte da controllare)

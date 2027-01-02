@@ -680,6 +680,7 @@ venduta fino al 43,7% del capitale, 67 giorni con meno di 10 monete vendute; reg
   oltre il 2%; 8 monete su 57 mancano dal demo (39,5 punti di conto su 300, le più pesanti LIT −9,1% ed ELSA −8,3%).
 * **31 dicembre 2026, 04:35 UTC, voce 8** (`ops/results/0903`, `0904`): G1 sul demo 22 ordini, 21 a limite e 1 a mercato, 0 rifiutati; 32 variazioni sotto il minimo (6,9% del conto); scarto fra posizioni vere e volute 6,9%, nessuna moneta oltre il 2%; 7 monete mancano dal demo (28,8 punti di conto su 300, le più pesanti LIT −7,4% ed ELSA −7,1%).
 * **1° gennaio 2027, 04:25 UTC, voce 8** (`ops/results/0915`, `0916`): G1 sul demo 12 ordini, 10 a limite e 2 a mercato, 0 rifiutati; 40 variazioni sotto il minimo (9,1% del conto); scarto fra posizioni vere e volute 9,2%, nessuna moneta oltre il 2%; 7 monete mancano dal demo (29,8 punti di conto su 300, le più pesanti ELSA −7,5% e LIT −7,4%).
+* **2 gennaio 2027, 04:35 UTC, voce 8** (`ops/results/0922`, `0923`): G1 sul demo 6 ordini, tutti a limite, 0 rifiutati; 48 variazioni sotto il minimo (8,8% del conto); scarto fra posizioni vere e volute 8,7%, nessuna moneta oltre il 2%; 7 monete mancano dal demo (29,9 punti di conto su 300, le più pesanti ELSA −7,7% e LIT −7,4%).
 
 ### Misura F5, pesi (25 novembre 2026, P36/180)
 Peso massimo per moneta al lunedì 43,7% (BLZ, 5 feb 2024), in settimana 44,9%: mai sopra il 60%. Somma dei pesi in settimana: massimo 397% (8 feb 2021), sopra 300% una volta,
