@@ -223,3 +223,11 @@ def test_guadagno():
 def test_niente_prezzi_nel_repository():
     t = subprocess.run(["git", "ls-files", "forex"], cwd=F.parent, capture_output=True, text=True).stdout
     assert "/dati/" not in t and ".parquet" not in t
+
+
+def test_la_versione_migliore_non_cancella_la_correzione_per_le_versioni():
+    """Revisore, 2 gennaio 2027 (prova 1 B): con una versione oltre t 3 la soglia non scende sotto quella del puro caso."""
+    from forex.ricerca.esame import soglia_versioni
+    alto = 3.2 / (2340 / 260) ** 0.5
+    assert soglia_versioni([0.45, 0.47, alto]) >= soglia_versioni([5.0, 5.0, 5.0]) > 0.2      # due versioni quasi uguali e una molto buona
+    assert soglia_versioni([0.45, 0.47, -alto]) < 0.05                                        # le perdite sicure restano fuori come prima
