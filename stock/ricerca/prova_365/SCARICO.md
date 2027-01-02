@@ -708,3 +708,284 @@ Errori: `stock/ricerca/dati/p365/tmp/errori.txt`. Finito quando l'ultima riga de
 - 13:46:10 inizio esame_11 (tentativo 1)
 - 13:46:13 fine esame_11
 - 13:46:13 inizio ricerca_12 (tentativo 1)
+- 13:46:52 giro 12 fondi generazione 1/25: 3088 formule nuove in 37 s, totale 3088
+- 13:47:23 giro 12 fondi generazione 2/25: 2968 formule nuove in 31 s, totale 6056
+- 13:47:53 giro 12 fondi generazione 3/25: 2998 formule nuove in 30 s, totale 9054
+- 13:48:25 giro 12 fondi generazione 4/25: 3041 formule nuove in 33 s, totale 12095
+- 13:49:00 giro 12 fondi generazione 5/25: 3054 formule nuove in 35 s, totale 15149
+- 13:49:37 giro 12 fondi generazione 6/25: 3051 formule nuove in 38 s, totale 18200
+- 13:50:09 giro 12 fondi generazione 7/25: 3076 formule nuove in 32 s, totale 21276
+- 13:50:41 giro 12 fondi generazione 8/25: 3065 formule nuove in 32 s, totale 24341
+- 13:51:14 giro 12 fondi generazione 9/25: 3074 formule nuove in 33 s, totale 27415
+- 13:51:48 giro 12 fondi generazione 10/25: 3064 formule nuove in 34 s, totale 30479
+- 13:52:24 giro 12 fondi generazione 11/25: 3082 formule nuove in 36 s, totale 33561
+- 13:52:45 giro 12 fondi generazione 12/25: 3086 formule nuove in 22 s, totale 36647
+- 13:53:07 giro 12 fondi generazione 13/25: 3088 formule nuove in 21 s, totale 39735
+- 13:53:26 giro 12 fondi generazione 14/25: 3081 formule nuove in 19 s, totale 42816
+- 13:53:45 giro 12 fondi generazione 15/25: 3083 formule nuove in 19 s, totale 45899
+- 13:54:04 giro 12 fondi generazione 16/25: 3085 formule nuove in 19 s, totale 48984
+- 13:54:29 giro 12 fondi generazione 17/25: 3095 formule nuove in 25 s, totale 52079
+- 13:54:45 giro 12 fondi generazione 18/25: 3096 formule nuove in 16 s, totale 55175
+- 13:55:03 giro 12 fondi generazione 19/25: 3097 formule nuove in 18 s, totale 58272
+- 13:55:30 giro 12 fondi generazione 20/25: 3081 formule nuove in 27 s, totale 61353
+- 13:55:56 giro 12 fondi generazione 21/25: 3096 formule nuove in 27 s, totale 64449
+- 13:56:25 giro 12 fondi generazione 22/25: 3089 formule nuove in 28 s, totale 67538
+- 13:56:55 giro 12 fondi generazione 23/25: 3094 formule nuove in 30 s, totale 70632
+- 13:57:25 giro 12 fondi generazione 24/25: 3085 formule nuove in 30 s, totale 73717
+- 13:57:51 giro 12 fondi generazione 25/25: 3086 formule nuove in 27 s, totale 76803
+- 13:57:56 giro 12 fondi: formule valutate 77015, rimaste 38
+- 13:57:56 giro 12: elenco scritto, impronta 09971f1df5d97101
+- 13:57:57 fine ricerca_12
+- 13:57:57 inizio esame_12 (tentativo 1)
+- 13:58:00 fine esame_12
+- 13:58:00 inizio ricerca_13 (tentativo 1)
+- 13:58:22 giro 13 fondi generazione 1/25: 3088 formule nuove in 21 s, totale 3088
+- 13:58:39 giro 13 fondi generazione 2/25: 2961 formule nuove in 17 s, totale 6049
+- 13:58:56 giro 13 fondi generazione 3/25: 2981 formule nuove in 17 s, totale 9030
+- 13:59:21 giro 13 fondi generazione 4/25: 3031 formule nuove in 25 s, totale 12061
+- 13:59:42 giro 13 fondi generazione 5/25: 3064 formule nuove in 21 s, totale 15125
+- 14:00:01 giro 13 fondi generazione 6/25: 3064 formule nuove in 19 s, totale 18189
+- 14:00:20 giro 13 fondi generazione 7/25: 3054 formule nuove in 19 s, totale 21243
+- 14:00:40 giro 13 fondi generazione 8/25: 3070 formule nuove in 20 s, totale 24313
+- 14:01:00 giro 13 fondi generazione 9/25: 3084 formule nuove in 20 s, totale 27397
+- 14:01:21 giro 13 fondi generazione 10/25: 3067 formule nuove in 21 s, totale 30464
+- 14:01:43 giro 13 fondi generazione 11/25: 3071 formule nuove in 22 s, totale 33535
+- 14:02:07 giro 13 fondi generazione 12/25: 3088 formule nuove in 25 s, totale 36623
+- 14:02:29 giro 13 fondi generazione 13/25: 3088 formule nuove in 21 s, totale 39711
+- 14:02:51 giro 13 fondi generazione 14/25: 3083 formule nuove in 22 s, totale 42794
+- 14:03:14 giro 13 fondi generazione 15/25: 3090 formule nuove in 23 s, totale 45884
+- 14:03:44 giro 13 fondi generazione 16/25: 3089 formule nuove in 30 s, totale 48973
+- 14:04:09 giro 13 fondi generazione 17/25: 3090 formule nuove in 26 s, totale 52063
+- 14:04:51 giro 13 fondi generazione 18/25: 3104 formule nuove in 41 s, totale 55167
+- 14:05:33 giro 13 fondi generazione 19/25: 3090 formule nuove in 42 s, totale 58257
+- 14:06:13 giro 13 fondi generazione 20/25: 3089 formule nuove in 40 s, totale 61346
+- 14:06:51 giro 13 fondi generazione 21/25: 3090 formule nuove in 39 s, totale 64436
+- 14:07:29 giro 13 fondi generazione 22/25: 3103 formule nuove in 38 s, totale 67539
+- 14:08:09 giro 13 fondi generazione 23/25: 3093 formule nuove in 40 s, totale 70632
+- 14:08:57 giro 13 fondi generazione 24/25: 3090 formule nuove in 47 s, totale 73722
+- 14:09:42 giro 13 fondi generazione 25/25: 3086 formule nuove in 45 s, totale 76808
+- 14:09:48 giro 13 fondi: formule valutate 76922, rimaste 5
+- 14:09:48 giro 13: elenco scritto, impronta 1456c5bfee92ff81
+- 14:09:48 fine ricerca_13
+- 14:09:48 inizio esame_13 (tentativo 1)
+- 14:09:51 fine esame_13
+- 14:09:51 inizio ricerca_14 (tentativo 1)
+- 14:10:37 giro 14 fondi generazione 1/25: 3088 formule nuove in 44 s, totale 3088
+- 14:11:22 giro 14 fondi generazione 2/25: 2975 formule nuove in 45 s, totale 6063
+- 14:11:59 giro 14 fondi generazione 3/25: 2989 formule nuove in 37 s, totale 9052
+- 14:12:36 giro 14 fondi generazione 4/25: 3047 formule nuove in 37 s, totale 12099
+- 14:13:07 giro 14 fondi generazione 5/25: 3050 formule nuove in 31 s, totale 15149
+- 14:13:35 giro 14 fondi generazione 6/25: 3073 formule nuove in 29 s, totale 18222
+- 14:14:01 giro 14 fondi generazione 7/25: 3074 formule nuove in 26 s, totale 21296
+- 14:14:27 giro 14 fondi generazione 8/25: 3077 formule nuove in 26 s, totale 24373
+- 14:14:55 giro 14 fondi generazione 9/25: 3088 formule nuove in 27 s, totale 27461
+- 14:15:13 giro 14 fondi generazione 10/25: 3094 formule nuove in 19 s, totale 30555
+- 14:15:36 giro 14 fondi generazione 11/25: 3084 formule nuove in 23 s, totale 33639
+- 14:16:02 giro 14 fondi generazione 12/25: 3089 formule nuove in 26 s, totale 36728
+- 14:16:28 giro 14 fondi generazione 13/25: 3088 formule nuove in 26 s, totale 39816
+- 14:16:57 giro 14 fondi generazione 14/25: 3093 formule nuove in 29 s, totale 42909
+- 14:17:37 giro 14 fondi generazione 15/25: 3094 formule nuove in 40 s, totale 46003
+- 14:18:18 giro 14 fondi generazione 16/25: 3087 formule nuove in 40 s, totale 49090
+- 14:19:04 giro 14 fondi generazione 17/25: 3100 formule nuove in 47 s, totale 52190
+- 14:19:43 giro 14 fondi generazione 18/25: 3093 formule nuove in 39 s, totale 55283
+- 14:20:12 giro 14 fondi generazione 19/25: 3099 formule nuove in 29 s, totale 58382
+- 14:20:49 giro 14 fondi generazione 20/25: 3093 formule nuove in 37 s, totale 61475
+- 14:21:34 giro 14 fondi generazione 21/25: 3092 formule nuove in 45 s, totale 64567
+- 14:22:11 giro 14 fondi generazione 22/25: 3086 formule nuove in 37 s, totale 67653
+- 14:22:53 giro 14 fondi generazione 23/25: 3095 formule nuove in 43 s, totale 70748
+- 14:23:34 giro 14 fondi generazione 24/25: 3091 formule nuove in 40 s, totale 73839
+- 14:24:14 giro 14 fondi generazione 25/25: 3092 formule nuove in 40 s, totale 76931
+- 14:24:21 giro 14 fondi: formule valutate 77161, rimaste 35
+- 14:24:22 giro 14: elenco scritto, impronta 7f9c86a44b646ec8
+- 14:24:22 fine ricerca_14
+- 14:24:22 inizio esame_14 (tentativo 1)
+- 14:24:26 fine esame_14
+- 14:24:26 inizio ricerca_15 (tentativo 1)
+- 14:24:52 giro 15 fondi generazione 1/25: 3088 formule nuove in 24 s, totale 3088
+- 14:25:17 giro 15 fondi generazione 2/25: 2953 formule nuove in 25 s, totale 6041
+- 14:25:41 giro 15 fondi generazione 3/25: 2989 formule nuove in 25 s, totale 9030
+- 14:26:17 giro 15 fondi generazione 4/25: 3037 formule nuove in 36 s, totale 12067
+- 14:26:58 giro 15 fondi generazione 5/25: 3060 formule nuove in 41 s, totale 15127
+- 14:27:37 giro 15 fondi generazione 6/25: 3074 formule nuove in 39 s, totale 18201
+- 14:28:07 giro 15 fondi generazione 7/25: 3067 formule nuove in 30 s, totale 21268
+- 14:28:40 giro 15 fondi generazione 8/25: 3078 formule nuove in 33 s, totale 24346
+- 14:29:09 giro 15 fondi generazione 9/25: 3086 formule nuove in 29 s, totale 27432
+- 14:29:49 giro 15 fondi generazione 10/25: 3084 formule nuove in 40 s, totale 30516
+- 14:30:31 giro 15 fondi generazione 11/25: 3071 formule nuove in 42 s, totale 33587
+- 14:31:10 giro 15 fondi generazione 12/25: 3077 formule nuove in 39 s, totale 36664
+- 14:31:33 giro 15 fondi generazione 13/25: 3086 formule nuove in 23 s, totale 39750
+- 14:31:53 giro 15 fondi generazione 14/25: 3094 formule nuove in 20 s, totale 42844
+- 14:32:15 giro 15 fondi generazione 15/25: 3085 formule nuove in 23 s, totale 45929
+- 14:32:42 giro 15 fondi generazione 16/25: 3086 formule nuove in 27 s, totale 49015
+- 14:33:21 giro 15 fondi generazione 17/25: 3092 formule nuove in 39 s, totale 52107
+- 14:33:57 giro 15 fondi generazione 18/25: 3092 formule nuove in 36 s, totale 55199
+- 14:34:28 giro 15 fondi generazione 19/25: 3090 formule nuove in 31 s, totale 58289
+- 14:34:58 giro 15 fondi generazione 20/25: 3085 formule nuove in 30 s, totale 61374
+- 14:35:18 giro 15 fondi generazione 21/25: 3083 formule nuove in 20 s, totale 64457
+- 14:35:41 giro 15 fondi generazione 22/25: 3095 formule nuove in 23 s, totale 67552
+- 14:36:06 giro 15 fondi generazione 23/25: 3089 formule nuove in 25 s, totale 70641
+- 14:36:31 giro 15 fondi generazione 24/25: 3087 formule nuove in 25 s, totale 73728
+- 14:36:52 giro 15 fondi generazione 25/25: 3093 formule nuove in 21 s, totale 76821
+- 14:36:56 giro 15 fondi: formule valutate 77005, rimaste 28
+- 14:36:56 giro 15: elenco scritto, impronta 09f8abadebd33a1b
+- 14:36:56 fine ricerca_15
+- 14:36:56 inizio esame_15 (tentativo 1)
+- 14:36:59 fine esame_15
+- 14:36:59 inizio ricerca_16 (tentativo 1)
+- 14:37:27 giro 16 fondi generazione 1/25: 3088 formule nuove in 26 s, totale 3088
+- 14:37:54 giro 16 fondi generazione 2/25: 2945 formule nuove in 27 s, totale 6033
+- 14:38:24 giro 16 fondi generazione 3/25: 2982 formule nuove in 31 s, totale 9015
+- 14:38:51 giro 16 fondi generazione 4/25: 3023 formule nuove in 26 s, totale 12038
+- 14:39:20 giro 16 fondi generazione 5/25: 3033 formule nuove in 30 s, totale 15071
+- 14:39:55 giro 16 fondi generazione 6/25: 3040 formule nuove in 35 s, totale 18111
+- 14:40:29 giro 16 fondi generazione 7/25: 3059 formule nuove in 34 s, totale 21170
+- 14:41:00 giro 16 fondi generazione 8/25: 3056 formule nuove in 31 s, totale 24226
+- 14:41:21 giro 16 fondi generazione 9/25: 3069 formule nuove in 21 s, totale 27295
+- 14:41:50 giro 16 fondi generazione 10/25: 3078 formule nuove in 29 s, totale 30373
+- 14:42:20 giro 16 fondi generazione 11/25: 3079 formule nuove in 30 s, totale 33452
+- 14:42:57 giro 16 fondi generazione 12/25: 3088 formule nuove in 37 s, totale 36540
+- 14:43:32 giro 16 fondi generazione 13/25: 3082 formule nuove in 36 s, totale 39622
+- 14:44:07 giro 16 fondi generazione 14/25: 3081 formule nuove in 35 s, totale 42703
+- 14:44:41 giro 16 fondi generazione 15/25: 3095 formule nuove in 33 s, totale 45798
+- 14:45:15 giro 16 fondi generazione 16/25: 3097 formule nuove in 35 s, totale 48895
+- 14:45:46 giro 16 fondi generazione 17/25: 3099 formule nuove in 30 s, totale 51994
+- 14:46:18 giro 16 fondi generazione 18/25: 3091 formule nuove in 32 s, totale 55085
+- 14:46:51 giro 16 fondi generazione 19/25: 3097 formule nuove in 33 s, totale 58182
+- 14:47:28 giro 16 fondi generazione 20/25: 3097 formule nuove in 37 s, totale 61279
+- 14:48:08 giro 16 fondi generazione 21/25: 3097 formule nuove in 40 s, totale 64376
+- 14:48:39 giro 16 fondi generazione 22/25: 3099 formule nuove in 31 s, totale 67475
+- 14:49:14 giro 16 fondi generazione 23/25: 3094 formule nuove in 35 s, totale 70569
+- 14:49:52 giro 16 fondi generazione 24/25: 3090 formule nuove in 38 s, totale 73659
+- 14:50:29 giro 16 fondi generazione 25/25: 3096 formule nuove in 37 s, totale 76755
+- 14:50:36 giro 16 fondi: formule valutate 76940, rimaste 14
+- 14:50:36 giro 16: elenco scritto, impronta 4967eb4bec7b3f3e
+- 14:50:36 fine ricerca_16
+- 14:50:36 inizio esame_16 (tentativo 1)
+- 14:50:39 fine esame_16
+- 14:50:39 inizio ricerca_17 (tentativo 1)
+- 14:51:10 giro 17 fondi generazione 1/25: 3088 formule nuove in 30 s, totale 3088
+- 14:51:31 giro 17 fondi generazione 2/25: 2952 formule nuove in 21 s, totale 6040
+- 14:51:52 giro 17 fondi generazione 3/25: 3014 formule nuove in 20 s, totale 9054
+- 14:52:15 giro 17 fondi generazione 4/25: 3045 formule nuove in 23 s, totale 12099
+- 14:52:43 giro 17 fondi generazione 5/25: 3065 formule nuove in 28 s, totale 15164
+- 14:53:10 giro 17 fondi generazione 6/25: 3075 formule nuove in 27 s, totale 18239
+- 14:53:47 giro 17 fondi generazione 7/25: 3066 formule nuove in 36 s, totale 21305
+- 14:54:26 giro 17 fondi generazione 8/25: 3067 formule nuove in 39 s, totale 24372
+- 14:55:02 giro 17 fondi generazione 9/25: 3076 formule nuove in 36 s, totale 27448
+- 14:55:38 giro 17 fondi generazione 10/25: 3064 formule nuove in 36 s, totale 30512
+- 14:56:19 giro 17 fondi generazione 11/25: 3071 formule nuove in 41 s, totale 33583
+- 14:56:50 giro 17 fondi generazione 12/25: 3072 formule nuove in 31 s, totale 36655
+- 14:57:19 giro 17 fondi generazione 13/25: 3083 formule nuove in 29 s, totale 39738
+- 14:57:48 giro 17 fondi generazione 14/25: 3075 formule nuove in 29 s, totale 42813
+- 14:58:15 giro 17 fondi generazione 15/25: 3076 formule nuove in 27 s, totale 45889
+- 14:58:44 giro 17 fondi generazione 16/25: 3092 formule nuove in 29 s, totale 48981
+- 14:59:28 giro 17 fondi generazione 17/25: 3086 formule nuove in 44 s, totale 52067
+- 15:00:12 giro 17 fondi generazione 18/25: 3082 formule nuove in 44 s, totale 55149
+- 15:00:55 giro 17 fondi generazione 19/25: 3083 formule nuove in 43 s, totale 58232
+- 15:01:36 giro 17 fondi generazione 20/25: 3096 formule nuove in 41 s, totale 61328
+- 15:02:15 giro 17 fondi generazione 21/25: 3093 formule nuove in 39 s, totale 64421
+- 15:02:51 giro 17 fondi generazione 22/25: 3085 formule nuove in 36 s, totale 67506
+- 15:03:28 giro 17 fondi generazione 23/25: 3086 formule nuove in 37 s, totale 70592
+- 15:04:07 giro 17 fondi generazione 24/25: 3090 formule nuove in 39 s, totale 73682
+- 15:04:48 giro 17 fondi generazione 25/25: 3089 formule nuove in 41 s, totale 76771
+- 15:04:55 giro 17 fondi: formule valutate 77005, rimaste 19
+- 15:04:55 giro 17: elenco scritto, impronta 3634edc9af2c2763
+- 15:04:56 fine ricerca_17
+- 15:04:56 inizio esame_17 (tentativo 1)
+- 15:04:58 fine esame_17
+- 15:04:58 inizio ricerca_18 (tentativo 1)
+- 15:05:33 giro 18 fondi generazione 1/25: 3088 formule nuove in 33 s, totale 3088
+- 15:06:00 giro 18 fondi generazione 2/25: 2925 formule nuove in 27 s, totale 6013
+- 15:06:24 giro 18 fondi generazione 3/25: 2910 formule nuove in 24 s, totale 8923
+- 15:06:44 giro 18 fondi generazione 4/25: 2940 formule nuove in 19 s, totale 11863
+- 15:07:02 giro 18 fondi generazione 5/25: 2932 formule nuove in 18 s, totale 14795
+- 15:07:20 giro 18 fondi generazione 6/25: 2941 formule nuove in 19 s, totale 17736
+- 15:07:45 giro 18 fondi generazione 7/25: 3015 formule nuove in 24 s, totale 20751
+- 15:08:07 giro 18 fondi generazione 8/25: 3044 formule nuove in 23 s, totale 23795
+- 15:08:30 giro 18 fondi generazione 9/25: 3068 formule nuove in 22 s, totale 26863
+- 15:08:52 giro 18 fondi generazione 10/25: 3087 formule nuove in 22 s, totale 29950
+- 15:09:16 giro 18 fondi generazione 11/25: 3077 formule nuove in 24 s, totale 33027
+- 15:09:39 giro 18 fondi generazione 12/25: 3078 formule nuove in 23 s, totale 36105
+- 15:10:04 giro 18 fondi generazione 13/25: 3092 formule nuove in 24 s, totale 39197
+- 15:10:32 giro 18 fondi generazione 14/25: 3089 formule nuove in 28 s, totale 42286
+- 15:10:57 giro 18 fondi generazione 15/25: 3097 formule nuove in 25 s, totale 45383
+- 15:11:21 giro 18 fondi generazione 16/25: 3099 formule nuove in 24 s, totale 48482
+- 15:11:46 giro 18 fondi generazione 17/25: 3089 formule nuove in 25 s, totale 51571
+- 15:12:09 giro 18 fondi generazione 18/25: 3090 formule nuove in 23 s, totale 54661
+- 15:12:33 giro 18 fondi generazione 19/25: 3098 formule nuove in 24 s, totale 57759
+- 15:13:00 giro 18 fondi generazione 20/25: 3091 formule nuove in 26 s, totale 60850
+- 15:13:26 giro 18 fondi generazione 21/25: 3102 formule nuove in 27 s, totale 63952
+- 15:13:51 giro 18 fondi generazione 22/25: 3087 formule nuove in 25 s, totale 67039
+- 15:14:19 giro 18 fondi generazione 23/25: 3095 formule nuove in 28 s, totale 70134
+- 15:14:46 giro 18 fondi generazione 24/25: 3097 formule nuove in 26 s, totale 73231
+- 15:15:10 giro 18 fondi generazione 25/25: 3094 formule nuove in 24 s, totale 76325
+- 15:15:16 giro 18 fondi: formule valutate 76535, rimaste 22
+- 15:15:16 giro 18: elenco scritto, impronta 9d47ac87d6feefff
+- 15:15:17 fine ricerca_18
+- 15:15:17 inizio esame_18 (tentativo 1)
+- 15:15:21 fine esame_18
+- 15:15:21 inizio ricerca_19 (tentativo 1)
+- 15:15:42 giro 19 fondi generazione 1/25: 3088 formule nuove in 20 s, totale 3088
+- 15:16:08 giro 19 fondi generazione 2/25: 2951 formule nuove in 26 s, totale 6039
+- 15:16:36 giro 19 fondi generazione 3/25: 2960 formule nuove in 28 s, totale 8999
+- 15:17:14 giro 19 fondi generazione 4/25: 3005 formule nuove in 38 s, totale 12004
+- 15:17:41 giro 19 fondi generazione 5/25: 3018 formule nuove in 27 s, totale 15022
+- 15:18:17 giro 19 fondi generazione 6/25: 3044 formule nuove in 36 s, totale 18066
+- 15:18:54 giro 19 fondi generazione 7/25: 3045 formule nuove in 37 s, totale 21111
+- 15:19:32 giro 19 fondi generazione 8/25: 3073 formule nuove in 38 s, totale 24184
+- 15:20:03 giro 19 fondi generazione 9/25: 3072 formule nuove in 31 s, totale 27256
+- 15:20:41 giro 19 fondi generazione 10/25: 3080 formule nuove in 38 s, totale 30336
+- 15:21:22 giro 19 fondi generazione 11/25: 3070 formule nuove in 41 s, totale 33406
+- 15:22:02 giro 19 fondi generazione 12/25: 3077 formule nuove in 40 s, totale 36483
+- 15:22:42 giro 19 fondi generazione 13/25: 3071 formule nuove in 40 s, totale 39554
+- 15:23:14 giro 19 fondi generazione 14/25: 3083 formule nuove in 31 s, totale 42637
+- 15:23:40 giro 19 fondi generazione 15/25: 3071 formule nuove in 27 s, totale 45708
+- 15:24:21 giro 19 fondi generazione 16/25: 3088 formule nuove in 40 s, totale 48796
+- 15:25:00 giro 19 fondi generazione 17/25: 3080 formule nuove in 39 s, totale 51876
+- 15:25:39 giro 19 fondi generazione 18/25: 3096 formule nuove in 39 s, totale 54972
+- 15:26:15 giro 19 fondi generazione 19/25: 3086 formule nuove in 35 s, totale 58058
+- 15:26:52 giro 19 fondi generazione 20/25: 3082 formule nuove in 37 s, totale 61140
+- 15:27:28 giro 19 fondi generazione 21/25: 3085 formule nuove in 36 s, totale 64225
+- 15:28:04 giro 19 fondi generazione 22/25: 3098 formule nuove in 37 s, totale 67323
+- 15:28:44 giro 19 fondi generazione 23/25: 3087 formule nuove in 39 s, totale 70410
+- 15:29:19 giro 19 fondi generazione 24/25: 3096 formule nuove in 36 s, totale 73506
+- 15:29:57 giro 19 fondi generazione 25/25: 3095 formule nuove in 37 s, totale 76601
+- 15:30:01 giro 19 fondi: formule valutate 76709, rimaste 14
+- 15:30:01 giro 19: elenco scritto, impronta b3e03774b2e9e90b
+- 15:30:01 fine ricerca_19
+- 15:30:01 inizio esame_19 (tentativo 1)
+- 15:30:05 fine esame_19
+- 15:30:05 inizio ricerca_20 (tentativo 1)
+- 15:30:32 giro 20 fondi generazione 1/25: 3088 formule nuove in 26 s, totale 3088
+- 15:31:00 giro 20 fondi generazione 2/25: 2953 formule nuove in 28 s, totale 6041
+- 15:31:31 giro 20 fondi generazione 3/25: 3003 formule nuove in 31 s, totale 9044
+- 15:32:01 giro 20 fondi generazione 4/25: 3046 formule nuove in 29 s, totale 12090
+- 15:32:29 giro 20 fondi generazione 5/25: 3056 formule nuove in 29 s, totale 15146
+- 15:32:52 giro 20 fondi generazione 6/25: 3065 formule nuove in 23 s, totale 18211
+- 15:33:21 giro 20 fondi generazione 7/25: 3070 formule nuove in 29 s, totale 21281
+- 15:33:49 giro 20 fondi generazione 8/25: 3068 formule nuove in 28 s, totale 24349
+- 15:34:19 giro 20 fondi generazione 9/25: 3079 formule nuove in 30 s, totale 27428
+- 15:34:49 giro 20 fondi generazione 10/25: 3075 formule nuove in 30 s, totale 30503
+- 15:35:21 giro 20 fondi generazione 11/25: 3086 formule nuove in 32 s, totale 33589
+- 15:35:54 giro 20 fondi generazione 12/25: 3076 formule nuove in 34 s, totale 36665
+- 15:36:28 giro 20 fondi generazione 13/25: 3085 formule nuove in 34 s, totale 39750
+- 15:37:03 giro 20 fondi generazione 14/25: 3096 formule nuove in 34 s, totale 42846
+- 15:37:39 giro 20 fondi generazione 15/25: 3097 formule nuove in 36 s, totale 45943
+- 15:38:13 giro 20 fondi generazione 16/25: 3090 formule nuove in 34 s, totale 49033
+- 15:38:47 giro 20 fondi generazione 17/25: 3095 formule nuove in 34 s, totale 52128
+- 15:39:26 giro 20 fondi generazione 18/25: 3091 formule nuove in 39 s, totale 55219
+- 15:40:02 giro 20 fondi generazione 19/25: 3087 formule nuove in 35 s, totale 58306
+- 15:40:33 giro 20 fondi generazione 20/25: 3101 formule nuove in 31 s, totale 61407
+- 15:41:06 giro 20 fondi generazione 21/25: 3092 formule nuove in 34 s, totale 64499
+- 15:41:36 giro 20 fondi generazione 22/25: 3093 formule nuove in 30 s, totale 67592
+- 15:42:13 giro 20 fondi generazione 23/25: 3096 formule nuove in 37 s, totale 70688
+- 15:42:51 giro 20 fondi generazione 24/25: 3089 formule nuove in 37 s, totale 73777
+- 15:43:30 giro 20 fondi generazione 25/25: 3102 formule nuove in 39 s, totale 76879
+- 15:43:37 giro 20 fondi: formule valutate 77075, rimaste 26
+- 15:43:37 giro 20: elenco scritto, impronta 26d63a754208d7c6
+- 15:43:37 fine ricerca_20
+- 15:43:37 inizio esame_20 (tentativo 1)
+- 15:43:41 fine esame_20
+- 15:43:41 inizio lettura (tentativo 1)
+- 15:43:43 fine lettura
+- 15:43:43 CALCOLO FINITO

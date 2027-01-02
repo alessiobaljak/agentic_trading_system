@@ -34,4 +34,18 @@ L'esame del forex su tutto il 2016-2024: guadagno netto positivo, nessun anno in
 Stesso programma: guadagno netto positivo, Sharpe almeno la metà di quello del 2021-2024, discesa non oltre 1,5 volte.
 
 ## Ricette congelate
-Le scrive la sessione principale dopo la ricerca, prima del giudizio.
+Congelate il 2 gennaio 2027, prima che qualcuno legga il 2021-2024. Valgono per intero le regole scritte in testa a `ricette.py`, che non usa altri file della cartella e non si cambia più. Comando: `FOREX_GIUDIZIO=82 PYTHONPATH=. python3 -m forex.ricerca.prova_082.ricette N`.
+
+1. **Ricetta 1**: A + 0,8 G + 0,4 B nello stesso conto.
+2. **Ricetta 2**: A + 0,8 G + 0,4 B + 0,4 D + 0,25 E.
+3. **Ricetta 3**: A + 0,8 G.
+
+Candele di un'ora, ora di New York, ordini a mercato al sesto minuto dell'ora dopo il segnale.
+* **A, il dollaro continua**: 7 coppie maggiori col dollaro, dalle 8 alle 16, solo con le ultime 48 ore mosse. Un movimento di 24-72 ore oltre 2 volte il normale, non già in corsa da dieci giorni, si segue per 36-60 ore.
+* **G, lo strappo nella calma**: 7 coppie delle emergenti, dalle 3 alle 11, solo con le ultime 48 ore calme. Un movimento di 4-12 ore oltre 2 volte il normale si segue per 72-120 ore.
+* **B, gli incroci simili tornano indietro**: ogni lunedì alle 8, su 10 incroci, posizione contro il movimento di 1440-2880 ore.
+* **D, la corona norvegese segue il dollaro australiano**: dopo un movimento di 24-72 ore dell'australiano oltre 1,75 volte il normale, per 48-72 ore.
+* **E, nella calma il dollaro torna indietro**: 7 maggiori, contro il movimento di 96-168 ore oltre il normale, per 96-120 ore.
+* **Quote**: a rischio uguale, al massimo 2,5 volte il conto per coppia e 5 in tutto.
+
+Il numero di ricette contate nell'esame è 3.

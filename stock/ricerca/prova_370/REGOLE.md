@@ -51,3 +51,6 @@ Il ricercatore ha misurato il tempo: 27 modelli (nove anni per tre semi) chiedon
 * **un solo seme** (il numero 1);
 * nel 2016 vale la storia che c'è (almeno 39 barre), dal 2017 l'anno di storia come scritto sopra; prima decisione il 4 marzo 2016.
 Tutto il resto non cambia. L'addestramento parte quando i processori si liberano; prima si misura di nuovo il tempo.
+
+## Aggiunta del 2 gennaio 2027, 16:30 UTC: la base del proprietario (prima del giudizio)
+Il proprietario: «ti ho detto di non perdere negli ultimi 6 anni meglio ancora se dal 2018 , per cui se dal 2021 ad oggi zero anni in rosso [...] questa è la base di partenza». Quindi nell'esame gli anni che bocciano sono quelli **dal 2021**; un anno in perdita fra il 2016 e il 2020 si scrive accanto e non boccia (a parità di tutto il resto è meglio chi non perde dal 2018). Il resto dell'esame non cambia. Lo applica `stock/ricerca/giudizio.py`.

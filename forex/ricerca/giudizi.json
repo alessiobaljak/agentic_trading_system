@@ -25,5 +25,29 @@
   "impronte": {
    "ricette.py": "50112882eba09866"
   }
+ },
+ "82": {
+  "ricette": [
+   1,
+   2,
+   3
+  ],
+  "salvate_in": "2174c88e",
+  "il": "2027-01-02T15:38Z",
+  "impronte": {
+   "ricette.py": "7fba8afb5dd46415"
+  }
+ },
+ "83": {
+  "ricette": [
+   1,
+   2,
+   3
+  ],
+  "salvate_in": "2174c88e",
+  "il": "2027-01-02T15:38Z",
+  "impronte": {
+   "ricette.py": "a0b46d20fc962ed1"
+  }
  }
 }
