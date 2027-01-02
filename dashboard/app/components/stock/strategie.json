@@ -17678,9 +17678,18 @@
   {
    "numero": 365,
    "nome": "Un programma che inventa da solo le formule e ne unisce molte",
-   "esito": "in corso",
-   "perche": "in calcolo",
-   "motivi": [],
+   "esito": "no",
+   "perche": "B, E (5,4% contro 14,7% l'anno; le formule non valgono più di quelle trovate su dati mescolati)",
+   "motivi": [
+    {
+     "lettera": "B",
+     "frase": "Non c'è proprio un vantaggio"
+    },
+    {
+     "lettera": "E",
+     "frase": "Perde soldi in qualche anno"
+    }
+   ],
    "con_numeri": false,
    "riga_tabella": null,
    "versione": null,
@@ -18009,7 +18018,7 @@
    "numero": 373,
    "nome": "Ricerca libera nei dati: tutti i dati del giorno insieme",
    "esito": "in corso",
-   "perche": "in coda",
+   "perche": "in calcolo",
    "motivi": [],
    "con_numeri": false,
    "riga_tabella": null,
