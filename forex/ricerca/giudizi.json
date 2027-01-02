@@ -49,5 +49,20 @@
   "impronte": {
    "ricette.py": "a0b46d20fc962ed1"
   }
+ },
+ "84": {
+  "ricette": [
+   1,
+   2,
+   3
+  ],
+  "salvate_in": "c6d08bcc",
+  "il": "2027-01-02T17:14Z",
+  "impronte": {
+   "ricette.py": "33c6597ca2518acb",
+   "motore84.py": "627d3dcbfa954610",
+   "segnale84.py": "71d7c511ffe266ae",
+   "base.py": "a5ef7bdd0e7b96cd"
+  }
  }
 }
