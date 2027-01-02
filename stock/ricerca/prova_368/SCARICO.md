@@ -42,3 +42,6 @@
 10:36:10 UTC anno 2019, durata 21: righe imparate 87773, previste 49909, 38s
 10:37:09 UTC anno 2020, durata 5: righe imparate 140677, previste 50915, 59s
 10:38:15 UTC anno 2020, durata 21: righe imparate 137680, previste 50915, 67s
+10:39:55 UTC anno 2021, durata 5: righe imparate 191579, previste 49904, 100s
+10:41:42 UTC anno 2021, durata 21: righe imparate 188581, previste 49904, 107s
+10:43:27 UTC anno 2022, durata 5: righe imparate 241479, previste 50906, 105s

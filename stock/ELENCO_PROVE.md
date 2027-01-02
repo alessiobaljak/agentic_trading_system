@@ -384,7 +384,7 @@ proprietario del 21 dicembre: rendere più della borsa senza scendere di più, i
 | 364 | Vendere in alto le fiammate dei titoli più nervosi | no | C, E (0,1% contro 14,8% l'anno; discesa −97,7%, quasi tutta da un titolo solo, GameStop nel 2021) | non aperto |
 | 365 | Un programma che inventa da solo le formule e ne unisce molte | in corso | in calcolo | non aperto |
 | 366 | Comprare nel panico della mattina le azioni salite troppo in fretta | in corso | in calcolo | non aperto |
-| 367 | Comprare chi apre molto giù e poi risale al minimo di ieri | in corso | in calcolo | non aperto |
+| 367 | Comprare chi apre molto giù e poi risale al minimo di ieri | in corso | in coda (ferma, serve il sì del proprietario) | non aperto |
 | 368 | Un modello che impara quali azioni si muovono insieme e chi si muove prima | in corso | in calcolo | non aperto |
 
 
