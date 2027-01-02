@@ -23,6 +23,8 @@ Mai provate insieme: tutte quelle che sono nel paper oggi, con F5 con la tendenz
 | 324 | le sole strategie con la tendenza, una per famiglia: A F5 tendenza solo sulle comprate + G1 con la tendenza, B F5 con la tendenza + G1 con la tendenza, a metà, conto unico da 1.000 USDT (`PROVA_324.md`) | **no tutte e due** (30 dicembre 2026): 209% / -35,0% e 201% / -27,4% contro 226% / -34,3% della migliore da sola; caso 100° percentile; 2025-2026 non aperto. Versioni in tutto 17 (`RISULTATI_324.md`) |
 | 357 | «Comprare i crolli» sopra F5 tendenza solo sulle comprate, 2 versioni (A sopra, q 1/30; B 80/20) (`PROVA_357.md`) | **Corretta** (F5 ferma fino al lunedì): A 313% / -36,4% contro 226% / -37,5% di F5TL, **non passa** il criterio 5 per 0,29 punti di discesa senza i 10 giorni migliori; B no; 2025-2026 non aperto (1° gennaio 2027; il primo calcolo, 328% / -29,4%, era sbagliato). Versioni in tutto 19. Lezione per il regista: rifare F5 con il suo motore a settimane, mai pesi del lunedì ripetuti ogni giorno (`RISULTATI_357.md`) |
 
+**In avanti** (il proprietario, 2 gennaio 2027: «Sì, misurala»): la 357 A a tavolino ogni lunedì, `misura_357.py` → `MISURA_357.md`, dal 4 gennaio 2027, dai due conti paper.
+
 ## Misure di partenza (2021-2024, `misure_323.py`)
 * Versioni già provate su strategie insieme negli stessi anni: 12 (168, 228, 239, 256, 284); con la 323 sono 15.
 * Le dieci strategie sul funding si somigliano (settimane: da 0,49 in su; F5T e F5TB sono quasi la stessa, 0,999); solo gli eventi sono diversi (fra −0,05 e 0,02). Unendo i conti si annulla l'1,2% delle posizioni e circa il 9% delle spese (16,3% → 14,9% l'anno).

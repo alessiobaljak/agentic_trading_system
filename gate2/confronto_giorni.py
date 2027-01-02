@@ -21,14 +21,14 @@ NOMI = {"f5": "F5", "f5tb": "F5 con la tendenza e il tetto", "g1": "G1"}
 LIMITE = 0.0002
 
 
-def paper(testo: str) -> dict:
+def paper(testo: str, nomi=NOMI) -> dict:
     """{data: {conto: valore}} dalla tabella «Valore a fine giornata» dello stato; l'ultima riga è in corso e si scarta."""
     m = re.search(r"\| giorno \|([^\n]+)\|\n\|[-|]+\|\n((?:\|[^\n]+\n)+)", testo[testo.index("Valore a fine giornata"):])
     conti = [x.strip() for x in m[1].split("|")]
     out = {}
     for r in m[2].strip().split("\n")[:-1]:
         c = [x.strip().replace(",", "") for x in r.strip("|").split("|")]
-        out[c[0]] = {n: float(v) for n, v in zip(conti, c[1:]) if n in NOMI and re.fullmatch(r"[\d.]+", v)}
+        out[c[0]] = {n: float(v) for n, v in zip(conti, c[1:]) if n in nomi and re.fullmatch(r"[\d.]+", v)}
     return out
 
 
