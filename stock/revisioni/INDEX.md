@@ -1,10 +1,11 @@
 # Indice della memoria del revisore per le azioni (massimo 40 righe)
-Aggiornato: 2026-12-31. Leggere all'inizio di ogni revisione per l'area azioni questo file e `KNOWN_PITFALLS.md`; il resto solo se serve. **Confronto settimanale conto finto/tavolino/ricerca** (primo: 28/12, INCONCLUSIVE, conto ricostruito al centesimo): `2026-12-28-confronto-settimanale.md`, codice in `confronto_20261228/`.
+Aggiornato: 2027-01-02. Leggere all'inizio di ogni revisione per l'area azioni questo file e `KNOWN_PITFALLS.md`; il resto solo se serve. **Confronto settimanale conto finto/tavolino/ricerca** (primo: 28/12, INCONCLUSIVE, conto ricostruito al centesimo): `2026-12-28-confronto-settimanale.md`, codice in `confronto_20261228/`.
 La memoria delle crypto (`audits/`) si può leggere per imparare, non si aggiorna da qui.
 
 ## Stato delle revisioni
 | Oggetto | Data | Verdetto | Note |
 |---|---|---|---|
+| **Secondo demo: soldi fermi della 20 nel fondo BOXX** (`stock/demo2/esegui.py` 3256447df1e7, `macchina/avvia.py` 69602b4ed343; copia di lavoro) | 2027-01-02 | REQUEST CHANGES, poi **APPROVE** al ricontrollo | chiusi Alto 1 (ordine su BOXX aperto fermava lo SPY), Alto 2 (vendita in parte e chiusa: quote perse) e Medi 3-5; restano Bassi R1-R4; 279 passed, 23 errori apposta su 26 visti, tre anni 2027 con guasti a caso senza uno SPY sbagliato; `2027-01-02-demo2-boxx.md`, prove in `repro_demo2_boxx/` (`finto.py`: Alpaca finto con ordini rifiutati, persi, a metà, incastrati) |
 | **Secondo demo con 50, 56, 88 e 96 chiuse e la 20 accesa** (`stock/demo2/esegui.py`), **regola sul VIX accesa con l'interruttore `CHIUSA`** (`stock/servizio/strategia_vix.py`) | 2026-12-31 | APPROVE per tutti e due | provati anche i casi «tutte chiuse» e «VIX spento»; nessun Bloccante; Alto R2 (la versione pubblicata alle 12:47 spegneva tutto) chiuso pubblicando alle 13:10; Medi 3-4 aperti e riguardano la 20 (`backlog.md`); `2026-12-31-demo2-chiusura-50-96.md` |
 | **88 fra le chiuse del secondo demo** (`stock/demo2/esegui.py`, `CHIUSE`; copia di lavoro) | 2026-12-31 | APPROVE | nessun Bloccante né Alto; Medio 1 fino all'installazione la macchina ricompra l'IEF il 26/1/2027; Medio 2 a parte vuota il giro dipende ancora dal prezzo dell'IEF; 129 test; il meccanismo regge anche per la 50 (serve la riga «20+96» in `singole_leva2.csv`); `2026-12-31-demo2-chiusura-88.md`. Prima revisione del programma: `2026-12-17-secondo-demo.md` (APPROVE alla terza) |
 | Prova 285, V1 fissata, V2 e V3 (società veicolo vendute dopo la fusione, coperte con IWM, sopra lo SPY), 2016-2024 | 2026-12-31 | PASS sui numeri (la V1 non passa la sua lettura: condizioni 1 e 2) | rifatta da zero (1e-15), stesse 91 operazioni; Alto 1 l'87% del guadagno dei corti sta dove il prestito era più difficile; Alto 2 col prestito al 20% a lotti di 100 azioni 7,62% e non 17,27%; Alto 3 giorni efficaci oltre i veri (t 2,93, prima probabilità 0,755) | `2026-12-31-prova-285.md` |
@@ -28,7 +29,6 @@ La memoria delle crypto (`audits/`) si può leggere per imparare, non si aggiorn
 | Prova 13 (notte fra azioni), 2016-2024 e 2025-2026 | 2026-12-17 | INCONCLUSIVE sul netto (12 dicembre: FAIL come netto) | rifatta identica (1,04); Alto: beta 1,00 sulla notte contro la regola ±0,3; Alto tornato: costo d'asta circa zero, pareggio 3,9 punti base; `2026-12-17-prove-013-021.md` |
 | Servizio: ordine «day» a mercato al posto di «cls» | 2026-12-16 | APPROVE | Medio 1 parziale e esito non riletto; Medio 2 racconto del 14 dicembre in STATO.md contraddetto; Bassi 3-6; 25 passed; `2026-12-16-ordine-day.md` |
 | Prova 64 (fondi tematici nuovi corti, coperti con QQQ o SPY) | 2026-12-15 | PASS tecnico del «non passa» | Alto 1: 4 società nel campione (SDC, HLTH, STRN, CAPA); Alto condizionato; Medi: leva fino a 5x, t col tetto, prestito; `2026-12-15-prova-064.md` |
-| Prova 40 (premio della varianza + IEF/TLT/GLD nel resto) | 2026-12-13 | PASS tecnico del «non promettente» | 2022 negativo in tutte; Alto condizionato: nessun filtro sul 2022 senza contarlo; `2026-12-13-prova-040.md` |
 
 ## File
 * `AUDIT_LOG.md`: una riga per revisione (aperte e ultime 10). `ARCHIVE.md`: righe vecchie del registro, con riepilogo.

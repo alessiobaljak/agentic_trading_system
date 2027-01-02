@@ -1,0 +1,241 @@
+mark: chiesti, mancanti (15674, 0) scambi (15674, 2532)
+== ore, come il bot
+  F5 A: SI | margini 2_rend +0.025 3_disc +0.009 3_stop +0 4_mesi +1 4_anni +0.328 5_lordo +0.118 5_ore5 +0 6_rend +0.125 6_disc +0.068
+      300 orig 127.8% dd -42.7 22-24 76.4% dd -42.7 mesi 32 lordo 6.52 o5 8 stop ['2021-02-13', '2024-01-12']
+      300 A    135.3% dd -36.4 22-24 82.2% dd -36.4 mesi 33 lordo 4.12 o5 0 stop ['2024-03-18']
+      200 orig 81.5% dd -28.6 22-24 49.6% dd -28.6 mesi 33 lordo 4.07 o5 0 stop []
+      200 A    79.5% dd -28.2 22-24 49.6% dd -28.2 mesi 34 lordo 2.72 o5 0 stop []
+  F5 B: SI | margini 2_rend +0.036 3_disc +0.012 3_stop +0 4_mesi +0 4_anni +0.328 5_lordo +0.121 5_ore5 +0 6_rend +0.069 6_disc +0.024
+  F5 C: SI | margini 2_rend +0.003 3_disc +0.025 3_stop +0 4_mesi +0 4_anni +0.311 5_lordo +0.153 5_ore5 +0 6_rend +0.076 6_disc +0.068
+  F5TB A: SI | margini 2_rend +0.052 3_disc +0.013 3_stop +0 4_mesi +1 4_anni +0.819 5_lordo +0.118 5_ore5 +0 6_rend +0.041 6_disc +0.005
+      300 orig 205.1% dd -42.5 22-24 192.3% dd -36.2 mesi 32 lordo 6.53 o5 8 stop ['2021-02-13', '2021-09-02', '2024-05-29']
+      300 A    212.9% dd -38.0 22-24 190.5% dd -36.2 mesi 33 lordo 4.12 o5 0 stop ['2021-09-02', '2024-05-29']
+      200 orig 124.5% dd -26.2 22-24 112.1% dd -25.3 mesi 34 lordo 4.07 o5 0 stop []
+      200 A    124.8% dd -25.4 22-24 112.1% dd -25.3 mesi 35 lordo 2.75 o5 0 stop []
+  F5TB B: SI | margini 2_rend +0.055 3_disc +0.013 3_stop +0 4_mesi +1 4_anni +0.819 5_lordo +0.121 5_ore5 +0 6_rend +0.039 6_disc +0.005
+  F5TB C: NO 4_mesi,6_rend | margini 2_rend +0.015 3_disc +0.017 3_stop +0 4_mesi -2 4_anni +0.812 5_lordo +0.153 5_ore5 +0 6_rend -0.000 6_disc +0.006
+== ore, ripartenza 275
+  F5 A: SI | margini 2_rend +0.025 3_disc +0.009 3_stop +0 4_mesi +1 4_anni +0.328 5_lordo +0.118 5_ore5 +0 6_rend +0.125 6_disc +0.068
+      300 orig 132.6% dd -42.7 22-24 76.4% dd -42.7 mesi 32 lordo 6.52 o5 8 stop ['2021-02-13', '2024-01-12']
+      300 A    135.3% dd -36.4 22-24 82.2% dd -36.4 mesi 33 lordo 4.12 o5 0 stop ['2024-03-18']
+      200 orig 81.5% dd -28.6 22-24 49.6% dd -28.6 mesi 33 lordo 4.07 o5 0 stop []
+      200 A    79.5% dd -28.2 22-24 49.6% dd -28.2 mesi 34 lordo 2.72 o5 0 stop []
+  F5 B: SI | margini 2_rend +0.036 3_disc +0.012 3_stop +0 4_mesi +0 4_anni +0.328 5_lordo +0.121 5_ore5 +0 6_rend +0.069 6_disc +0.024
+  F5 C: SI | margini 2_rend +0.003 3_disc +0.025 3_stop +0 4_mesi +0 4_anni +0.311 5_lordo +0.153 5_ore5 +0 6_rend +0.076 6_disc +0.068
+  F5TB A: SI | margini 2_rend +0.052 3_disc +0.003 3_stop +0 4_mesi +0 4_anni +0.819 5_lordo +0.118 5_ore5 +0 6_rend +0.041 6_disc +0.005
+      300 orig 211.5% dd -37.7 22-24 192.3% dd -36.2 mesi 33 lordo 6.53 o5 8 stop ['2021-02-13', '2021-09-02', '2024-05-29']
+      300 A    212.9% dd -38.0 22-24 190.5% dd -36.2 mesi 33 lordo 4.12 o5 0 stop ['2021-09-02', '2024-05-29']
+      200 orig 124.5% dd -26.2 22-24 112.1% dd -25.3 mesi 34 lordo 4.07 o5 0 stop []
+      200 A    124.8% dd -25.4 22-24 112.1% dd -25.3 mesi 35 lordo 2.75 o5 0 stop []
+  F5TB B: SI | margini 2_rend +0.055 3_disc +0.003 3_stop +0 4_mesi +0 4_anni +0.819 5_lordo +0.121 5_ore5 +0 6_rend +0.039 6_disc +0.005
+  F5TB C: NO 4_mesi,6_rend | margini 2_rend +0.015 3_disc +0.017 3_stop +0 4_mesi -2 4_anni +0.812 5_lordo +0.153 5_ore5 +0 6_rend -0.000 6_disc +0.006
+== ore, 275 per tutto (funding fuori dallo stop)
+  F5 A: SI | margini 2_rend +0.031 3_disc +0.009 3_stop +0 4_mesi +1 4_anni +0.332 5_lordo +0.128 5_ore5 +0 6_rend +0.126 6_disc +0.069
+      300 orig 132.5% dd -42.9 22-24 77.4% dd -42.9 mesi 32 lordo 6.58 o5 8 stop ['2021-02-13', '2024-01-12']
+      300 A    135.5% dd -36.5 22-24 83.3% dd -36.5 mesi 33 lordo 4.09 o5 0 stop ['2024-03-18']
+      200 orig 81.3% dd -28.7 22-24 50.2% dd -28.7 mesi 33 lordo 4.10 o5 0 stop []
+      200 A    79.7% dd -28.2 22-24 50.2% dd -28.2 mesi 34 lordo 2.73 o5 0 stop []
+  F5 B: SI | margini 2_rend +0.039 3_disc +0.012 3_stop +0 4_mesi +0 4_anni +0.332 5_lordo +0.124 5_ore5 +0 6_rend +0.069 6_disc +0.025
+  F5 C: SI | margini 2_rend +0.008 3_disc +0.026 3_stop +0 4_mesi +0 4_anni +0.324 5_lordo +0.157 5_ore5 +0 6_rend +0.081 6_disc +0.072
+  F5TB A: SI | margini 2_rend +0.056 3_disc +0.015 3_stop +0 4_mesi +1 4_anni +0.823 5_lordo +0.128 5_ore5 +0 6_rend +0.040 6_disc +0.005
+      300 orig 206.7% dd -38.0 22-24 188.0% dd -36.1 mesi 33 lordo 6.58 o5 8 stop ['2021-02-13', '2021-09-02', '2024-05-29']
+      300 A    210.4% dd -36.6 22-24 186.2% dd -36.1 mesi 34 lordo 4.09 o5 0 stop ['2021-09-02', '2024-05-29']
+      200 orig 121.8% dd -26.6 22-24 109.9% dd -25.3 mesi 34 lordo 4.10 o5 0 stop []
+      200 A    122.6% dd -25.5 22-24 109.9% dd -25.3 mesi 35 lordo 2.75 o5 0 stop []
+  F5TB B: SI | margini 2_rend +0.058 3_disc +0.015 3_stop +0 4_mesi +1 4_anni +0.823 5_lordo +0.124 5_ore5 +0 6_rend +0.039 6_disc +0.005
+  F5TB C: NO 2_rend,4_mesi,6_rend,6_disc | margini 2_rend -0.009 3_disc +0.014 3_stop +0 4_mesi -1 4_anni +0.814 5_lordo +0.158 5_ore5 +0 6_rend -0.039 6_disc -0.005
+== minuto scambi, come il programma
+  F5 A: SI | margini 2_rend +0.025 3_disc +0.009 3_stop +0 4_mesi +0 4_anni +0.328 5_lordo +0.107 5_ore5 +0 6_rend +0.064 6_disc +0.019
+      300 orig 124.6% dd -46.4 22-24 72.6% dd -46.4 mesi 32 lordo 6.44 o5 8 stop ['2021-02-13', '2023-12-31']
+      300 A    126.9% dd -45.0 22-24 73.6% dd -45.0 mesi 32 lordo 4.14 o5 0 stop ['2023-12-31']
+      200 orig 81.5% dd -28.6 22-24 49.6% dd -28.6 mesi 33 lordo 4.13 o5 0 stop []
+      200 A    79.5% dd -28.2 22-24 49.6% dd -28.2 mesi 34 lordo 2.77 o5 0 stop []
+  F5 B: SI | margini 2_rend +0.036 3_disc +0.012 3_stop +0 4_mesi +0 4_anni +0.328 5_lordo +0.107 5_ore5 +0 6_rend +0.069 6_disc +0.023
+  F5 C: SI | margini 2_rend +0.003 3_disc +0.025 3_stop +0 4_mesi +0 4_anni +0.311 5_lordo +0.113 5_ore5 +0 6_rend +0.133 6_disc +0.107
+  F5TB A: SI | margini 2_rend +0.052 3_disc +0.015 3_stop +0 4_mesi +1 4_anni +0.819 5_lordo +0.101 5_ore5 +0 6_rend +0.041 6_disc +0.005
+      300 orig 207.7% dd -42.4 22-24 193.6% dd -35.4 mesi 32 lordo 6.44 o5 8 stop ['2021-02-13', '2021-09-02', '2024-05-29']
+      300 A    214.9% dd -37.5 22-24 191.7% dd -35.4 mesi 33 lordo 4.18 o5 0 stop ['2021-09-02', '2024-05-29']
+      200 orig 124.5% dd -26.7 22-24 112.1% dd -25.3 mesi 34 lordo 4.13 o5 0 stop []
+      200 A    124.8% dd -25.8 22-24 112.1% dd -25.3 mesi 35 lordo 2.77 o5 0 stop []
+  F5TB B: SI | margini 2_rend +0.055 3_disc +0.015 3_stop +0 4_mesi +1 4_anni +0.819 5_lordo +0.101 5_ore5 +0 6_rend +0.039 6_disc +0.005
+  F5TB C: NO 4_mesi,6_rend | margini 2_rend +0.015 3_disc +0.017 3_stop +0 4_mesi -2 4_anni +0.812 5_lordo +0.130 5_ore5 +0 6_rend -0.002 6_disc +0.004
+== minuto MARK, come il bot (freno a ore)
+  F5 A: SI | margini 2_rend +0.025 3_disc +0.009 3_stop +0 4_mesi +1 4_anni +0.328 5_lordo +0.106 5_ore5 +0 6_rend +0.064 6_disc +0.019
+      300 orig 124.8% dd -46.4 22-24 72.6% dd -46.3 mesi 32 lordo 6.42 o5 8 stop ['2021-02-13', '2023-12-31']
+      300 A    127.3% dd -44.9 22-24 73.6% dd -44.9 mesi 33 lordo 4.14 o5 0 stop ['2023-12-31']
+      200 orig 81.5% dd -28.6 22-24 49.6% dd -28.6 mesi 33 lordo 4.12 o5 0 stop []
+      200 A    79.5% dd -28.2 22-24 49.6% dd -28.2 mesi 34 lordo 2.76 o5 0 stop []
+  F5 B: SI | margini 2_rend +0.036 3_disc +0.012 3_stop +0 4_mesi +0 4_anni +0.328 5_lordo +0.106 5_ore5 +0 6_rend +0.069 6_disc +0.023
+  F5 C: SI | margini 2_rend +0.003 3_disc +0.025 3_stop +0 4_mesi +0 4_anni +0.310 5_lordo +0.110 5_ore5 +0 6_rend +0.133 6_disc +0.107
+  F5TB A: SI | margini 2_rend +0.052 3_disc +0.014 3_stop +0 4_mesi +1 4_anni +0.819 5_lordo +0.098 5_ore5 +0 6_rend +0.041 6_disc +0.005
+      300 orig 207.6% dd -42.2 22-24 193.2% dd -35.6 mesi 31 lordo 6.42 o5 8 stop ['2021-02-13', '2021-09-02', '2024-05-29']
+      300 A    214.6% dd -37.6 22-24 191.4% dd -35.6 mesi 32 lordo 4.18 o5 0 stop ['2021-09-02', '2024-05-29']
+      200 orig 124.5% dd -26.6 22-24 112.1% dd -25.4 mesi 34 lordo 4.12 o5 0 stop []
+      200 A    124.8% dd -25.7 22-24 112.1% dd -25.4 mesi 35 lordo 2.77 o5 0 stop []
+  F5TB B: SI | margini 2_rend +0.055 3_disc +0.014 3_stop +0 4_mesi +1 4_anni +0.819 5_lordo +0.098 5_ore5 +0 6_rend +0.039 6_disc +0.005
+  F5TB C: NO 4_mesi,6_rend | margini 2_rend +0.014 3_disc +0.018 3_stop +0 4_mesi -2 4_anni +0.812 5_lordo +0.127 5_ore5 +0 6_rend -0.001 6_disc +0.005
+== minuto MARK, freno ogni minuto
+  F5 A: SI | margini 2_rend +0.027 3_disc +0.011 3_stop +0 4_mesi +1 4_anni +0.328 5_lordo +0.123 5_ore5 +0 6_rend +0.068 6_disc +0.020
+      300 orig 124.8% dd -46.4 22-24 72.6% dd -46.3 mesi 32 lordo 6.42 o5 8 stop ['2021-02-13', '2023-12-31']
+      300 A    128.1% dd -44.9 22-24 73.9% dd -44.8 mesi 33 lordo 4.03 o5 0 stop ['2023-12-31']
+      200 orig 81.5% dd -28.6 22-24 49.6% dd -28.6 mesi 33 lordo 4.12 o5 0 stop []
+      200 A    79.7% dd -28.0 22-24 49.7% dd -28.0 mesi 34 lordo 2.69 o5 0 stop []
+  F5 B: SI | margini 2_rend +0.037 3_disc +0.014 3_stop +0 4_mesi +1 4_anni +0.328 5_lordo +0.123 5_ore5 +0 6_rend +0.073 6_disc +0.024
+  F5 C: SI | margini 2_rend +0.003 3_disc +0.025 3_stop +0 4_mesi +0 4_anni +0.310 5_lordo +0.110 5_ore5 +0 6_rend +0.133 6_disc +0.107
+  F5TB A: SI | margini 2_rend +0.042 3_disc +0.014 3_stop +0 4_mesi +1 4_anni +0.819 5_lordo +0.123 5_ore5 +0 6_rend +0.040 6_disc +0.005
+      300 orig 207.6% dd -42.2 22-24 193.2% dd -35.6 mesi 31 lordo 6.42 o5 8 stop ['2021-02-13', '2021-09-02', '2024-05-29']
+      300 A    211.9% dd -37.2 22-24 191.2% dd -35.6 mesi 33 lordo 4.02 o5 0 stop ['2021-09-02', '2024-05-29']
+      200 orig 124.5% dd -26.6 22-24 112.1% dd -25.4 mesi 34 lordo 4.12 o5 0 stop []
+      200 A    123.6% dd -25.7 22-24 112.1% dd -25.4 mesi 35 lordo 2.68 o5 0 stop []
+  F5TB B: SI | margini 2_rend +0.045 3_disc +0.014 3_stop +0 4_mesi +1 4_anni +0.819 5_lordo +0.123 5_ore5 +0 6_rend +0.039 6_disc +0.005
+  F5TB C: NO 4_mesi,6_rend | margini 2_rend +0.014 3_disc +0.018 3_stop +0 4_mesi -2 4_anni +0.812 5_lordo +0.127 5_ore5 +0 6_rend -0.001 6_disc +0.005
+== minuto MARK, ripartenza 275
+  F5 A: SI | margini 2_rend +0.025 3_disc +0.009 3_stop +0 4_mesi +1 4_anni +0.328 5_lordo +0.106 5_ore5 +0 6_rend +0.064 6_disc +0.020
+      300 orig 131.4% dd -44.6 22-24 74.5% dd -44.5 mesi 33 lordo 6.42 o5 8 stop ['2021-02-13', '2023-12-31']
+      300 A    129.2% dd -43.1 22-24 75.6% dd -43.1 mesi 34 lordo 4.14 o5 0 stop ['2023-12-31']
+      200 orig 81.5% dd -28.6 22-24 49.6% dd -28.6 mesi 33 lordo 4.12 o5 0 stop []
+      200 A    79.5% dd -28.2 22-24 49.6% dd -28.2 mesi 34 lordo 2.76 o5 0 stop []
+  F5 B: SI | margini 2_rend +0.036 3_disc +0.012 3_stop +0 4_mesi +0 4_anni +0.328 5_lordo +0.106 5_ore5 +0 6_rend +0.069 6_disc +0.024
+  F5 C: SI | margini 2_rend +0.003 3_disc +0.025 3_stop +0 4_mesi +0 4_anni +0.310 5_lordo +0.110 5_ore5 +0 6_rend +0.105 6_disc +0.089
+  F5TB A: SI | margini 2_rend +0.052 3_disc +0.003 3_stop +0 4_mesi +0 4_anni +0.819 5_lordo +0.098 5_ore5 +0 6_rend +0.041 6_disc +0.005
+      300 orig 214.0% dd -37.4 22-24 193.2% dd -35.6 mesi 32 lordo 6.42 o5 8 stop ['2021-02-13', '2021-09-02', '2024-05-29']
+      300 A    214.6% dd -37.6 22-24 191.4% dd -35.6 mesi 32 lordo 4.18 o5 0 stop ['2021-09-02', '2024-05-29']
+      200 orig 124.5% dd -26.6 22-24 112.1% dd -25.4 mesi 34 lordo 4.12 o5 0 stop []
+      200 A    124.8% dd -25.7 22-24 112.1% dd -25.4 mesi 35 lordo 2.77 o5 0 stop []
+  F5TB B: SI | margini 2_rend +0.050 3_disc +0.003 3_stop +0 4_mesi +0 4_anni +0.819 5_lordo +0.098 5_ore5 +0 6_rend +0.039 6_disc +0.005
+  F5TB C: NO 4_mesi,6_rend | margini 2_rend +0.012 3_disc +0.018 3_stop +0 4_mesi -2 4_anni +0.812 5_lordo +0.127 5_ore5 +0 6_rend -0.001 6_disc +0.005
+== minuto MARK, minimi anche il lunedi', conto che cresce
+  F5 A: SI | margini 2_rend +0.001 3_disc +0.005 3_stop +0 4_mesi +0 4_anni +0.329 5_lordo +0.105 5_ore5 +0 6_rend +0.066 6_disc +0.019
+      300 orig 121.9% dd -46.5 22-24 72.5% dd -46.5 mesi 33 lordo 6.42 o5 8 stop ['2021-02-13', '2023-12-31']
+      300 A    125.8% dd -45.1 22-24 73.6% dd -45.1 mesi 33 lordo 4.14 o5 0 stop ['2023-12-31']
+      200 orig 80.3% dd -28.7 22-24 49.5% dd -28.6 mesi 33 lordo 4.11 o5 0 stop []
+      200 A    76.4% dd -28.6 22-24 49.2% dd -28.6 mesi 34 lordo 2.83 o5 0 stop []
+  F5 B: SI | margini 2_rend +0.010 3_disc +0.008 3_stop +0 4_mesi +0 4_anni +0.333 5_lordo +0.107 5_ore5 +0 6_rend +0.076 6_disc +0.028
+  F5 C: SI | margini 2_rend +0.003 3_disc +0.022 3_stop +0 4_mesi +0 4_anni +0.321 5_lordo +0.109 5_ore5 +0 6_rend +0.139 6_disc +0.108
+  F5TB A: SI | margini 2_rend +0.050 3_disc +0.018 3_stop +0 4_mesi +0 4_anni +0.818 5_lordo +0.097 5_ore5 +0 6_rend +0.043 6_disc +0.005
+      300 orig 206.6% dd -42.5 22-24 193.3% dd -35.7 mesi 31 lordo 6.40 o5 8 stop ['2021-02-13', '2021-09-02', '2024-05-29']
+      300 A    214.5% dd -37.1 22-24 191.8% dd -35.7 mesi 33 lordo 4.18 o5 0 stop ['2021-09-02', '2024-05-29']
+      200 orig 122.3% dd -26.9 22-24 112.1% dd -25.3 mesi 33 lordo 4.12 o5 0 stop []
+      200 A    122.3% dd -25.6 22-24 112.2% dd -25.3 mesi 33 lordo 2.77 o5 0 stop []
+  F5TB B: SI | margini 2_rend +0.051 3_disc +0.017 3_stop +0 4_mesi +0 4_anni +0.816 5_lordo +0.097 5_ore5 +0 6_rend +0.041 6_disc +0.005
+  F5TB C: NO 6_rend | margini 2_rend +0.027 3_disc +0.021 3_stop +0 4_mesi +0 4_anni +0.823 5_lordo +0.125 5_ore5 +0 6_rend -0.001 6_disc +0.005
+== minuto MARK, minimi sempre come a 1.000 USDT
+  F5 A: SI | margini 2_rend +0.006 3_disc +0.010 3_stop +0 4_mesi +0 4_anni +0.330 5_lordo +0.105 5_ore5 +0 6_rend +0.065 6_disc +0.017
+      300 orig 119.2% dd -46.7 22-24 74.2% dd -46.6 mesi 33 lordo 6.42 o5 8 stop ['2021-02-13', '2023-12-31']
+      300 A    123.7% dd -45.4 22-24 75.2% dd -45.4 mesi 34 lordo 4.14 o5 0 stop ['2023-12-31']
+      200 orig 84.0% dd -28.6 22-24 54.6% dd -28.6 mesi 33 lordo 4.10 o5 0 stop []
+      200 A    80.2% dd -28.1 22-24 55.0% dd -28.0 mesi 33 lordo 2.83 o5 0 stop []
+  F5 B: SI | margini 2_rend +0.013 3_disc +0.013 3_stop +0 4_mesi +0 4_anni +0.330 5_lordo +0.106 5_ore5 +0 6_rend +0.087 6_disc +0.033
+  F5 C: SI | margini 2_rend +0.031 3_disc +0.029 3_stop +0 4_mesi +0 4_anni +0.329 5_lordo +0.109 5_ore5 +0 6_rend +0.068 6_disc +0.030
+  F5TB A: NO 4_mesi | margini 2_rend +0.050 3_disc +0.021 3_stop +0 4_mesi -1 4_anni +0.893 5_lordo +0.100 5_ore5 +0 6_rend +0.041 6_disc +0.005
+      300 orig 202.7% dd -42.6 22-24 196.1% dd -35.7 mesi 31 lordo 6.43 o5 8 stop ['2021-02-13', '2021-09-02', '2024-05-29']
+      300 A    215.1% dd -36.0 22-24 194.3% dd -35.7 mesi 32 lordo 4.18 o5 0 stop ['2024-05-29']
+      200 orig 125.7% dd -26.9 22-24 116.0% dd -25.0 mesi 35 lordo 4.12 o5 0 stop []
+      200 A    125.7% dd -25.3 22-24 116.0% dd -25.0 mesi 34 lordo 2.77 o5 0 stop []
+  F5TB B: NO 4_mesi | margini 2_rend +0.050 3_disc +0.021 3_stop +0 4_mesi -1 4_anni +0.893 5_lordo +0.100 5_ore5 +0 6_rend +0.040 6_disc +0.005
+  F5TB C: NO 4_mesi | margini 2_rend +0.044 3_disc +0.020 3_stop +0 4_mesi -1 4_anni +0.940 5_lordo +0.128 5_ore5 +0 6_rend +0.023 6_disc +0.005
+== minuto MARK, freno un'ora dopo
+  F5 A: SI | margini 2_rend +0.018 3_disc +0.012 3_stop +0 4_mesi +0 4_anni +0.328 5_lordo +0.052 5_ore5 +0 6_rend +0.071 6_disc +0.023
+      300 orig 124.8% dd -46.4 22-24 72.6% dd -46.3 mesi 32 lordo 6.42 o5 8 stop ['2021-02-13', '2023-12-31']
+      300 A    126.7% dd -44.6 22-24 74.2% dd -44.5 mesi 32 lordo 4.48 o5 0 stop ['2023-12-31']
+      200 orig 81.5% dd -28.6 22-24 49.6% dd -28.6 mesi 33 lordo 4.12 o5 0 stop []
+      200 A    78.9% dd -27.9 22-24 49.8% dd -27.9 mesi 33 lordo 2.89 o5 0 stop []
+  F5 B: SI | margini 2_rend +0.028 3_disc +0.015 3_stop +0 4_mesi +0 4_anni +0.328 5_lordo +0.052 5_ore5 +0 6_rend +0.076 6_disc +0.027
+  F5 C: NO 2_rend | margini 2_rend -0.005 3_disc +0.022 3_stop +0 4_mesi +0 4_anni +0.310 5_lordo +0.097 5_ore5 +0 6_rend +0.135 6_disc +0.107
+  F5TB A: SI | margini 2_rend +0.052 3_disc +0.014 3_stop +0 4_mesi +1 4_anni +0.819 5_lordo +0.055 5_ore5 +0 6_rend +0.041 6_disc +0.005
+      300 orig 207.6% dd -42.2 22-24 193.2% dd -35.6 mesi 31 lordo 6.42 o5 8 stop ['2021-02-13', '2021-09-02', '2024-05-29']
+      300 A    212.3% dd -37.4 22-24 191.5% dd -35.6 mesi 32 lordo 4.46 o5 0 stop ['2021-09-02', '2024-05-29']
+      200 orig 124.5% dd -26.6 22-24 112.1% dd -25.4 mesi 34 lordo 4.12 o5 0 stop []
+      200 A    124.8% dd -25.7 22-24 112.1% dd -25.4 mesi 35 lordo 2.89 o5 0 stop []
+  F5TB B: SI | margini 2_rend +0.055 3_disc +0.014 3_stop +0 4_mesi +1 4_anni +0.819 5_lordo +0.055 5_ore5 +0 6_rend +0.040 6_disc +0.005
+  F5TB C: NO 4_mesi | margini 2_rend +0.011 3_disc +0.019 3_stop +0 4_mesi -2 4_anni +0.812 5_lordo +0.109 5_ore5 +0 6_rend +0.002 6_disc +0.005
+== minuto MARK, spese del freno triple
+  F5 A: SI | margini 2_rend +0.025 3_disc +0.008 3_stop +0 4_mesi +0 4_anni +0.328 5_lordo +0.106 5_ore5 +0 6_rend +0.060 6_disc +0.018
+      300 orig 124.8% dd -46.4 22-24 72.6% dd -46.3 mesi 32 lordo 6.42 o5 8 stop ['2021-02-13', '2023-12-31']
+      300 A    126.7% dd -45.1 22-24 73.4% dd -45.1 mesi 32 lordo 4.14 o5 0 stop ['2023-12-31']
+      200 orig 81.5% dd -28.6 22-24 49.6% dd -28.6 mesi 33 lordo 4.12 o5 0 stop []
+      200 A    79.5% dd -28.3 22-24 49.5% dd -28.3 mesi 34 lordo 2.76 o5 0 stop []
+  F5 B: SI | margini 2_rend +0.033 3_disc +0.011 3_stop +0 4_mesi +0 4_anni +0.328 5_lordo +0.106 5_ore5 +0 6_rend +0.066 6_disc +0.021
+  F5 C: NO 2_rend | margini 2_rend -0.012 3_disc +0.022 3_stop +0 4_mesi +0 4_anni +0.305 5_lordo +0.110 5_ore5 +0 6_rend +0.111 6_disc +0.106
+  F5TB A: SI | margini 2_rend +0.052 3_disc +0.014 3_stop +0 4_mesi +1 4_anni +0.819 5_lordo +0.098 5_ore5 +0 6_rend +0.039 6_disc +0.005
+      300 orig 207.6% dd -42.2 22-24 193.2% dd -35.6 mesi 31 lordo 6.42 o5 8 stop ['2021-02-13', '2021-09-02', '2024-05-29']
+      300 A    214.7% dd -37.1 22-24 191.1% dd -35.6 mesi 33 lordo 4.18 o5 0 stop ['2021-09-02', '2024-05-29']
+      200 orig 124.5% dd -26.6 22-24 112.1% dd -25.4 mesi 34 lordo 4.12 o5 0 stop []
+      200 A    124.8% dd -25.7 22-24 112.1% dd -25.4 mesi 35 lordo 2.77 o5 0 stop []
+  F5TB B: SI | margini 2_rend +0.053 3_disc +0.014 3_stop +0 4_mesi +1 4_anni +0.819 5_lordo +0.098 5_ore5 +0 6_rend +0.038 6_disc +0.005
+  F5TB C: NO 2_rend,4_mesi,6_rend | margini 2_rend -0.001 3_disc +0.017 3_stop +0 4_mesi -2 4_anni +0.800 5_lordo +0.127 5_ore5 +0 6_rend -0.017 6_disc +0.005
+== minuto MARK, stop venduto 0,5% peggio
+  F5 A: SI | margini 2_rend +0.025 3_disc +0.009 3_stop +0 4_mesi +1 4_anni +0.328 5_lordo +0.106 5_ore5 +0 6_rend +0.064 6_disc +0.019
+      300 orig 121.9% dd -47.3 22-24 71.6% dd -47.3 mesi 32 lordo 6.42 o5 8 stop ['2021-02-13', '2023-12-31']
+      300 A    126.3% dd -45.9 22-24 72.6% dd -45.9 mesi 33 lordo 4.14 o5 0 stop ['2023-12-31']
+      200 orig 81.5% dd -28.6 22-24 49.6% dd -28.6 mesi 33 lordo 4.12 o5 0 stop []
+      200 A    79.5% dd -28.2 22-24 49.6% dd -28.2 mesi 34 lordo 2.76 o5 0 stop []
+  F5 B: SI | margini 2_rend +0.036 3_disc +0.012 3_stop +0 4_mesi +0 4_anni +0.328 5_lordo +0.106 5_ore5 +0 6_rend +0.069 6_disc +0.023
+  F5 C: SI | margini 2_rend +0.003 3_disc +0.025 3_stop +0 4_mesi +0 4_anni +0.310 5_lordo +0.110 5_ore5 +0 6_rend +0.136 6_disc +0.106
+  F5TB A: SI | margini 2_rend +0.052 3_disc +0.014 3_stop +0 4_mesi +1 4_anni +0.819 5_lordo +0.098 5_ore5 +0 6_rend +0.040 6_disc +0.005
+      300 orig 202.3% dd -44.1 22-24 191.6% dd -36.7 mesi 31 lordo 6.42 o5 8 stop ['2021-02-13', '2021-09-02', '2024-05-29']
+      300 A    211.8% dd -38.8 22-24 189.8% dd -36.7 mesi 32 lordo 4.18 o5 0 stop ['2021-09-02', '2024-05-29']
+      200 orig 124.5% dd -26.6 22-24 112.1% dd -25.4 mesi 34 lordo 4.12 o5 0 stop []
+      200 A    124.8% dd -25.7 22-24 112.1% dd -25.4 mesi 35 lordo 2.77 o5 0 stop []
+  F5TB B: SI | margini 2_rend +0.055 3_disc +0.014 3_stop +0 4_mesi +1 4_anni +0.819 5_lordo +0.098 5_ore5 +0 6_rend +0.039 6_disc +0.005
+  F5TB C: NO 4_mesi,6_rend | margini 2_rend +0.014 3_disc +0.018 3_stop +0 4_mesi -2 4_anni +0.812 5_lordo +0.127 5_ore5 +0 6_rend -0.001 6_disc +0.005
+== minuto MARK, funding con i buchi riempiti
+  F5 A: SI | margini 2_rend +0.025 3_disc +0.009 3_stop +0 4_mesi +1 4_anni +0.325 5_lordo +0.106 5_ore5 +0 6_rend +0.064 6_disc +0.019
+      300 orig 124.5% dd -46.4 22-24 72.4% dd -46.3 mesi 32 lordo 6.42 o5 8 stop ['2021-02-13', '2023-12-31']
+      300 A    127.0% dd -44.9 22-24 73.4% dd -44.9 mesi 33 lordo 4.14 o5 0 stop ['2023-12-31']
+      200 orig 81.4% dd -28.6 22-24 49.4% dd -28.6 mesi 33 lordo 4.12 o5 0 stop []
+      200 A    79.4% dd -28.2 22-24 49.4% dd -28.2 mesi 34 lordo 2.76 o5 0 stop []
+  F5 B: SI | margini 2_rend +0.036 3_disc +0.012 3_stop +0 4_mesi +0 4_anni +0.325 5_lordo +0.106 5_ore5 +0 6_rend +0.069 6_disc +0.023
+  F5 C: SI | margini 2_rend +0.003 3_disc +0.025 3_stop +0 4_mesi +0 4_anni +0.307 5_lordo +0.110 5_ore5 +0 6_rend +0.133 6_disc +0.107
+  F5TB A: SI | margini 2_rend +0.052 3_disc +0.014 3_stop +0 4_mesi +1 4_anni +0.815 5_lordo +0.098 5_ore5 +0 6_rend +0.041 6_disc +0.005
+      300 orig 207.2% dd -42.2 22-24 192.8% dd -35.6 mesi 31 lordo 6.42 o5 8 stop ['2021-02-13', '2021-09-02', '2024-05-29']
+      300 A    214.3% dd -37.6 22-24 191.0% dd -35.6 mesi 32 lordo 4.18 o5 0 stop ['2021-09-02', '2024-05-29']
+      200 orig 124.4% dd -26.6 22-24 111.9% dd -25.4 mesi 34 lordo 4.12 o5 0 stop []
+      200 A    124.6% dd -25.7 22-24 111.9% dd -25.4 mesi 35 lordo 2.77 o5 0 stop []
+  F5TB B: SI | margini 2_rend +0.055 3_disc +0.014 3_stop +0 4_mesi +1 4_anni +0.815 5_lordo +0.098 5_ore5 +0 6_rend +0.039 6_disc +0.005
+  F5TB C: NO 4_mesi,6_rend | margini 2_rend +0.014 3_disc +0.018 3_stop +0 4_mesi -2 4_anni +0.808 5_lordo +0.127 5_ore5 +0 6_rend -0.001 6_disc +0.004
+== minuto MARK, stop a -34%
+  F5 A: SI | margini 2_rend +0.025 3_disc +0.009 3_stop +0 4_mesi +1 4_anni +0.328 5_lordo +0.097 5_ore5 +0 6_rend +0.062 6_disc +0.019
+      300 orig 126.5% dd -45.1 22-24 74.0% dd -45.1 mesi 32 lordo 6.34 o5 8 stop ['2021-02-13', '2023-12-31']
+      300 A    128.5% dd -43.8 22-24 74.9% dd -43.7 mesi 33 lordo 4.14 o5 0 stop ['2023-12-31']
+      200 orig 81.5% dd -28.6 22-24 49.6% dd -28.6 mesi 33 lordo 4.12 o5 0 stop []
+      200 A    79.5% dd -28.2 22-24 49.6% dd -28.2 mesi 34 lordo 2.76 o5 0 stop []
+  F5 B: SI | margini 2_rend +0.036 3_disc +0.012 3_stop +0 4_mesi +0 4_anni +0.328 5_lordo +0.097 5_ore5 +0 6_rend +0.069 6_disc +0.023
+  F5 C: SI | margini 2_rend +0.003 3_disc +0.019 3_stop +0 4_mesi +0 4_anni +0.310 5_lordo +0.101 5_ore5 +0 6_rend +0.015 6_disc +0.019
+  F5TB A: SI | margini 2_rend +0.052 3_disc +0.005 3_stop +0 4_mesi +1 4_anni +0.819 5_lordo +0.090 5_ore5 +0 6_rend +0.040 6_disc +0.005
+      300 orig 204.1% dd -42.2 22-24 186.2% dd -41.9 mesi 32 lordo 6.34 o5 8 stop ['2021-02-13', '2021-09-02', '2024-05-18']
+      300 A    210.6% dd -42.2 22-24 184.4% dd -41.9 mesi 33 lordo 4.18 o5 0 stop ['2021-09-02', '2024-05-18']
+      200 orig 124.5% dd -26.6 22-24 112.1% dd -25.4 mesi 34 lordo 4.12 o5 0 stop []
+      200 A    124.8% dd -25.7 22-24 112.1% dd -25.4 mesi 35 lordo 2.77 o5 0 stop []
+  F5TB B: SI | margini 2_rend +0.055 3_disc +0.005 3_stop +0 4_mesi +1 4_anni +0.819 5_lordo +0.090 5_ore5 +0 6_rend +0.039 6_disc +0.005
+  F5TB C: NO 4_mesi | margini 2_rend +0.014 3_disc +0.018 3_stop +0 4_mesi -2 4_anni +0.812 5_lordo +0.119 5_ore5 +0 6_rend +0.042 6_disc +0.078
+== minuto MARK, stop a -36%
+  F5 A: SI | margini 2_rend +0.025 3_disc +0.009 3_stop +0 4_mesi +1 4_anni +0.328 5_lordo +0.123 5_ore5 +0 6_rend +0.064 6_disc +0.019
+      300 orig 122.9% dd -46.9 22-24 72.0% dd -46.9 mesi 32 lordo 6.60 o5 8 stop ['2021-02-13', '2023-12-31']
+      300 A    126.7% dd -45.5 22-24 73.0% dd -45.5 mesi 33 lordo 4.14 o5 0 stop ['2023-12-31']
+      200 orig 81.5% dd -28.6 22-24 49.6% dd -28.6 mesi 33 lordo 4.12 o5 0 stop []
+      200 A    79.5% dd -28.2 22-24 49.6% dd -28.2 mesi 34 lordo 2.76 o5 0 stop []
+  F5 B: SI | margini 2_rend +0.036 3_disc +0.012 3_stop +0 4_mesi +0 4_anni +0.328 5_lordo +0.123 5_ore5 +0 6_rend +0.069 6_disc +0.023
+  F5 C: SI | margini 2_rend +0.003 3_disc +0.025 3_stop +0 4_mesi +0 4_anni +0.310 5_lordo +0.127 5_ore5 +0 6_rend +0.128 6_disc +0.101
+  F5TB A: SI | margini 2_rend +0.052 3_disc +0.014 3_stop +0 4_mesi +1 4_anni +0.819 5_lordo +0.116 5_ore5 +0 6_rend +0.041 6_disc +0.005
+      300 orig 203.3% dd -43.5 22-24 191.6% dd -36.7 mesi 31 lordo 6.60 o5 8 stop ['2021-02-13', '2021-09-02', '2024-05-29']
+      300 A    212.6% dd -38.1 22-24 189.8% dd -36.7 mesi 32 lordo 4.18 o5 0 stop ['2021-09-02', '2024-05-29']
+      200 orig 124.5% dd -26.6 22-24 112.1% dd -25.4 mesi 34 lordo 4.12 o5 0 stop []
+      200 A    124.8% dd -25.7 22-24 112.1% dd -25.4 mesi 35 lordo 2.77 o5 0 stop []
+  F5TB B: SI | margini 2_rend +0.055 3_disc +0.014 3_stop +0 4_mesi +1 4_anni +0.819 5_lordo +0.116 5_ore5 +0 6_rend +0.039 6_disc +0.005
+  F5TB C: NO 4_mesi,6_rend | margini 2_rend +0.014 3_disc +0.018 3_stop +0 4_mesi -2 4_anni +0.812 5_lordo +0.144 5_ore5 +0 6_rend -0.001 6_disc +0.006
+== minuto MARK, senza stop
+  F5 A: SI | margini 2_rend +0.025 3_disc +0.009 3_stop +0 4_mesi +1 4_anni +0.328 5_lordo +0.162 5_ore5 +0 6_rend +0.063 6_disc +0.021
+      300 orig 135.9% dd -40.9 22-24 78.3% dd -40.9 mesi 33 lordo 7.03 o5 53 stop []
+      300 A    132.9% dd -39.3 22-24 79.4% dd -39.3 mesi 34 lordo 4.14 o5 0 stop []
+      200 orig 81.5% dd -28.6 22-24 49.6% dd -28.6 mesi 33 lordo 4.12 o5 0 stop []
+      200 A    79.5% dd -28.2 22-24 49.6% dd -28.2 mesi 34 lordo 2.76 o5 0 stop []
+  F5 B: SI | margini 2_rend +0.035 3_disc +0.012 3_stop +0 4_mesi +0 4_anni +0.328 5_lordo +0.162 5_ore5 +0 6_rend +0.068 6_disc +0.025
+  F5 C: NO 2_rend | margini 2_rend -0.006 3_disc +0.025 3_stop +0 4_mesi +0 4_anni +0.310 5_lordo +0.165 5_ore5 +0 6_rend +0.033 6_disc +0.034
+  F5TB A: SI | margini 2_rend +0.048 3_disc +0.014 3_stop +0 4_mesi +0 4_anni +0.819 5_lordo +0.155 5_ore5 +0 6_rend +0.041 6_disc +0.005
+      300 orig 218.1% dd -38.3 22-24 194.6% dd -36.6 mesi 33 lordo 7.03 o5 53 stop []
+      300 A    217.6% dd -36.9 22-24 192.8% dd -36.6 mesi 33 lordo 4.18 o5 0 stop []
+      200 orig 124.5% dd -26.6 22-24 112.1% dd -25.4 mesi 34 lordo 4.12 o5 0 stop []
+      200 A    124.8% dd -25.7 22-24 112.1% dd -25.4 mesi 35 lordo 2.77 o5 0 stop []
+  F5TB B: SI | margini 2_rend +0.046 3_disc +0.014 3_stop +0 4_mesi +0 4_anni +0.819 5_lordo +0.155 5_ore5 +0 6_rend +0.039 6_disc +0.005
+  F5TB C: NO 4_mesi | margini 2_rend +0.003 3_disc +0.018 3_stop +0 4_mesi -2 4_anni +0.812 5_lordo +0.181 5_ore5 +0 6_rend +0.004 6_disc +0.014
