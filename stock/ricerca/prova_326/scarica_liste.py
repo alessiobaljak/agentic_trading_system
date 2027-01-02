@@ -12,7 +12,7 @@ from pathlib import Path
 
 CARTELLA = Path(__file__).resolve().parents[1] / "dati" / "p326" / "liste"
 NOME = "ricerca-azioni/1.0 (script)"
-PAUSA = 40.0          # Wikimedia: al massimo 10 richieste al minuto a chi non si identifica; a 10 e poi a 20 secondi il 1° gennaio 2027 rifiutava dodici volte di seguito
+PAUSA = 60.0          # Wikimedia: al massimo 10 richieste al minuto a chi non si identifica; a 10 e poi a 20 secondi il 1° gennaio 2027 rifiutava dodici volte di seguito; a 40 secondi lo ha rifatto il 2 gennaio dopo 50 voci
 PAGINE = {"500": "List of S&P 500 companies", "400": "List of S&P 400 companies", "600": "List of S&P 600 companies"}
 _ultima = [0.0]
 
