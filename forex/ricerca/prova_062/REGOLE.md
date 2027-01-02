@@ -59,3 +59,10 @@ Solo se passa l'esame e il revisore: netto positivo, rapporto guadagno/oscillazi
 
 ## Cosa la fa fallire
 Un anno in perdita; guadagno tutto in un anno (per esempio il 2022) o in una valuta; controllo del calendario fallito.
+
+## Correzione del controllo sul giorno (sessione principale, 2 gennaio 2027, 09:51 UTC, prima di ogni rendimento)
+Il controllo scritto sopra usava l'ampiezza del cambio nei 15 minuti dopo l'ora ufficiale come indizio che il giorno fosse giusto, e diceva solo «grande». Un dato può uscire in linea con le attese e muovere poco anche nel giorno giusto: l'ampiezza non misura il giorno (visto sul calendario dei dati del lavoro, senza rendimenti). **Nessun rendimento è stato calcolato né guardato.** Il controllo diventa questo, senza prezzi:
+1. per 20 uscite di inflazione a caso, di almeno quattro valute, il giorno coincide con quello pubblicato dall'ente ufficiale (almeno 18 su 20; se un ente non si legge si prende un'altra uscita), e il dato è quello pubblicato allora;
+2. lo stesso calendario, sulle uscite con un giorno fisso della settimana, torna: occupazione australiana di giovedì **108 su 108**, indice ZEW tedesco di martedì **108 su 108**, occupazione canadese di venerdì **106 su 108**, sussidi americani di giovedì o mercoledì **469 su 469** (2016-2024, contati il 2 gennaio 2027);
+3. nessuna delle voci usate cade di sabato o domenica per più di 1 su 100.
+L'ampiezza dei 15 minuti resta scritta nei risultati come informazione. Per questa prova la correzione è scritta prima che il suo controllo sia stato eseguito.

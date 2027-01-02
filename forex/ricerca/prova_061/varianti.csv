@@ -1,0 +1,7 @@
+versione,data_ora_utc,parametri,stato,sharpe,rendimento_annuo,esito
+A,2027-01-02 09:54,"preparazione per il controllo a mano",interrotta (mancava il prezzo del 2015 per la C; nessun rendimento),nan,nan,""
+A,2027-01-02 09:55,"controllo a mano di tre operazioni, stessa configurazione fissata",eseguita (guardate solo tre operazioni),nan,nan,""
+A,2027-01-02 09:56,"finestra 91 giorni, 3 contro 3, quota 0,5 (fissata)",eseguita,0.0810,0.00328,"esame intero: no (anni in perdita 2019, 2021, 2022; t robusto 0.24 sotto 3; probabilità 0.26 sotto 0,80)"
+B,2027-01-02 09:56,"finestra 28 giorni",eseguita,-0.5465,-0.04540,"esame intero: no (netto non positivo; anni in perdita 2016, 2018, 2019, 2020, 2024; t robusto -1.64 sotto 3; probabilità 0.01 sotto 0,80)"
+C,2027-01-02 09:56,"91 giorni meno movimento di 4 settimane",eseguita,0.0231,-0.00162,"esame intero: no (netto non positivo; anni in perdita 2016, 2018, 2019, 2021, 2022, 2024; t robusto 0.07 sotto 3; probabilità 0.21 sotto 0,80)"
+A,2027-01-02 09:57,"28 coppie da sole, quota 1",eseguita,nan,nan,"passano 0 su 28"
