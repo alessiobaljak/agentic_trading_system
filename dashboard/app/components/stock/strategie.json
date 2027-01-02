@@ -1,5 +1,5 @@
 {
- "aggiornato": "2027-01-01",
+ "aggiornato": "2027-01-02",
  "aggiornato_elenco": "23 dicembre 2026",
  "fonte": "stock/ELENCO_PROVE.md e stock/ricerca/prova_NNN/risultati/chiuso_2025_2026.csv",
  "capitale_ipotesi": 10000.0,
@@ -17201,9 +17201,14 @@
   {
    "numero": 354,
    "nome": "Vendere le azioni appena nate quando le banche smettono di sostenerle",
-   "esito": "in corso",
-   "perche": "in calcolo",
-   "motivi": [],
+   "esito": "no",
+   "perche": "B (−2,1% contro 14,4% l'anno)",
+   "motivi": [
+    {
+     "lettera": "B",
+     "frase": "Non c'è proprio un vantaggio"
+    }
+   ],
    "con_numeri": false,
    "riga_tabella": null,
    "versione": null,

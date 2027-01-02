@@ -12,7 +12,7 @@ from pathlib import Path
 
 CARTELLA = Path(__file__).resolve().parents[1] / "dati" / "p326" / "liste"
 NOME = "ricerca-azioni/1.0 (script)"
-PAUSA = 20.0          # Wikimedia: al massimo 10 richieste al minuto a chi non si identifica; a 10 secondi il 1° gennaio 2027 rifiutava dodici volte di seguito
+PAUSA = 40.0          # Wikimedia: al massimo 10 richieste al minuto a chi non si identifica; a 10 e poi a 20 secondi il 1° gennaio 2027 rifiutava dodici volte di seguito
 PAGINE = {"500": "List of S&P 500 companies", "400": "List of S&P 400 companies", "600": "List of S&P 600 companies"}
 _ultima = [0.0]
 
@@ -29,7 +29,7 @@ def chiedi(url: str, tentativi: int = 12) -> bytes | None:
             if e.code == 404:
                 return None
             attesa = e.headers.get("Retry-After")
-            time.sleep(min(600, int(attesa) if attesa and attesa.isdigit() else 30 * (n + 1)))
+            time.sleep(int(attesa) + 5 if attesa and attesa.isdigit() else 60 * (n + 1))      # l'attesa chiesta dal sito, per intero
         except (urllib.error.URLError, TimeoutError, ConnectionError):
             time.sleep(30 * (n + 1))
     raise RuntimeError("troppi rifiuti di seguito: mi fermo")
