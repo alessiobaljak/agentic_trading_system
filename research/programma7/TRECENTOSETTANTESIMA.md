@@ -49,5 +49,13 @@ Il volume alto nelle crypto segna la fine di una febbre e le comprate restano di
 ## Adottata dalla sessione principale (2 gennaio 2027, prima di ogni calcolo)
 Regole com'erano, nessun cambio.
 
-## Chiuso prima del calcolo
-Lo riempie la sessione principale dopo la verifica.
+## Chiuso prima del calcolo (sessione principale, 2 gennaio 2027, dopo la verifica di strategy-researcher; nessun rendimento calcolato)
+1. **Bitcoin** non si compra mai: non conta per il minimo di 5 né per il massimo di 20; resta fra le 100.
+2. **70 giorni di scambi** chiesti prima di prendere le 100: chi non li ha non occupa un posto.
+3. **C, ordine dei filtri**: volume record, poi si tolgono quelle del quinto più alto per rendimento, poi al massimo 20, poi il minimo di 5.
+4. **C, rendimento**: chiusura della domenica del segnale diviso chiusura della domenica prima, meno 1; quinto per difetto su tutte le ammesse, Bitcoin compreso; a parità il nome.
+5. **B, ogni lunedì**: ogni moneta di un gruppo pesa un quarto di quello che peserebbe in A; i pesi si rifanno sul conto del momento; si scambia la differenza netta per moneta; la copertura segue la somma.
+6. **B, inizio e fine**: il primo gruppo nasce il 4 gennaio 2021, i posti vuoti restano in contanti; il 30 dicembre 2024 non nasce nessun gruppo e si chiude tutto.
+7. L'universo usa i 30 giorni prima della settimana del segnale. «Meno di 5» si conta alla decisione: un ordine saltato non chiama una sostituta. Una moneta scelta due settimane di fila non si chiude e riapre.
+8. **Controllo a caso**: fra le ammesse senza Bitcoin (in C anche senza il quinto più alto), 200 estrazioni, seme 370.
+9. Minuti: scarico autorizzato solo per i dieci giorni peggiori di una versione che passa, solo 2021-2024. I casi contati si rifanno nel calcolo.

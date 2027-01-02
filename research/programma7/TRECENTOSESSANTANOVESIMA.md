@@ -50,5 +50,14 @@ Le monete col funding instabile sono quelle che salgono di più nei rialzi (un a
 ## Adottata dalla sessione principale (2 gennaio 2027, prima di ogni calcolo)
 Regole com'erano, nessun cambio.
 
-## Chiuso prima del calcolo
-Lo riempie la sessione principale dopo la verifica.
+## Chiuso prima del calcolo (sessione principale, 2 gennaio 2027, dopo la verifica di strategy-researcher; nessun rendimento calcolato)
+1. **Funding stimato** dentro i 30 giorni: la moneta si salta per quel lunedì e si conta, senza sostituta; il quinto si fa sulle rimaste.
+2. **Parità**: una sola classifica crescente per (scarto tipo a 12 decimali, nome); le prime k sono le stabili, le ultime k le instabili.
+3. **Bitcoin in B** fra le instabili: posizione unica netta (copertura meno vendita), spese e minimi sull'ordine netto; si conta. In A e C Bitcoin ed Ether si operano come le altre.
+4. **Copertura in B**: pari alla somma delle vendite davvero in essere, ricalcolata ogni lunedì, in giù a 0,001; ritocchi sotto 50 USDT saltati, scoperto scritto.
+5. **Controllo a caso**: 200 estrazioni, seme 369, ogni lunedì k e k monete diverse fra quelle con il segnale (in B k vendite più Bitcoin); confronto sul netto e sul lordo, perché le estrazioni scambiano di più.
+6. **Volatilità**: 30 rendimenti chiusura su chiusura, scarto tipo campionario, stesse monete e stesso k; quota = comuni diviso k, media per anno, per A e per C.
+7. 2018-2020: senza (i pronti non hanno funding).
+8. **208 decisioni**, dal 4 gennaio 2021 al 23 dicembre 2024; il 30 dicembre si chiude.
+9. **C**: 29 differenze fra giorni di fila dentro gli stessi 30 giorni, scarto tipo campionario. Accanto si riporta l'entrata alle 01:00 come controllo.
+10. Minuti: scarico autorizzato solo per i dieci giorni peggiori di una versione che passa, solo 2021-2024.
