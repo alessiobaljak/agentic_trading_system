@@ -99,6 +99,8 @@ risultati delle altre, nemmeno di crypto e azioni; vede prima il **2016-2024** (
 * Cambi legati, 2016-2024 (1° gennaio 2027): EURDKK e USDHKD costano 1,4-2,9 punti base a giro (mediane annue, ore 9, 16 e 19 di New York). I tassi ufficiali di euro e Danimarca differiscono al più di 0,65 punti: con il margine di 0,75% l'interesse si paga in tutti e due i versi.
 * Ultimi giorni del mese senza prezzi: il 30 novembre 2020 e il 31 maggio 2021 alle 16:00 di New York l'ultimo prezzo delle coppie col dollaro è di 16 ore prima o più; nel 2023, all'ultimo giorno di diversi mesi, manca da 1 a 3 ore (1° gennaio 2027).
 * `tassi.csv` comincia il 28 dicembre 2015: per un conto a parte sul 2015 (per esempio il 15 gennaio) `spese.notte` non ha i tassi (1° gennaio 2027).
+* Novembre 2024: i venerdì 1, 8 e 15 finiscono alle 15:59 di Greenwich per una parte delle coppie (2 gennaio 2027).
+* Nel 2023 l'ultimo prezzo prima delle 15:00 di New York del venerdì è più vecchio di 30 minuti in 529 coppie-venerdì su 2.448; negli altri anni al massimo 46 (2 gennaio 2027).
 * Un buco può andare dal venerdì al lunedì (EURHUF, 19-22 maggio 2023): anche chi chiude in giornata può ritrovarsi con una notte da pagare (1° gennaio 2027).
 * Nel 2023 mancano spesso anche il venerdì fra le 15 e le 16 e la domenica fra le 18 e le 19 di New York (642 e 411 coppie-settimana su 2.544); in quelle ore EURHUF, EURTRY e USDTRY non hanno prezzi in molte settimane di tutti gli anni (1° gennaio 2027).
 * Nelle settimane in cui l'ora legale di New York e di Londra non coincide, le 3:00 di New York sono le 7:00 di Londra: lì la spesa va per 3 (1° gennaio 2027).
@@ -132,6 +134,7 @@ risultati delle altre, nemmeno di crypto e azioni; vede prima il **2016-2024** (
 * L'ultimo prezzo «prima delle 17:00» o «delle 16:00» può essere vecchio di ore nei giorni con buchi: controllare quanti minuti ha.
 * Sulle coppie poco scambiate la differenza può essere più larga della distanza di una protezione stretta: l'operazione si chiude nel minuto in cui nasce.
 * Il segno degli interessi cambia con il lato e con quale valuta sta davanti: controllarlo a mano su una coppia con il dollaro davanti e una con il dollaro dietro.
+* «La sera prima» scritta come «ora di Londra dalle 20» e raggruppata per giorno di New York prende la sera dello **stesso** giorno, cioè guarda avanti: usare sempre il giorno di scambio (2 gennaio 2027).
 * L'indice di `dati.minuti` è in microsecondi: cercare con un istante in nanosecondi converte ogni volta tutta la colonna e rallenta di decine di volte. Prima del ciclo si porta tutto alla stessa unità.
 
 ## Gli strumenti comuni (`ricerca/`)
