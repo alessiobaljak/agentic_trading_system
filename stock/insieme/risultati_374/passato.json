@@ -1,0 +1,162 @@
+{
+ "info": {
+  "spese_punti": 3.2615351541213147,
+  "debito_punti": 2.582554517984545,
+  "prestito_punti": 0.0,
+  "interessi_punti": 0.057704756166074796,
+  "scambi_volte_anno": 125.5904842340227,
+  "giorni_in_mercato": 0.9190062111801243,
+  "lorda_media_notte": 1.2622722427112187,
+  "lorda_max_notte": 2.0874099529162375,
+  "lorda_media_giorno": 1.3299880477584254,
+  "lorda_max_giorno": 1.9494714167008114,
+  "ordini_anno": 167.35304347826087,
+  "ordine_minimo": 102.82205504372533,
+  "ordine_mediano": 9771.290292558166,
+  "saltati_sotto_1_dollaro": 0,
+  "ritorni_stesso_giorno": 56,
+  "margine_non_basta": 0,
+  "conto_a_zero": false
+ },
+ "SPY": {
+  "annuo": 0.0398807190043553,
+  "discesa": -0.5518941801394652,
+  "sharpe": 0.2604169191370809,
+  "mesi_in_guadagno": 0.5833333333333334,
+  "mese_peggiore": -0.16518659898299537,
+  "mesi": 192,
+  "anni_rossi_netti": [
+   2000,
+   2001,
+   2002,
+   2008
+  ]
+ },
+ "sole": {
+  "88": {
+   "annuo": 0.01768034847119293,
+   "discesa": -0.0638955762698935,
+   "sharpe": 0.4659408596116591,
+   "mesi_in_guadagno": 0.5,
+   "mese_peggiore": -0.020707378229922635,
+   "mesi": 192,
+   "anni_rossi_netti": [
+    2000,
+    2001,
+    2003,
+    2004,
+    2009,
+    2013
+   ]
+  },
+  "35": {
+   "annuo": 0.05897680685085405,
+   "discesa": -0.25880286861636836,
+   "sharpe": 0.3953559787874414,
+   "mesi_in_guadagno": 0.6197916666666666,
+   "mese_peggiore": -0.10674245315982478,
+   "mesi": 192,
+   "anni_rossi_netti": [
+    2001,
+    2005,
+    2011,
+    2014
+   ]
+  },
+  "20": {
+   "annuo": 0.027049448774318252,
+   "discesa": -0.33589412557714426,
+   "sharpe": 0.24111202044058877,
+   "mesi_in_guadagno": 0.5989583333333334,
+   "mese_peggiore": -0.14205976448462398,
+   "mesi": 192,
+   "anni_rossi_netti": [
+    2000,
+    2001,
+    2002,
+    2008,
+    2009
+   ]
+  },
+  "VIX": {
+   "annuo": 0.06257415831788737,
+   "discesa": -0.486889305689026,
+   "sharpe": 0.4042789634520568,
+   "mesi_in_guadagno": 0.59375,
+   "mese_peggiore": -0.11297673460220348,
+   "mesi": 192,
+   "anni_rossi_netti": [
+    2001,
+    2002,
+    2008
+   ]
+  }
+ },
+ "t_robusto": 1.6458732048380293,
+ "A_spese_doppie": {
+  "annuo": 0.03444077495895437,
+  "discesa": -0.6489794214921921,
+  "sharpe": 0.2375167000066175,
+  "mesi_in_guadagno": 0.5572916666666666,
+  "mese_peggiore": -0.22017197963327995,
+  "mesi": 192,
+  "anni_rossi_netti": [
+   2000,
+   2001,
+   2002,
+   2005,
+   2008,
+   2011,
+   2015
+  ]
+ },
+ "A_ritardo": {
+  "annuo": 0.0813770173206898,
+  "discesa": -0.7056503171488447,
+  "sharpe": 0.3911597025560553,
+  "mesi_in_guadagno": 0.6041666666666666,
+  "mese_peggiore": -0.26244603908432373,
+  "mesi": 192,
+  "anni_rossi_netti": [
+   2001,
+   2002,
+   2005,
+   2008
+  ]
+ },
+ "battere_spy_prob": 0.6636316670007323,
+ "A": {
+  "annuo": 0.0687506992726008,
+  "discesa": -0.6207368629195472,
+  "sharpe": 0.34970490933653425,
+  "mesi_in_guadagno": 0.5833333333333334,
+  "mese_peggiore": -0.2173575202555228,
+  "mesi": 192,
+  "anni_rossi_netti": [
+   2000,
+   2001,
+   2002,
+   2005,
+   2008,
+   2011,
+   2015
+  ]
+ },
+ "A_senza_chiusure_non_previste": {
+  "annuo": 0.0692011726152364,
+  "discesa": -0.6207368629195472,
+  "sharpe": 0.35116565198851346,
+  "mesi_in_guadagno": 0.5833333333333334,
+  "mese_peggiore": -0.2173575202555228,
+  "mesi": 192,
+  "anni_rossi_netti": [
+   2000,
+   2001,
+   2002,
+   2005,
+   2008,
+   2011,
+   2015
+  ]
+ }
+}
