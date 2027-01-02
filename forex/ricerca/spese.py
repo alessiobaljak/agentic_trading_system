@@ -14,7 +14,7 @@ from forex.ricerca.scarica import CAMPIONI, CAMPIONI_CHIUSI, MESE_PER_MESE
 
 QUI = Path(__file__).parent
 NY = "America/New_York"
-RICARICO = 0.0001                                # la tabella è il prezzo all'ingrosso: un conto normale paga circa un punto base in più per giro
+RICARICO = 0.00007                               # commissione vera per giro: Dukascopy Bank (Ginevra), 35 dollari per milione a ogni ordine, letta il 2 gennaio 2027. Fino alla prova 41 era 0,0001 (stima da Swissquote)
 SCARTO = (0.00002, 0.0001)                       # 0,002% fra valute principali, 0,01% se c'è una emergente (stima prudente)
 MARGINE = {"CZK": .02, "HUF": .02, "ZAR": .02, "MXN": .02, "PLN": .02, "TRY": .04}      # l'anno, per verso (OANDA; messico e zloty per prudenza)
 MARGINE_BASE = .0075
@@ -49,11 +49,13 @@ def _tabella() -> dict:
     return out
 
 
-def differenza(coppia: str, istanti) -> np.ndarray:
+def differenza(coppia: str, istanti, forti=None) -> np.ndarray:
+    """forti: vero dove cade una notizia forte; lì si allarga per 3 la differenza del mercato, mai la commissione (2 gennaio 2027)."""
     t = pd.DatetimeIndex(istanti); t = (t.tz_localize("UTC") if t.tz is None else t).tz_convert(NY); tab = _tabella()[coppia]
     k = np.maximum((t.year - 2016) * 12 + t.month - 1, 0)                                                # prima del 2016 vale gennaio 2016
     if len(k) and k.max() >= len(tab): raise ValueError(f"nessuna differenza misurata dopo {2015 + len(tab) // 12}: serve l'apertura (scarica.py chiuso NNN)")
-    v = tab[k, t.dayofweek, t.hour] + RICARICO + np.where((t.hour == 16) & (t.minute >= 55), CHIUSURA[0 if coppia in PRINCIPALI + INCROCI else 1], 0.0)
+    v = tab[k, t.dayofweek, t.hour] + np.where((t.hour == 16) & (t.minute >= 55), CHIUSURA[0 if coppia in PRINCIPALI + INCROCI else 1], 0.0)
+    v = v * np.where(np.asarray(forti, bool), 3.0, 1.0) + RICARICO if forti is not None else v + RICARICO
     if np.isnan(v).any(): raise ValueError(f"{coppia}: mese senza campione della differenza, per esempio {t[np.isnan(v)][0]}")
     return v
 

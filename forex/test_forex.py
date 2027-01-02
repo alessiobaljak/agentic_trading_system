@@ -121,6 +121,12 @@ def test_il_registro_usa_le_parole_che_legge_la_dashboard():
     for d in json.loads((F.parent / "domande/forex.json").read_text(encoding="utf-8"))["domande"]: assert len(d["id"]) <= 36, d["id"]
 
 
+def test_la_commissione_non_si_triplica_con_le_notizie():
+    """Il proprietario, 2 gennaio 2027: «Sei sicuro che queste spese siano reali? Non gonfiate?»."""
+    t = ["2024-03-05 13:30"]; a, b = S.differenza("EURUSD", t)[0], S.differenza("EURUSD", t, [True])[0]
+    assert S.RICARICO == 0.00007 and b - S.RICARICO == pytest.approx(3 * (a - S.RICARICO)) and S.differenza("EURUSD", t, [False])[0] == pytest.approx(a)
+
+
 # --- l'esame
 def _serie(media, seme=0, vol=0.004):
     v = np.random.default_rng(seme).normal(0, vol, len(GIORNI)); return pd.Series(v - v.mean() + media, index=GIORNI)

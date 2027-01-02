@@ -36,11 +36,11 @@ risultati delle altre, nemmeno di crypto e azioni; vede prima il **2016-2024** (
 ## Le spese vere (per le prove): `ricerca/spese.py`, sempre accese
 | Voce | Valore | Fonte |
 |---|---|---|
-| Differenza fra acquisto e vendita | tabella per coppia, mese, giorno della settimana e ora di New York (`ricerca/differenze.csv`): `differenza(coppia, istanti)`. Ogni giro di andata e ritorno ne paga una intera, **all'ora in cui si compra** | **misurata** sugli archivi tick di HistData, che hanno tutti e due i prezzi: un mese a campione per anno (due nel 2020: marzo vale per marzo e aprile, agosto per il resto), mai sotto la mediana degli anni; **USDTRY ed EURTRY mese per mese**. Fra le 16:55 e le 17:00 di New York la funzione aggiunge 0,01% (28 coppie principali e incroci) o 0,054% (le altre). Sono prezzi **all'ingrosso**: la funzione aggiunge già il ricarico qui sotto |
+| Differenza fra acquisto e vendita | tabella per coppia, mese, giorno della settimana e ora di New York (`ricerca/differenze.csv`): `differenza(coppia, istanti)`. Ogni giro di andata e ritorno ne paga una intera, **all'ora in cui si compra** | **misurata** sugli archivi tick di HistData, che hanno tutti e due i prezzi: un mese a campione per anno (due nel 2020: marzo vale per marzo e aprile, agosto per il resto), mai sotto la mediana degli anni; **USDTRY ed EURTRY mese per mese**. Fra le 16:55 e le 17:00 di New York la funzione aggiunge 0,01% (28 coppie principali e incroci) o 0,054% (le altre). Sono prezzi **all'ingrosso**: la funzione aggiunge già la commissione qui sotto |
 | Scarto di ogni ordine a mercato o a stop | 0,002% fra valute principali, 0,01% se c'è un'emergente: `scarto(coppia)` | stima prudente, da confermare nel paper |
-| Notizie forti e salti | entro 5 minuti da un dato forte o da una riunione di banca centrale: differenza e scarto **per 3** | stima prudente |
+| Notizie forti e salti | entro 5 minuti da un dato forte o da una riunione di banca centrale: differenza del mercato e scarto **per 3**, la commissione no: `differenza(coppia, istanti, forti)` | stima prudente |
 | Interessi della notte | `notte(coppia, giorni, lato)`: differenza fra i due tassi ufficiali, meno il margine dell'intermediario in **tutti e due** i versi: 0,75% l'anno; 2% corona ceca, fiorino, rand, peso e zloty; 4% lira turca | tassi: Banca dei regolamenti internazionali e Banca centrale europea (`ricerca/tassi.csv`); margini: OANDA, «Financing fees», letta il 1° gennaio 2027 con una ricerca (peso e zloty a 2% per prudenza nostra) |
-| Ricarico dell'intermediario | 0,01% per ogni giro di andata e ritorno, **già dentro** `differenza` | quotazioni pubbliche di Swissquote del 31 dicembre 2026, profilo «prime» contro «elite»: da 0,006% a 0,01% su euro-dollaro, sterlina-yen e dollaro-rand; nessun'altra commissione |
+| Commissione dell'intermediario | **0,007% per ogni giro** di andata e ritorno, **già dentro** `differenza`; non si triplica mai | **listino vero**: Dukascopy Bank, Ginevra, 35 dollari per milione a ogni ordine (33 da 5.000 dollari sul conto, 30 da 10.000), [pagina](https://www.dukascopy.com/swiss/english/forex/forex_trading_accounts/commission-policy/) letta il 2 gennaio 2027. Le prove 1-41 usavano 0,010%, stima dalle quotazioni di Swissquote, e la triplicavano con le notizie: rifatte, `ricerca/controllo_spese/` |
 
 * **Lira turca**: dal 2018 il tasso fuori dalla Turchia è stato spesso molto più alto di quello ufficiale (in certi giorni del 2019 oltre il 100%). Con il tasso ufficiale, chi è **venduto** in lire paga troppo poco. Una regola che vende lire (compra USDTRY o EURTRY) riporta anche il conto con l'interesse pagato più alto di 20 punti; se cambia l'esito, si scrive in cima.
 * Singapore non ha un tasso ufficiale: stima (tasso americano meno 0,75 punti).
@@ -51,12 +51,12 @@ risultati delle altre, nemmeno di crypto e azioni; vede prima il **2016-2024** (
 `ricerca/candele_spese.csv` (rifatto con `ricerca/candele_spese.py`): ampiezza mediana, dal minimo al massimo, di una candela fra le 8 e le 17 di Londra, divisa per la spesa di un giro intero. Serve per il conto a mente di chi scambia in giornata; non dice niente su chi guadagna.
 | Coppia | Spesa di un giro | 5 minuti | 15 minuti | 1 ora | 4 ore |
 |---|---|---|---|---|---|
-| GBPUSD | 0,021% | 2,4 volte | 4,4 | 9,1 | 15,3 |
-| EURUSD | 0,017% | 2,3 | 4,2 | 8,7 | 14,7 |
-| GBPJPY | 0,026% | 2,2 | 3,9 | 8,2 | 13,9 |
-| USDJPY | 0,019% | 2,0 | 3,6 | 7,5 | 12,6 |
-| USDZAR | 0,073% | 1,2 | 2,3 | 4,8 | 8,1 |
-| EURTRY | 0,100% | 0,7 | 1,2 | 2,6 | 4,3 |
+| EURUSD | 0,014% | 2,8 | 5,0 | 10,5 | 17,7 |
+| GBPUSD | 0,018% | 2,8 | 5,1 | 10,6 | 17,9 |
+| GBPJPY | 0,023% | 2,5 | 4,5 | 9,2 | 15,7 |
+| USDJPY | 0,016% | 2,4 | 4,3 | 8,9 | 15,0 |
+| USDZAR | 0,070% | 1,3 | 2,4 | 5,0 | 8,4 |
+| EURTRY | 0,097% | 0,7 | 1,3 | 2,7 | 4,5 |
 
 ## I dati
 | Dato | Da dove | Note |

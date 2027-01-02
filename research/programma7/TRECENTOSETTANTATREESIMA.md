@@ -49,5 +49,15 @@ Chi resta indietro ha un motivo (notizia cattiva, sblocco) e continua a restare 
 ## Adottata dalla sessione principale (2 gennaio 2027, prima di ogni calcolo)
 Regole com'erano, nessun cambio.
 
-## Chiuso prima del calcolo
-Lo riempie la sessione principale dopo la verifica.
+## Chiuso prima del calcolo (sessione principale, 2 gennaio 2027, dopo la verifica di strategy-researcher; nessun rendimento calcolato)
+1. **C, stessa moneta in più gruppi**: il punto 36 del metodo non vale. Ogni segnale apre un lotto di un sessantesimo che esce dopo 3 giorni; se nello stesso istante un lotto esce e uno entra sulla stessa moneta, un ordine solo sulla differenza. Un'operazione va da quando la moneta passa da zero a comprata a quando torna a zero.
+2. **Copertura**: a ogni mezzanotte con un'entrata o un'uscita il Bitcoin venduto si porta al valore, all'apertura, delle monete rimaste comprate, un ordine solo sulla differenza, in giù a 0,001. Negli altri giorni non si tocca.
+3. **Bitcoin fra le rimaste indietro**: resta in classifica, posizione unica netta (metodo, punto 28).
+4. **Limite del 100% in C**: si riducono in proporzione solo gli acquisti nuovi, senza ridistribuire; si conta.
+5. **Giorni larghi di fila in A**: la classifica delle 10 si fa con tutte; quelle in uscita che sono fra le 10 escono senza rientrare e senza sostitute, il loro ventesimo resta in contanti.
+6. **Segnale**: contano le monete con volume sopra zero e chiusura in d−1 e in d; «in salita» strettamente sopra zero; quota da 0,85 e mediana da 0,03, 12 decimali; sempre su tutto l'universo, anche per B; a parità l'ordine alfabetico.
+7. **B**: le ultime 50 per mediana del volume fino a d−1; se sono 50 o meno, tutte.
+8. **Primo e ultimo segnale**: d dal 31 dicembre 2020 al 30 dicembre 2024; i casi si contano nell'anno d'entrata; alla fine si chiude all'ultima chiusura del 31 dicembre 2024.
+9. **Controllo a caso**: 200 estrazioni, seme 373, tante monete quante la strategia ne ha aperte davvero, fra quelle con il segnale calcolabile (le 100 per A e C, le 50 per B), tolte in A quelle in uscita; in C per ogni lotto; la copertura segue.
+10. **Lati separati**: due contributi dentro lo stesso conto.
+11. Minuti: scarico autorizzato solo per i dieci giorni peggiori di una versione che passa, solo 2021-2024.
