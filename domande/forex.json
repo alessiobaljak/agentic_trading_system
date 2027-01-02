@@ -1,7 +1,26 @@
 {
  "nota": "Le domande della sessione «trading forex» per il proprietario, mostrate in dashboard («Domande per te»). Regole in domande/README.md. La tiene la sessione del forex.",
- "aggiornato": "2027-01-02T09:19:43Z",
+ "aggiornato": "2027-01-02T11:02:14Z",
  "domande": [
+  {
+   "id": "scadenze-giapponesi",
+   "titolo": "Apriamo il 2025-2026 per il dollaro-yen nei giorni delle scadenze giapponesi?",
+   "del": "2027-01-02",
+   "testo": "È la strategia sulle valute più vicina all'esame: guadagna 8 anni su 9 dal 2016 al 2024. Circa 70 giorni l'anno gli importatori giapponesi devono comprare dollari: si compra alle 8 di Tokyo, si vende alle 9:55 e si scommette sul ritorno fino alle 11. Le mancano due criteri, quindi serve il tuo sì.",
+   "punti": [
+    "Guadagno 7,9% l'anno con 5 volte il conto, perdita massima 8%. In perdita solo il 2018, −3,0%.",
+    "Forza del risultato 2,64: ne servirebbe 3.",
+    "Il revisore ha rifatto tutto da zero con tre fonti di prezzi: i numeri sono veri. Il guadagno c'è solo nei giorni di scadenza, in nove anni su nove.",
+    "Contro: è la seconda versione della prova, non quella che doveva decidere, e l'ho guardata più volte con spese diverse.",
+    "Contro: metà del guadagno viene da 10 giorni su 643, e il prezzo delle 9:55 dura pochi secondi."
+   ],
+   "consiglio": "Aprirla, una volta sola: ha 643 giorni alle spalle, contro i 72 di quella sul dollaro che non ha retto. Se passa va solo nel conto finto.",
+   "seNo": "Il 2025-2026 resta chiuso e la strategia resta da parte.",
+   "opzioni": [
+    "Apri il 2025-2026",
+    "Lasciala chiusa"
+   ]
+  },
   {
    "id": "contro-tendenze-forti",
    "titolo": "Lasciamo perdere la regola contro le tendenze forti, o la guardiamo sul 2025-2026?",
