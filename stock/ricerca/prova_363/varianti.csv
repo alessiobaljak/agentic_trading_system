@@ -1,0 +1,4 @@
+ora_utc,versione,limite,posti,operazioni,annuo,discesa,sharpe_oltre_contanti,esito
+2027-01-02 08:47,A,0.08,10,574,0.0093,-0.5628,0.058,"esame intero: no (t robusto 0.19 sotto 3; probabilita' con lo sconto per 3 versioni 0.47 sotto 0,80; 3 anni in perdita (2018, 2019, 2022), al massimo 0)"
+2027-01-02 08:47,B,0.04,10,1528,0.0350,-0.6749,0.188,"esame intero: no (t robusto 0.56 sotto 3; probabilita' con lo sconto per 3 versioni 0.62 sotto 0,80; 3 anni in perdita (2018, 2019, 2022), al massimo 0)"
+2027-01-02 08:47,C,0.1,10,369,0.0509,-0.4265,0.253,"esame intero: no (t robusto 0.85 sotto 3; probabilita' con lo sconto per 3 versioni 0.69 sotto 0,80; 3 anni in perdita (2016, 2018, 2022), al massimo 0)"

@@ -380,8 +380,8 @@ proprietario del 21 dicembre: rendere più della borsa senza scendere di più, i
 | 360 | Seguire i voti dei senatori sulle leggi che toccano un settore | in corso | in coda (casi da contare) | non aperto |
 | 361 | La regola sul VIX con una misura più precisa dei movimenti della borsa | no | C (16,5% contro 15,4% l'anno della borsa, ma meno dell'originale; 2022 in perdita) | non aperto |
 | 362 | Comprare le società appena dopo che hanno venduto azioni nuove | in corso | in calcolo | non aperto |
-| 363 | Comprare molto in basso le azioni appena crollate, e vendere al recupero | in corso | in calcolo | non aperto |
-| 364 | Vendere in alto le fiammate dei titoli più nervosi | in corso | in coda | non aperto |
+| 363 | Comprare molto in basso le azioni appena crollate, e vendere al recupero | no | B (0,9% contro 14,6% l'anno; discesa −56,3%) | non aperto |
+| 364 | Vendere in alto le fiammate dei titoli più nervosi | in corso | in calcolo | non aperto |
 | 365 | Un programma che inventa da solo le formule e ne unisce molte | in corso | in calcolo | non aperto |
 | 366 | Comprare nel panico della mattina le azioni salite troppo in fretta | in corso | in coda | non aperto |
 | 367 | Comprare chi apre molto giù e poi risale al minimo di ieri | in corso | in coda | non aperto |
