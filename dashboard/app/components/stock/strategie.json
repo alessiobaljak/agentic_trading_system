@@ -17494,9 +17494,14 @@
   {
    "numero": 361,
    "nome": "La regola sul VIX con una misura più precisa dei movimenti della borsa",
-   "esito": "in corso",
-   "perche": "in calcolo",
-   "motivi": [],
+   "esito": "no",
+   "perche": "C (16,5% contro 15,4% l'anno della borsa, ma meno dell'originale; 2022 in perdita)",
+   "motivi": [
+    {
+     "lettera": "C",
+     "frase": "Protegge nei crolli ma alla fine rende meno della borsa"
+    }
+   ],
    "con_numeri": false,
    "riga_tabella": null,
    "versione": null,
