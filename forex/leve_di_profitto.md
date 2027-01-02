@@ -97,5 +97,15 @@ Guadagno atteso = guadagno se riesce × probabilità di passare l'esame. **Sono 
 | 91 | Coppie che tornano alla media scelte da una prova statistica, 48 coppie | ogni giorno | chi spinge lontano un cambio ancorato; raccolta quant-trading | 3%, 0,02 | da scrivere, vicina alla prova 2 |
 | 92 | Petrolio e valore giusto di corona norvegese e dollaro canadese | ogni giorno | esportatori che convertono; raccolta quant-trading, «Oil Money» | 3%, 0,02 | da scrivere, vicina alla prova 38 |
 | 93 | Valute che salgono quando esplode la paura, per chi ha molti crediti esteri | a eventi | chi deve coprirsi; Liao e Zhang 2025 | 2%, 0,02 | da scrivere, manca il dato sui crediti esteri |
+| 94 | Valute col grafico che piace, teoria del prospetto | al mese | chi sceglie guardando il grafico; Xu, Kozhan, Taylor 2026 | 6-7%, 0,04 | prova 63 |
+| 95 | Dato americano il giorno dopo un'asta del Tesoro, dollaro giù | a eventi | intermediari pieni; Krohn e Vala 2025 | 0-6%, 0,03 | prova 64 |
+| 96 | Domanda debole o forte alle aste del Tesoro, dollaro nei giorni dopo | a eventi | intermediari pieni; Krohn, Uthemann, Vala, Yang 2025 | circa 0%, 0,02 | da scrivere, in fondo |
+| 97 | Aste del Tesoro più tutti i dati americani | a eventi | come sopra; Krohn e Vala 2025 | 2%, 0,04 | da scrivere, manca una fonte gratuita delle date di uscita |
+| 98 | Sorpresa d'inflazione rispetto alla stima della banca di Cleveland, si segue il dollaro | a eventi | chi si adegua tardi; idea nostra | 1%, 0,03 | da scrivere, dato da controllare |
+| 99 | Scosse di agitazione che passano da una valuta all'altra | al mese | rischio di un paese; Babiak e Baruník 2021 | 2%, 0,03 | non si può provare: servono prezzi di opzioni a pagamento |
+| 100 | Borsa e titoli di un paese emergente anticipano la sua valuta | ogni giorno | chi converte tardi; Phylaktis ed Ehab 2025 | 2%, 0,03 | da scrivere, vicina alle prove 31 e 45 |
+| 101 | Valute dei paesi indebitati con l'estero | al mese | chi finanzia i debitori; Della Corte, Riddiough, Sarno 2016 | 3%, 0,03 | da scrivere |
+| 102 | Ciclo dell'economia fra paesi | al mese | premio sul ciclo; Colacito, Riddiough, Sarno 2020 | 3%, 0,02 | da scrivere, servono i dati come pubblicati allora |
+| 103 | Prezzi delle esportazioni e valuta del paese | al mese | chi converte i ricavi; studio 551 della Banca dei regolamenti internazionali | 2%, 0,04 | da scrivere |
 
 Il numero 46 non si usa: le regole scritte da un cercatore facevano la stessa domanda della 53 (la direzione degli ultimi 12 mesi, coppia per coppia), che la contiene tutta (2 gennaio 2027).
