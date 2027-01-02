@@ -35,3 +35,8 @@ Scritte il 2 gennaio 2027 alle 06:50 UTC, prima di scaricare le differenze e pri
 ## Aggiunte delle 06:53 UTC (sempre prima di ogni rendimento)
 15. **Giorni che l'archivio non ha**: in marzo 2002 gli archivi degli scambi (e i minuti) non hanno giovedì né venerdì (anche aprile 2002: il «mese dopo» non aiuta). Per quella cella vale la media dell'anno alla stessa ora sui giorni di New York presenti da lunedì a giovedì, mai sotto la mediana dei 16 anni («la media dell'anno a quell'ora»).
 16. **Prova ferma, punto non chiuso da me**: fino all'inizio di aprile 2009 negli archivi degli scambi le due colonne dei prezzi sono invertite e `scarica.differenze` dà differenze negative (2004: metà mese). La proposta (larghezza senza segno, scambio per scambio) è in `/home/user/agentic_trading_system/forex/ricerca/prova_042/RISULTATI.md`: la decide la sessione principale.
+
+## Aggiunte delle 06:56 UTC (sempre prima di ogni rendimento)
+17. **Punto 16 chiuso dalla sessione principale** (aggiunta alle regole delle 06:55, strumento comune corretto). Le 16 tabelle rifatte con lo strumento corretto coincidono con quelle della diagnosi (scarto massimo zero su media, mediana e 90° percentile).
+18. **Spese di oggi raddoppiate** (lettura che non decide): per giorno della settimana e ora di New York, media dei 108 mesi 2016-2024 della tabella comune delle differenze di mercato, per 2; a fine mese per 3 come nella lettura che decide; commissione e scarto invariati.
+19. **Scarto a fine mese**: va per 3 sull'ordine delle 9:55, che in tutti e due i tratti è una vendita (chiusura della compra, apertura della vendita). La commissione di questa prova non si moltiplica mai.
