@@ -62,3 +62,10 @@ Solo se passa l'esame e il revisore. Deve avere: netto positivo, rapporto guadag
 
 ## Cosa la fa fallire
 Un anno in perdita; un guadagno che viene quasi tutto da una valuta o solo dagli interessi; il controllo del calendario fallito (dati rivisti al posto dei primi, o giorni sbagliati).
+
+## Correzione del controllo sul giorno (sessione principale, 2 gennaio 2027, 09:55 UTC, prima di ogni rendimento)
+Il controllo scritto sopra usava l'ampiezza del cambio nei 15 minuti dopo l'ora ufficiale come indizio che il giorno fosse giusto, e diceva solo «grande». Con il metro scelto da chi calcola (almeno 2 volte la mediana dei giorni vicini) ne falliscono 2 su 10 per paese: il dato può uscire in linea con le attese e muovere poco anche nel giorno giusto, quindi il metro non misura il giorno. **Nessun rendimento è stato calcolato né guardato.** Il controllo diventa questo, più severo e senza prezzi:
+1. per le 20 uscite già estratte il giorno coincide con quello dell'ente ufficiale (almeno 19 su 20): **fatto, 20 su 20**;
+2. le uscite che hanno un giorno fisso della settimana ci cadono (almeno 95 su 100): occupazione australiana di giovedì **108 su 108**, indice ZEW tedesco di martedì **108 su 108**, occupazione canadese di venerdì **106 su 108**, sussidi americani di giovedì o mercoledì **469 su 469** (2016-2024, contati il 2 gennaio 2027);
+3. nessuna delle voci usate cade di sabato o domenica per più di 1 su 100.
+L'ampiezza dei 15 minuti resta scritta nei risultati come informazione. La scelta è fatta dopo aver visto il controllo fallire: va detto anche nel rapporto.
