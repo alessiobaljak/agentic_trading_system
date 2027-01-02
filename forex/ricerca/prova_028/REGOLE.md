@@ -52,3 +52,5 @@ Scritta prima di scaricare qualunque prezzo del 2025-2026. La versione A resta b
 * **Riunioni**: le 15 programmate e tenute dal 28-29 gennaio 2025 al 27-28 ottobre 2026, dal sito della banca (`federalreserve.gov/monetarypolicy/fomccalendars.htm`, letto il 2 gennaio 2027); il voto per iscritto del 22 agosto 2025 non è una riunione e resta fuori.
 * **Passa** solo se, dal 1° gennaio 2025 al 30 ottobre 2026: guadagno netto positivo; **né il 2025 né il 2026 in perdita**; Sharpe almeno 0,40 (la metà di 0,81); discesa non oltre 7,5% (una volta e mezza 5,0%). Se ne manca uno: «2025-2026: non passa» e l'idea si chiude.
 * Detto prima: 15 riunioni sono poche. Un passaggio non prova molto, una bocciatura nemmeno; conta che nessuno ha ancora visto quegli anni.
+* Un anno senza nessuna operazione, quindi a zero, vale come in perdita: è la convenzione dell'esame (`esame.esame`).
+* Calcolo: `chiuso_028.py`, calendario `calendario_2025_2026.csv`. La prova generale sul 2016-2024 rifà i numeri della B e della A (2 gennaio 2027).
