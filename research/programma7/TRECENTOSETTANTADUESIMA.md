@@ -48,5 +48,11 @@ Le altre monete scendono nella stessa ora del Bitcoin e dopo rimbalzano; spese e
 ## Adottata dalla sessione principale (2 gennaio 2027, prima di ogni calcolo)
 Regole com'erano, nessun cambio.
 
-## Chiuso prima del calcolo
-Lo riempie la sessione principale dopo la verifica.
+## Chiuso prima del calcolo (sessione principale, 2 gennaio 2027, dopo la verifica di strategy-researcher; nessun rendimento calcolato)
+1. **Un paniere alla volta**: finché è aperta una qualunque posizione ogni segnale si ignora.
+2. **Segnale che coincide con l'uscita**: con segnale nella candela s si entra all'apertura di s+1 e si esce all'apertura di s+7; il segnale della candela s+6 si ignora; il primo valido è la candela s+7, con entrata a s+8.
+3. **Le 10 monete**: si toglie prima il Bitcoin, poi le 10 con la mediana del volume dei 30 giorni fino a d−1 più alta; d è il giorno d'apertura della candela del segnale.
+4. **Bordi**: il segnale delle 23:00 del 31 dicembre 2020 vale; nessuna entrata nel 2025; quello che è aperto si chiude all'ultima chiusura del 31 dicembre 2024; l'anno di un evento è quello dell'entrata.
+5. **Minuti**: scarico autorizzato solo per i dieci giorni peggiori di una versione che passa, solo 2021-2024.
+6. **Controllo a caso**, come da metodo (punto 47): 200 scorrimenti circolari diversi della serie delle ore con segnale, seme 372, stesse monete e stesse spese del giorno d'arrivo.
+I casi contati si rifanno: eventi dopo le regole 1 e 2.
