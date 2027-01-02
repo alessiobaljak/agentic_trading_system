@@ -78,7 +78,8 @@ risultati delle altre, nemmeno di crypto e azioni; vede prima il **2016-2024** (
 | Cambio fissato dalla Cina | ente dei cambi cinese, `safe.gov.cn`, gratis (`ricerca/prova_052/scarica_fixing.py`) | 242-244 giorni l'anno dal 2015; `chinamoney.com.cn` rifiuta dopo poche richieste (2 gennaio 2027) |
 | Prezzi al consumo | Banca dei regolamenti internazionali, `WS_LONG_CPI` (gratis, file intero) | Australia e Nuova Zelanda ripetono il valore del trimestre nei suoi tre mesi: prendere il mese da solo guarda avanti. Sono i valori di oggi, non quelli pubblicati allora (1° gennaio 2027) |
 | Prezzi di adesso | Swissquote, quotazioni pubbliche con i due prezzi | per il paper |
-| Dukascopy | da qui non risponde o dice «troppe richieste» | non contarci |
+| Dukascopy | il sito da qui non risponde o dice «troppe richieste» | non contarci; c'è la copia qui sotto |
+| Offerte in acquisto e in vendita con le quantità | copia pubblica di Dukascopy, `huggingface.co/datasets/vessel888/dukascopy-ticks`, senza registrazione (`ricerca/offerte.py`, ridotta al minuto) | euro-dollaro, sterlina-dollaro, oro e argento 2016-2024; dollaro-yen fino a ottobre 2022; franco e australiano incompleti. Sono offerte di un solo intermediario, non scambi. L'ora coincide con i nostri minuti (legame al minuto 0,97-0,99 a ritardo zero, 2016-2020); nel 2020 i nostri prezzi sono gli stessi. Il sito rallenta dopo poche decine di file: uno ogni 4 secondi |
 
 **Difetti noti dei prezzi** (`ricerca/controllo_dati.py`, tabella `ricerca/controllo_dati.csv`):
 * **L'ora**: la fonte dichiara «New York senza ora legale», ma non è vero. Misurato con l'apertura della domenica, la chiusura del venerdì e i dati delle 8:30: fino al 2018 segue l'ora legale di New York, dal 2019 quella di Londra meno 5 ore. `scarica.ora_vera` la corregge; i file salvati e `dati.py` sono in **ora di Greenwich**. Chi scarica altro da HistData usa la stessa funzione.

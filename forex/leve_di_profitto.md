@@ -146,5 +146,6 @@ Guadagno atteso = guadagno se riesce × probabilità di passare l'esame. **Sono 
 | 140 | Ricerca nei dati con tutti i dati giornalieri insieme | a settimana | da trovare; richiesta del proprietario, 2 gennaio 2027 | da trovare (si cercano almeno 10%) | prova 81 |
 | 141 | Ricerca nei dati sulle candele da 1 a 4 ore, tutte le coppie, da poche ore a due settimane | in giornata e a settimana | da trovare; richiesta del proprietario, 2 gennaio 2027 | da trovare (si cercano almeno 10%) | prova 82 |
 | 142 | Ricerca nei dati sulle valute emergenti e scandinave, prezzo e interessi insieme | a settimana | da trovare; richiesta del proprietario, 2 gennaio 2027 | da trovare (si cercano almeno 10%) | prova 83 |
+| 143 | Ricerca nei dati sulle offerte di chi compra e di chi vende, con le quantità | in giornata e a settimana | dato mai usato; da trovare; richiesta del proprietario, 2 gennaio 2027 | da trovare (si cercano almeno 10%) | prova 84; se passa, per il paper serve il flusso in diretta dell'intermediario (registrazione: ok del proprietario) |
 
 Il numero 46 non si usa: le regole scritte da un cercatore facevano la stessa domanda della 53 (la direzione degli ultimi 12 mesi, coppia per coppia), che la contiene tutta (2 gennaio 2027).
