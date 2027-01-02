@@ -42,6 +42,7 @@ programmi 5, 6 e 7 con il registro unico `research/REGISTRO.md`; da dove cominci
 * Un registro solo, `research/REGISTRO.md`, con una coda sola: nessuna idea si perde, ognuna o si prova o si scrive perché no (20 ottobre). Nessuna si scarta con una stima: resta senza prova solo se il dato non esiste, scritto quale e quanto costa (7 dicembre).
 * Le idee vengono da ogni fonte (studi, libri, forum, video, dati, inventate), da manuale e fuori dagli schemi, con un perché forte, in ordine di guadagno atteso: prima chi può rendere punti percentuali, poi i ritocchi dei costi e i rendimenti fissi. L'interesse sulla garanzia per ora non si propone (11 e 12 dicembre).
 * Cercare il nuovo e migliorare ciò che è in corso vanno avanti insieme: strategy-scout nei giri delle 08:17 e delle 20:17, strategy-improver ogni giorno alle 08:17 con un passo vero (11 novembre, 12 e 30 dicembre).
+* **Trovare, non indovinare** (2 gennaio): nessun limite di forma; accanto alle idee con un perché c'è sempre almeno una **ricerca nei dati** in corso, libera negli anni di ricerca e giudicata su anni che chi cerca non ha letto (`REGOLE_COMUNI.md` sezione 4). Prima le idee grandi; nessun esame in più di quello del proprietario.
 * **L'ordine non si salta mai** (11 e 29 dicembre): 2021-2024 → esame e revisione → 2025-2026, una volta sola e con lo stesso codice → paper. Passato l'esame e avuto il PASS del revisore si apre in automatico, senza chiedere; i controlli in più informano e non bloccano (30 dicembre, `research/VAULT.md`).
 * **L'esame, voto minimo** (29 e 31 dicembre): netto positivo, ogni anno in guadagno in tutte le aree, t robusto da 3, probabilità che non sia fortuna da 0,80 sulla sola serie della strategia; le altre prove non contano (`research/programma6/ASTICELLA.md`, sezione 8). Se mancano uno o due criteri l'idea resta aperta e si chiede in dashboard, con un consiglio («non essere così severo», 8 novembre).
 * Una strategia si giudica una volta, quando viene scelta; poi solo in avanti (23 novembre). Si giudica sul passato di Binance, il paper è una conferma (21 ottobre) e non si usa mai per scegliere. Nessuna attesa fissa di settimane (1° novembre).
@@ -213,7 +214,7 @@ Principio del proprietario: chi scrive una strategia non la valuta, chi la valut
 
 **Gli agenti sono gli stessi per crypto e azioni** (31 dicembre 2026, `REGOLE_COMUNI.md` sezione 5): i sei qui sotto sono un file solo per tutte le aree; chi cerca e chi calcola hanno un file per settore con la parte comune identica (`tests/test_agenti_uguali.py`). Gli incarichi a chi cerca e a chi calcola si copiano da `research/INCARICHI.md`.
 
-* **strategy-researcher** (modello medio): esegue UNA prova del registro, con le regole già scritte e committate; più istanze in
+* **strategy-researcher** (modello medio; il più potente per la ricerca nei dati): esegue UNA prova del registro, con le regole già scritte e committate, o cerca nei dati dentro un terreno scritto prima; più istanze in
   parallelo su prove diverse (al massimo 3 insieme).
 * **backtest-auditor** (modello più potente): controlla ogni prova promettente prima di proporre paper, demo o soldi veri e dice con lo stesso peso cosa regge e cosa no (16 dicembre); verdetto PASS / FAIL / INCONCLUSIVE.
 * **gate2-reconciler** (modello medio; prima dei soldi veri si chiama con il modello più potente): confronta ogni settimana paper e
@@ -222,7 +223,7 @@ Principio del proprietario: chi scrive una strategia non la valuta, chi la valut
   `bot/config.py`, `bot/main.py`, `firebase/`, il futuro conto vero) prima del commit e del riavvio.
 * **strategy-improver** (modello medio; dall'8 novembre): migliora le strategie in corso secondo i piani della sua area (`REGOLE_COMUNI.md` sezione 5b); una variante entra accanto all'originale, mai al suo posto. La sessione principale lo chiama
   nel giro delle 4 ore quando c'è un passo vero da fare, non per scrivere «niente di nuovo».
-* **strategy-scout** (modello medio; dall'11 novembre): cerca idee nuove con un perché forte (dato mai usato, studio serio, fatto
+* **strategy-scout** (modello più potente dal 2 gennaio; dall'11 novembre): cerca idee nuove con un perché forte (dato mai usato, studio serio, fatto
   visto in avanti, idea del proprietario), controlla che non siano già provate e scrive le regole prima di ogni calcolo; tutte le idee
   con un perché forte che trova (non una o due: 22 novembre), nei giri delle 08:17 e delle 20:17 (12 dicembre: «almeno due volte al giorno») o quando la coda resta senza prove pronte. Non calcola e non giudica.
 * **strategy-combiner** (il regista; modello medio; dal 30 dicembre): usa **insieme** le strategie già nel paper per guadagnare di più sullo stesso conto (quote, posizioni unite, leva, chi usare e quando), regole scritte prima, al massimo tre versioni per

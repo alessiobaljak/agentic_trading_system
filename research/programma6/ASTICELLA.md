@@ -209,3 +209,5 @@ non sia fortuna** è almeno **0,80**, calcolata solo sulla serie della strategia
 
 **Detto onestamente**: senza il conto, il t da 3 è di gran lunga la condizione più severa (da solo vale una probabilità di circa 0,999), e lo 0,80 non ferma quasi più nessuno. Passerà qualche idea fortunata in più: la fermano ogni
 anno positivo, la revisione e il 2025-2026 visto una volta sola. Per questo le varianti restano poche e scritte prima (al massimo tre per prova) e si riportano tutte. La regola di prima resta accanto, non ufficiale (`regola_fino_al_29_dicembre`).
+
+**La ricerca nei dati (2 gennaio 2027, `REGOLE_COMUNI.md` sezione 4)**: l'esame resta questo, su tutto il 2021-2024. In più, sul 2023-2024 da solo (gli anni di giudizio, mai letti da chi ha cercato): i due anni in guadagno e probabilità da 0,95, con `probabilita_da_sola`. Le versioni degli anni di ricerca si contano e si scrivono; non si tolgono dal voto, perché il voto che conta è su anni che non hanno scelto niente.

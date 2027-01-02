@@ -8,7 +8,7 @@ Chi calcola legge anche `research/programma7/CHI_CALCOLA.md` (errori di programm
 1. **Ogni strategia è indipendente** (`research/VAULT.md`). Vede prima il 2021-2024; solo se passa esame e revisione il 2025-2026, una volta sola, con lo stesso codice.
 2. **Regole scritte e salvate prima del calcolo**, un file per prova (modello: `research/programma7/MODELLO_REGOLE.md`), al massimo tre versioni fisse, una indicata come principale, tutte riportate.
    Ogni versione fa l'esame da sola. Se ne passa più d'una si apre il periodo chiuso con quella che ha il t più alto, e con una soltanto.
-3. I numeri delle regole si scelgono con un perché, mai guardando i rendimenti. Contare i casi si può.
+3. Nella strada dell'idea i numeri delle regole si scelgono con un perché, mai guardando i rendimenti; contare i casi si può. Nella **ricerca nei dati** (`REGOLE_COMUNI.md` sezione 4, dal 2 gennaio 2027) si cercano guardando i rendimenti del 2018-2022, con `research/src/anni_di_ricerca.py` che taglia i dati al 31 dicembre 2022, e si giudicano sul 2023-2024, che chi cerca non legge. Nessun tetto alle versioni negli anni di ricerca.
 4. **Esame**: `asticella.esame(nuove, list(nuove), base=({}, []))["candidate"][nome]["in_vigore"]` di `research/programma6/asticella.py`, sulla sola serie della strategia (con `base` vuota non legge le altre prove e finisce in un istante).
 5. Passa se: netto positivo, ogni anno solare positivo, t robusto da 3 (Newey e West, 4 settimane di ritardo), probabilità che non sia fortuna da 0,80. Per l'esame una settimana a cavallo conta nell'anno del suo lunedì; le tabelle per anno usano i giorni veri.
 6. Le altre prove non contano. I numeri «non ufficiali» che leggono serie di altre prove non si guardano e non si riportano.

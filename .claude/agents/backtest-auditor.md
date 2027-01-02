@@ -71,6 +71,7 @@ Ogni punto ha un esito: OK, PROBLEMA o NON VERIFICABILE, con evidenza `file:riga
 - Sensibilità: risultati con i parametri variati del ±10% e del ±20%. Un risultato che crolla con piccole variazioni è un picco isolato.
 - Rapporto fra parametri liberi e numero di operazioni; numero minimo di operazioni come dalle regole.
 - Validazione dentro il periodo (finestre che avanzano), se le regole la prevedono.
+- **Ricerca nei dati** (2 gennaio 2027, `REGOLE_COMUNI.md` sezione 4): le molte versioni negli anni di ricerca sono ammesse e non sono un difetto. Controlla invece che chi cercava non abbia mai letto gli anni di giudizio, che le ricette siano state salvate prima del calcolo su quegli anni, che il programma sia lo stesso, che sugli anni di giudizio ogni anno sia in guadagno e la probabilità almeno 0,95, e che il numero dei tentativi sia scritto.
 
 ### F. Riproducibilità e parità
 - Rieseguendo la prova da commit, configurazione e seme dichiarati ottieni lo stesso risultato.

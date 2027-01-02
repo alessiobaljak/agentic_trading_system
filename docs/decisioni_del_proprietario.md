@@ -565,6 +565,12 @@ L'obiettivo nelle regole passa da «ogni giorno» a «ogni mese quando si può, 
   abbastanza» (refusi corretti): si misura a tavolino ogni lunedì; la domanda sul capitale è in `audits/reports/2027-01-02-CAPITALE.md`.
 * In chat, 08:25 UTC: «Un'altra regola generale è ogni quanto pubblicare o come pubblicare su Vercel, non so se c'è ma nel caso creala o non so se serve un agente ma **l'obiettivo è evitare che saturiamo Vercel**» (refusi corretti): `REGOLE_COMUNI.md` sezione 7, nessun agente: lo fa un lavoro di GitHub.
 
+## 2 gennaio 2027: trovare, non indovinare
+* In chat, 11:59 UTC (dettato, testo suo): «volevo farti un commento, perché ho visto che le altre 2 sessioni continuano, è come se facessero delle proposte sempre molto conservative, cioè sempre quasi al risparmio [...] come con il freno a mano [...] vorrei solo essere sicuro che quando provano, quando fanno delle idee e tutto, cioè **non ci siano veramente dei limiti di forma, di ricerca, cioè l'obiettivo
+  è trovare, non andare a indovinare ma a trovare**. Invece ho la sensazione che partano sempre un po' prevenute».
+* Che cosa si è trovato guardando: chi cerca scriveva l'idea senza poter guardare i dati, al massimo tre versioni, con il modello medio; nel forex 129 idee con un guadagno sperato di 3 punti l'anno (mediana) e solo 8 sopra 10. Che cosa è cambiato: `REGOLE_COMUNI.md` sezione 4, «Trovare, non indovinare». L'esame e la regola di pietra restano.
+* Sulla leva del conto paper di prova: «poi ti faccio sapere».
+
 ## L'elenco breve com'era in CLAUDE.md fino al 1° gennaio 2027
 Copiato parola per parola quando `CLAUDE.md` è stato ridotto alle sole regole (quel file arriva da solo anche a chi cerca e a chi calcola, e diceva quali strategie erano andate bene). Le decisioni intere sono sopra, con la loro data.
 

@@ -17,6 +17,11 @@ copiano così come sono e si cambiano solo le parti fra parentesi quadre.
 > [Se è una compagna: la base e i criteri sono nelle regole della prova; la serie della base è `[percorso]`.]
 > Finisci entro le [HH:MM] UTC.
 
+## Chi cerca nei dati (strategy-researcher, modello più potente; dal 2 gennaio 2027)
+> Area **crypto** del repository /home/user/agentic_trading_system. Rispondi in italiano.
+> Prova **[NNN]**, il terreno è in `research/programma7/[NOME].md`. Segui il tuo file (`.claude/agents/strategy-researcher.md`), **modalità ricerca nei dati**: trova la regola che guadagna di più dopo le spese vere. Nessun limite di forma e nessun tetto ai tentativi.
+> I dati solo con `research/src/anni_di_ricerca.py`, che si ferma al 31 dicembre 2022: il 2023-2024 serve a giudicare e non lo leggi mai. Niente commit. File temporanei solo in una cartella tua creata con `mktemp -d` dentro quella temporanea della sessione. Alla fine le ricette congelate, con il programma che va da solo su qualunque anno. Hai tempo fino alle [HH:MM] UTC: usalo tutto.
+
 ## Chi giudica (backtest-auditor)
 > Area **crypto**. Revisione della prova **[NNN]**: regole `[percorso]`, programma `[percorso]`, risultati `[percorso]`. Checklist intera. Domande tecniche: [solo fatti da controllare].
 Mai motivazioni né giudizi sul risultato. Una prova scritta guardando i risultati di altre o il 2025-2026 è **Bloccante**.
