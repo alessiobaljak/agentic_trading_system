@@ -151,5 +151,14 @@ Guadagno atteso = guadagno se riesce × probabilità di passare l'esame. **Sono 
 | 145 | Segnali deboli in giornata insieme: petrolio e borsa a un minuto, mattina dello yen, Tokyo dopo un crollo | in giornata | chi aggiorna tardi; Seeck e idee nostre | 3-5%, 0,05 | da scrivere (unisce le idee 69, 72 e 78) |
 | 146 | Tasse del petrolio norvegese, corona comprata prima delle scadenze | a eventi | società obbligate a convertire; ente norvegese delle tasse | 0,5%, 0,10 | da scrivere, in fondo: la conversione non è confermata |
 | 147 | Ricerca nei dati sul calendario economico con i prezzi a un minuto: quali sorprese durano ore | in giornata | chi legge tardi; da trovare | 5%, 0,05 | terreno da scrivere |
+| 148 | I motori delle valute, accesi ogni mese solo quelli che funzionano | ogni giorno | chi copre il cambio lentamente; AE Capital, capro espiatorio, Neely e Weller 2013 | 12-18%, 0,07 | prova 86 |
+| 149 | Ricerca nei dati sui flussi dei fondi quotati, con e senza copertura e a leva | ogni giorno e a settimana | la folla che insegue il rendimento; Bräuer 2025, Davies 2022 | 8-15%, 0,06 | prova 87 |
+| 150 | Flussi settimanali della corona norvegese per tipo di cliente | a settimana | chi converte per lavoro; Norges Bank, Menkhoff e altri 2016 | 5-8%, 0,06 | dentro il terreno della prova 87 |
+| 151 | Regole tecniche scelte di nuovo ogni mese guardando solo il passato | ogni giorno | chi si adegua tardi; Neely e Weller 2013 | 8-10%, 0,05 | da scrivere |
+| 152 | Tassi che la banca centrale dovrebbe avere, da inflazione e crescita | al mese | chi guarda solo i tassi di oggi; Filippou e Taylor 2023 | 5-7%, 0,04 | da scrivere |
+| 153 | Fusioni fra paesi che anticipano la valuta | al mese | chi aggiorna tardi la crescita; Riddiough e Zhang | 4-6%, 0,04 | non si può provare: manca un elenco gratuito delle fusioni |
+| 154 | Settanta dati economici e programmi che imparano | al mese | chi usa un dato solo; Filippou, Rapach, Taylor, Zhou | 5-8%, 0,04 | da scrivere |
+| 155 | Rete neurale su candele orarie, tenuta una settimana | a settimana | non chiaro; Szabo | 8-15%, 0,03 | da scrivere |
+| 156 | Prezzo del fine settimana ricavato dal Bitcoin in euro e dollari, contro l'apertura della domenica | a settimana | chi chiude il venerdì; idea nostra, dati Bitstamp | 2-4%, 0,03 | da scrivere |
 
 Il numero 46 non si usa: le regole scritte da un cercatore facevano la stessa domanda della 53 (la direzione degli ultimi 12 mesi, coppia per coppia), che la contiene tutta (2 gennaio 2027).
