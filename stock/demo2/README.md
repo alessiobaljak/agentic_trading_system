@@ -13,6 +13,9 @@
 > * Nello stesso gruppo: **l'IEF senza prezzo non ferma più lo SPY** quando nessuno lo tiene (backlog del 31/12).
 > * Passato 2016 - 11/12/2026: 18,3% l'anno invece di 16,8%, discesa uguale (−27,5%), 66 mesi in guadagno su 100 invece di 53 (`stock/STATO.md`, 2/1/2027; prima di fine 2022 il fondo non esisteva).
 
+> **2 gennaio 2027, pomeriggio: chiusa anche la 20** («Perché chiedi ancora di spegnerle se ti ho già detto la regola! Fallo se queste perdono dal 2021 a oggi» (il proprietario, chat, 2/1/2027)): a leva 2 perde l'8,9% nel 2022. È in `CHIUSE` come le altre: al primo giro con il codice nuovo vende tutto lo SPY e non compra né lo SPY né il fondo BOXX; la sua parte resta nello stato con i
+> contanti fermi. Il secondo demo resta senza strategie finché una nuova non passa il percorso e il proprietario dice sì. Quello che segue sulla 20 e sul fondo descrive com'era.
+
 > **31 dicembre 2026, «Ok solo queste 4»** (il proprietario, con davanti gli anni in perdita di ognuna): restano accese la 20 qui, la regola sul VIX sul primo demo, la 176 e il conto insieme 224 nel
 > paper. La 50 e la 96 sono in `CHIUSE`: a leva 2 perdono nel 2018 e nel 2022, la 50 anche nel 2026 (`stock/paper/CONFRONTO_SPY.md`); la 20 perde solo nel 2022 (−8,9%) ed è un'eccezione decisa da lui.
 > Il Cboe e la FRED non servono più; lo SPY e l'IEF di Yahoo si scaricano ancora per il calendario e la misura del giornale. Sulla macchina vale da quando il proprietario rilancia l'installatore.

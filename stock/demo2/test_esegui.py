@@ -819,7 +819,7 @@ TRANNE_LA_20 = {"50-VIX9D": "2026-12-31", "56-incertezza": "2026-12-23", "88-IEF
 
 
 def test_chiuse_vere():
-    assert CHIUSE_VERE == TRANNE_LA_20                                                                               # «Ok solo queste 4» (31/12/2026): la 20 resta
+    assert CHIUSE_VERE == {**TRANNE_LA_20, "20-vigilia": "2027-01-02"} and set(CHIUSE_VERE) == set(E.STRATEGIE)          # «Fallo se queste perdono dal 2021 a oggi» (2/1/2027): chiusa anche la 20
 
 
 def test_chiusa_vale_zero_senza_i_suoi_dati(con_la_56_chiusa, monkeypatch):
@@ -1002,8 +1002,8 @@ S20 = "20-vigilia"
 
 @pytest.fixture
 def fondo(monkeypatch, nessuna_chiusa):
-    """Com'e' dal 2/1/2027: aperta solo la 20, le altre chiuse; `fondo["peso"]` e' il peso della 20, `fondo["ferme"]` le strategie ferme."""
-    monkeypatch.setattr(E, "CHIUSE", CHIUSE_VERE)
+    """Com'era la mattina del 2/1/2027, prima che il proprietario spegnesse anche la 20: aperta solo la 20, le altre chiuse; `fondo["peso"]` e' il peso della 20, `fondo["ferme"]` le strategie ferme."""
+    monkeypatch.setattr(E, "CHIUSE", TRANNE_LA_20)
     monkeypatch.setattr(E, "PARCHEGGIANO", PARCHEGGIANO_VERE)
     come = {"peso": 0.0, "ferme": {}}
     monkeypatch.setattr(E, "quote_strategie", lambda dati, g, adesso, stato: (
@@ -1336,7 +1336,7 @@ def test_il_potere_speso_sullo_spy_si_toglie_dal_fondo(tmp_path, fondo, monkeypa
     """Nel giro il fondo riceve il potere d'acquisto meno gli acquisti dello stesso giro (qui un'altra strategia, riaperta, compra lo SPY)."""
     visti, vero = [], E.piano_fondo
     monkeypatch.setattr(E, "piano_fondo", lambda *a: (visti.append(a[4]), vero(*a))[1])
-    monkeypatch.setattr(E, "CHIUSE", {k: v for k, v in CHIUSE_VERE.items() if k != "50-VIX9D"})
+    monkeypatch.setattr(E, "CHIUSE", {k: v for k, v in TRANNE_LA_20.items() if k != "50-VIX9D"})
     monkeypatch.setattr(E, "quote_strategie", lambda *a: ({s: float(s == "50-VIX9D") for s in E.STRATEGIE}, [], {}, [], {}))
     s = SessioneFinta()
     _prepara(tmp_path, s)

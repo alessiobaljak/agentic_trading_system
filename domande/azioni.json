@@ -1,24 +1,7 @@
 {
  "nota": "Le domande della sessione «trading stock» per il proprietario, mostrate in dashboard («Domande per te»). Regole in domande/README.md. La tiene la sessione delle azioni.",
- "aggiornato": "2027-01-02T16:11:11Z",
+ "aggiornato": "2027-01-02T16:42:35Z",
  "domande": [
-  {
-   "id": "spegni-feste-insieme",
-   "titolo": "Spengo le feste a leva 2 e il conto tutte insieme?",
-   "del": "2027-01-02",
-   "testo": "Sono le due strategie accese che non rispettano la tua base: nel 2022 hanno perso l'8,9% e il 10,3%.",
-   "punti": [
-    "A favore di spegnerle: la regola è una sola per tutte, e si libera il secondo conto demo per una strategia nuova.",
-    "Contro: rendono più della borsa (16,8% e 20,8% l'anno) e scendono meno, e i soldi sono finti.",
-    "La notte con il modello e la regola sul VIX restano accese: dal 2021 non hanno anni in perdita."
-   ],
-   "consiglio": "Sì, spegnile: non rispettano la tua base.",
-   "seNo": "Restano accese, come hai deciso il 31 dicembre.",
-   "opzioni": [
-    "Sì, spegni le feste e il conto tutte insieme",
-    "No, lascia accese le feste e il conto tutte insieme"
-   ]
-  },
   {
    "id": "regole-capitale-2",
    "titolo": "Approvi le regole sul capitale delle azioni, corrette?",
@@ -73,6 +56,13 @@
   }
  ],
  "risposte": [
+  {
+   "id": "spegni-feste-insieme",
+   "titolo": "Spengo le feste a leva 2 e il conto tutte insieme?",
+   "del": "2027-01-02",
+   "risposta": "Ti ho già detto la regola: fallo, se queste perdono dal 2021 a oggi (in chat)",
+   "fatto": "Tutte e due hanno perso nel 2022: spente. Il conto tutte insieme da subito; le feste vendono tutto sul conto demo lunedì 4 gennaio, a borsa aperta."
+  },
   {
    "id": "quattro-accese",
    "titolo": "Spengo le quattro strategie con un anno in perdita, o le lascio accese?",
@@ -135,12 +125,6 @@
    "risposta": "Sì, cancella il file doppione VIXCLS.csv",
    "fatto": "Cancellato il 31 dicembre, dopo aver controllato che era identico alla copia che serve.",
    "id": "file-doppione"
-  },
-  {
-   "titolo": "Faccio correggere il controllo che ferma per errore i miei agenti?",
-   "del": "2026-12-31",
-   "risposta": "Sì correggi (detto nella chat crypto)",
-   "fatto": "Corretto dalla sessione crypto il 31 dicembre. Riprendo le due prove che erano ferme: le società che finiscono la cassa e i fondi di settore a pesi uguali."
   }
  ]
 }

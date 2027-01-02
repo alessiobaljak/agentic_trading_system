@@ -36,12 +36,12 @@ DOVE_SONO_I_SOLDI = [
      "prove": [34], "capitale": 10_000, "parti": 1,
      "fonte": "stock/STATO.md, «La regola sul VIX sul conto demo» (13 dicembre 2026); tetto di 10.000 $ del 18 dicembre 2026"},
     {"posto": "Conto demo 2 (Alpaca)", "tipo": "demo",
-     "cosa": "Le feste di borsa, una parte da 10.000 $ a leva 2 dal 22 dicembre 2026. Le altre quattro le ha tolte il proprietario: la 56 il 23 dicembre, la 50, la 88 e la 96 il 31. Il resto del conto non si usa.",
-     "prove": [20], "capitale": 10_000, "parti": 1,
-     "fonte": "stock/demo2/README.md e stock/STATO.md (17, 18, 23 e 31 dicembre 2026)"},
+     "cosa": "Nessuna strategia accesa. Le cinque di prima le ha tolte il proprietario: la 56 il 23 dicembre, la 50, la 88 e la 96 il 31, le feste (20) il 2 gennaio 2027. Il posto è libero per una strategia nuova.",
+     "prove": [], "capitale": 0, "parti": 0,
+     "fonte": "stock/demo2/README.md e stock/STATO.md (17, 18, 23 e 31 dicembre 2026, 2 gennaio 2027)"},
     {"posto": "Paper a tavolino", "tipo": "paper",
-     "cosa": "Solo calcoli, nessun soldo: si seguono giorno per giorno. Le altre le ha tolte il proprietario il 31 dicembre 2026.",
-     "prove": [176, 224], "capitale": None, "parti": None,
+     "cosa": "Solo calcoli, nessun soldo: si segue giorno per giorno. Le altre le ha tolte il proprietario il 31 dicembre 2026 e il 2 gennaio 2027.",
+     "prove": [176], "capitale": None, "parti": None,
      "fonte": "stock/paper/README.md"},
 ]
 # Tolte dal paper dal proprietario il 31 dicembre 2026 («Togli dal paper quelle che non battono SPY»; le linee in stock/paper/ordine.py, FERMATE):
@@ -51,7 +51,8 @@ TOLTE = {13: "La notte fra azioni", 20: "Le feste di borsa", 35: "Il rimbalzo de
          153: "SPY più titoli di Stato a fine mese"}       # la 153 per gli anni in perdita (2018 e 2022), non per lo SPY
 # Le altre versioni che giravano, con le stesse spese (commissione per azione, debito al tasso vero), calcolate il 31 dicembre 2026 prima di toglierle:
 # stock/STATO.md, 31/12. La 60 fino a 2 volte pareggia lo SPY; la 13 a leva 2 è senza interessi, come nel paper.
-TOLTE_VERSIONI = {"13x2": (0.0711, 0.1404, -0.350, -0.3372), "60x2": (0.145, 0.145, -0.291, -0.3372), "61veloce": (0.116, 0.1383, -0.257, -0.3372)}
+# La 224 (spenta il 2/1/2027): maggio 2016 - novembre 2026, serie di `insieme/risultati_224/`.
+TOLTE_VERSIONI = {"224": (0.202, 0.1453, -0.1819, -0.3372), "13x2": (0.0711, 0.1404, -0.350, -0.3372), "60x2": (0.145, 0.145, -0.291, -0.3372), "61veloce": (0.116, 0.1383, -0.257, -0.3372)}
 
 # Le promosse in parole semplici (fonte: sezione «Promosse al paper» di ELENCO_PROVE.md e la tabella delle linee di stock/paper/README.md).
 PROMOSSE_SEMPLICI = {

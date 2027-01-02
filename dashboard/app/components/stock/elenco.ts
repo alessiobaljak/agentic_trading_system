@@ -49,11 +49,11 @@ const demo2 = (numero: number, breve: string, nome: string, colore: number, desc
 /**
  * Le pagine tolte dal paper dal proprietario il 31 dicembre 2026 («Togli dal paper quelle che non battono SPY»): non stanno più in Strategie né in
  * Dettagli; definizione, giorni e passato restano, e si vedono in Archivio, «Spente da te». La 153 per gli anni in perdita. Le stesse linee sono in
- * stock/paper/ordine.py (FERMATE). Restano accese le quattro scelte dal proprietario lo stesso giorno («Ok solo queste 4»): 176, 224, le feste e il VIX.
+ * stock/paper/ordine.py (FERMATE). Il 2 gennaio 2027 spente anche le feste e la 224 («Fallo se queste perdono dal 2021 a oggi»: tutte e due perdono il 2022). Restano accese la 176 e il VIX.
  */
-const TOLTE = ['13', '13x2', '20', '35', '50', '56', '60', '60x2', '61', '61veloce', '88', '96', '116', '153'];
+const TOLTE = ['13', '13x2', '20', '35', '50', '56', '60', '60x2', '61', '61veloce', '88', '96', '116', '153', '224'];
 /** Le schede dei conti demo spente lo stesso giorno per gli anni in perdita (CHIUSE in stock/demo2/esegui.py): il risultato resta in Archivio. */
-const SPENTE_DEMO = ['demo50', 'demo96'];
+const SPENTE_DEMO = ['demo20', 'demo50', 'demo96'];
 
 /** L'ordine e i colori sono fissi: un colore segue la sua strategia. */
 export const TUTTE_LE_AZIONI: DefAzioni[] = [
@@ -80,7 +80,7 @@ export const TUTTE_LE_AZIONI: DefAzioni[] = [
   paper('116', '116-DIX-GEX', 116, 'Acquisti nascosti', 'Gli acquisti nascosti e le opzioni', 12, 'Tiene lo SPY fra il 50% e il 125%: meno quando i grandi operatori di opzioni amplificano le mosse, di più quando gli acquisti nascosti sono alti.'),
   paper('153', '153-SPY-IEF', 153, 'SPY + fine mese', 'SPY più titoli di Stato a fine mese', 13, 'Tiene sempre lo SPY intero; negli ultimi 3 giorni di borsa del mese aggiunge titoli di Stato a 7-10 anni comprati a debito.'),
   paper('176', '176-notte', 176, 'Notte, modello', 'La notte fra azioni con il modello', 14, 'Ogni sera un modello sceglie fra le 1.500 azioni più scambiate le 25 da comprare e le 25 da vendere allo scoperto all\'asta di chiusura; tutto chiuso all\'asta d\'apertura del giorno dopo. Dal 2018, quando comincia il calcolo, un anno in perdita: il 2018 (−5,8%). Il mese per mese parte dal 2021 e quindi non lo mostra.'),
-  paper('224', '224-insieme', 224, 'Tutte insieme', 'Le strategie del paper in un conto solo', 15, 'Undici strategie della borsa sullo stesso conto: otto sempre, con un ottavo ciascuna, e tre di pochi giorni (feste, rimbalzo del Nasdaq, fine mese) aggiunte con un terzo solo nei loro giorni. Le posizioni si sommano, si compra e si vende solo la differenza. Primo rendimento il 4 gennaio 2027. Dal 2017 un anno in perdita: il 2022 (−10,3%).'),
+  paper('224', '224-insieme', 224, 'Tutte insieme', 'Le strategie del paper in un conto solo', 15, 'Undici strategie della borsa sullo stesso conto: otto sempre, con un ottavo ciascuna, e tre di pochi giorni (feste, rimbalzo del Nasdaq, fine mese) aggiunte con un terzo solo nei loro giorni. Le posizioni si sommano, si compra e si vende solo la differenza. Spenta il 2 gennaio 2027, prima del primo rendimento. Dal 2017 un anno in perdita: il 2022 (−10,3%).'),
 ];
 /** Le strategie accese, una voce ciascuna: quelle con ordini veri sui conti demo e il paper di oggi. */
 export const STRATEGIE_AZIONI = TUTTE_LE_AZIONI.filter((s) => !TOLTE.includes(s.pagina) && !SPENTE_DEMO.includes(s.pagina));
