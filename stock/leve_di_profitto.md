@@ -657,6 +657,7 @@ Video: due ricerche su youtube.com, nessuna regola completa.
 * 282 (comprare dopo la pausa di borsa per crollo) **non misurabile** prima del 2020: nessun rendimento calcolato. Motivo in `REGISTRO.md`.
 * 287 (vendere le azioni ferme prima dei conti) **non passa il 2016-2024**: il segnale va al contrario. Numeri in `REGISTRO.md`.
 * 318 (chi cerca un compratore) **non misurabile**: il segnale cercato nei testi è sbagliato più di una volta su due.
+* 362 (comprare dopo che la società ha venduto azioni nuove) **non passa il 2016-2024**: 0,2% l'anno, discesa −58,4%. Numeri in `REGISTRO.md`.
 * 366 (comprare nel panico della mattina le azioni salite troppo in fretta) **non passa il 2016-2024**: 8,4% l'anno, discesa −36,1%. Numeri in `REGISTRO.md`.
 * 369 (tutti gli indicatori tecnici a uno, due e tre, 42.800 regole) **non passa il 2016-2024**: 2,3% l'anno, discesa −44,1%. Numeri in `REGISTRO.md`.
 * 364 (fiammate vendute allo scoperto con un ordine più in alto) **non passa il 2016-2024**: 0,1% l'anno, discesa −97,7%. Numeri in `REGISTRO.md`.
