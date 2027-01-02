@@ -60,9 +60,9 @@ export const TUTTE_LE_AZIONI: DefAzioni[] = [
   {
     ...base, ramo: 'azioni_demo1', pagina: 'demo1', linea: 'demo1', numero: 34, tipo: 'demo', colore: 'var(--serie-2)', nelGrafico: true,
     breve: 'VIX demo', nome: 'Regola sul VIX sul conto demo',
-    descrizione: 'Tiene lo SPY quando la paura misurata dal VIX è più alta di quella dei movimenti veri degli ultimi giorni, altrimenti sta fuori. Ordini veri sul primo conto demo di Alpaca, con una cassa da 10.000 $: soldi finti, prezzi veri.',
+    descrizione: 'Tiene lo SPY quando la paura misurata dal VIX è più alta di quella dei movimenti veri degli ultimi giorni, altrimenti sta fuori. Ordini veri sul primo conto demo di Alpaca, con una cassa da 10.000 $: soldi finti, prezzi veri. Dal 2016 un anno in perdita: il 2018 (−3,0%).',
   },
-  demo2(20, 'Feste', 'Le feste di borsa', 3, 'Tiene lo SPY dai 5 giorni di borsa prima di una festa ai 5 dopo; contanti il resto del tempo.'),
+  demo2(20, 'Feste', 'Le feste di borsa', 3, 'Tiene lo SPY dai 5 giorni di borsa prima di una festa ai 5 dopo; contanti il resto del tempo. Dal 2016 un anno in perdita: il 2022 (−8,9%).'),
   demo2(50, 'Paura breve', 'La paura a breve (VIX a 9 giorni)', 4, 'Tiene lo SPY, ma esce quando il VIX a 9 giorni supera il VIX normale.'),
   demo2(96, 'Borsa agitata', 'Fuori quando la borsa è agitata', 10, 'Tiene lo SPY, ma passa ai contanti quando i suoi movimenti superano una soglia. Decide ogni fine mese.'),
   paper('13', '13-notte', 13, 'Notte', 'La notte fra azioni', 1, 'Ogni sera 50 azioni comprate e 50 vendute in pari all\'asta di chiusura, chiuse all\'apertura del giorno dopo.'),
@@ -79,8 +79,8 @@ export const TUTTE_LE_AZIONI: DefAzioni[] = [
   paper('96', '96-volatilita', 96, 'Borsa agitata', 'Fuori quando la borsa è agitata', 10, 'Tiene lo SPY, ma passa ai contanti quando i suoi movimenti superano una soglia. Decide ogni fine mese.'),
   paper('116', '116-DIX-GEX', 116, 'Acquisti nascosti', 'Gli acquisti nascosti e le opzioni', 12, 'Tiene lo SPY fra il 50% e il 125%: meno quando i grandi operatori di opzioni amplificano le mosse, di più quando gli acquisti nascosti sono alti.'),
   paper('153', '153-SPY-IEF', 153, 'SPY + fine mese', 'SPY più titoli di Stato a fine mese', 13, 'Tiene sempre lo SPY intero; negli ultimi 3 giorni di borsa del mese aggiunge titoli di Stato a 7-10 anni comprati a debito.'),
-  paper('176', '176-notte', 176, 'Notte, modello', 'La notte fra azioni con il modello', 14, 'Ogni sera un modello sceglie fra le 1.500 azioni più scambiate le 25 da comprare e le 25 da vendere allo scoperto all\'asta di chiusura; tutto chiuso all\'asta d\'apertura del giorno dopo.'),
-  paper('224', '224-insieme', 224, 'Tutte insieme', 'Le strategie del paper in un conto solo', 15, 'Undici strategie della borsa sullo stesso conto: otto sempre, con un ottavo ciascuna, e tre di pochi giorni (feste, rimbalzo del Nasdaq, fine mese) aggiunte con un terzo solo nei loro giorni. Le posizioni si sommano, si compra e si vende solo la differenza. Primo rendimento il 4 gennaio 2027.'),
+  paper('176', '176-notte', 176, 'Notte, modello', 'La notte fra azioni con il modello', 14, 'Ogni sera un modello sceglie fra le 1.500 azioni più scambiate le 25 da comprare e le 25 da vendere allo scoperto all\'asta di chiusura; tutto chiuso all\'asta d\'apertura del giorno dopo. Dal 2018, quando comincia il calcolo, un anno in perdita: il 2018 (−5,8%). Il mese per mese parte dal 2021 e quindi non lo mostra.'),
+  paper('224', '224-insieme', 224, 'Tutte insieme', 'Le strategie del paper in un conto solo', 15, 'Undici strategie della borsa sullo stesso conto: otto sempre, con un ottavo ciascuna, e tre di pochi giorni (feste, rimbalzo del Nasdaq, fine mese) aggiunte con un terzo solo nei loro giorni. Le posizioni si sommano, si compra e si vende solo la differenza. Primo rendimento il 4 gennaio 2027. Dal 2017 un anno in perdita: il 2022 (−10,3%).'),
 ];
 /** Le strategie accese, una voce ciascuna: quelle con ordini veri sui conti demo e il paper di oggi. */
 export const STRATEGIE_AZIONI = TUTTE_LE_AZIONI.filter((s) => !TOLTE.includes(s.pagina) && !SPENTE_DEMO.includes(s.pagina));
