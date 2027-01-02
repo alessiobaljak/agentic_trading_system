@@ -1,6 +1,6 @@
 {
  "nota": "Le domande della sessione «trading forex» per il proprietario, mostrate in dashboard («Domande per te»). Regole in domande/README.md. La tiene la sessione del forex.",
- "aggiornato": "2027-01-01T15:15:17Z",
+ "aggiornato": "2027-01-02T07:08:42Z",
  "domande": [
   {
    "id": "dollaro-giorno-banca-centrale",
@@ -8,9 +8,9 @@
    "del": "2027-01-01",
    "testo": "Vende dollari il giorno in cui decide la banca centrale americana, 8 volte l'anno. I numeri sono veri, controllati dal revisore, ma non guadagna ogni anno: le mancano due dei quattro criteri dell'esame.",
    "punti": [
-    "2016-2024: +3,3% l'anno con 3 volte il conto, in perdita il 2018 e il 2021, meno dell'1% ciascuno.",
-    "Tutti gli anni 2000-2024: +2,2% l'anno, 8 anni in perdita su 25 (il 2014 circa −10%), caduta più grande −19%.",
-    "Senza le 5 riunioni migliori, su 25 anni, resta lo 0,9% l'anno.",
+    "Versione normale, 2016-2024: +3,3% l'anno con 3 volte il conto, in perdita il 2018 e il 2021, meno dell'1% ciascuno.",
+    "Versione con le sole valute che rendono più del dollaro: nessun anno in perdita dal 2016 al 2024, ma fra il 2000 e il 2015 ne perde 5 su 16 (il 2014 circa −10%).",
+    "Versione normale dal 2000 al 2024: +2,2% l'anno, 8 anni in perdita su 25, caduta più grande −19%.",
     "Il 2025-2026 ha circa 15 riunioni: poche per decidere, e quegli anni si possono guardare una volta sola."
    ],
    "consiglio": "Tenerla da parte, senza aprire il 2025-2026: da sola non guadagna ogni anno. Può servire come compagna quando ci sarà una strategia di base.",
