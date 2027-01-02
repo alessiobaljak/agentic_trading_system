@@ -37,7 +37,7 @@ La prima riga differisce di poco dal registro (+1,43% e +4,25%) perché la diffe
 ## Cosa non è verificato
 Lo scarto vero degli ordini; la differenza media di Dukascopy contro quella di HistData; se lo scarto è zero a queste ore. Si misurano con ordini veri o nel paper.
 
-## Secondo controllo (2 gennaio 2027, pomeriggio della stessa giornata): i prezzi veri di un intermediario
+## Secondo controllo (2 gennaio 2027, mattina): i prezzi veri di un intermediario
 L'archivio pubblico di FXCM dà vendita **e** acquisto minuto per minuto (`../seconda_fonte.py`). Due cose:
 1. **La differenza misurata su HistData è in media il doppio di quella di FXCM** (25 coppie, 2023, media nelle ore 3-15 di New York: 1,46 punti base contro 0,76; da 1,2 volte su dollaro-yen e sterlina-yen a 4 volte sul dollaro australiano). Con la commissione il giro intero passa in media da circa 2,2 a 1,5 punti base, scarto escluso. Le prove 1-41 erano già state rifatte con le spese di prezzo al 40%: nessuna passa tranne la B della 1. Dalla 42 alla 68 le perdite sono molto più grandi di questa differenza o stanno in più anni (`../../REGISTRO.md`).
 2. **La prova 1 con i prezzi di FXCM al minuto esatto di ogni ordine** (`prova_uno_fxcm.py`, `prova_uno_fxcm.csv`; 1.232 operazioni su 1.248 con il prezzo di FXCM), 5 volte il conto, 2016-2024:
