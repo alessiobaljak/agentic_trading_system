@@ -58,3 +58,5 @@
 11:08:47 UTC passo 3: 1000 giri con i punteggi rimescolati
 11:08:47 UTC passo 5: 20 giri riallenati contro il caso
 11:08:47 UTC   giro 1 partito (insieme: 1)
+11:27:02 UTC   giro 1 finito in 18 minuti
+11:27:02 UTC   giro 2 partito (insieme: 1)
