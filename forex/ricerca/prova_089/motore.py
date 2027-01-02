@@ -167,7 +167,7 @@ def forti(t: np.ndarray) -> np.ndarray:
 def cambio(serie: dict, valuta: str, t: np.ndarray) -> np.ndarray:
     if valuta == "USD":
         return np.ones(len(t))
-    x = C.prezzo(serie[C.PAIA[valuta]], t + 1, 60 * 24 * 5)
+    x = C.prezzo(serie[C.PAIA[valuta]], t, 60 * 24 * 5)
     assert np.isfinite(x).all(), valuta
     return x if C.PAIA[valuta].endswith("USD") else 1 / x
 

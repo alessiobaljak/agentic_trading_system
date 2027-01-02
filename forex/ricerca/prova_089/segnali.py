@@ -35,7 +35,7 @@ def tipico(x: np.ndarray, n: int = 60, minimo: int = 30) -> np.ndarray:
     return np.where((k >= minimo) & (r > 0), r, np.nan)
 
 
-def costruisci(serie: dict, spente: dict, mescola: np.random.Generator | None = None, dati_segnali: bool = False) -> dict:
+def costruisci(serie: dict, spente: dict, mescola: np.random.Generator | None = None) -> dict:
     """spente: {guida: [anni in cui vale zero]}. mescola: le guide prese da giorni a caso, stessa ora."""
     g = C.giorni_di_scambio()
     T = C.griglia(g)
@@ -63,6 +63,7 @@ def costruisci(serie: dict, spente: dict, mescola: np.random.Generator | None = 
         g10, g60 = g10[ordine], g60[ordine]
     S = np.zeros((D, C.NC - 1, NV, 16), np.float32)
     mosse = {}
+    beta10 = np.zeros((D, NV, 9))
     for w, G, prima, col in ((10, g10, l10, 0), (60, g60, l60, 1)):
         m = (lp - prima)[:, :43]
         sette = m[:, :, [C.VALUTE.index(v) for v in C.SETTE]]
@@ -73,6 +74,8 @@ def costruisci(serie: dict, spente: dict, mescola: np.random.Generator | None = 
             mio = np.where(np.isfinite(m[:, :, j]), m[:, :, j], 0.0) if v in C.SETTE else 0.0
             mio_n = np.isfinite(m[:, :, j]).astype(int) if v in C.SETTE else 0
             comune = (somma7 - mio) / np.maximum(n7 - mio_n, 1)
+            if ordine is not None:
+                comune = comune[ordine]
             X = np.concatenate([G[:, :43], comune[:, :, None]], axis=2)
             y = m[:, :, j]
             ok = np.isfinite(y)
@@ -84,6 +87,8 @@ def costruisci(serie: dict, spente: dict, mescola: np.random.Generator | None = 
             beta = np.zeros((D, 9))
             pen = 0.01 * traccia[buono] / 9
             beta[buono] = np.linalg.solve(A[buono] + pen[:, None, None] * np.eye(9), b[buono][:, :, None])[:, :, 0]
+            if w == 10:
+                beta10[:, j] = beta
             chiesto = X * beta[:, None, :]
             S[:, :, j, 0 + col] = chiesto[:, :, :6].sum(2)
             S[:, :, j, 2 + col] = chiesto[:, :, 6:8].sum(2)
@@ -142,7 +147,6 @@ def costruisci(serie: dict, spente: dict, mescola: np.random.Generator | None = 
     somma, n = passato(np.where(ok, r30, 0.0), 40), passato(ok.astype(float), 40)
     S[:, :, :, 15] = np.where(n >= 20, somma / np.maximum(n, 1), 0.0)
     S = np.nan_to_num(S, copy=False)
-    grezzi = S.copy() if dati_segnali else None
     for s in range(16):                                            # ampiezza media dei 250 giorni prima, sulle 12 valute principali
         x = np.abs(S[:, :, :ND, s]).astype(float)
         somma, n = passato(x.sum((1, 2)), 250), passato((x > 0).sum((1, 2)).astype(float), 250)
@@ -156,7 +160,7 @@ def costruisci(serie: dict, spente: dict, mescola: np.random.Generator | None = 
         typ.append(t)
         with np.errstate(invalid="ignore"):
             y.append(mossa / t)
-    return {"g": g, "T": T, "S": S, "lp": lp, "typ": typ, "y": y, "valida": np.isfinite(lp[:, :43]), "grezzi": grezzi, "mosse10": mosse[10], "l10": l10, "g10": g10}
+    return {"g": g, "T": T, "S": S, "lp": lp, "typ": typ, "y": y, "valida": np.isfinite(lp[:, :43]), "beta10": beta10}
 
 
 def esempi(c: dict) -> list:

@@ -26,7 +26,7 @@ for s, (z, atteso) in APERTURA.items():
                           "salto_un_ora_prima": round(salto(atteso - 60), 2), "salto_un_ora_dopo": round(salto(atteso + 60), 2)})
 pd.DataFrame(righe).to_csv(C.QUI / "diagnosi_orologio.csv", index=False)
 
-# Proposta per chi decide (non usata): il minuto più agitato fra 20 minuti prima e 20 dopo l'apertura è quello di apertura (Hong Kong e Sydney: anche
+# Prova di lettura: il minuto più agitato fra 20 minuti prima e 20 dopo l'apertura è quello di apertura (Hong Kong e Sydney: anche
 # l'apertura del contratto a termine), con un minuto di tolleranza.
 prop = []
 for s, (z, atteso) in APERTURA.items():
@@ -44,5 +44,5 @@ for s, (z, atteso) in APERTURA.items():
             for t in buoni:
                 v = m[(m.index >= t - 20) & (m.index <= t + 20)]
                 ok |= bool(len(v)) and abs(int(v.idxmax()) - t) <= 1
-            prop.append({"guida": s, "anno": a, "parte": p, "passa_proposta": ok})
+            prop.append({"guida": s, "anno": a, "parte": p, "proposta_ok": ok})
 pd.DataFrame(prop).to_csv(C.QUI / "diagnosi_proposta.csv", index=False)

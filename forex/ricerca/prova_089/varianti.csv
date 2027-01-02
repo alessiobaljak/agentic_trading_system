@@ -2,3 +2,6 @@ ora_utc,versione,descrizione,stato,nota
 2027-01-02 17:55,A,fissata: sedici segnali soglia 1.5,non eseguita,fermata al controllo 15.1 (orologio della borsa americana)
 2027-01-02 17:55,B,solo segnali 1-4 7-10 e 12,non eseguita,fermata al controllo 15.1
 2027-01-02 17:55,C,come A con soglia 3,non eseguita,fermata al controllo 15.1
+2027-01-02 18:13,A,fissata: sedici segnali soglia 1.5,non eseguita,ripresa dopo la modifica del 15.1 e fermata al controllo 15.4 (conto delle occasioni)
+2027-01-02 18:13,B,solo segnali 1-4 7-10 e 12,non eseguita,fermata al controllo 15.4
+2027-01-02 18:13,C,come A con soglia 3,non eseguita,fermata al controllo 15.4

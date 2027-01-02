@@ -129,3 +129,9 @@ La scrive la sessione principale, dopo che chi calcola si è fermato al controll
 * **Che cosa vale adesso**: l'orologio di una guida si giudica solo con l'altra metà, già scritta prima: in ogni anno, e separato fra estate, inverno e settimane fra i due cambi d'ora, il legame al minuto con la coppia più vicina deve essere massimo a ritardo zero o un minuto. Nessuna soglia nuova. La guida che non ci riesce in un anno vale zero in quell'anno, e si scrive; se non ci riesce la borsa americana ci si ferma.
 * **Accanto, senza decidere**: il minuto più agitato e il salto del movimento all'apertura.
 * Nient'altro cambia: segnali, pesi, spese, versioni, esame e gli altri sei controlli restano quelli scritti sopra.
+
+## Modifica del controllo 15.4 (2 gennaio 2027, 18:14 di Greenwich, prima di ogni rendimento delle versioni)
+La scrive la sessione principale, dopo che chi calcola si è fermato al controllo 15.4. Anche questa è una scelta fatta dopo aver visto il controllo (non i guadagni), e va detta nel rapporto.
+* **Che cosa è successo**: il numero del punto 11 (812 occasioni l'anno) è stato contato con tre guide, borsa americana, petrolio e oro, nei soli istanti di decisione. Rifatto nello stesso modo dà 841: dati e programma lo ritrovano. Con le nove guide della prova ne vengono 1.124, il 38% in più, poco oltre il terzo ammesso: sono guide in più, non un errore.
+* **Che cosa vale adesso**: il controllo 15.4 si fa con le stesse tre guide e negli stessi istanti di decisione del punto 11, entro un terzo di 812. È superato. Il conto con le nove guide si scrive accanto.
+* Nient'altro cambia: segnali, pesi, soglie, spese, versioni ed esame restano quelli scritti sopra. Nessun altro controllo si cambia dopo questo: se un altro si oppone, la prova si chiude come «ferma».

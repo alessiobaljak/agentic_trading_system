@@ -66,3 +66,18 @@ Scritte il 2 gennaio 2027 alle 17:41 UTC (`date -u`), prima di qualunque calcolo
 * 17:52 UTC, controllo 15.2 (minuti): scritto in controllo_minuti.csv.
 * Controlli 15.3-15.7: non eseguiti. Nessun rendimento calcolato.
 * Il punto 6 non è stato cambiato dopo aver visto i dati.
+
+## Aggiunte dopo la modifica del controllo 15.1, scritte alle 17:58 UTC, prima di ogni rendimento e prima del conto delle occasioni
+36. Guide spente dal nuovo controllo 15.1 (solo legame): giapponese nel 2022, inglese nel 2017 (dal file controllo_orologio.csv).
+37. Conto delle occasioni: decide il conto su tutte le finestre di 10 minuti di fila (ogni 10 minuti dalle 18:10 alle 15:10); accanto quello sui soli istanti di decisione.
+    Coefficienti: quelli del giorno, stimati come per i segnali.
+38. Guide mescolate: si mescola fra i giorni anche il dollaro comune (è la nona guida).
+
+## Esito dei controlli dopo la modifica (2 gennaio 2027, scritto alle 18:13 UTC)
+* 15.1 (solo legame, come riscritto dalla sessione principale): superato dalla borsa americana; spente la giapponese nel 2022 e l'inglese nel 2017.
+* 15.2: controllo_minuti.csv (17:52).
+* 15.3 (18:00): superato, scarto zero in segnali, pesi, previsioni su dieci istanti.
+* 15.4 (17:59 e 18:00): NON superato. Con le nove guide 2.894 occasioni l'anno contando ogni 10 minuti (punto 37), 1.124 sui soli istanti di decisione; l'intervallo era 541-1.083.
+* 15.5 (18:12): superato sul criterio del punto 28 (t 0,75), ma debole: 30 giri su 50 senza operazioni.
+* 15.6 (18:00): superato. 15.7 (17:59): superato.
+* La prova si ferma al 15.4. Nessun rendimento delle versioni calcolato. Il punto 37 non è stato cambiato dopo il conto.

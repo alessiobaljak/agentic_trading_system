@@ -1,4 +1,4 @@
-guida,anno,parte,coppia,minuto_piu_agitato,passa_apertura,ritardo,legame,legame_0,legame_1,passa_legame,passa
+guida,anno,parte,coppia,minuto_piu_agitato,apertura_ok,ritardo,legame,legame_0,legame_1,legame_ok,tutto_ok
 SPXUSD,2013,estate,AUDJPY,09:30,True,0,0.386,0.386,0.0352,True,True
 SPXUSD,2013,inverno,AUDJPY,15:59,False,0,0.3723,0.3723,0.037,True,False
 SPXUSD,2013,fra,AUDJPY,16:00,False,0,0.4214,0.4214,0.0197,True,False

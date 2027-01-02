@@ -66,9 +66,9 @@ for s in C.GUIDE:
                 giorni = len(pd.Index(loc.date).unique())
                 q = q[q["size"] >= 0.5 * giorni]
                 piu = int(q["median"].idxmax()) if len(q) else -1
-                r.update(minuto_piu_agitato=f"{piu // 60:02d}:{piu % 60:02d}", passa_apertura=abs(piu - atteso) <= 1)
+                r.update(minuto_piu_agitato=f"{piu // 60:02d}:{piu % 60:02d}", apertura_ok=abs(piu - atteso) <= 1)
             else:
-                r.update(minuto_piu_agitato="", passa_apertura=True)
+                r.update(minuto_piu_agitato="", apertura_ok=True)
             cor = {}
             sel = pp_tutti == p
             for k in RITARDI:                                     # k > 0: la guida anticipa di k minuti
@@ -83,12 +83,12 @@ for s in C.GUIDE:
             if cor:
                 best = max(cor, key=lambda k: abs(cor[k]))
                 r.update(ritardo=best, legame=round(cor[best], 4), legame_0=round(cor.get(0, np.nan), 4),
-                         legame_1=round(cor.get(1, np.nan), 4), passa_legame=best in (0, 1))
+                         legame_1=round(cor.get(1, np.nan), 4), legame_ok=best in (0, 1))
             else:
-                r.update(ritardo=None, passa_legame=False)
+                r.update(ritardo=None, legame_ok=False)
             righe.append(r)
     print(s, "fatto", flush=True)
 t = pd.DataFrame(righe)
-t["passa"] = t["passa_apertura"] & t["passa_legame"]
+t["tutto_ok"] = t["apertura_ok"] & t["legame_ok"]
 t.to_csv(C.QUI / "controllo_orologio.csv", index=False)
 pd.DataFrame(conta, columns=["guida", "anno", "minuti", "giorni", "giorni_quasi_pieni"]).to_csv(C.QUI / "controllo_minuti.csv", index=False)
