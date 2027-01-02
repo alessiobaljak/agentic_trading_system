@@ -6314,3 +6314,18 @@ ora,posizione,id,sigla,nome,rango_capitalizzazione
 2027-01-01 20:21,13,aero,AERO,Aero,113
 2027-01-01 20:21,14,pendle,PENDLE,Pendle,156
 2027-01-01 20:21,15,algorand,ALGO,Algorand,63
+2027-01-02 00:21,1,official-trump,TRUMP,Official Trump,125
+2027-01-02 00:21,2,bitcoin,BTC,Bitcoin,1
+2027-01-02 00:21,3,venice-token,VVV,Venice Token,42
+2027-01-02 00:21,4,hyperliquid,HYPE,Hyperliquid,11
+2027-01-02 00:21,5,pi-network,PI,Pi Network,77
+2027-01-02 00:21,6,ultima,ULTIMA,Ultima,430
+2027-01-02 00:21,7,internet-computer,ICP,Internet Computer,70
+2027-01-02 00:21,8,zcash,ZEC,Zcash,10
+2027-01-02 00:21,9,starknet,STRK,Starknet,85
+2027-01-02 00:21,10,kaspa,KAS,Kaspa,86
+2027-01-02 00:21,11,lighter,LIT,Lighter,83
+2027-01-02 00:21,12,bittensor,TAO,Bittensor,45
+2027-01-02 00:21,13,solana,SOL,Solana,7
+2027-01-02 00:21,14,pump-fun,PUMP,Pump.fun,57
+2027-01-02 00:21,15,ethereum,ETH,Ethereum,2
