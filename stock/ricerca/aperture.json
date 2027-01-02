@@ -377,5 +377,21 @@
   "data": "2026-12-31T00:37:31.188643+00:00",
   "revisione": "stock/revisioni/2026-12-30-prova-224.md",
   "decisione": "«Sì, apri il 2025-2026 per il conto insieme delle azioni» (il proprietario, dalla dashboard, 30 dicembre 2026, 21:57 UTC; domande/risposte.json)"
+ },
+ "374": {
+  "motivo": "versione A del conto insieme di soli fondi (REGOLE_374.md sezione 8 e nota), stesso codice, dal 2/1/2025 al 30/11/2026; tre condizioni su tre nel 2016-2024, esame intero: passa",
+  "data": "2027-01-02T16:36:28.071629+00:00",
+  "revisione": "stock/revisioni/2027-01-02-prova-374.md"
+ },
+ "350": {
+  "motivo": "versione V0 (REGOLE.md, note della sessione), stesso codice; passa il 2018-2024 con la base del proprietario del 2/1/2027, revisione PASS sui numeri",
+  "data": "2027-01-02T16:38:05.364078+00:00",
+  "revisione": "stock/revisioni/2027-01-02-prova-350.md"
+ },
+ "346": {
+  "motivo": "versione A (REGOLE_346.md sezione 8 e note della sessione), stesso codice; passa il 2018-2024 con la base del proprietario del 2/1/2027, revisione PASS sui numeri",
+  "data": "2027-01-02T16:38:05.370183+00:00",
+  "revisione": "stock/revisioni/2027-01-02-prova-346.md",
+  "decisione": "«se dal 2021 ad oggi zero anni in rosso di porta in paper demo» (il proprietario, 2 gennaio 2027) e «se una strategia passa 2021 2024 apri in auto non chiudere» (30 dicembre 2026)"
  }
 }

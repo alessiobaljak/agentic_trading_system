@@ -36,12 +36,12 @@ DOVE_SONO_I_SOLDI = [
      "prove": [34], "capitale": 10_000, "parti": 1,
      "fonte": "stock/STATO.md, «La regola sul VIX sul conto demo» (13 dicembre 2026); tetto di 10.000 $ del 18 dicembre 2026"},
     {"posto": "Conto demo 2 (Alpaca)", "tipo": "demo",
-     "cosa": "Le feste di borsa, una parte da 10.000 $ a leva 2 dal 22 dicembre 2026. Le altre quattro le ha tolte il proprietario: la 56 il 23 dicembre, la 50, la 88 e la 96 il 31. Il resto del conto non si usa.",
-     "prove": [20], "capitale": 10_000, "parti": 1,
-     "fonte": "stock/demo2/README.md e stock/STATO.md (17, 18, 23 e 31 dicembre 2026)"},
+     "cosa": "Nessuna strategia accesa. Le cinque di prima le ha tolte il proprietario: la 56 il 23 dicembre, la 50, la 88 e la 96 il 31, le feste (20) il 2 gennaio 2027. Il posto è libero per una strategia nuova.",
+     "prove": [], "capitale": 0, "parti": 0,
+     "fonte": "stock/demo2/README.md e stock/STATO.md (17, 18, 23 e 31 dicembre 2026, 2 gennaio 2027)"},
     {"posto": "Paper a tavolino", "tipo": "paper",
-     "cosa": "Solo calcoli, nessun soldo: si seguono giorno per giorno. Le altre le ha tolte il proprietario il 31 dicembre 2026.",
-     "prove": [176, 224], "capitale": None, "parti": None,
+     "cosa": "Solo calcoli, nessun soldo: si segue giorno per giorno. Le altre le ha tolte il proprietario il 31 dicembre 2026 e il 2 gennaio 2027.",
+     "prove": [176, 350], "capitale": None, "parti": None,
      "fonte": "stock/paper/README.md"},
 ]
 # Tolte dal paper dal proprietario il 31 dicembre 2026 («Togli dal paper quelle che non battono SPY»; le linee in stock/paper/ordine.py, FERMATE):
@@ -51,7 +51,8 @@ TOLTE = {13: "La notte fra azioni", 20: "Le feste di borsa", 35: "Il rimbalzo de
          153: "SPY più titoli di Stato a fine mese"}       # la 153 per gli anni in perdita (2018 e 2022), non per lo SPY
 # Le altre versioni che giravano, con le stesse spese (commissione per azione, debito al tasso vero), calcolate il 31 dicembre 2026 prima di toglierle:
 # stock/STATO.md, 31/12. La 60 fino a 2 volte pareggia lo SPY; la 13 a leva 2 è senza interessi, come nel paper.
-TOLTE_VERSIONI = {"13x2": (0.0711, 0.1404, -0.350, -0.3372), "60x2": (0.145, 0.145, -0.291, -0.3372), "61veloce": (0.116, 0.1383, -0.257, -0.3372)}
+# La 224 (spenta il 2/1/2027): maggio 2016 - novembre 2026, serie di `insieme/risultati_224/`.
+TOLTE_VERSIONI = {"224": (0.202, 0.1453, -0.1819, -0.3372), "13x2": (0.0711, 0.1404, -0.350, -0.3372), "60x2": (0.145, 0.145, -0.291, -0.3372), "61veloce": (0.116, 0.1383, -0.257, -0.3372)}
 
 # Le promosse in parole semplici (fonte: sezione «Promosse al paper» di ELENCO_PROVE.md e la tabella delle linee di stock/paper/README.md).
 PROMOSSE_SEMPLICI = {
@@ -74,12 +75,15 @@ PROMOSSE_SEMPLICI = {
           "Tiene sempre lo SPY intero; negli ultimi 3 giorni di borsa del mese aggiunge titoli di Stato a 7-10 anni (IEF) comprati a debito."),
     176: ("La notte fra azioni con il modello",
           "Ogni sera un modello sceglie 25 azioni da comprare e 25 da vendere allo scoperto fra le 1.500 più scambiate, all'asta di chiusura; tutto chiuso all'asta d'apertura."),
+    350: ("La notte con il modello, con più soldi quando c'è paura",
+          "Gli stessi 25 titoli comprati e 25 venduti ogni sera della notte con il modello, ma con più soldi quando il VIX è sopra il suo valore tipico: da una volta a 1,9 volte."),
     224: ("Le strategie del paper in un conto solo",
           "Undici strategie della borsa sullo stesso conto: otto sempre, con un ottavo ciascuna, e tre di pochi giorni aggiunte con un terzo solo nei loro giorni."),
 }
 # «Da sapere»: il primo avviso di ogni voce in «Da guardare prima di fidarsi» (ELENCO_PROVE.md), riscritto senza sigle. Per la 13 il primo
 # punto è una correzione del revisore, non un avviso: si prende quello sugli anni negativi.
 DA_SAPERE = {
+    350: "In perdita nel 2018 (−2,9%). È soprattutto più leva: una somma fissa di 1,44 volte avrebbe reso uguale scendendo meno, e senza il 2020 e il 2021 rende poco più della borsa. Con 0,01% di spesa in più per ordine il 2025-2026 scende da 18,1% a 12,4% l'anno. Con soldi veri le aste chiedono 30.000 $.",
     224: "Nel 2016-2024 ha passato 7 condizioni su 8: il 2025-2026 è stato aperto per decisione del proprietario. Il vantaggio sullo SPY non si distingue ancora dal caso, e nel 2008 la stessa costruzione sarebbe scesa del 48%.",
     176: "In perdita nel 2018 (−5,8%) con le commissioni vere. Vale solo con le aste di borsa, che in Alpaca chiedono 30.000 $ e 0,4 centesimi per azione: con queste spese il 2025-2026 fa 12,4% l'anno contro 11,9% dello SPY, e senza il 2020 e il 2021 rende meno dello SPY.",
     13: "Tolti gli interessi dei contanti, il 2019 e il 2023 sono negativi; i costi sono quelli misurati fino al 2024.",

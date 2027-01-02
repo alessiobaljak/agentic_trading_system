@@ -1,22 +1,25 @@
 {
  "nota": "Le domande della sessione «trading stock» per il proprietario, mostrate in dashboard («Domande per te»). Regole in domande/README.md. La tiene la sessione delle azioni.",
- "aggiornato": "2027-01-02T16:11:11Z",
+ "aggiornato": "2027-01-02T16:44:37Z",
  "domande": [
   {
-   "id": "spegni-feste-insieme",
-   "titolo": "Spengo le feste a leva 2 e il conto tutte insieme?",
+   "id": "conti-insieme-paper",
+   "titolo": "Metto nel paper i due conti insieme, anche se nel 2025-2026 hanno mancato una condizione?",
    "del": "2027-01-02",
-   "testo": "Sono le due strategie accese che non rispettano la tua base: nel 2022 hanno perso l'8,9% e il 10,3%.",
+   "testo": "Tutti e due rispettano la tua base: nessun anno in rosso dal 2021 a oggi e più guadagno della borsa. Ma le regole scritte prima chiedevano una cosa in più, e non l'hanno passata.",
    "punti": [
-    "A favore di spegnerle: la regola è una sola per tutte, e si libera il secondo conto demo per una strategia nuova.",
-    "Contro: rendono più della borsa (16,8% e 20,8% l'anno) e scendono meno, e i soldi sono finti.",
-    "La notte con il modello e la regola sul VIX restano accese: dal 2021 non hanno anni in perdita."
+    "Solo fondi, da 10.000 $: 15,4% l'anno contro 13,6% della borsa nel 2025-2026. Condizione mancata: è sceso del 23,7%, la borsa del 18,8%.",
+    "Le quattro in un conto solo: 24,0% contro 13,6%, sceso del 14,4%. Condizione mancata per un soffio: guadagno rispetto agli alti e bassi 1,02 invece di 1,03.",
+    "A favore: nel paper i soldi sono finti e i giorni nuovi sono il giudice più onesto.",
+    "Contro: è un'eccezione a una regola scritta prima. Il secondo conto usa anche le due strategie appena spente, e con soldi veri chiede 30.000 $."
    ],
-   "consiglio": "Sì, spegnile: non rispettano la tua base.",
-   "seNo": "Restano accese, come hai deciso il 31 dicembre.",
+   "consiglio": "Sì, tutti e due nel paper, e nessuno dei due sul demo per ora.",
+   "seNo": "Restano fuori, e i risultati restano in Archivio.",
    "opzioni": [
-    "Sì, spegni le feste e il conto tutte insieme",
-    "No, lascia accese le feste e il conto tutte insieme"
+    "Sì, metti nel paper tutti e due i conti insieme",
+    "Solo le quattro in un conto solo",
+    "Solo il conto di soli fondi da 10.000 $",
+    "No, nessuno dei due"
    ]
   },
   {
@@ -73,6 +76,13 @@
   }
  ],
  "risposte": [
+  {
+   "id": "spegni-feste-insieme",
+   "titolo": "Spengo le feste a leva 2 e il conto tutte insieme?",
+   "del": "2027-01-02",
+   "risposta": "Ti ho già detto la regola: fallo, se queste perdono dal 2021 a oggi (in chat)",
+   "fatto": "Tutte e due hanno perso nel 2022: spente. Il conto tutte insieme da subito; le feste vendono tutto sul conto demo lunedì 4 gennaio, a borsa aperta."
+  },
   {
    "id": "quattro-accese",
    "titolo": "Spengo le quattro strategie con un anno in perdita, o le lascio accese?",
@@ -135,12 +145,6 @@
    "risposta": "Sì, cancella il file doppione VIXCLS.csv",
    "fatto": "Cancellato il 31 dicembre, dopo aver controllato che era identico alla copia che serve.",
    "id": "file-doppione"
-  },
-  {
-   "titolo": "Faccio correggere il controllo che ferma per errore i miei agenti?",
-   "del": "2026-12-31",
-   "risposta": "Sì correggi (detto nella chat crypto)",
-   "fatto": "Corretto dalla sessione crypto il 31 dicembre. Riprendo le due prove che erano ferme: le società che finiscono la cassa e i fondi di settore a pesi uguali."
   }
  ]
 }

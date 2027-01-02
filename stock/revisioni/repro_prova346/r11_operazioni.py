@@ -1,0 +1,7 @@
+"""Operazioni della notte: guadagno e spese per posizione, fattore di profitto, concentrazione per titolo, posizioni sotto 5 $; giorni efficaci; differenza con le parti uguali."""
+from base import *
+f = pd.read_parquet(USC / 'posizioni_notte.parquet'); f = f[f.g < FINE]; g = f.val * f.lato * f.y.fillna(0); s = f.val * SEC + 2 * COMM * f.q + np.where(f.lato < 0, f.val * PREST / 360 * f.giorni, 0); n = g - s
+print('posizioni', len(f), 'valore medio %.0f $' % f.val.mean(), 'guadagno lordo medio %.3f $ (%.2f pb), spese %.3f $ (%.2f pb), netto %.3f $' % (g.mean(), 1e4 * g.sum() / f.val.sum(), s.mean(), 1e4 * s.sum() / f.val.sum(), n.mean()), 'in guadagno %.1f%%' % (100 * (n > 0).mean()), 'fattore di profitto %.3f' % (n[n > 0].sum() / -n[n < 0].sum()), 'pareggio: altri %.2f pb per lato' % (1e4 * n.sum() / f.val.sum() / 2))
+for a, x in n.groupby(f.g.dt.year): print(a, 'netto pb a posizione %.2f' % (1e4 * x.sum() / f.val[x.index].sum()), end='; ')
+t = n.groupby(f.sim).sum().sort_values(ascending=False); print('\nprimi 10 titoli %.0f%% del netto' % (100 * t.head(10).sum() / n.sum()), t.head(5).round(0).to_dict(), 'titoli', len(t)); print('sotto 5 $ alle 15:45:', int((f.P1 < 5).sum()), 'prezzo mediano', round(f.P1.median(), 1), 'sotto 10 $ %.0f%%' % (100 * (f.P1 < 10).mean()))
+b = n.groupby(f.g).sum(); m = n[~n.index.isin(n.nlargest(50).index)].sum(); print('senza le 50 posizioni migliori resta %.0f%%' % (100 * m / n.sum()))

@@ -200,14 +200,14 @@ function SchedaPromossa({ q }: { q: Promossa }) {
 }
 
 /* ------------------------------------------------------------------ le spente dal proprietario (31 dicembre 2026) */
-const TOLTE_DAL_DEMO: Record<number, string> = { 50: '31 dicembre', 56: '23 dicembre', 88: '31 dicembre', 96: '31 dicembre' };
+const TOLTE_DAL_DEMO: Record<number, string> = { 20: '2 gennaio', 50: '31 dicembre', 56: '23 dicembre', 88: '31 dicembre', 96: '31 dicembre' };
 /** Spente per la regola «nessun anno in perdita»; le altre perché non battono la borsa. */
-const PER_GLI_ANNI: Record<string, string> = { 153: '2018 e 2022' };
+const PER_GLI_ANNI: Record<string, string> = { 153: '2018 e 2022', 224: '2022' };
 function TolteDalPaper() {
   const passato = new Map(dati.tolte.map((x) => [x.pagina, x]));
   const dalDemo = useSecondoDemo().parti.filter((p) => TOLTE_DAL_DEMO[p.numero]);
   return (
-    <Pannello titolo="Spente da te" destra="31 dicembre 2026"
+    <Pannello titolo="Spente da te" destra="31 dicembre 2026 e 2 gennaio 2027"
       info="Le hai fatte spegnere tu: o non battono la borsa, o hanno anni in perdita. Il passato va dal 2016 all'11 dicembre 2026, tutto da 10.000 $, spese comprese; accanto la borsa negli stessi giorni.">
       <div className="cr-scorre">
         <table className="cr-tabella">
@@ -231,7 +231,7 @@ function TolteDalPaper() {
         </table>
       </div>
       <p className="cr-nota">
-        Sul conto demo continuano solo le feste, a leva 2. Spente anche lì: la paura breve (in perdita nel 2018, 2022 e 2026) e la borsa agitata (2018 e 2022), i titoli di Stato perché non battono la borsa, i giornali perché bocciata dal revisore. Il conto «tutte insieme» le usa ancora per i suoi calcoli.
+        Sul secondo conto demo sono spente tutte: le feste (in perdita nel 2022), la paura breve (2018, 2022 e 2026) e la borsa agitata (2018 e 2022), i titoli di Stato perché non battono la borsa, i giornali perché bocciata dal revisore.
         {dalDemo.map((p) => ` Tolta dal demo il ${TOLTE_DAL_DEMO[p.numero]}: ${p.numero} · ${p.nome}, ${ok(p.valore) ? dollari(p.valore) : '—'} da ${dollari(p.partenza)}${p.dentro ? ' (vende al primo giro dopo l\'installazione sulla macchina)' : ''}.`)}
       </p>
     </Pannello>

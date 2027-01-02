@@ -25,7 +25,7 @@ R = STOCK / "ricerca"
 DATI = RADICE / "dashboard" / "app" / "data"
 CAPITALE = 10_000.0
 LINEE = ["13-notte", "13-notte-L2", "20-vigilia", "35-IBS-QQQ", "50-VIX9D", "56-incertezza", "60-V1", "60-V5", "61-V1", "61-V2",
-         "88-IEF-fine-mese", "96-volatilità", "116-DIX-GEX", "153-SPY-IEF", "176-notte", "224-insieme"]
+         "88-IEF-fine-mese", "96-volatilità", "116-DIX-GEX", "153-SPY-IEF", "176-notte", "224-insieme", "350-notte-paura"]
 # le strategie del secondo demo, ognuna con la sua scheda, a leva 2 (il proprietario, 31/12/2026: «una scheda per strategia»)
 DEMO2 = ("20-vigilia", "50-VIX9D", "96-volatilita")
 DAL = "2021-01-01"          # come le crypto
@@ -140,6 +140,7 @@ def serie_passate() -> dict[str, dict[str, float]]:
     # la notte con il modello: il guadagno di una notte sta sul giorno della chiusura in cui si compra. Dal 2 gennaio 2027 con la commissione di 0,0043 $ per azione per lato
     # e gli interessi su metà conto (la serie di prima era senza commissione: il 2022 segnava +26% invece di +9%); la scrive stock/paper/confronto_spy.py
     fuori["176-notte"] = {**leggi("../paper/passato_176.csv", "rendimento"), "2026-12-11": 0.0}
+    fuori["350-notte-paura"] = unisci(leggi("prova_350/serie.csv.gz", "V0"), leggi("prova_350/apertura.csv.gz", "V0"))      # con ogni spesa e gli interessi sui contanti
     for v in ("V1", "V5"):
         fuori[f"60-{v}"] = unisci(leggi("prova_060/risultati/rendimenti_giornalieri.csv", v), leggi(f"prova_060/risultati/chiuso_{v}.csv", "netto"))
     for v, col in (("V1", "V1_252_lunghe_e_corte_r4_insieme"), ("V2", "V2_126_lunghe_e_corte_r4_insieme")):
@@ -200,7 +201,7 @@ def scrivi(nome: str, d: dict) -> None:
 def main() -> None:
     with open(STOCK / "paper" / "paper_60_61.csv", encoding="utf-8") as h:
         righe = list(csv.DictReader(h))
-    for nome in ("paper_176.csv", "paper_insieme.csv"):        # la notte con il modello (notte_t5.py) e il conto insieme (insieme.py) hanno un file loro, nella stessa forma
+    for nome in ("paper_176.csv", "paper_350.csv", "paper_insieme.csv"):        # la notte con il modello (notte_t5.py), quella con più somma (notte_350.py) e il conto insieme (insieme.py) hanno un file loro, nella stessa forma
         f = STOCK / "paper" / nome
         if f.exists():
             with open(f, encoding="utf-8") as h:

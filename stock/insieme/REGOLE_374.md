@@ -60,3 +60,10 @@ Si apre una volta sola, solo per A, solo se passa la sezione 6 e backtest-audito
 ## 9. Consegna e cosa non è verificato
 `calcolo_374.py`, `AMBIGUITA_374.md` (prima di ogni rendimento), `RISULTATI_374.md`, `varianti_374.csv`, serie in `risultati_374/`.
 Da controllare prima degli ordini veri (non li cambia il calcolo): che Alpaca accetti frazioni su tutti e tre i fondi con leva; il limite sugli acquisti e vendite nello stesso giorno per conti sotto 25.000 $; la differenza fra il prezzo delle 9:35 e delle 15:50 e apertura e chiusura.
+
+## Nota della sessione (2 gennaio 2027, dopo la revisione e prima di aprire il 2025-2026)
+* Il revisore ha scritto PASS (`../revisioni/2027-01-02-prova-374.md`): il 2025-2026 si apre adesso, una volta sola, solo A, **stesso codice**, con il criterio della sezione 8 parola per parola: nessuno dei due anni in perdita (netto), più dello SPY degli stessi giorni, discesa non peggiore.
+* **Periodo**: dal 2 gennaio 2025 al 30 novembre 2026, l'ultimo mese intero dei dati già in casa (gli stessi dell'apertura della 224). Accanto, come informazione, fino all'11 dicembre 2026, ultimo giorno dei dati in casa.
+* **VIX**: la sezione 3 dice «chiusura dell'altro ieri»; il codice, come la prova d'origine, usa la chiusura del giorno di borsa prima dell'ordine. Vale il codice, che è quello giudicato e rivisto; il testo era impreciso.
+* **Finestra delle feste a cavallo della fine dei dati** (Natale 2024 saltato, Medio 1 del revisore): nel 2025-2026 le finestre si costruiscono sul calendario completo, e quella di Natale 2024 che finisce nel gennaio 2025 vale com'è nella regola. Si riporta quanto pesa.
+* Accanto, senza decidere: gli ordini alle ore vere (9:35 e 15:50), spese doppie, ogni strategia da sola, la 224 negli stessi giorni, mese per mese.

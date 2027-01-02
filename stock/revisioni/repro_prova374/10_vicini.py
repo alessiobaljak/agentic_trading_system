@@ -1,0 +1,12 @@
+"""Quante versioni vicine tengono il 2021-2024 senza anni in rosso (netto, oltre gli interessi composto, come lo conta l'esame). Parametri a +-10 e +-20%, orari veri, costi, tetto."""
+from mio import *
+D = dati(); H = regole(D); cal = D['cal']; c, m = cassa(D, DA, A_), spy(D, DA, A_)
+V = [('R', z) for z in (8, 9, 11, 12)] + [('ibs', z) for z in (.08, .09, .11, .12)] + [('prima', z) for z in (4, 6)] + [('dopo', z) for z in (4, 6)] + [('k', z) for z in (2, 4)] + [('pv', z) for z in (-20., 20., 40.)]
+R = []
+for n, v in V: b = bersagli(regole(D, **{n: v})); x = conto(D, b[0], b[1], DA, A_)[0]; R.append((n, v, annuo(x), discesa(x), anni(x)[2022], anni(x - c)[2022], anni_media(x - c)[2022], min(anni(x)[y] for y in (2021, 2023, 2024)), t_rob(x - c)[0], t_rob(x - c, tetto=True)[0]))
+t = pd.DataFrame(R, columns='parametro valore annuo discesa netto22 oltre22 media22 peggiore_21_23_24 t t_tetto'.split()); print(t.round(3).to_string(index=False)); print('su', len(t), ': 2022 netto sopra zero', int((t.netto22 > 0).sum()), 'oltre interessi composto', int((t.oltre22 > 0).sum()), 'come l esame', int((t.media22 > 0).sum()), '| piu dello SPY con discesa non peggiore', int(((t.annuo > annuo(m)) & (t.discesa >= discesa(m))).sum()), '| altri tre anni sempre in guadagno', int((t.peggiore_21_23_24 > 0).sum()))
+# a caso, tutte insieme: 200 combinazioni dei vicini
+g = np.random.default_rng(5); S = []; best = dict(R=[8, 9, 10, 11, 12], ibs=[.08, .09, .1, .11, .12], prima=[4, 5, 6], dopo=[4, 5, 6], k=[2, 3, 4])
+cache = {}
+for _ in range(200): kw = {a: b[int(g.integers(len(b)))] for a, b in best.items()}; b = bersagli(regole(D, **kw)); x = conto(D, b[0], b[1], DA, A_)[0]; S.append((annuo(x), discesa(x), anni(x)[2022], anni_media(x - c)[2022], t_rob(x - c)[0], min(anni_media(x - c)[y] for y in (2021, 2022, 2023, 2024)) > 0))
+S = np.array(S, float); print('200 combinazioni a caso dei vicini: annuo 5/50/95', np.percentile(S[:, 0], [5, 50, 95]).round(3), 'discesa', np.percentile(S[:, 1], [5, 50, 95]).round(3), '2022 netto 5/50/95', np.percentile(S[:, 2], [5, 50, 95]).round(3), 'quota con 2022 netto > 0', (S[:, 2] > 0).mean().round(2), 'quota che passa gli anni dell esame', S[:, 5].mean().round(2), 'sopra SPY e discesa non peggiore', ((S[:, 0] > annuo(m)) & (S[:, 1] >= discesa(m))).mean().round(2), 't>=3', (S[:, 4] >= 3).mean().round(2), 'posto di A per annuo', (S[:, 0] < .3116).mean().round(2))

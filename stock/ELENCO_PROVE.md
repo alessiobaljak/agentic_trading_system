@@ -363,11 +363,11 @@ proprietario del 21 dicembre: rendere più della borsa senza scendere di più, i
 | 343 | Seguire il petrolio nell'ultima mezz'ora dei giorni in cui escono le scorte | no | A, B, E (−3,3% contro 14,4% l'anno: l'ultima mezz'ora non segue la notizia) | non aperto |
 | 344 | La regola sul VIX con più borsa nei giorni calmi e meno in quelli agitati | no | C, E (13,0% contro 14,4% l'anno: la dose toglie più guadagno che rischio; l'originale fa 17,3%) | non aperto |
 | 345 | Comprare le società i cui dirigenti parlano più sereno di prima, vendere quelle più cupe | no | A, B, E (−0,8% contro 14,4% l'anno: nelle società grandi il tono non dice quasi niente) | non aperto |
-| 346 | Le quattro strategie accese in un conto solo | no | E (39,3% contro 13,7% l'anno e discesa −13%, ma perde nel 2018: −1,1%) | non aperto |
+| 346 | Le quattro strategie accese in un conto solo | no | D (39,3% contro 13,7% l'anno, in perdita solo il 2018, −1,1%; nel 2025-2026 manca una condizione su quattro, per un soffio) | meglio della borsa (24,0% contro 13,6% l'anno, discesa 14,4% contro 18,8%) |
 | 347 | Comprare la società madre o la figlia quotata che resta indietro e vendere l'altra | no | E (4,8% contro 14,6% l'anno, discesa −48%: lo scarto spesso si allarga invece di rientrare) | non aperto |
 | 348 | La notte con il modello coperta con la borsa al posto dei titoli venduti | no | C, E (16,2% l'anno contro 23,2% dell'originale: i titoli venduti valgono più della loro commissione) | non aperto |
 | 349 | Comprare i titoli da 25 dollari appena nati prima che li debbano comprare i fondi | no | A (0,2% contro 14,4% l'anno: il piccolo guadagno se lo mangiano le spese) | non aperto |
-| 350 | La notte con il modello con più soldi quando la borsa è agitata | no | E (34,1% contro 13,6% l'anno, ma perde nel 2018 e il vantaggio sulla semplice leva viene dal 2020-2021) | non aperto |
+| 350 | La notte con il modello con più soldi quando la borsa è agitata | no (promossa) | E (34,1% contro 13,6% l'anno; in perdita solo il 2018, −2,9%: rispetta la base del proprietario, nessun anno in perdita dal 2021; è soprattutto più leva) | meglio della borsa (18,1% contro 11,9% l'anno, discesa 9,5% contro 18,8%) |
 | 351 | Comprare la sera chi crolla senza notizie della società e vendere al mattino | no | B (−18,4% contro 14,7% l'anno: il prezzo la mattina dopo non torna su) | non aperto |
 | 352 | Vendere la società quando il suo socio chiude l'accordo | no | F (57 casi in nove anni, ne servivano 60) | non aperto |
 | 353 | Comprare le azioni dove le macchine cancellano poche proposte | no | B (−9,8% contro 14,8% l'anno) | non aperto |
@@ -391,7 +391,9 @@ proprietario del 21 dicembre: rendere più della borsa senza scendere di più, i
 | 371 | Una rete che impara quando un titolo staccato dai suoi simili torna | in corso | in coda | non aperto |
 | 372 | Ricerca libera nei dati: minuti, aste, notti e primi giorni | in corso | in calcolo | non aperto |
 | 373 | Ricerca libera nei dati: tutti i dati del giorno insieme | in corso | in calcolo | non aperto |
-| 374 | Le strategie di fondi usate insieme, eseguibili con 10.000 $ | in corso | in calcolo | non aperto |
+| 374 | Le strategie di fondi usate insieme, eseguibili con 10.000 $ | no | D (31,2% contro 14,4% l'anno senza anni in perdita, ma nel 2025-2026 scende più della borsa) | rende di più ma scende di più (15,4% contro 13,6% l'anno, discesa 23,7% contro 18,8%) |
+| 375 | Misura: quanto costa davvero comprare e vendere i fondi che usiamo | — | misura: su SPY, QQQ e titoli di Stato il costo vero è da 7 a 11 volte più basso di quello usato nei conti | — |
+| 376 | Le prove su SPY e Nasdaq che comprano e vendono spesso, rifatte con le spese vere | in corso | in calcolo | non aperto |
 
 
 ## I numeri della versione migliore di ogni prova (2016-2024)
@@ -587,8 +589,10 @@ contro 0,463 nel 2025-2026, quindi la promozione regge):
 | 153 | SPY sempre, più titoli di Stato a 7-10 anni a debito negli ultimi 3 giorni del mese | 0,81 | +16,1% | 0,48 (0,46) | +20,3% | +2,8% | 2264 / 488 |
 | 176 | La notte fra 1.500 azioni scelta da un modello, 25 comprate e 25 vendute, tutto alle aste (versione V2, promossa il 24 dicembre) | 3,32 (2018-2024) | +32,8% oltre gli interessi | 2,02 (0,46) | +33,1% | +24,6% | 1760 / 481 |
 | 224 | Le undici strategie della borsa in un conto solo (il regista, versione A), aperto con un'eccezione del proprietario il 30 dicembre | 1,10 | +20,8% | 0,83 (0,59) | +23,2% | +10,3% | 2182 / 479 |
+| 350 | La notte con il modello (176) con più somma quando il VIX è alto, da 1 a 1,9 volte (versione V0, promossa il 2 gennaio 2027 con la base del proprietario) | 2,08 (2018-2024) | +34,1% | 0,97 (0,50) | +28,2% | +7,1% | 1760 / 482 |
 
 Da guardare prima di fidarsi (solo la 88 ha meno di 100 giorni con posizione nel 2025-2026):
+- **350**: (revisore, 2 gennaio 2027, PASS sui numeri) una somma fissa di 1,44 volte rende uguale e scende meno: è più leva, non scelta del momento; il 75% del guadagno è del 2020-2021; con 0,01% in più per lato il t scende a 2,96 e il 2025-2026 a 12,4% l'anno; aste mai provate con ordini veri.
 - **176**: (revisore, 24 dicembre, PASS sui numeri) manca di poco, nei due periodi, la quota di giorni in guadagno chiesta (59,5% contro 60 e 54,9% contro 55,3, con anche le società uscite dalla borsa); nessun ordine d'asta vero è mai stato fatto e 0,06% di scarto per lato azzera il guadagno; attesa onesta 10-15% l'anno a leva 1; il 2025-2026 è stato letto 25 volte dalla famiglia, contano solo le notti dal 24/12/2026 (`paper/LETTURA_NOTTE.md`).
 - **88**: non passa l'esame stretto per lo sconto (0,71); rende poco (+4,4% l'anno sul conto) e nel 2025-2026 ha solo 69 giorni in posizione: il risultato è fragile. Nel 2016-2024 era più debole dal 2021 (0,61).
 - **96**: (revisore, 23 dicembre: numeri veri, la più solida delle quattro, ma decidendo in un altro giorno del mese lo Sharpe medio è 0,64) t 2,90 (soglia 3), 2022 −19,3%; simile alla regola sul VIX e alla 56 (tutte tolgono lo SPY quando la borsa è agitata): aggiunge poco come strategia separata.

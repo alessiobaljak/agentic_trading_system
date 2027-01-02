@@ -40,6 +40,9 @@ Conti giusti. Il vantaggio di A sulle parti uguali viene dalla scelta delle tre 
 (con i valori di allora A fa 20,7% e −19,0%). Le frazioni di azione non si possono ordinare alle aste: servono ordini alle 15:50 e alle 9:35 (20,6% e −18,7%). Il 2025-2026 si apre solo se il proprietario fa un'eccezione.
 * **Apertura del 2025-2026** (31 dicembre 2026, eccezione decisa dal proprietario; `APERTURA_224.md`, in fondo a `RISULTATI_224.md`): A 17,5% l'anno, -15,4% (SPY 13,6%, -18,8%; U 16,5%, -16,1%): passa le tre condizioni. Vantaggio su U di 1 punto, non distinguibile dal caso; nessun revisore sull'apertura.
 
-## Prova 374 (2 gennaio 2027): calcolata, in attesa del revisore
+## Prova 374 (2 gennaio 2027): PASS del revisore, aperta sul 2025-2026 e NON passata
 `REGOLE_374.md`: A fissata = VIX, 20, 35, 88 intere (tetto 1,9, precedenza 88, 35, 20, VIX); B = A più le altre sette nello spazio libero; C = 88, 35, 20 al limite. Solo SPY, QQQ, IEF in A. Versioni di conti insieme con la 374: 35.
-**Esito** (`RISULTATI_374.md`): A passa le tre condizioni (31,2% l'anno contro 14,4%, discesa -24,4% contro -33,7%, 73 mesi su 100, nessun anno in rosso 2016-2024); B e C no o non del tutto. 2000-2015: -62% di discesa e sette anni in rosso. 2025-2026 non aperto.
+**Esito** (`RISULTATI_374.md`): A passa le tre condizioni (31,2% l'anno contro 14,4%, discesa -24,4% contro -33,7%, 73 mesi su 100, nessun anno in rosso 2016-2024); B e C no o non del tutto. 2000-2015: -62% di discesa e sette anni in rosso. **Apertura** (una volta sola): A 15,4% l'anno contro 13,6%, nessun anno in perdita, ma discesa -23,7% contro -18,8%: non passa.
+
+## Apertura del 2025-2026 della 346 (2 gennaio 2027, una volta sola)
+A 24,0% l'anno contro 13,6% dello SPY, discesa -14,4% contro -18,8%, 2025 e 2026 in guadagno, batte le parti uguali vere; **non passa** per lo Sharpe (1,02 contro 1,03 chiesto). Con 0,01% in più sulla notte 18,7% e Sharpe 0,79. Dettagli in fondo a `RISULTATI_346.md`.

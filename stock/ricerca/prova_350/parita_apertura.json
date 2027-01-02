@@ -1,0 +1,29 @@
+{
+ "A": {
+  "giorni": 482,
+  "giorni_salvati": 482,
+  "stessi_giorni": true,
+  "differenza_massima": 1.0234868508263162e-16,
+  "passa": true
+ },
+ "B0": {
+  "giorni": 482,
+  "giorni_salvati": 482,
+  "stessi_giorni": true,
+  "differenza_massima": 1.0234868508263162e-16,
+  "passa": true,
+  "giorno_tolto": {
+   "2026-12-11": 7.521314402857144e-05
+  }
+ },
+ "B1": {
+  "giorni": 482,
+  "giorni_salvati": 482,
+  "stessi_giorni": true,
+  "differenza_massima": 1.0408340855860843e-16,
+  "passa": true,
+  "giorno_tolto": {
+   "2026-12-11": -9.40265597142856e-06
+  }
+ }
+}
