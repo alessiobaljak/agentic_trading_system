@@ -107,5 +107,11 @@ Guadagno atteso = guadagno se riesce × probabilità di passare l'esame. **Sono 
 | 101 | Valute dei paesi indebitati con l'estero | al mese | chi finanzia i debitori; Della Corte, Riddiough, Sarno 2016 | 3%, 0,03 | da scrivere |
 | 102 | Ciclo dell'economia fra paesi | al mese | premio sul ciclo; Colacito, Riddiough, Sarno 2020 | 3%, 0,02 | da scrivere, servono i dati come pubblicati allora |
 | 103 | Prezzi delle esportazioni e valuta del paese | al mese | chi converte i ricavi; studio 551 della Banca dei regolamenti internazionali | 2%, 0,04 | da scrivere |
+| 104 | Somma delle sorprese dei dati economici, otto valute | a settimana | chi aggiorna tardi; Macrosynergy, Brooks 2017 | 1%, 0,05 | prova 61 |
+| 105 | Inflazione diversa dalle attese, la valuta per una settimana | a eventi | chi rinnova le coperture a date fisse; Clarida e Waldman 2007 | da -2% a 4,5%, 0,05 | prova 62 |
+| 106 | Voti a sorpresa nella banca d'Inghilterra, sterlina nei giorni dopo | a eventi | chi guarda solo il tasso; idea nostra dal calendario | 0-1%, 0,03 | da scrivere |
+| 107 | Sorprese dei dati cinesi, dollaro australiano e neozelandese il giorno dopo | a eventi | chi reagisce tardi; idea nostra dal calendario | 0-2%, 0,04 | da scrivere |
+| 108 | Previsto contro dato precedente, posizione prima dell'uscita | a eventi | chi aspetta il dato; idea nostra | 0-1%, 0,03 | da scrivere |
+| 109 | Griglia di ordini di notte su australiano, neozelandese e canadese | in giornata | chi ha fretta di notte; programmi per MetaTrader, nessuna fonte seria | 0-3% con rischio di azzerare il conto, 0,02 | da scrivere, in fondo; controllare i doppioni (griglia, scala, mezza posizione) |
 
 Il numero 46 non si usa: le regole scritte da un cercatore facevano la stessa domanda della 53 (la direzione degli ultimi 12 mesi, coppia per coppia), che la contiene tutta (2 gennaio 2027).
