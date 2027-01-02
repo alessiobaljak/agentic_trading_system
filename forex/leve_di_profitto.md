@@ -120,7 +120,7 @@ Guadagno atteso = guadagno se riesce × probabilità di passare l'esame. **Sono 
 | 114 | Rettangoli di settimane rotti sul giornaliero | ogni giorno | chi si adegua tardi; Brandt | 1-3%, 0,03 | da scrivere, vicina alla prova 15 |
 | 115 | Salto del prezzo al cambio della data di regolamento del mercoledì | a settimana | nessuno di chiaro; idea nostra | sotto le spese, 0,01 | da scrivere, in fondo |
 | 116 | Giorni delle cedole più grosse, si vende la valuta delle società che pagano | a eventi | fondi indice obbligati; Zheng 2023 | 1%, 0,02 | prova 72 |
-| 117 | Chiusure forzate dei risparmiatori giapponesi la mattina di Tokyo dopo un crollo delle coppie con lo yen | a eventi | chi è costretto a chiudere; Banca del Giappone 2016 | 1-3%, 0,05 | da scrivere, vicina alle idee 72 e 112 |
+| 117 | Chiusure forzate dei risparmiatori giapponesi la mattina di Tokyo dopo un crollo delle coppie con lo yen | a eventi | chi è costretto a chiudere; Banca del Giappone 2016 | 1-3%, 0,05 | prova 74 |
 | 118 | Premio pensione svedese a dicembre, corone vendute per fondi esteri | a eventi | fondi pensione obbligati; Nordea 2026 | sotto 1%, 0,02 | da scrivere, in fondo: una volta l'anno |
 | 119 | Cedole e rimborsi del Tesoro americano riportati in yen a metà trimestre | a eventi | investitori giapponesi; commento di Monex | sotto 1%, 0,02 | da scrivere, in fondo: 36 casi |
 | 120 | Rimesse messicane prima della festa della mamma e a dicembre | a eventi | chi manda soldi a casa; idea nostra | sotto 1%, 0,01 | da scrivere, in fondo |
@@ -134,5 +134,9 @@ Guadagno atteso = guadagno se riesce × probabilità di passare l'esame. **Sono 
 | 128 | Liquidità in dollari di banca centrale e Tesoro americani | a settimana | chi la guarda tardi; video e forum | 0-2%, 0,01 | da scrivere, in fondo |
 | 129 | Rischio di guerre al giorno, yen e franco comprati | a eventi | chi deve coprirsi; Caldara e Iacoviello | 0-1%, 0,01 | da scrivere, in fondo |
 | 130 | Ordini in attesa a gradini, dal programma degli autori | in giornata, ordini in attesa | chi ha fretta; Golub, Glattfelder, Olsen 2017 | 1,4%, 0,03 | prova 73 (la 66 aveva due soglie scambiate) |
+| 131 | Settimana salita a strappi si vende, scesa a strappi si compra | a settimana | chi scambia di fretta; Bollerslev, Li, Zhao 2020 (azioni) | 1%, 0,03 | prova 75 |
+| 132 | Premio dei giorni di annuncio americano, valute ad alto interesse comprate | a eventi | chi si copre prima; Savor e Wilson 2013 | 1-2%, 0,05 | da scrivere, vicina alle prove 28, 29 e 64 |
+| 133 | Flussi dei fondi giapponesi verso l'estero, lo yen dopo | a settimana | comprano a rate; Froot e Ramadorai 2005 | 1-3%, 0,03 | da scrivere, con l'idea 79 |
+| 134 | Pendenza della curva dei tassi fra paesi | al mese | chi paga il rischio di durata; Chen e Tsang 2013 | 1-3%, 0,03 | da scrivere, vicina alla prova 7 |
 
 Il numero 46 non si usa: le regole scritte da un cercatore facevano la stessa domanda della 53 (la direzione degli ultimi 12 mesi, coppia per coppia), che la contiene tutta (2 gennaio 2027).
