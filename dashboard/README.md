@@ -44,7 +44,7 @@ controllo in `tests/test_dashboard_agenti.py`.
 operazione aperta al prezzo di adesso, conto del giorno, ultima decisione), Operazioni, Decisioni e Resoconti. Non legge Firebase: legge
 i file che la macchina salva nel repository una volta l'ora (ogni 10 minuti dal 27 novembre al 6 dicembre 2026: ogni commit
 fa partire Vercel, erano troppi) (`trader_ai/avanti/`, da raw.githubusercontent.com) e il prezzo di BTC da
-Binance. `vercel.json` fa saltare la costruzione del sito quando `dashboard/` è uguale all'ultima pubblicazione riuscita (`strumenti/da_pubblicare.sh`).
+Binance. Dal 2 gennaio 2027 le pubblicazioni automatiche sono spente (`vercel.json`): il sito va online ogni due ore, o a comando, con `.github/workflows/pubblica_dashboard.yml` (`REGOLE_COMUNI.md`, sezione 7). `strumenti/da_pubblicare.sh` resta come seconda rete.
 
 **Agenti** (`app/components/agenti/`, dal 30 dicembre 2026, uguale per crypto e azioni: `#crypto/agenti`, `#azioni/agenti`): la mappa di chi lavora e di come si
 passano il lavoro, il ripasso delle ultime 24 ore, la strada di ogni prova, le consegne, i prossimi giri. Si ricostruisce dai titoli dei commit
