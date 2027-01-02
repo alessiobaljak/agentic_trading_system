@@ -106,7 +106,7 @@ Guadagno atteso = guadagno se riesce × probabilità di passare l'esame. **Sono 
 | 100 | Borsa e titoli di un paese emergente anticipano la sua valuta | ogni giorno | chi converte tardi; Phylaktis ed Ehab 2025 | 2%, 0,03 | da scrivere, vicina alle prove 31 e 45 |
 | 101 | Valute dei paesi indebitati con l'estero | al mese | chi finanzia i debitori; Della Corte, Riddiough, Sarno 2016 | 3%, 0,03 | da scrivere |
 | 102 | Ciclo dell'economia fra paesi | al mese | premio sul ciclo; Colacito, Riddiough, Sarno 2020 | 3%, 0,02 | da scrivere, servono i dati come pubblicati allora |
-| 103 | Prezzi delle esportazioni e valuta del paese | al mese | chi converte i ricavi; studio 551 della Banca dei regolamenti internazionali | 2%, 0,04 | da scrivere |
+| 103 | Prezzi delle esportazioni e valuta del paese | al mese | chi converte i ricavi; studio 551 della Banca dei regolamenti internazionali | 2%, 0,04 | prova 79 |
 | 104 | Somma delle sorprese dei dati economici, otto valute | a settimana | chi aggiorna tardi; Macrosynergy, Brooks 2017 | 1%, 0,05 | prova 61 |
 | 105 | Inflazione diversa dalle attese, la valuta per una settimana | a eventi | chi rinnova le coperture a date fisse; Clarida e Waldman 2007 | da -2% a 4,5%, 0,05 | prova 62 |
 | 106 | Voti a sorpresa nella banca d'Inghilterra, sterlina nei giorni dopo | a eventi | chi guarda solo il tasso; idea nostra dal calendario | 0-1%, 0,03 | da scrivere |
@@ -129,7 +129,7 @@ Guadagno atteso = guadagno se riesce × probabilità di passare l'esame. **Sono 
 | 123 | Contro il tono dei giornali su una valuta | a settimana | chi segue le notizie; Filippou, Taylor, Wang 2024 | 3-6%, 0,04 | da scrivere, il sostituto gratuito pesa decine di GB |
 | 124 | Premio per la paura della borsa americana, contro il dollaro | al mese | chi compra assicurazione; Londono e Zhou 2017 | 1-3%, 0,02 | da scrivere |
 | 125 | Tendenza di titoli a dieci anni e borse, seguita sul cambio | al mese | chi si adegua piano; Pitkäjärvi, Suominen, Vaittinen 2020 | 1-3%, 0,02 | da scrivere |
-| 126 | Depositi settimanali alla banca centrale svizzera, franco dopo un intervento | a settimana | chi resta contro la banca centrale; idea nostra | 0-2%, 0,02 | da scrivere |
+| 126 | Depositi settimanali alla banca centrale svizzera, franco dopo un intervento | a settimana | chi resta contro la banca centrale; idea nostra | 0-2%, 0,02 | prova 76 |
 | 127 | Rame e ferro cinesi, poi il dollaro australiano | ogni giorno | chi reagisce tardi; idea nostra | 1%, 0,02 | da scrivere, dati da controllare |
 | 128 | Liquidità in dollari di banca centrale e Tesoro americani | a settimana | chi la guarda tardi; video e forum | 0-2%, 0,01 | da scrivere, in fondo |
 | 129 | Rischio di guerre al giorno, yen e franco comprati | a eventi | chi deve coprirsi; Caldara e Iacoviello | 0-1%, 0,01 | da scrivere, in fondo |
@@ -138,5 +138,9 @@ Guadagno atteso = guadagno se riesce × probabilità di passare l'esame. **Sono 
 | 132 | Premio dei giorni di annuncio americano, valute ad alto interesse comprate | a eventi | chi si copre prima; Savor e Wilson 2013 | 1-2%, 0,05 | da scrivere, vicina alle prove 28, 29 e 64 |
 | 133 | Flussi dei fondi giapponesi verso l'estero, lo yen dopo | a settimana | comprano a rate; Froot e Ramadorai 2005 | 1-3%, 0,03 | da scrivere, con l'idea 79 |
 | 134 | Pendenza della curva dei tassi fra paesi | al mese | chi paga il rischio di durata; Chen e Tsang 2013 | 1-3%, 0,03 | da scrivere, vicina alla prova 7 |
+| 135 | Differenza dei tassi solo nelle settimane pari dopo la riunione americana | a eventi | chi si libera del rischio; Cieslak, Morse, Vissing-Jorgensen 2019 | 1,5%, 0,02 | prova 77 |
+| 136 | Valute che cadono a strappi, comprate | al mese | premio per il crollo; Lemperière e altri, biblioteca di QuantConnect | 1%, 0,01 | da scrivere, in fondo |
+| 137 | Prima di un cambio dei tassi atteso, la valuta della banca | a eventi | chi si adegua a decisione uscita; Borisenko e Pozdeev 2017 | 3-7%, 0,10 | prova 78 (le attese gratuite finiscono ad aprile 2025) |
+| 138 | Volume delle opzioni, poi un movimento contrario | ogni giorno | chi si copre; Czech, Della Corte e altri, Banca d'Inghilterra 2022 | 2-4%, 0,03 | non si può provare: l'archivio pubblico delle opzioni non risponde, costo non verificato |
 
 Il numero 46 non si usa: le regole scritte da un cercatore facevano la stessa domanda della 53 (la direzione degli ultimi 12 mesi, coppia per coppia), che la contiene tutta (2 gennaio 2027).

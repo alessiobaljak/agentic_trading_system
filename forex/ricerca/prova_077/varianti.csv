@@ -1,0 +1,10 @@
+quando_utc,commit,versione,tipo,operazioni,sharpe,rendimento_annuo,t_robusto,probabilita,esito
+2027-01-02 11:20:35,0eebed9d,avvio del calcolo,nota,,,,,,
+2027-01-02 11:23:18,905d1156,A,versione,1148,-0.5153,-0.03776,-1.545,0.0316,"esame intero: no (netto non positivo; anni in perdita 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024; t robusto -1.54 sotto 3; probabilità 0.03 sotto 0,80)"
+2027-01-02 11:23:40,905d1156,B,versione,735,-0.2323,-0.01323,-0.696,0.1559,"esame intero: no (netto non positivo; anni in perdita 2017, 2019, 2020, 2021, 2022; t robusto -0.70 sotto 3; probabilità 0.16 sotto 0,80)"
+2027-01-02 11:23:40,905d1156,fuori,lettura,1141,0.2567,0.01522,0.769,0.7542,"esame intero: no (anni in perdita 2017, 2018, 2022; t robusto 0.77 sotto 3; probabilità 0.75 sotto 0,80)"
+2027-01-02 11:23:40,905d1156,sempre,lettura,35,0.1906,0.01389,0.571,0.6904,"esame intero: no (anni in perdita 2017, 2018, 2020, 2022; t robusto 0.57 sotto 3; probabilità 0.69 sotto 0,80)"
+2027-01-02 11:23:46,905d1156,28 principali e incroci,lettura,2973,-0.5842,-0.01132,-1.653,0.0243,"esame intero: no (netto non positivo; anni in perdita 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024; t robusto -1.65 sotto 3; probabilità 0.02 sotto 0,80)"
+2027-01-02 11:23:46,905d1156,altre 20,lettura,2194,-0.3581,-0.00874,-1.074,0.081,"esame intero: no (netto non positivo; anni in perdita 2017, 2018, 2019, 2020, 2021, 2024; t robusto -1.07 sotto 3; probabilità 0.08 sotto 0,80)"
+2027-01-02 11:23:46,905d1156,tutte le 48,lettura,5167,-0.57,-0.01018,-1.681,0.022,"esame intero: no (netto non positivo; anni in perdita 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024; t robusto -1.68 sotto 3; probabilità 0.02 sotto 0,80)"
+2027-01-02 11:23:46,905d1156,48 coppie da sole (per_coppia.csv),lettura,5167,,,,,0 passano
