@@ -34,4 +34,14 @@ L'esame del forex su tutto il 2016-2024: guadagno netto positivo, nessun anno in
 Stesso programma: guadagno netto positivo, Sharpe almeno la metà di quello del 2021-2024, discesa non oltre 1,5 volte.
 
 ## Ricette congelate
-Le scrive la sessione principale dopo la ricerca, prima del giudizio.
+Congelate il 2 gennaio 2027, prima che qualcuno legga il 2021-2024. Valgono per intero le regole scritte in testa a `ricette.py`, che usa `base.py`, `conto.py` e `coppie_giuste.py`: nessuno di questi file si cambia più. Comando: `FOREX_GIUDIZIO=81 PYTHONPATH=. python3 -m forex.ricerca.prova_081.ricette N`.
+
+1. **Ricetta 1**: blocco mese a leva 4,6 più blocco fra valute a rischio 8% l'anno.
+2. **Ricetta 2**: solo blocco mese a leva 4,6.
+3. **Ricetta 3**: solo blocco fra valute a rischio 15% l'anno.
+
+**Blocco mese.** Ogni giorno alle 16:10 di Londra, a mercato: euro, sterlina e franco contro dollaro, un terzo ciascuna. B = andamento della borsa americana nel mese diviso 1%, tagliato a più o meno 1, fino alla chiusura di ieri. Terzultimo e penultimo giorno lavorativo di Londra del mese: quota più B (borsa salita: si vende il dollaro). Ultimo giorno e primi cinque del mese dopo: quota meno B; dal primo giorno del mese nuovo B è il mese intero appena finito. Gli altri giorni niente. La leva scende in proporzione quando la volatilità annua delle tre valute passa il 6%.
+
+**Blocco fra valute.** Nove principali, senza direzione sul dollaro: contro le posizioni dei fondi, contro la distanza dalle medie di 60 e 130 giorni e di tre anni e contro il movimento proprio di 63 giorni, a favore di chi ha sondaggi economici sopra il previsto, più il modello di solo prezzo riallenato ogni 1, 3 e 6 mesi sul solo passato dal 2015.
+
+Conto: 10.000 $, taglie da 1.000 unità, somma delle quote al massimo 4,6 volte il conto quando si decide. Il numero di ricette contate nell'esame è 3.

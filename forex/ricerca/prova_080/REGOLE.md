@@ -34,4 +34,16 @@ L'esame del forex su tutto il 2016-2024: guadagno netto positivo, nessun anno in
 Stesso programma: guadagno netto positivo, Sharpe almeno la metà di quello del 2021-2024, discesa non oltre 1,5 volte.
 
 ## Ricette congelate
-Le scrive la sessione principale dopo la ricerca, prima del giudizio.
+Congelate il 2 gennaio 2027, prima che qualcuno legga il 2021-2024. Valgono per intero le regole scritte in testa a `ricette.py`, che non usa altri file della cartella e non si cambia più. Comando: `FOREX_GIUDIZIO=80 PYTHONPATH=. python3 -m forex.ricerca.prova_080.ricette N`.
+
+1. **Ricetta 1**: A + B + C nello stesso conto.
+2. **Ricetta 2**: solo A.
+3. **Ricetta 3**: solo B.
+
+Ora di Londra, ordini a mercato, 42 coppie (fuori i tre cambi legati e la lira turca).
+* **A, cambio di Londra**: alle 16:01 si scambia contro il movimento di ogni coppia fra le 15:30 e le 16:00; quanto ne torna indietro si impara ogni 1° gennaio sui giorni dal 16 febbraio 2015, con un punto di partenza di un quinto che pesa 250 giorni. Si chiude alle 9:00 del giorno dopo.
+* **B, fine mese**: se la borsa americana è salita nel mese, alle 16:01 del terzultimo e del penultimo giorno si vendono dollari; alle 16:01 dell'ultimo si gira e si chiude alle 14:50 del primo giorno nuovo. Borsa scesa: il contrario.
+* **C, vigilia della banca centrale americana**: dollari venduti dalle 16:01 del giorno prima alle 18:45 del giorno della riunione.
+* **Quote**: il massimo di attesa meno spese meno rischio; somma delle posizioni fino a 5 volte il conto, nessuna valuta (dollaro escluso) oltre 3.
+
+Il numero di ricette contate nell'esame è 3.

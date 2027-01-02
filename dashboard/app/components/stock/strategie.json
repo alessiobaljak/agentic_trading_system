@@ -17892,7 +17892,7 @@
    "numero": 370,
    "nome": "Una rete che guarda il disegno del grafico e sceglie le azioni",
    "esito": "in corso",
-   "perche": "in calcolo",
+   "perche": "in coda",
    "motivi": [],
    "con_numeri": false,
    "riga_tabella": null,
