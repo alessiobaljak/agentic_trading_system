@@ -1,0 +1,26 @@
+{
+ "scelte": 330,
+ "giri": 200,
+ "sharpe": {
+  "A": 1.2568807958521706,
+  "percentile_scelte": 0.996969696969697,
+  "posto": 1,
+  "mediana_scelte": 0.7517792263264953,
+  "p95_scelte": 1.006177905213554,
+  "percentile_scorri": 1.0,
+  "mediana_scorri": 0.45432611407032625,
+  "p95_scorri": 0.6982100283940618
+ },
+ "annuo": {
+  "A": 0.31158831316876245,
+  "percentile_scelte": 0.9848484848484849,
+  "posto": 5,
+  "mediana_scelte": 0.21193828516451907,
+  "p95_scelte": 0.2735685032105139,
+  "percentile_scorri": 1.0,
+  "mediana_scorri": 0.10441225169997559,
+  "p95_scorri": 0.16838821317442998
+ },
+ "scelte_senza_rossi_dal_2018": 1,
+ "scelte_senza_rossi_e_batte_spy": 1
+}
