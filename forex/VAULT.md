@@ -13,4 +13,6 @@ risultati delle altre, nemmeno di crypto e azioni; vede prima il **2016-2024** (
 
 6. **Senza il PASS del revisore sugli strumenti comuni nessuna prova si apre** (dato il 1° gennaio 2027 al secondo passaggio): il codice controlla `revisioni/2027-01-01-strumenti-comuni.md`.
 
+7. **L'eccezione** (il proprietario, 2 gennaio 2027): se a una prova manca un criterio dell'esame, solo lui può farla aprire, una prova alla volta. Il codice (`vault.eccezione`) vuole la sua risposta con le sue parole in `domande/forex.json`, «eccezione del proprietario» nella riga del registro e il PASS del revisore.
+
 Una cosa non si cancella: chi scrive sa a grandi linee com'è andato il mondo nel 2016-2026. La conferma più pulita resta il paper, sui giorni che nessuno ha visto.

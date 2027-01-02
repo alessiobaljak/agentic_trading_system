@@ -1,27 +1,16 @@
 {
  "nota": "Le domande della sessione «trading forex» per il proprietario, mostrate in dashboard («Domande per te»). Regole in domande/README.md. La tiene la sessione del forex.",
- "aggiornato": "2027-01-01T15:15:17Z",
- "domande": [
+ "aggiornato": "2027-01-02T07:37:29Z",
+ "domande": [],
+ "daFare": [],
+ "risposte": [
   {
    "id": "dollaro-giorno-banca-centrale",
+   "prova": 28,
    "titolo": "Teniamo da parte la strategia sul dollaro, o la proviamo sul 2025-2026?",
-   "del": "2027-01-01",
-   "testo": "Vende dollari il giorno in cui decide la banca centrale americana, 8 volte l'anno. I numeri sono veri, controllati dal revisore, ma non guadagna ogni anno: le mancano due dei quattro criteri dell'esame.",
-   "punti": [
-    "2016-2024: +3,3% l'anno con 3 volte il conto, in perdita il 2018 e il 2021, meno dell'1% ciascuno.",
-    "Tutti gli anni 2000-2024: +2,2% l'anno, 8 anni in perdita su 25 (il 2014 circa −10%), caduta più grande −19%.",
-    "Senza le 5 riunioni migliori, su 25 anni, resta lo 0,9% l'anno.",
-    "Il 2025-2026 ha circa 15 riunioni: poche per decidere, e quegli anni si possono guardare una volta sola."
-   ],
-   "consiglio": "Tenerla da parte, senza aprire il 2025-2026: da sola non guadagna ogni anno. Può servire come compagna quando ci sarà una strategia di base.",
-   "seNo": "Resta da parte e il 2025-2026 resta chiuso.",
-   "opzioni": [
-    "Tienila da parte come possibile compagna",
-    "Apri il 2025-2026 e, se guadagna, mettila nel conto finto"
-   ],
-   "quandoVuoi": true
+   "risposta": "Focalizziamoci sul periodo 2016 e 2024 chi è che ti ha detto di andare così nel passato? Se una strategia sul dollaro è passata perché non hai aperto in automatico per quella il 2025 e 2026, ed hai dovuto chiedere?",
+   "del": "2027-01-02",
+   "fatto": "Gli è stato spiegato che la strategia non era passata del tutto: alla versione con le sole valute che rendono più del dollaro manca un criterio, la forza del risultato. Saputo questo, il 2 gennaio 2027 ha dato due volte il permesso ai comandi che aggiungono e registrano la sua eccezione («Permission granted for this exact command only»), per aprire il 2025-2026 di questa sola prova dopo il via libera del revisore, arrivato lo stesso giorno. Gli anni prima del 2016 non contano più nei giudizi."
   }
- ],
- "daFare": [],
- "risposte": []
+ ]
 }

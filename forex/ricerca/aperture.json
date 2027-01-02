@@ -1,1 +1,8 @@
-{}
+{
+ "28": {
+  "motivo": "versione B, eccezione del proprietario del 2 gennaio 2027: manca solo il t da 3",
+  "revisione": "forex/revisioni/2027-01-02-apertura-028.md",
+  "data": "2027-01-02T07:41:11.242591+00:00",
+  "eccezione": "dollaro-giorno-banca-centrale"
+ }
+}

@@ -40,6 +40,20 @@ def test_periodo_chiuso(tmp_path, monkeypatch):
     assert not V.puo_entrare_nel_paper(1); reg.write_text("| 1 | x | esame intero: passa; 2025-2026: passa |\n"); assert V.puo_entrare_nel_paper(1)
 
 
+def test_eccezione_solo_con_la_risposta_del_proprietario(tmp_path, monkeypatch):
+    """2 gennaio 2027: un criterio mancante lo toglie solo lui, per una prova sola, e il revisore serve lo stesso."""
+    reg, ap, rev, st, dom = (tmp_path / x for x in ("R.md", "a.json", "rev.md", "st.md", "forex.json"))
+    for n, v in (("REGISTRO", reg), ("APERTURE", ap), ("STRUMENTI", st), ("DOMANDE", dom)): monkeypatch.setattr(V, n, v)
+    st.write_text("Verdetto: PASS"); rev.write_text("Verdetto: PASS"); ecc = "| 1 | x | esame intero: no (t); eccezione del proprietario |\n| 2 | x | esame intero: no; eccezione del proprietario |\n"
+    ris = lambda **k: dom.write_text(json.dumps({"risposte": [dict(id="d", prova=1, risposta="apri") | k]}))
+    def no(prova=1, domanda="d"):
+        with pytest.raises(V.PeriodoChiuso): V.segna_apertura(prova, "m", str(rev), domanda)
+    reg.write_text("| 1 | x | esame intero: no (t) |\n"); ris(); no()                      # manca nel registro
+    reg.write_text(ecc); ris(risposta=" "); no(); ris(); no(domanda=None); no(domanda="altra"); no(prova=2)
+    rev.write_text("Verdetto: FAIL"); no(); rev.write_text("Verdetto: PASS"); V.segna_apertura(1, "m", str(rev), "d"); assert V.aperta(1) and not V.puo_entrare_nel_paper(1)
+    reg.write_text(ecc.replace("(t);", "(t); 2025-2026: passa;")); assert V.puo_entrare_nel_paper(1); ris(risposta=""); assert not V.puo_entrare_nel_paper(1)
+
+
 def test_il_periodo_chiuso_non_si_scarica_da_un_programma(monkeypatch):
     def rete(*a, **k): raise AssertionError("ha provato a scaricare")
     monkeypatch.setattr(SC, "_prendi", rete)

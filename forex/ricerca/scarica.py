@@ -127,7 +127,7 @@ def controlla_ora(d: pd.DataFrame) -> None:
     if (fuori >= 10).sum() >= 2 or dom.median() != 17: raise ValueError(f"orologio della fonte cambiato: {(fuori >= 10).sum()} giorni con prezzi a mercato chiuso, la domenica apre di solito alle {dom.median():.0f}")
 
 
-def controlla_completo() -> None:
+def controlla_completo(coppie: list | None = None) -> None:
     """Si ferma se a una coppia manca un pezzo del periodo chiuso."""
     from forex.ricerca.dati import pulisci
     from forex.ricerca.vault import FINE_CHIUSO
@@ -136,24 +136,24 @@ def controlla_completo() -> None:
         g = (d.index + pd.Timedelta(hours=2)).normalize(); g = g[(g <= FINE_CHIUSO) & (g >= pd.Timestamp("2025-01-01"))]
         return pd.Series(1, index=g).groupby(level=0).size()
     attesi = pd.bdate_range("2025-01-01", FINE_CHIUSO); male = {}
-    for c in TUTTE:
+    for c in coppie or TUTTE:
         n = giorni_di(c).reindex(attesi).fillna(0); vuoti = int((n < 60).sum())
         if vuoti > 15 or (n.iloc[-10:] < 60).all(): male[c] = vuoti
     if male: raise ValueError(f"periodo chiuso incompleto, giorni vuoti per coppia: {male}")
 
 
-def chiuso(prova: int) -> None:
-    """Prezzi, tassi e differenze del 2025-2026 per una prova aperta, poi i controlli: orologio della fonte e niente pezzi mancanti."""
+def chiuso(prova: int, solo: list | None = None) -> None:
+    """Prezzi, tassi e differenze del 2025-2026 per una prova aperta, poi i controlli: orologio della fonte e niente pezzi mancanti. solo = le coppie che la prova usa."""
     from forex.ricerca import prepara_tabelle
-    _permesso(2025, prova)
+    _permesso(2025, prova); coppie = solo or TUTTE
     def anno_2026(c):
         minuti(c, 2026, None, prova)
         if not (DATI / "chiuso" / f"{c}_2026.parquet").exists():                 # finché l'anno non è intero la fonte dà un file al mese
             for m in range(1, 11): minuti(c, 2026, m, prova)
     with ThreadPoolExecutor(2) as ex:
-        list(ex.map(lambda c: minuti(c, 2025, None, prova), TUTTE)); list(ex.map(anno_2026, TUTTE)); list(ex.map(lambda l: differenze(*l, prova), mesi_da_misurare(True)))
-    for a in (2025, 2026): controlla_ora(pd.concat([pd.read_parquet(f) for f in sorted((DATI / "chiuso").glob(f"EURUSD_{a}*.parquet"))]))
-    controlla_completo(); prepara_tabelle.tassi(prova); prepara_tabelle.differenze(prova)
+        list(ex.map(lambda c: minuti(c, 2025, None, prova), coppie)); list(ex.map(anno_2026, coppie)); list(ex.map(lambda l: differenze(*l, prova), [l for l in mesi_da_misurare(True) if l[0] in coppie]))
+    for a in (2025, 2026): controlla_ora(pd.concat([pd.read_parquet(f) for f in sorted((DATI / "chiuso").glob(f"{'EURUSD' if 'EURUSD' in coppie else coppie[0]}_{a}*.parquet"))]))
+    controlla_completo(coppie); prepara_tabelle.tassi(prova); prepara_tabelle.differenze(prova)
 
 
 def main(a: list) -> None:
@@ -164,7 +164,7 @@ def main(a: list) -> None:
     if a[0] == "minuti": lavori = [(minuti, c, y) for y in reversed(ANNI) for c in TUTTE]
     elif a[0] == "storia": lavori = [(minuti, c, y) for y in (2015, 2014, 2013) for c in TUTTE]
     elif a[0] == "differenze": lavori = [(differenze, *l) for l in mesi_da_misurare(False)]
-    elif a[0] == "chiuso": chiuso(int(a[1])); print("finito", a); return
+    elif a[0] == "chiuso": chiuso(int(a[1]), a[2:]); print("finito", a); return
     else: raise SystemExit(__doc__)
     with ThreadPoolExecutor(2) as ex: list(ex.map(lambda l: sicuro(*l), lavori))
     print("finito", a, flush=True)

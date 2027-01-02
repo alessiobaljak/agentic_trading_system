@@ -1,0 +1,11 @@
+ora_utc,commit,variante,tipo,stato,sharpe,t_robusto,probabilita,rendimento_annuo,discesa_max,anni_in_perdita,nota
+2027-01-02 07:13:24,aab7bda6,A,versione,calcolata,0.4208,1.6281,0.9475,0.04267,-0.23583,2003 2005 2008 2011 2013 2015,non confermata
+2027-01-02 07:13:26,aab7bda6,accanto_senza_freno,conto accanto,calcolata,0.1867,0.7225,0.7643,0.01712,-0.47211,2006 2008 2011 2013 2015,"informa, non decide"
+2027-01-02 07:13:28,aab7bda6,accanto_margini_doppi,conto accanto,calcolata,0.1875,0.7254,0.7655,0.01507,-0.33168,2003 2005 2008 2011 2013 2014 2015,"informa, non decide"
+2027-01-02 07:13:30,aab7bda6,accanto_spese_non_raddoppiate,conto accanto,calcolata,0.4422,1.711,0.9558,0.04523,-0.22977,2008 2011 2013 2015,"informa, non decide"
+2027-01-02 07:13:31,aab7bda6,accanto_dieci_valute,conto accanto,errore,,,,,,,AssertionError()
+2027-01-02 07:13:54,aab7bda6,A,versione,calcolata,0.4208,1.6281,0.9475,0.04267,-0.23583,2003 2005 2008 2011 2013 2015,non confermata
+2027-01-02 07:13:56,aab7bda6,accanto_senza_freno,conto accanto,calcolata,0.1867,0.7225,0.7643,0.01712,-0.47211,2006 2008 2011 2013 2015,"informa, non decide"
+2027-01-02 07:13:58,aab7bda6,accanto_margini_doppi,conto accanto,calcolata,0.1875,0.7254,0.7655,0.01507,-0.33168,2003 2005 2008 2011 2013 2014 2015,"informa, non decide"
+2027-01-02 07:13:59,aab7bda6,accanto_spese_non_raddoppiate,conto accanto,calcolata,0.4422,1.711,0.9558,0.04523,-0.22977,2008 2011 2013 2015,"informa, non decide"
+2027-01-02 07:14:01,aab7bda6,accanto_dieci_valute,conto accanto,calcolata,0.4296,1.662,0.9505,0.03634,-0.18656,2003 2008 2010 2011 2013 2015,"informa, non decide"

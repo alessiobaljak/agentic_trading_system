@@ -1,7 +1,7 @@
 """Prova 042: diagnosi dei prezzi d'acquisto e di vendita negli archivi degli scambi (solo differenze, nessun rendimento).
 
   python3 -m forex.ricerca.prova_042.diagnosi_differenze
-Le tabelle in diagnosi_assoluta/ sono una PROPOSTA da approvare (larghezza senza segno): nessun calcolo della prova le usa.
+Fatta prima della correzione dello strumento comune; le tabelle in diagnosi_assoluta/ servono solo al confronto, il calcolo usa differenze/.
 Gli archivi grezzi restano in memoria.
 """
 from concurrent.futures import ThreadPoolExecutor

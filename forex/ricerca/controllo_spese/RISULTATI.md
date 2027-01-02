@@ -32,5 +32,7 @@ Scadenze giapponesi, dollaro contro yen, 5 volte il conto, 2016-2024:
 
 La prima riga differisce di poco dal registro (+1,43% e +4,25%) perché la differenza misurata del 2020 è stata corretta dopo la prova 1 (revisione del 1° gennaio). La versione che si giudicava era la A: **resta bocciata**. La B è stata notata dopo: per questo va prima alla verifica su anni mai visti (prova 42, 2000-2015), con i criteri già scritti.
 
+**Esito della verifica (prova 42): non confermata.** Sul 2000-2015 la spinta prima delle spese c'era, ma ha 16 anni in perdita su 16 con le spese di allora, 6 su 16 con quelle di oggi, e nel 2014-2015 quasi sparisce.
+
 ## Cosa non è verificato
 Lo scarto vero degli ordini; la differenza media di Dukascopy contro quella di HistData; se lo scarto è zero a queste ore. Si misurano con ordini veri o nel paper.
