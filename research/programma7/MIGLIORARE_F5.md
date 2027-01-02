@@ -185,3 +185,8 @@ Script `research/miglioramenti/misure_f5/dati_freschi.py` (elenco in `dati_fresc
   (secondo demo, conto vero). Correzione proposta (percorso degli ordini: sessione principale e live-path-reviewer): richiesta fallita = segnale mancante e moneta
   contata fra le «mancanti» (o ribilancio rimandato se è una moneta già in portafoglio).
 * Limite: si vede solo quello che è finito nei registri richiesti; le prime settimane al 300% e un guasto lungo della macchina non ci sono mai stati.
+
+### La leva che cresce da sola dentro la settimana: prova 381, regole scritte (2 gennaio 2027, giro delle 08:20)
+Fatto di partenza: F5 al 300% arriva a posizioni per 7,19 volte il conto, 53 ore oltre 5 volte (`audits/repro/lordo_soglie_2027-01-01.txt`). Regole in `research/programma7/TRECENTOTTANTUNESIMA.md`
+(A limite a 4/3 del nominale tutto in proporzione, B prima il lato più grosso, C ogni giorno solo in giù; basi F5 e F5TB, 300% e 200%). Nessun calcolo. Prova non vergine (357, 287): scritto nel file.
+Da committare e far verificare prima del calcolo.

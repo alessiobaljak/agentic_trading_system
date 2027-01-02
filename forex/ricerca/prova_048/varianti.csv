@@ -1,0 +1,4 @@
+ora_utc,versione,stato,gruppo,operazioni,rendimento_annuo,sharpe,t_robusto,probabilita,discesa,esame
+2027-01-02 08:28,A,eseguita,28,6606,-0.077752,-4.7418,-13.5975,0.0000,-0.517712,"esame intero: no (netto non positivo; anni in perdita 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024; t robusto -13.60 sotto 3; probabilità 0.00 sotto 0,80)"
+2027-01-02 08:28,B,eseguita,28,6224,-0.072518,-4.8422,-14.4738,0.0000,-0.493269,"esame intero: no (netto non positivo; anni in perdita 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024; t robusto -14.47 sotto 3; probabilità 0.00 sotto 0,80)"
+2027-01-02 08:28,C,eseguita,28,5368,-0.055100,-4.0495,-12.1381,0.0000,-0.400993,"esame intero: no (netto non positivo; anni in perdita 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024; t robusto -12.14 sotto 3; probabilità 0.00 sotto 0,80)"

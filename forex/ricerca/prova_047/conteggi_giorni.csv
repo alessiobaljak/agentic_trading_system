@@ -1,0 +1,5593 @@
+versione,coppia,anno,stato,n
+A,AUDCAD,2022,operazione,181
+A,AUDCAD,2021,operazione,176
+A,AUDCAD,2018,operazione,169
+A,AUDCAD,2020,operazione,169
+A,AUDCAD,2016,operazione,160
+A,AUDCAD,2017,operazione,154
+A,AUDCAD,2019,operazione,154
+A,AUDCAD,2023,operazione,150
+A,AUDCAD,2024,operazione,127
+B,AUDCAD,2021,notte non stretta,113
+C,AUDCAD,2021,notte non stretta,113
+B,AUDCAD,2023,operazione,111
+B,AUDCAD,2018,notte non stretta,110
+C,AUDCAD,2018,notte non stretta,110
+B,AUDCAD,2022,notte non stretta,109
+C,AUDCAD,2022,notte non stretta,109
+B,AUDCAD,2016,operazione,108
+B,AUDCAD,2019,operazione,107
+B,AUDCAD,2021,operazione,107
+B,AUDCAD,2020,notte non stretta,105
+C,AUDCAD,2020,notte non stretta,105
+B,AUDCAD,2018,operazione,102
+B,AUDCAD,2017,operazione,101
+B,AUDCAD,2022,operazione,101
+A,AUDCAD,2024,nessuna rottura,98
+C,AUDCAD,2016,operazione,94
+B,AUDCAD,2020,operazione,94
+B,AUDCAD,2024,notte non stretta,94
+C,AUDCAD,2024,notte non stretta,94
+C,AUDCAD,2023,operazione,91
+B,AUDCAD,2017,notte non stretta,90
+C,AUDCAD,2017,notte non stretta,90
+B,AUDCAD,2019,notte non stretta,90
+C,AUDCAD,2019,notte non stretta,90
+C,AUDCAD,2021,operazione,90
+C,AUDCAD,2019,operazione,89
+B,AUDCAD,2016,notte non stretta,88
+C,AUDCAD,2016,notte non stretta,88
+C,AUDCAD,2017,operazione,87
+B,AUDCAD,2024,operazione,85
+C,AUDCAD,2022,operazione,84
+C,AUDCAD,2018,operazione,83
+B,AUDCAD,2023,notte non stretta,82
+C,AUDCAD,2023,notte non stretta,82
+C,AUDCAD,2020,operazione,77
+A,AUDCAD,2019,nessuna rottura,72
+C,AUDCAD,2024,operazione,72
+A,AUDCAD,2023,nessuna rottura,71
+A,AUDCAD,2017,nessuna rottura,69
+A,AUDCAD,2021,nessuna rottura,66
+A,AUDCAD,2018,nessuna rottura,62
+A,AUDCAD,2020,nessuna rottura,62
+C,AUDCAD,2024,nessuna rottura,59
+A,AUDCAD,2016,nessuna rottura,58
+A,AUDCAD,2022,nessuna rottura,53
+C,AUDCAD,2020,nessuna rottura,49
+C,AUDCAD,2019,nessuna rottura,47
+C,AUDCAD,2023,nessuna rottura,47
+C,AUDCAD,2017,nessuna rottura,46
+B,AUDCAD,2024,nessuna rottura,46
+C,AUDCAD,2022,nessuna rottura,41
+C,AUDCAD,2021,nessuna rottura,39
+C,AUDCAD,2018,nessuna rottura,38
+C,AUDCAD,2016,nessuna rottura,36
+A,AUDCAD,2023,filtro di base,36
+B,AUDCAD,2023,filtro di base,36
+C,AUDCAD,2023,filtro di base,36
+A,AUDCAD,2017,filtro di base,35
+B,AUDCAD,2017,filtro di base,35
+C,AUDCAD,2017,filtro di base,35
+A,AUDCAD,2024,filtro di base,35
+B,AUDCAD,2024,filtro di base,35
+C,AUDCAD,2024,filtro di base,35
+B,AUDCAD,2017,nessuna rottura,32
+A,AUDCAD,2019,filtro di base,32
+B,AUDCAD,2019,filtro di base,32
+C,AUDCAD,2019,filtro di base,32
+B,AUDCAD,2020,nessuna rottura,32
+B,AUDCAD,2019,nessuna rottura,29
+A,AUDCAD,2020,filtro di base,29
+B,AUDCAD,2020,filtro di base,29
+C,AUDCAD,2020,filtro di base,29
+B,AUDCAD,2023,nessuna rottura,29
+A,AUDCAD,2018,filtro di base,28
+B,AUDCAD,2018,filtro di base,28
+C,AUDCAD,2018,filtro di base,28
+A,AUDCAD,2022,filtro di base,26
+B,AUDCAD,2022,filtro di base,26
+C,AUDCAD,2022,filtro di base,26
+B,AUDCAD,2022,nessuna rottura,24
+B,AUDCAD,2016,nessuna rottura,22
+A,AUDCAD,2016,filtro di base,22
+B,AUDCAD,2016,filtro di base,22
+C,AUDCAD,2016,filtro di base,22
+B,AUDCAD,2021,nessuna rottura,22
+A,AUDCAD,2016,ampiezza non calcolabile,20
+B,AUDCAD,2016,ampiezza non calcolabile,20
+C,AUDCAD,2016,ampiezza non calcolabile,20
+B,AUDCAD,2018,nessuna rottura,19
+A,AUDCAD,2021,filtro di base,17
+B,AUDCAD,2021,filtro di base,17
+C,AUDCAD,2021,filtro di base,17
+C,AUDCAD,2023,buco all'entrata,2
+A,AUDCAD,2017,notte incompleta,1
+B,AUDCAD,2017,notte incompleta,1
+C,AUDCAD,2017,notte incompleta,1
+A,AUDCAD,2019,notte incompleta,1
+B,AUDCAD,2019,notte incompleta,1
+C,AUDCAD,2019,notte incompleta,1
+A,AUDCAD,2021,notte incompleta,1
+B,AUDCAD,2021,notte incompleta,1
+C,AUDCAD,2021,notte incompleta,1
+A,AUDCAD,2023,buco all'entrata,1
+A,AUDCAD,2023,notte incompleta,1
+B,AUDCAD,2023,notte incompleta,1
+C,AUDCAD,2023,notte incompleta,1
+A,AUDCHF,2021,operazione,197
+A,AUDCHF,2017,operazione,191
+A,AUDCHF,2022,operazione,183
+A,AUDCHF,2020,operazione,180
+A,AUDCHF,2016,operazione,177
+A,AUDCHF,2018,operazione,176
+A,AUDCHF,2024,operazione,167
+A,AUDCHF,2023,operazione,166
+A,AUDCHF,2019,operazione,163
+B,AUDCHF,2021,operazione,123
+B,AUDCHF,2017,operazione,119
+B,AUDCHF,2016,operazione,115
+B,AUDCHF,2022,operazione,115
+B,AUDCHF,2018,operazione,113
+C,AUDCHF,2021,operazione,112
+B,AUDCHF,2020,operazione,110
+B,AUDCHF,2023,operazione,110
+B,AUDCHF,2024,notte non stretta,110
+C,AUDCHF,2024,notte non stretta,110
+B,AUDCHF,2019,operazione,109
+C,AUDCHF,2017,operazione,104
+C,AUDCHF,2022,operazione,101
+B,AUDCHF,2024,operazione,101
+C,AUDCHF,2016,operazione,100
+C,AUDCHF,2020,operazione,100
+C,AUDCHF,2018,operazione,99
+B,AUDCHF,2021,notte non stretta,98
+C,AUDCHF,2021,notte non stretta,98
+B,AUDCHF,2022,notte non stretta,98
+C,AUDCHF,2022,notte non stretta,98
+B,AUDCHF,2018,notte non stretta,97
+C,AUDCHF,2018,notte non stretta,97
+B,AUDCHF,2017,notte non stretta,96
+C,AUDCHF,2017,notte non stretta,96
+C,AUDCHF,2019,operazione,95
+C,AUDCHF,2023,operazione,94
+B,AUDCHF,2020,notte non stretta,93
+C,AUDCHF,2020,notte non stretta,93
+B,AUDCHF,2023,notte non stretta,92
+C,AUDCHF,2023,notte non stretta,92
+B,AUDCHF,2016,notte non stretta,85
+C,AUDCHF,2016,notte non stretta,85
+B,AUDCHF,2019,notte non stretta,85
+C,AUDCHF,2019,notte non stretta,85
+C,AUDCHF,2024,operazione,85
+A,AUDCHF,2024,nessuna rottura,67
+A,AUDCHF,2019,nessuna rottura,57
+A,AUDCHF,2023,nessuna rottura,57
+A,AUDCHF,2018,nessuna rottura,50
+A,AUDCHF,2022,nessuna rottura,49
+A,AUDCHF,2020,nessuna rottura,47
+A,AUDCHF,2016,nessuna rottura,42
+C,AUDCHF,2019,nessuna rottura,40
+C,AUDCHF,2024,nessuna rottura,39
+A,AUDCHF,2019,filtro di base,38
+B,AUDCHF,2019,filtro di base,38
+C,AUDCHF,2019,filtro di base,38
+C,AUDCHF,2023,nessuna rottura,38
+A,AUDCHF,2017,nessuna rottura,37
+A,AUDCHF,2021,nessuna rottura,36
+C,AUDCHF,2016,nessuna rottura,34
+A,AUDCHF,2023,filtro di base,34
+B,AUDCHF,2023,filtro di base,34
+C,AUDCHF,2023,filtro di base,34
+A,AUDCHF,2018,filtro di base,33
+B,AUDCHF,2018,filtro di base,33
+C,AUDCHF,2018,filtro di base,33
+A,AUDCHF,2020,filtro di base,33
+B,AUDCHF,2020,filtro di base,33
+C,AUDCHF,2020,filtro di base,33
+C,AUDCHF,2020,nessuna rottura,33
+C,AUDCHF,2022,nessuna rottura,33
+A,AUDCHF,2017,filtro di base,30
+B,AUDCHF,2017,filtro di base,30
+C,AUDCHF,2017,filtro di base,30
+C,AUDCHF,2018,nessuna rottura,30
+C,AUDCHF,2017,nessuna rottura,28
+A,AUDCHF,2022,filtro di base,28
+B,AUDCHF,2022,filtro di base,28
+C,AUDCHF,2022,filtro di base,28
+A,AUDCHF,2021,filtro di base,27
+B,AUDCHF,2021,filtro di base,27
+C,AUDCHF,2021,filtro di base,27
+B,AUDCHF,2019,nessuna rottura,26
+A,AUDCHF,2024,filtro di base,26
+B,AUDCHF,2024,filtro di base,26
+C,AUDCHF,2024,filtro di base,26
+B,AUDCHF,2020,nessuna rottura,24
+C,AUDCHF,2021,nessuna rottura,23
+B,AUDCHF,2024,nessuna rottura,23
+A,AUDCHF,2016,filtro di base,21
+B,AUDCHF,2016,filtro di base,21
+C,AUDCHF,2016,filtro di base,21
+B,AUDCHF,2023,nessuna rottura,21
+A,AUDCHF,2016,ampiezza non calcolabile,20
+B,AUDCHF,2016,ampiezza non calcolabile,20
+C,AUDCHF,2016,ampiezza non calcolabile,20
+B,AUDCHF,2016,nessuna rottura,19
+B,AUDCHF,2022,nessuna rottura,19
+B,AUDCHF,2018,nessuna rottura,16
+B,AUDCHF,2017,nessuna rottura,13
+B,AUDCHF,2021,nessuna rottura,12
+A,AUDCHF,2017,notte incompleta,1
+B,AUDCHF,2017,notte incompleta,1
+C,AUDCHF,2017,notte incompleta,1
+A,AUDCHF,2019,notte incompleta,1
+B,AUDCHF,2019,notte incompleta,1
+C,AUDCHF,2019,notte incompleta,1
+C,AUDCHF,2020,buco all'entrata,1
+A,AUDCHF,2023,buco all'entrata,1
+B,AUDCHF,2023,buco all'entrata,1
+A,AUDCHF,2023,notte incompleta,1
+B,AUDCHF,2023,notte incompleta,1
+C,AUDCHF,2023,notte incompleta,1
+A,AUDJPY,2021,operazione,150
+A,AUDJPY,2017,operazione,147
+A,AUDJPY,2020,operazione,142
+A,AUDJPY,2022,operazione,141
+A,AUDJPY,2018,operazione,135
+A,AUDJPY,2023,operazione,128
+A,AUDJPY,2016,operazione,124
+A,AUDJPY,2019,operazione,119
+A,AUDJPY,2024,operazione,117
+B,AUDJPY,2017,operazione,99
+B,AUDJPY,2021,operazione,97
+A,AUDJPY,2019,nessuna rottura,95
+B,AUDJPY,2020,notte non stretta,95
+C,AUDJPY,2020,notte non stretta,95
+B,AUDJPY,2021,notte non stretta,95
+C,AUDJPY,2021,notte non stretta,95
+B,AUDJPY,2022,operazione,92
+B,AUDJPY,2023,operazione,92
+C,AUDJPY,2017,operazione,90
+B,AUDJPY,2017,notte non stretta,87
+C,AUDJPY,2017,notte non stretta,87
+B,AUDJPY,2018,operazione,87
+A,AUDJPY,2024,nessuna rottura,87
+B,AUDJPY,2020,operazione,86
+B,AUDJPY,2022,notte non stretta,84
+C,AUDJPY,2022,notte non stretta,84
+C,AUDJPY,2022,operazione,83
+B,AUDJPY,2018,notte non stretta,81
+C,AUDJPY,2018,notte non stretta,81
+C,AUDJPY,2021,operazione,80
+B,AUDJPY,2024,operazione,80
+B,AUDJPY,2016,operazione,79
+B,AUDJPY,2019,operazione,79
+B,AUDJPY,2019,notte non stretta,79
+C,AUDJPY,2019,notte non stretta,79
+A,AUDJPY,2016,nessuna rottura,77
+A,AUDJPY,2020,nessuna rottura,77
+C,AUDJPY,2020,operazione,77
+A,AUDJPY,2023,nessuna rottura,77
+B,AUDJPY,2016,notte non stretta,76
+C,AUDJPY,2016,notte non stretta,76
+A,AUDJPY,2022,nessuna rottura,76
+B,AUDJPY,2023,notte non stretta,76
+C,AUDJPY,2023,notte non stretta,76
+C,AUDJPY,2023,operazione,74
+B,AUDJPY,2024,notte non stretta,74
+C,AUDJPY,2024,notte non stretta,74
+A,AUDJPY,2017,nessuna rottura,73
+C,AUDJPY,2018,operazione,73
+A,AUDJPY,2018,nessuna rottura,73
+C,AUDJPY,2019,nessuna rottura,73
+A,AUDJPY,2021,nessuna rottura,72
+C,AUDJPY,2024,operazione,68
+C,AUDJPY,2016,operazione,67
+C,AUDJPY,2019,operazione,62
+C,AUDJPY,2024,nessuna rottura,62
+C,AUDJPY,2016,nessuna rottura,58
+B,AUDJPY,2019,nessuna rottura,56
+A,AUDJPY,2024,filtro di base,56
+B,AUDJPY,2024,filtro di base,56
+C,AUDJPY,2024,filtro di base,56
+C,AUDJPY,2018,nessuna rottura,54
+C,AUDJPY,2023,nessuna rottura,53
+A,AUDJPY,2023,filtro di base,52
+B,AUDJPY,2023,filtro di base,52
+C,AUDJPY,2023,filtro di base,52
+A,AUDJPY,2018,filtro di base,51
+B,AUDJPY,2018,filtro di base,51
+C,AUDJPY,2018,filtro di base,51
+C,AUDJPY,2022,nessuna rottura,50
+B,AUDJPY,2024,nessuna rottura,50
+C,AUDJPY,2020,nessuna rottura,47
+C,AUDJPY,2021,nessuna rottura,47
+B,AUDJPY,2016,nessuna rottura,46
+A,AUDJPY,2019,filtro di base,45
+B,AUDJPY,2019,filtro di base,45
+C,AUDJPY,2019,filtro di base,45
+C,AUDJPY,2017,nessuna rottura,43
+A,AUDJPY,2022,filtro di base,43
+B,AUDJPY,2022,filtro di base,43
+C,AUDJPY,2022,filtro di base,43
+A,AUDJPY,2020,filtro di base,41
+B,AUDJPY,2020,filtro di base,41
+C,AUDJPY,2020,filtro di base,41
+B,AUDJPY,2022,nessuna rottura,41
+B,AUDJPY,2018,nessuna rottura,40
+A,AUDJPY,2016,filtro di base,39
+B,AUDJPY,2016,filtro di base,39
+C,AUDJPY,2016,filtro di base,39
+A,AUDJPY,2017,filtro di base,38
+B,AUDJPY,2017,filtro di base,38
+C,AUDJPY,2017,filtro di base,38
+B,AUDJPY,2020,nessuna rottura,38
+A,AUDJPY,2021,filtro di base,38
+B,AUDJPY,2021,filtro di base,38
+C,AUDJPY,2021,filtro di base,38
+B,AUDJPY,2023,nessuna rottura,37
+B,AUDJPY,2017,nessuna rottura,34
+B,AUDJPY,2021,nessuna rottura,30
+A,AUDJPY,2016,ampiezza non calcolabile,20
+B,AUDJPY,2016,ampiezza non calcolabile,20
+C,AUDJPY,2016,ampiezza non calcolabile,20
+C,AUDJPY,2023,buco all'entrata,3
+A,AUDJPY,2017,notte incompleta,1
+B,AUDJPY,2017,notte incompleta,1
+C,AUDJPY,2017,notte incompleta,1
+A,AUDJPY,2023,notte incompleta,1
+B,AUDJPY,2023,notte incompleta,1
+C,AUDJPY,2023,notte incompleta,1
+A,AUDJPY,2023,buco all'entrata,1
+B,AUDJPY,2023,buco all'entrata,1
+A,AUDNZD,2021,operazione,161
+A,AUDNZD,2022,operazione,158
+A,AUDNZD,2020,operazione,149
+A,AUDNZD,2023,operazione,149
+A,AUDNZD,2019,operazione,142
+A,AUDNZD,2018,operazione,138
+A,AUDNZD,2024,operazione,137
+A,AUDNZD,2017,operazione,121
+A,AUDNZD,2016,operazione,111
+B,AUDNZD,2020,operazione,102
+B,AUDNZD,2021,operazione,99
+B,AUDNZD,2022,notte non stretta,99
+C,AUDNZD,2022,notte non stretta,99
+B,AUDNZD,2021,notte non stretta,98
+C,AUDNZD,2021,notte non stretta,98
+B,AUDNZD,2024,operazione,96
+B,AUDNZD,2022,operazione,95
+B,AUDNZD,2019,operazione,94
+B,AUDNZD,2023,operazione,94
+B,AUDNZD,2017,operazione,91
+B,AUDNZD,2023,notte non stretta,90
+C,AUDNZD,2023,notte non stretta,90
+C,AUDNZD,2020,operazione,88
+B,AUDNZD,2020,notte non stretta,87
+C,AUDNZD,2020,notte non stretta,87
+B,AUDNZD,2024,notte non stretta,86
+C,AUDNZD,2024,notte non stretta,86
+B,AUDNZD,2018,operazione,85
+B,AUDNZD,2019,notte non stretta,84
+C,AUDNZD,2019,notte non stretta,84
+B,AUDNZD,2018,notte non stretta,83
+C,AUDNZD,2018,notte non stretta,83
+C,AUDNZD,2021,operazione,82
+C,AUDNZD,2019,operazione,81
+A,AUDNZD,2024,nessuna rottura,81
+C,AUDNZD,2017,operazione,80
+A,AUDNZD,2016,nessuna rottura,79
+A,AUDNZD,2017,nessuna rottura,79
+C,AUDNZD,2024,operazione,79
+B,AUDNZD,2016,operazione,77
+C,AUDNZD,2022,operazione,76
+C,AUDNZD,2023,operazione,76
+A,AUDNZD,2018,nessuna rottura,73
+A,AUDNZD,2023,nessuna rottura,71
+B,AUDNZD,2017,notte non stretta,70
+C,AUDNZD,2017,notte non stretta,70
+A,AUDNZD,2019,nessuna rottura,70
+C,AUDNZD,2016,operazione,68
+C,AUDNZD,2018,operazione,68
+A,AUDNZD,2020,nessuna rottura,66
+A,AUDNZD,2021,nessuna rottura,66
+A,AUDNZD,2022,nessuna rottura,65
+B,AUDNZD,2016,notte non stretta,63
+C,AUDNZD,2016,notte non stretta,63
+C,AUDNZD,2018,nessuna rottura,60
+C,AUDNZD,2016,nessuna rottura,59
+A,AUDNZD,2017,filtro di base,58
+B,AUDNZD,2017,filtro di base,58
+C,AUDNZD,2017,filtro di base,58
+C,AUDNZD,2024,nessuna rottura,53
+C,AUDNZD,2023,nessuna rottura,51
+B,AUDNZD,2016,nessuna rottura,50
+A,AUDNZD,2016,filtro di base,50
+B,AUDNZD,2016,filtro di base,50
+C,AUDNZD,2016,filtro di base,50
+C,AUDNZD,2017,nessuna rottura,50
+A,AUDNZD,2018,filtro di base,48
+B,AUDNZD,2018,filtro di base,48
+C,AUDNZD,2018,filtro di base,48
+C,AUDNZD,2022,nessuna rottura,48
+C,AUDNZD,2019,nessuna rottura,47
+C,AUDNZD,2021,nessuna rottura,47
+A,AUDNZD,2019,filtro di base,46
+B,AUDNZD,2019,filtro di base,46
+C,AUDNZD,2019,filtro di base,46
+A,AUDNZD,2020,filtro di base,45
+B,AUDNZD,2020,filtro di base,45
+C,AUDNZD,2020,filtro di base,45
+B,AUDNZD,2018,nessuna rottura,43
+A,AUDNZD,2024,filtro di base,42
+B,AUDNZD,2024,filtro di base,42
+C,AUDNZD,2024,filtro di base,42
+C,AUDNZD,2020,nessuna rottura,40
+B,AUDNZD,2017,nessuna rottura,39
+A,AUDNZD,2022,filtro di base,37
+B,AUDNZD,2022,filtro di base,37
+C,AUDNZD,2022,filtro di base,37
+A,AUDNZD,2023,filtro di base,36
+B,AUDNZD,2023,filtro di base,36
+C,AUDNZD,2023,filtro di base,36
+B,AUDNZD,2023,nessuna rottura,36
+B,AUDNZD,2024,nessuna rottura,36
+B,AUDNZD,2019,nessuna rottura,34
+A,AUDNZD,2021,filtro di base,32
+B,AUDNZD,2021,filtro di base,32
+C,AUDNZD,2021,filtro di base,32
+B,AUDNZD,2021,nessuna rottura,30
+B,AUDNZD,2022,nessuna rottura,29
+B,AUDNZD,2020,nessuna rottura,26
+A,AUDNZD,2016,ampiezza non calcolabile,20
+B,AUDNZD,2016,ampiezza non calcolabile,20
+C,AUDNZD,2016,ampiezza non calcolabile,20
+C,AUDNZD,2023,buco all'entrata,4
+A,AUDNZD,2023,notte incompleta,2
+B,AUDNZD,2023,notte incompleta,2
+C,AUDNZD,2023,notte incompleta,2
+A,AUDNZD,2017,notte incompleta,1
+B,AUDNZD,2017,notte incompleta,1
+C,AUDNZD,2017,notte incompleta,1
+A,AUDNZD,2019,notte incompleta,1
+B,AUDNZD,2019,notte incompleta,1
+C,AUDNZD,2019,notte incompleta,1
+A,AUDNZD,2021,notte incompleta,1
+B,AUDNZD,2021,notte incompleta,1
+C,AUDNZD,2021,notte incompleta,1
+A,AUDNZD,2023,buco all'entrata,1
+B,AUDNZD,2023,buco all'entrata,1
+A,AUDUSD,2021,operazione,171
+A,AUDUSD,2022,operazione,165
+A,AUDUSD,2018,operazione,160
+A,AUDUSD,2020,operazione,156
+A,AUDUSD,2017,operazione,155
+A,AUDUSD,2016,operazione,152
+A,AUDUSD,2023,operazione,147
+A,AUDUSD,2024,operazione,147
+A,AUDUSD,2019,operazione,143
+B,AUDUSD,2022,notte non stretta,118
+C,AUDUSD,2022,notte non stretta,118
+B,AUDUSD,2018,operazione,106
+B,AUDUSD,2021,notte non stretta,105
+C,AUDUSD,2021,notte non stretta,105
+B,AUDUSD,2021,operazione,104
+B,AUDUSD,2016,operazione,101
+B,AUDUSD,2020,notte non stretta,100
+C,AUDUSD,2020,notte non stretta,100
+B,AUDUSD,2017,operazione,99
+B,AUDUSD,2023,operazione,98
+B,AUDUSD,2019,notte non stretta,96
+C,AUDUSD,2019,notte non stretta,96
+B,AUDUSD,2024,notte non stretta,96
+C,AUDUSD,2024,notte non stretta,96
+B,AUDUSD,2020,operazione,94
+B,AUDUSD,2024,operazione,94
+B,AUDUSD,2017,notte non stretta,92
+C,AUDUSD,2017,notte non stretta,92
+B,AUDUSD,2022,operazione,92
+B,AUDUSD,2019,operazione,90
+C,AUDUSD,2021,operazione,90
+C,AUDUSD,2016,operazione,89
+C,AUDUSD,2017,operazione,88
+B,AUDUSD,2018,notte non stretta,88
+C,AUDUSD,2018,notte non stretta,88
+C,AUDUSD,2018,operazione,87
+A,AUDUSD,2024,nessuna rottura,80
+C,AUDUSD,2020,operazione,79
+B,AUDUSD,2023,notte non stretta,79
+C,AUDUSD,2023,notte non stretta,79
+A,AUDUSD,2019,nessuna rottura,78
+C,AUDUSD,2022,operazione,78
+C,AUDUSD,2023,operazione,77
+C,AUDUSD,2019,operazione,76
+C,AUDUSD,2024,operazione,76
+B,AUDUSD,2016,notte non stretta,74
+C,AUDUSD,2016,notte non stretta,74
+A,AUDUSD,2022,nessuna rottura,70
+A,AUDUSD,2023,nessuna rottura,69
+A,AUDUSD,2020,nessuna rottura,67
+A,AUDUSD,2017,nessuna rottura,65
+A,AUDUSD,2021,nessuna rottura,65
+A,AUDUSD,2016,nessuna rottura,62
+A,AUDUSD,2018,nessuna rottura,59
+C,AUDUSD,2023,nessuna rottura,58
+C,AUDUSD,2024,nessuna rottura,55
+C,AUDUSD,2016,nessuna rottura,51
+C,AUDUSD,2019,nessuna rottura,49
+C,AUDUSD,2018,nessuna rottura,44
+C,AUDUSD,2020,nessuna rottura,44
+A,AUDUSD,2023,filtro di base,42
+B,AUDUSD,2023,filtro di base,42
+C,AUDUSD,2023,filtro di base,42
+C,AUDUSD,2021,nessuna rottura,41
+C,AUDUSD,2017,nessuna rottura,40
+A,AUDUSD,2018,filtro di base,40
+B,AUDUSD,2018,filtro di base,40
+C,AUDUSD,2018,filtro di base,40
+B,AUDUSD,2016,nessuna rottura,39
+C,AUDUSD,2022,nessuna rottura,39
+B,AUDUSD,2023,nessuna rottura,39
+A,AUDUSD,2017,filtro di base,38
+B,AUDUSD,2017,filtro di base,38
+C,AUDUSD,2017,filtro di base,38
+A,AUDUSD,2019,filtro di base,37
+B,AUDUSD,2019,filtro di base,37
+C,AUDUSD,2019,filtro di base,37
+A,AUDUSD,2020,filtro di base,37
+B,AUDUSD,2020,filtro di base,37
+C,AUDUSD,2020,filtro di base,37
+B,AUDUSD,2024,nessuna rottura,37
+B,AUDUSD,2019,nessuna rottura,35
+A,AUDUSD,2024,filtro di base,33
+B,AUDUSD,2024,filtro di base,33
+C,AUDUSD,2024,filtro di base,33
+B,AUDUSD,2017,nessuna rottura,29
+B,AUDUSD,2020,nessuna rottura,29
+B,AUDUSD,2021,nessuna rottura,27
+A,AUDUSD,2016,filtro di base,26
+B,AUDUSD,2016,filtro di base,26
+C,AUDUSD,2016,filtro di base,26
+B,AUDUSD,2018,nessuna rottura,25
+B,AUDUSD,2022,nessuna rottura,25
+A,AUDUSD,2022,filtro di base,25
+B,AUDUSD,2022,filtro di base,25
+C,AUDUSD,2022,filtro di base,25
+A,AUDUSD,2021,filtro di base,23
+B,AUDUSD,2021,filtro di base,23
+C,AUDUSD,2021,filtro di base,23
+A,AUDUSD,2016,ampiezza non calcolabile,20
+B,AUDUSD,2016,ampiezza non calcolabile,20
+C,AUDUSD,2016,ampiezza non calcolabile,20
+C,AUDUSD,2023,buco all'entrata,2
+A,AUDUSD,2017,notte incompleta,1
+B,AUDUSD,2017,notte incompleta,1
+C,AUDUSD,2017,notte incompleta,1
+A,AUDUSD,2019,notte incompleta,1
+B,AUDUSD,2019,notte incompleta,1
+C,AUDUSD,2019,notte incompleta,1
+A,AUDUSD,2021,notte incompleta,1
+B,AUDUSD,2021,notte incompleta,1
+C,AUDUSD,2021,notte incompleta,1
+A,AUDUSD,2023,notte incompleta,1
+B,AUDUSD,2023,notte incompleta,1
+C,AUDUSD,2023,notte incompleta,1
+A,CADCHF,2017,operazione,237
+A,CADCHF,2022,operazione,233
+A,CADCHF,2023,operazione,231
+A,CADCHF,2019,operazione,229
+A,CADCHF,2021,operazione,229
+A,CADCHF,2020,operazione,227
+A,CADCHF,2018,operazione,226
+A,CADCHF,2016,operazione,225
+A,CADCHF,2024,operazione,222
+B,CADCHF,2019,operazione,134
+B,CADCHF,2016,operazione,132
+B,CADCHF,2023,operazione,132
+B,CADCHF,2017,operazione,129
+B,CADCHF,2018,notte non stretta,129
+C,CADCHF,2018,notte non stretta,129
+B,CADCHF,2022,notte non stretta,129
+C,CADCHF,2022,notte non stretta,129
+B,CADCHF,2018,operazione,126
+B,CADCHF,2021,notte non stretta,126
+C,CADCHF,2021,notte non stretta,126
+B,CADCHF,2022,operazione,125
+C,CADCHF,2019,operazione,124
+B,CADCHF,2021,operazione,124
+C,CADCHF,2023,operazione,123
+B,CADCHF,2024,operazione,123
+C,CADCHF,2017,operazione,122
+B,CADCHF,2020,operazione,122
+B,CADCHF,2024,notte non stretta,121
+C,CADCHF,2024,notte non stretta,121
+C,CADCHF,2016,operazione,120
+B,CADCHF,2017,notte non stretta,120
+C,CADCHF,2017,notte non stretta,120
+C,CADCHF,2018,operazione,119
+C,CADCHF,2022,operazione,118
+B,CADCHF,2023,notte non stretta,118
+C,CADCHF,2023,notte non stretta,118
+C,CADCHF,2024,operazione,118
+C,CADCHF,2020,operazione,115
+B,CADCHF,2020,notte non stretta,114
+C,CADCHF,2020,notte non stretta,114
+B,CADCHF,2019,notte non stretta,113
+C,CADCHF,2019,notte non stretta,113
+C,CADCHF,2021,operazione,111
+B,CADCHF,2016,notte non stretta,101
+C,CADCHF,2016,notte non stretta,101
+A,CADCHF,2018,nessuna rottura,31
+A,CADCHF,2024,nessuna rottura,27
+A,CADCHF,2021,nessuna rottura,24
+A,CADCHF,2022,nessuna rottura,24
+A,CADCHF,2019,nessuna rottura,23
+A,CADCHF,2023,nessuna rottura,21
+A,CADCHF,2016,ampiezza non calcolabile,20
+B,CADCHF,2016,ampiezza non calcolabile,20
+C,CADCHF,2016,ampiezza non calcolabile,20
+A,CADCHF,2020,nessuna rottura,20
+C,CADCHF,2020,nessuna rottura,18
+A,CADCHF,2017,nessuna rottura,16
+C,CADCHF,2021,nessuna rottura,16
+C,CADCHF,2019,nessuna rottura,15
+C,CADCHF,2016,nessuna rottura,14
+A,CADCHF,2020,filtro di base,13
+B,CADCHF,2020,filtro di base,13
+C,CADCHF,2020,filtro di base,13
+C,CADCHF,2023,nessuna rottura,12
+C,CADCHF,2017,nessuna rottura,11
+B,CADCHF,2020,nessuna rottura,11
+A,CADCHF,2024,filtro di base,11
+B,CADCHF,2024,filtro di base,11
+C,CADCHF,2024,filtro di base,11
+A,CADCHF,2016,nessuna rottura,10
+C,CADCHF,2022,nessuna rottura,10
+C,CADCHF,2024,nessuna rottura,10
+C,CADCHF,2018,nessuna rottura,9
+A,CADCHF,2019,filtro di base,7
+B,CADCHF,2019,filtro di base,7
+C,CADCHF,2019,filtro di base,7
+A,CADCHF,2021,filtro di base,6
+B,CADCHF,2021,filtro di base,6
+C,CADCHF,2021,filtro di base,6
+A,CADCHF,2016,filtro di base,5
+B,CADCHF,2016,filtro di base,5
+C,CADCHF,2016,filtro di base,5
+A,CADCHF,2017,filtro di base,5
+B,CADCHF,2017,filtro di base,5
+C,CADCHF,2017,filtro di base,5
+B,CADCHF,2019,nessuna rottura,5
+A,CADCHF,2023,filtro di base,5
+B,CADCHF,2023,filtro di base,5
+C,CADCHF,2023,filtro di base,5
+B,CADCHF,2024,nessuna rottura,5
+B,CADCHF,2017,nessuna rottura,4
+B,CADCHF,2021,nessuna rottura,3
+A,CADCHF,2022,filtro di base,3
+B,CADCHF,2022,filtro di base,3
+C,CADCHF,2022,filtro di base,3
+B,CADCHF,2022,nessuna rottura,3
+B,CADCHF,2023,nessuna rottura,3
+B,CADCHF,2016,nessuna rottura,2
+B,CADCHF,2018,nessuna rottura,2
+A,CADCHF,2018,filtro di base,2
+B,CADCHF,2018,filtro di base,2
+C,CADCHF,2018,filtro di base,2
+A,CADCHF,2017,notte incompleta,1
+B,CADCHF,2017,notte incompleta,1
+C,CADCHF,2017,notte incompleta,1
+A,CADCHF,2021,notte incompleta,1
+B,CADCHF,2021,notte incompleta,1
+C,CADCHF,2021,notte incompleta,1
+A,CADCHF,2023,buco all'entrata,1
+A,CADCHF,2023,notte incompleta,1
+B,CADCHF,2023,notte incompleta,1
+C,CADCHF,2023,notte incompleta,1
+A,CADJPY,2021,operazione,187
+A,CADJPY,2020,operazione,186
+A,CADJPY,2017,operazione,182
+A,CADJPY,2023,operazione,171
+A,CADJPY,2019,operazione,169
+A,CADJPY,2022,operazione,168
+A,CADJPY,2018,operazione,162
+A,CADJPY,2016,operazione,159
+A,CADJPY,2024,operazione,153
+B,CADJPY,2017,notte non stretta,119
+C,CADJPY,2017,notte non stretta,119
+B,CADJPY,2018,notte non stretta,117
+C,CADJPY,2018,notte non stretta,117
+B,CADJPY,2021,notte non stretta,113
+C,CADJPY,2021,notte non stretta,113
+B,CADJPY,2020,operazione,111
+B,CADJPY,2021,operazione,110
+B,CADJPY,2019,operazione,109
+B,CADJPY,2017,operazione,108
+B,CADJPY,2019,notte non stretta,105
+C,CADJPY,2019,notte non stretta,105
+B,CADJPY,2024,operazione,104
+B,CADJPY,2020,notte non stretta,101
+C,CADJPY,2020,notte non stretta,101
+B,CADJPY,2023,operazione,101
+B,CADJPY,2022,operazione,100
+B,CADJPY,2022,notte non stretta,99
+C,CADJPY,2022,notte non stretta,99
+B,CADJPY,2023,notte non stretta,98
+C,CADJPY,2023,notte non stretta,98
+B,CADJPY,2016,notte non stretta,97
+C,CADJPY,2016,notte non stretta,97
+C,CADJPY,2021,operazione,96
+C,CADJPY,2020,operazione,94
+C,CADJPY,2019,operazione,93
+B,CADJPY,2016,operazione,92
+C,CADJPY,2017,operazione,92
+C,CADJPY,2024,operazione,90
+B,CADJPY,2018,operazione,89
+C,CADJPY,2023,operazione,86
+C,CADJPY,2022,operazione,83
+A,CADJPY,2018,nessuna rottura,81
+C,CADJPY,2016,operazione,80
+B,CADJPY,2024,notte non stretta,80
+C,CADJPY,2024,notte non stretta,80
+C,CADJPY,2018,operazione,74
+A,CADJPY,2017,nessuna rottura,71
+A,CADJPY,2019,nessuna rottura,69
+A,CADJPY,2024,nessuna rottura,66
+A,CADJPY,2016,nessuna rottura,63
+A,CADJPY,2022,nessuna rottura,62
+A,CADJPY,2023,nessuna rottura,61
+A,CADJPY,2021,nessuna rottura,54
+C,CADJPY,2018,nessuna rottura,52
+A,CADJPY,2020,nessuna rottura,51
+C,CADJPY,2024,nessuna rottura,49
+C,CADJPY,2022,nessuna rottura,48
+C,CADJPY,2023,nessuna rottura,48
+C,CADJPY,2016,nessuna rottura,45
+C,CADJPY,2017,nessuna rottura,42
+C,CADJPY,2020,nessuna rottura,42
+A,CADJPY,2024,filtro di base,41
+B,CADJPY,2024,filtro di base,41
+C,CADJPY,2024,filtro di base,41
+C,CADJPY,2019,nessuna rottura,40
+B,CADJPY,2018,nessuna rottura,37
+B,CADJPY,2024,nessuna rottura,35
+B,CADJPY,2016,nessuna rottura,33
+B,CADJPY,2023,nessuna rottura,33
+C,CADJPY,2021,nessuna rottura,32
+B,CADJPY,2022,nessuna rottura,31
+A,CADJPY,2022,filtro di base,30
+B,CADJPY,2022,filtro di base,30
+C,CADJPY,2022,filtro di base,30
+B,CADJPY,2017,nessuna rottura,26
+B,CADJPY,2020,nessuna rottura,25
+A,CADJPY,2023,filtro di base,25
+B,CADJPY,2023,filtro di base,25
+C,CADJPY,2023,filtro di base,25
+B,CADJPY,2019,nessuna rottura,24
+A,CADJPY,2020,filtro di base,23
+B,CADJPY,2020,filtro di base,23
+C,CADJPY,2020,filtro di base,23
+A,CADJPY,2016,ampiezza non calcolabile,20
+B,CADJPY,2016,ampiezza non calcolabile,20
+C,CADJPY,2016,ampiezza non calcolabile,20
+A,CADJPY,2019,filtro di base,20
+B,CADJPY,2019,filtro di base,20
+C,CADJPY,2019,filtro di base,20
+A,CADJPY,2021,filtro di base,19
+B,CADJPY,2021,filtro di base,19
+C,CADJPY,2021,filtro di base,19
+A,CADJPY,2016,filtro di base,18
+B,CADJPY,2016,filtro di base,18
+C,CADJPY,2016,filtro di base,18
+B,CADJPY,2021,nessuna rottura,18
+A,CADJPY,2018,filtro di base,16
+B,CADJPY,2018,filtro di base,16
+C,CADJPY,2018,filtro di base,16
+A,CADJPY,2017,filtro di base,5
+B,CADJPY,2017,filtro di base,5
+C,CADJPY,2017,filtro di base,5
+A,CADJPY,2017,notte incompleta,1
+B,CADJPY,2017,notte incompleta,1
+C,CADJPY,2017,notte incompleta,1
+A,CADJPY,2019,notte incompleta,1
+B,CADJPY,2019,notte incompleta,1
+C,CADJPY,2019,notte incompleta,1
+A,CADJPY,2023,buco all'entrata,1
+B,CADJPY,2023,buco all'entrata,1
+A,CADJPY,2023,notte incompleta,1
+B,CADJPY,2023,notte incompleta,1
+C,CADJPY,2023,notte incompleta,1
+C,CADJPY,2023,buco all'entrata,1
+A,CHFJPY,2021,operazione,221
+A,CHFJPY,2018,operazione,212
+A,CHFJPY,2020,operazione,211
+A,CHFJPY,2017,operazione,208
+A,CHFJPY,2019,operazione,204
+A,CHFJPY,2022,operazione,192
+A,CHFJPY,2023,operazione,191
+A,CHFJPY,2024,operazione,165
+A,CHFJPY,2016,operazione,148
+B,CHFJPY,2020,operazione,127
+B,CHFJPY,2017,operazione,124
+B,CHFJPY,2018,operazione,123
+B,CHFJPY,2019,operazione,123
+B,CHFJPY,2021,notte non stretta,120
+C,CHFJPY,2021,notte non stretta,120
+B,CHFJPY,2023,operazione,119
+B,CHFJPY,2021,operazione,117
+C,CHFJPY,2020,operazione,115
+C,CHFJPY,2017,operazione,114
+C,CHFJPY,2018,operazione,112
+B,CHFJPY,2018,notte non stretta,111
+C,CHFJPY,2018,notte non stretta,111
+C,CHFJPY,2019,operazione,110
+C,CHFJPY,2021,operazione,110
+B,CHFJPY,2017,notte non stretta,109
+C,CHFJPY,2017,notte non stretta,109
+B,CHFJPY,2019,notte non stretta,108
+C,CHFJPY,2019,notte non stretta,108
+B,CHFJPY,2022,operazione,107
+B,CHFJPY,2024,operazione,107
+B,CHFJPY,2022,notte non stretta,105
+C,CHFJPY,2022,notte non stretta,105
+B,CHFJPY,2020,notte non stretta,100
+C,CHFJPY,2020,notte non stretta,100
+C,CHFJPY,2022,operazione,98
+C,CHFJPY,2023,operazione,98
+B,CHFJPY,2016,operazione,96
+C,CHFJPY,2024,operazione,95
+B,CHFJPY,2023,notte non stretta,93
+C,CHFJPY,2023,notte non stretta,93
+C,CHFJPY,2016,operazione,88
+B,CHFJPY,2024,notte non stretta,87
+C,CHFJPY,2024,notte non stretta,87
+B,CHFJPY,2016,notte non stretta,84
+C,CHFJPY,2016,notte non stretta,84
+A,CHFJPY,2016,nessuna rottura,61
+A,CHFJPY,2024,nessuna rottura,50
+A,CHFJPY,2024,filtro di base,45
+B,CHFJPY,2024,filtro di base,45
+C,CHFJPY,2024,filtro di base,45
+A,CHFJPY,2017,nessuna rottura,38
+C,CHFJPY,2016,nessuna rottura,37
+A,CHFJPY,2023,nessuna rottura,37
+C,CHFJPY,2023,nessuna rottura,37
+A,CHFJPY,2019,nessuna rottura,36
+A,CHFJPY,2022,nessuna rottura,35
+A,CHFJPY,2022,filtro di base,33
+B,CHFJPY,2022,filtro di base,33
+C,CHFJPY,2022,filtro di base,33
+C,CHFJPY,2024,nessuna rottura,33
+A,CHFJPY,2016,filtro di base,31
+B,CHFJPY,2016,filtro di base,31
+C,CHFJPY,2016,filtro di base,31
+B,CHFJPY,2016,nessuna rottura,29
+A,CHFJPY,2018,nessuna rottura,29
+A,CHFJPY,2023,filtro di base,29
+B,CHFJPY,2023,filtro di base,29
+C,CHFJPY,2023,filtro di base,29
+A,CHFJPY,2020,nessuna rottura,28
+A,CHFJPY,2021,nessuna rottura,26
+C,CHFJPY,2020,nessuna rottura,24
+C,CHFJPY,2022,nessuna rottura,24
+C,CHFJPY,2017,nessuna rottura,23
+C,CHFJPY,2019,nessuna rottura,22
+A,CHFJPY,2020,filtro di base,21
+B,CHFJPY,2020,filtro di base,21
+C,CHFJPY,2020,filtro di base,21
+B,CHFJPY,2024,nessuna rottura,21
+A,CHFJPY,2016,ampiezza non calcolabile,20
+B,CHFJPY,2016,ampiezza non calcolabile,20
+C,CHFJPY,2016,ampiezza non calcolabile,20
+A,CHFJPY,2018,filtro di base,18
+B,CHFJPY,2018,filtro di base,18
+C,CHFJPY,2018,filtro di base,18
+C,CHFJPY,2018,nessuna rottura,18
+A,CHFJPY,2019,filtro di base,18
+B,CHFJPY,2019,filtro di base,18
+C,CHFJPY,2019,filtro di base,18
+C,CHFJPY,2021,nessuna rottura,17
+B,CHFJPY,2023,nessuna rottura,17
+B,CHFJPY,2022,nessuna rottura,15
+B,CHFJPY,2017,nessuna rottura,13
+A,CHFJPY,2021,filtro di base,13
+B,CHFJPY,2021,filtro di base,13
+C,CHFJPY,2021,filtro di base,13
+A,CHFJPY,2017,filtro di base,12
+B,CHFJPY,2017,filtro di base,12
+C,CHFJPY,2017,filtro di base,12
+B,CHFJPY,2020,nessuna rottura,12
+B,CHFJPY,2021,nessuna rottura,10
+B,CHFJPY,2019,nessuna rottura,9
+B,CHFJPY,2018,nessuna rottura,7
+A,CHFJPY,2017,notte incompleta,1
+B,CHFJPY,2017,notte incompleta,1
+C,CHFJPY,2017,notte incompleta,1
+A,CHFJPY,2019,notte incompleta,1
+B,CHFJPY,2019,notte incompleta,1
+C,CHFJPY,2019,notte incompleta,1
+C,CHFJPY,2023,buco all'entrata,1
+A,CHFJPY,2023,notte incompleta,1
+B,CHFJPY,2023,notte incompleta,1
+C,CHFJPY,2023,notte incompleta,1
+A,CHFJPY,2023,buco all'entrata,1
+A,EURAUD,2017,operazione,184
+A,EURAUD,2022,operazione,180
+A,EURAUD,2020,operazione,178
+A,EURAUD,2021,operazione,178
+A,EURAUD,2018,operazione,172
+A,EURAUD,2016,operazione,156
+A,EURAUD,2019,operazione,155
+A,EURAUD,2023,operazione,148
+A,EURAUD,2024,operazione,138
+B,EURAUD,2021,operazione,117
+B,EURAUD,2017,operazione,116
+B,EURAUD,2018,operazione,113
+B,EURAUD,2019,operazione,111
+B,EURAUD,2020,operazione,111
+B,EURAUD,2023,operazione,109
+B,EURAUD,2022,operazione,108
+B,EURAUD,2022,notte non stretta,108
+C,EURAUD,2022,notte non stretta,108
+C,EURAUD,2017,operazione,106
+C,EURAUD,2021,operazione,102
+C,EURAUD,2018,operazione,101
+C,EURAUD,2020,operazione,101
+B,EURAUD,2016,operazione,100
+B,EURAUD,2018,notte non stretta,97
+C,EURAUD,2018,notte non stretta,97
+C,EURAUD,2022,operazione,97
+B,EURAUD,2017,notte non stretta,95
+C,EURAUD,2017,notte non stretta,95
+C,EURAUD,2019,operazione,95
+B,EURAUD,2020,notte non stretta,95
+C,EURAUD,2020,notte non stretta,95
+B,EURAUD,2024,operazione,95
+B,EURAUD,2021,notte non stretta,94
+C,EURAUD,2021,notte non stretta,94
+C,EURAUD,2023,operazione,94
+B,EURAUD,2019,notte non stretta,88
+C,EURAUD,2019,notte non stretta,88
+C,EURAUD,2016,operazione,83
+C,EURAUD,2024,operazione,82
+B,EURAUD,2016,notte non stretta,80
+C,EURAUD,2016,notte non stretta,80
+B,EURAUD,2024,notte non stretta,80
+C,EURAUD,2024,notte non stretta,80
+A,EURAUD,2024,nessuna rottura,78
+B,EURAUD,2023,notte non stretta,74
+C,EURAUD,2023,notte non stretta,74
+A,EURAUD,2019,nessuna rottura,69
+A,EURAUD,2016,nessuna rottura,56
+A,EURAUD,2023,nessuna rottura,56
+C,EURAUD,2024,nessuna rottura,54
+A,EURAUD,2023,filtro di base,53
+B,EURAUD,2023,filtro di base,53
+C,EURAUD,2023,filtro di base,53
+A,EURAUD,2022,nessuna rottura,52
+C,EURAUD,2016,nessuna rottura,49
+A,EURAUD,2018,nessuna rottura,49
+A,EURAUD,2020,nessuna rottura,49
+A,EURAUD,2021,nessuna rottura,49
+A,EURAUD,2017,nessuna rottura,44
+A,EURAUD,2024,filtro di base,44
+B,EURAUD,2024,filtro di base,44
+C,EURAUD,2024,filtro di base,44
+C,EURAUD,2019,nessuna rottura,41
+B,EURAUD,2024,nessuna rottura,41
+A,EURAUD,2018,filtro di base,38
+B,EURAUD,2018,filtro di base,38
+C,EURAUD,2018,filtro di base,38
+A,EURAUD,2019,filtro di base,35
+B,EURAUD,2019,filtro di base,35
+C,EURAUD,2019,filtro di base,35
+C,EURAUD,2023,nessuna rottura,35
+A,EURAUD,2020,filtro di base,33
+B,EURAUD,2020,filtro di base,33
+C,EURAUD,2020,filtro di base,33
+A,EURAUD,2021,filtro di base,33
+B,EURAUD,2021,filtro di base,33
+C,EURAUD,2021,filtro di base,33
+B,EURAUD,2016,nessuna rottura,32
+C,EURAUD,2020,nessuna rottura,31
+C,EURAUD,2021,nessuna rottura,31
+A,EURAUD,2017,filtro di base,30
+B,EURAUD,2017,filtro di base,30
+C,EURAUD,2017,filtro di base,30
+A,EURAUD,2016,filtro di base,28
+B,EURAUD,2016,filtro di base,28
+C,EURAUD,2016,filtro di base,28
+A,EURAUD,2022,filtro di base,28
+B,EURAUD,2022,filtro di base,28
+C,EURAUD,2022,filtro di base,28
+C,EURAUD,2017,nessuna rottura,27
+C,EURAUD,2022,nessuna rottura,27
+B,EURAUD,2019,nessuna rottura,25
+C,EURAUD,2018,nessuna rottura,23
+B,EURAUD,2020,nessuna rottura,21
+B,EURAUD,2023,nessuna rottura,21
+A,EURAUD,2016,ampiezza non calcolabile,20
+B,EURAUD,2016,ampiezza non calcolabile,20
+C,EURAUD,2016,ampiezza non calcolabile,20
+B,EURAUD,2017,nessuna rottura,17
+B,EURAUD,2021,nessuna rottura,16
+B,EURAUD,2022,nessuna rottura,16
+B,EURAUD,2018,nessuna rottura,11
+A,EURAUD,2023,notte incompleta,2
+B,EURAUD,2023,notte incompleta,2
+C,EURAUD,2023,notte incompleta,2
+A,EURAUD,2017,notte incompleta,1
+B,EURAUD,2017,notte incompleta,1
+C,EURAUD,2017,notte incompleta,1
+C,EURAUD,2023,buco all'entrata,1
+A,EURCAD,2017,operazione,239
+A,EURCAD,2023,operazione,238
+A,EURCAD,2024,operazione,238
+A,EURCAD,2022,operazione,232
+A,EURCAD,2019,operazione,230
+A,EURCAD,2020,operazione,227
+A,EURCAD,2018,operazione,226
+A,EURCAD,2021,operazione,221
+A,EURCAD,2016,operazione,220
+B,EURCAD,2019,operazione,138
+B,EURCAD,2016,operazione,133
+B,EURCAD,2023,operazione,129
+C,EURCAD,2019,operazione,128
+C,EURCAD,2016,operazione,127
+B,EURCAD,2017,operazione,127
+B,EURCAD,2018,operazione,127
+B,EURCAD,2024,operazione,127
+B,EURCAD,2024,notte non stretta,126
+C,EURCAD,2024,notte non stretta,126
+B,EURCAD,2017,notte non stretta,125
+C,EURCAD,2017,notte non stretta,125
+B,EURCAD,2022,operazione,125
+B,EURCAD,2022,notte non stretta,123
+C,EURCAD,2022,notte non stretta,123
+B,EURCAD,2018,notte non stretta,122
+C,EURCAD,2018,notte non stretta,122
+B,EURCAD,2020,operazione,122
+B,EURCAD,2021,notte non stretta,122
+C,EURCAD,2021,notte non stretta,122
+B,EURCAD,2023,notte non stretta,122
+C,EURCAD,2023,notte non stretta,122
+C,EURCAD,2017,operazione,120
+C,EURCAD,2018,operazione,120
+B,EURCAD,2021,operazione,119
+C,EURCAD,2024,operazione,119
+B,EURCAD,2020,notte non stretta,118
+C,EURCAD,2020,notte non stretta,118
+C,EURCAD,2023,operazione,117
+C,EURCAD,2021,operazione,112
+C,EURCAD,2022,operazione,112
+B,EURCAD,2019,notte non stretta,110
+C,EURCAD,2019,notte non stretta,110
+C,EURCAD,2020,operazione,110
+B,EURCAD,2016,notte non stretta,100
+C,EURCAD,2016,notte non stretta,100
+A,EURCAD,2021,nessuna rottura,31
+A,EURCAD,2018,nessuna rottura,27
+A,EURCAD,2019,nessuna rottura,24
+A,EURCAD,2020,nessuna rottura,22
+C,EURCAD,2020,nessuna rottura,21
+A,EURCAD,2022,nessuna rottura,21
+A,EURCAD,2016,ampiezza non calcolabile,20
+B,EURCAD,2016,ampiezza non calcolabile,20
+C,EURCAD,2016,ampiezza non calcolabile,20
+C,EURCAD,2021,nessuna rottura,18
+C,EURCAD,2022,nessuna rottura,18
+A,EURCAD,2023,nessuna rottura,18
+A,EURCAD,2016,nessuna rottura,16
+A,EURCAD,2017,nessuna rottura,16
+C,EURCAD,2019,nessuna rottura,16
+A,EURCAD,2024,nessuna rottura,16
+C,EURCAD,2023,nessuna rottura,15
+C,EURCAD,2018,nessuna rottura,11
+A,EURCAD,2020,filtro di base,11
+B,EURCAD,2020,filtro di base,11
+C,EURCAD,2020,filtro di base,11
+B,EURCAD,2021,nessuna rottura,11
+C,EURCAD,2017,nessuna rottura,10
+C,EURCAD,2016,nessuna rottura,9
+B,EURCAD,2020,nessuna rottura,9
+C,EURCAD,2024,nessuna rottura,9
+A,EURCAD,2021,filtro di base,7
+B,EURCAD,2021,filtro di base,7
+C,EURCAD,2021,filtro di base,7
+A,EURCAD,2022,filtro di base,7
+B,EURCAD,2022,filtro di base,7
+C,EURCAD,2022,filtro di base,7
+A,EURCAD,2018,filtro di base,6
+B,EURCAD,2018,filtro di base,6
+C,EURCAD,2018,filtro di base,6
+B,EURCAD,2019,nessuna rottura,6
+A,EURCAD,2024,filtro di base,6
+B,EURCAD,2024,filtro di base,6
+C,EURCAD,2024,filtro di base,6
+B,EURCAD,2022,nessuna rottura,5
+B,EURCAD,2023,nessuna rottura,5
+A,EURCAD,2016,filtro di base,4
+B,EURCAD,2016,filtro di base,4
+C,EURCAD,2016,filtro di base,4
+B,EURCAD,2018,nessuna rottura,4
+A,EURCAD,2019,filtro di base,4
+B,EURCAD,2019,filtro di base,4
+C,EURCAD,2019,filtro di base,4
+B,EURCAD,2016,nessuna rottura,3
+A,EURCAD,2017,filtro di base,3
+B,EURCAD,2017,filtro di base,3
+C,EURCAD,2017,filtro di base,3
+B,EURCAD,2017,nessuna rottura,3
+A,EURCAD,2023,filtro di base,2
+B,EURCAD,2023,filtro di base,2
+C,EURCAD,2023,filtro di base,2
+C,EURCAD,2023,buco all'entrata,2
+A,EURCAD,2017,notte incompleta,1
+B,EURCAD,2017,notte incompleta,1
+C,EURCAD,2017,notte incompleta,1
+A,EURCAD,2019,notte incompleta,1
+B,EURCAD,2019,notte incompleta,1
+C,EURCAD,2019,notte incompleta,1
+A,EURCAD,2021,notte incompleta,1
+B,EURCAD,2021,notte incompleta,1
+C,EURCAD,2021,notte incompleta,1
+A,EURCAD,2023,notte incompleta,1
+B,EURCAD,2023,notte incompleta,1
+C,EURCAD,2023,notte incompleta,1
+B,EURCAD,2024,nessuna rottura,1
+A,EURCHF,2021,operazione,242
+A,EURCHF,2017,operazione,239
+A,EURCHF,2022,operazione,239
+A,EURCHF,2023,operazione,236
+A,EURCHF,2019,operazione,235
+A,EURCHF,2024,operazione,229
+A,EURCHF,2020,operazione,227
+A,EURCHF,2018,operazione,224
+A,EURCHF,2016,operazione,222
+B,EURCHF,2021,operazione,136
+B,EURCHF,2018,operazione,135
+B,EURCHF,2022,notte non stretta,131
+C,EURCHF,2022,notte non stretta,131
+B,EURCHF,2024,operazione,131
+B,EURCHF,2017,operazione,130
+C,EURCHF,2021,operazione,130
+B,EURCHF,2019,operazione,128
+C,EURCHF,2017,operazione,127
+B,EURCHF,2020,operazione,127
+B,EURCHF,2023,operazione,126
+C,EURCHF,2018,operazione,124
+C,EURCHF,2024,operazione,124
+B,EURCHF,2016,operazione,122
+B,EURCHF,2023,notte non stretta,122
+C,EURCHF,2023,notte non stretta,122
+B,EURCHF,2019,notte non stretta,121
+C,EURCHF,2019,notte non stretta,121
+C,EURCHF,2019,operazione,120
+B,EURCHF,2022,operazione,120
+C,EURCHF,2023,operazione,119
+B,EURCHF,2017,notte non stretta,118
+C,EURCHF,2017,notte non stretta,118
+C,EURCHF,2020,operazione,118
+B,EURCHF,2021,notte non stretta,118
+C,EURCHF,2021,notte non stretta,118
+C,EURCHF,2022,operazione,117
+C,EURCHF,2016,operazione,116
+B,EURCHF,2020,notte non stretta,114
+C,EURCHF,2020,notte non stretta,114
+B,EURCHF,2024,notte non stretta,113
+C,EURCHF,2024,notte non stretta,113
+B,EURCHF,2016,notte non stretta,112
+C,EURCHF,2016,notte non stretta,112
+B,EURCHF,2018,notte non stretta,112
+C,EURCHF,2018,notte non stretta,112
+A,EURCHF,2018,nessuna rottura,27
+A,EURCHF,2016,ampiezza non calcolabile,20
+B,EURCHF,2016,ampiezza non calcolabile,20
+C,EURCHF,2016,ampiezza non calcolabile,20
+A,EURCHF,2024,nessuna rottura,19
+A,EURCHF,2019,nessuna rottura,18
+A,EURCHF,2020,nessuna rottura,18
+C,EURCHF,2018,nessuna rottura,15
+A,EURCHF,2020,filtro di base,15
+B,EURCHF,2020,filtro di base,15
+C,EURCHF,2020,filtro di base,15
+A,EURCHF,2016,nessuna rottura,14
+C,EURCHF,2020,nessuna rottura,13
+A,EURCHF,2021,nessuna rottura,13
+A,EURCHF,2022,nessuna rottura,13
+A,EURCHF,2017,nessuna rottura,12
+C,EURCHF,2019,nessuna rottura,12
+A,EURCHF,2023,nessuna rottura,12
+A,EURCHF,2024,filtro di base,12
+B,EURCHF,2024,filtro di base,12
+C,EURCHF,2024,filtro di base,12
+C,EURCHF,2024,nessuna rottura,11
+A,EURCHF,2023,filtro di base,9
+B,EURCHF,2023,filtro di base,9
+C,EURCHF,2023,filtro di base,9
+C,EURCHF,2016,nessuna rottura,8
+A,EURCHF,2018,filtro di base,8
+B,EURCHF,2018,filtro di base,8
+C,EURCHF,2018,filtro di base,8
+A,EURCHF,2022,filtro di base,8
+B,EURCHF,2022,filtro di base,8
+C,EURCHF,2022,filtro di base,8
+A,EURCHF,2017,filtro di base,7
+B,EURCHF,2017,filtro di base,7
+C,EURCHF,2017,filtro di base,7
+C,EURCHF,2021,nessuna rottura,7
+C,EURCHF,2023,nessuna rottura,7
+C,EURCHF,2017,nessuna rottura,6
+A,EURCHF,2019,filtro di base,5
+B,EURCHF,2019,filtro di base,5
+C,EURCHF,2019,filtro di base,5
+A,EURCHF,2016,filtro di base,4
+B,EURCHF,2016,filtro di base,4
+C,EURCHF,2016,filtro di base,4
+B,EURCHF,2018,nessuna rottura,4
+B,EURCHF,2019,nessuna rottura,4
+B,EURCHF,2020,nessuna rottura,4
+A,EURCHF,2021,filtro di base,4
+B,EURCHF,2021,filtro di base,4
+C,EURCHF,2021,filtro di base,4
+C,EURCHF,2022,nessuna rottura,4
+B,EURCHF,2024,nessuna rottura,4
+B,EURCHF,2017,nessuna rottura,3
+B,EURCHF,2016,nessuna rottura,2
+A,EURCHF,2017,notte incompleta,1
+B,EURCHF,2017,notte incompleta,1
+C,EURCHF,2017,notte incompleta,1
+A,EURCHF,2019,notte incompleta,1
+B,EURCHF,2019,notte incompleta,1
+C,EURCHF,2019,notte incompleta,1
+A,EURCHF,2021,notte incompleta,1
+B,EURCHF,2021,notte incompleta,1
+C,EURCHF,2021,notte incompleta,1
+B,EURCHF,2021,nessuna rottura,1
+B,EURCHF,2022,nessuna rottura,1
+A,EURCHF,2023,buco all'entrata,1
+A,EURCHF,2023,notte incompleta,1
+B,EURCHF,2023,notte incompleta,1
+C,EURCHF,2023,notte incompleta,1
+C,EURCHF,2023,buco all'entrata,1
+B,EURCHF,2023,nessuna rottura,1
+A,EURCZK,2016,notte incompleta,242
+B,EURCZK,2016,notte incompleta,242
+C,EURCZK,2016,notte incompleta,242
+A,EURCZK,2024,operazione,230
+A,EURCZK,2023,operazione,179
+A,EURCZK,2019,operazione,178
+A,EURCZK,2020,operazione,167
+A,EURCZK,2018,operazione,164
+A,EURCZK,2022,operazione,156
+A,EURCZK,2021,notte incompleta,131
+B,EURCZK,2021,notte incompleta,131
+C,EURCZK,2021,notte incompleta,131
+A,EURCZK,2017,operazione,130
+B,EURCZK,2024,operazione,124
+B,EURCZK,2024,notte non stretta,122
+C,EURCZK,2024,notte non stretta,122
+C,EURCZK,2024,operazione,117
+A,EURCZK,2017,notte incompleta,110
+B,EURCZK,2017,notte incompleta,110
+C,EURCZK,2017,notte incompleta,110
+B,EURCZK,2019,operazione,101
+B,EURCZK,2023,notte non stretta,100
+C,EURCZK,2023,notte non stretta,100
+C,EURCZK,2019,operazione,98
+A,EURCZK,2021,operazione,98
+B,EURCZK,2018,operazione,95
+B,EURCZK,2019,notte non stretta,94
+C,EURCZK,2019,notte non stretta,94
+B,EURCZK,2022,operazione,91
+B,EURCZK,2023,operazione,91
+B,EURCZK,2020,notte non stretta,90
+C,EURCZK,2020,notte non stretta,90
+B,EURCZK,2018,notte non stretta,89
+C,EURCZK,2018,notte non stretta,89
+C,EURCZK,2018,operazione,89
+B,EURCZK,2020,operazione,86
+C,EURCZK,2023,operazione,83
+C,EURCZK,2020,operazione,82
+C,EURCZK,2022,operazione,79
+B,EURCZK,2022,notte non stretta,78
+C,EURCZK,2022,notte non stretta,78
+B,EURCZK,2017,operazione,72
+A,EURCZK,2022,notte incompleta,69
+B,EURCZK,2022,notte incompleta,69
+C,EURCZK,2022,notte incompleta,69
+C,EURCZK,2017,operazione,68
+B,EURCZK,2017,notte non stretta,65
+C,EURCZK,2017,notte non stretta,65
+A,EURCZK,2020,notte incompleta,65
+B,EURCZK,2020,notte incompleta,65
+C,EURCZK,2020,notte incompleta,65
+A,EURCZK,2018,notte incompleta,64
+B,EURCZK,2018,notte incompleta,64
+C,EURCZK,2018,notte incompleta,64
+B,EURCZK,2021,operazione,63
+C,EURCZK,2021,operazione,62
+A,EURCZK,2019,notte incompleta,51
+B,EURCZK,2019,notte incompleta,51
+C,EURCZK,2019,notte incompleta,51
+A,EURCZK,2023,notte incompleta,49
+B,EURCZK,2023,notte incompleta,49
+C,EURCZK,2023,notte incompleta,49
+B,EURCZK,2021,notte non stretta,46
+C,EURCZK,2021,notte non stretta,46
+A,EURCZK,2018,nessuna rottura,23
+A,EURCZK,2022,nessuna rottura,23
+C,EURCZK,2022,nessuna rottura,22
+A,EURCZK,2024,nessuna rottura,21
+A,EURCZK,2019,nessuna rottura,20
+A,EURCZK,2021,filtro di base,18
+B,EURCZK,2021,filtro di base,18
+C,EURCZK,2021,filtro di base,18
+A,EURCZK,2023,nessuna rottura,16
+A,EURCZK,2020,nessuna rottura,15
+A,EURCZK,2023,filtro di base,14
+B,EURCZK,2023,filtro di base,14
+C,EURCZK,2023,filtro di base,14
+A,EURCZK,2020,filtro di base,13
+B,EURCZK,2020,filtro di base,13
+C,EURCZK,2020,filtro di base,13
+A,EURCZK,2021,nessuna rottura,13
+C,EURCZK,2023,nessuna rottura,12
+C,EURCZK,2024,nessuna rottura,12
+B,EURCZK,2016,meno di 15 notti per la mediana,11
+C,EURCZK,2016,meno di 15 notti per la mediana,11
+A,EURCZK,2017,filtro di base,11
+B,EURCZK,2017,filtro di base,11
+C,EURCZK,2017,filtro di base,11
+A,EURCZK,2022,filtro di base,11
+B,EURCZK,2022,filtro di base,11
+C,EURCZK,2022,filtro di base,11
+C,EURCZK,2020,nessuna rottura,10
+B,EURCZK,2022,nessuna rottura,10
+C,EURCZK,2018,nessuna rottura,9
+A,EURCZK,2019,filtro di base,9
+B,EURCZK,2019,filtro di base,9
+C,EURCZK,2019,filtro di base,9
+A,EURCZK,2016,operazione,8
+A,EURCZK,2018,filtro di base,8
+B,EURCZK,2018,filtro di base,8
+C,EURCZK,2018,filtro di base,8
+A,EURCZK,2017,nessuna rottura,7
+C,EURCZK,2019,nessuna rottura,7
+A,EURCZK,2024,filtro di base,7
+B,EURCZK,2024,filtro di base,7
+C,EURCZK,2024,filtro di base,7
+A,EURCZK,2016,filtro di base,6
+B,EURCZK,2016,filtro di base,6
+C,EURCZK,2016,filtro di base,6
+B,EURCZK,2020,nessuna rottura,6
+B,EURCZK,2024,nessuna rottura,5
+A,EURCZK,2016,nessuna rottura,4
+C,EURCZK,2017,nessuna rottura,4
+B,EURCZK,2019,nessuna rottura,4
+B,EURCZK,2023,nessuna rottura,4
+B,EURCZK,2018,nessuna rottura,3
+C,EURCZK,2021,nessuna rottura,3
+B,EURCZK,2021,nessuna rottura,2
+A,EURCZK,2024,notte incompleta,2
+B,EURCZK,2024,notte incompleta,2
+C,EURCZK,2024,notte incompleta,2
+B,EURCZK,2016,notte non stretta,1
+C,EURCZK,2016,notte non stretta,1
+A,EURCZK,2017,buco all'entrata,1
+B,EURCZK,2017,buco all'entrata,1
+C,EURCZK,2017,buco all'entrata,1
+A,EURCZK,2019,buco all'entrata,1
+A,EURCZK,2022,buco all'entrata,1
+B,EURCZK,2022,buco all'entrata,1
+C,EURCZK,2022,buco all'entrata,1
+C,EURCZK,2023,buco all'entrata,1
+A,EURCZK,2023,buco all'entrata,1
+B,EURCZK,2023,buco all'entrata,1
+A,EURDKK,2017,notte incompleta,259
+B,EURDKK,2017,notte incompleta,259
+C,EURDKK,2017,notte incompleta,259
+A,EURDKK,2016,notte incompleta,257
+B,EURDKK,2016,notte incompleta,257
+C,EURDKK,2016,notte incompleta,257
+A,EURDKK,2018,notte incompleta,249
+B,EURDKK,2018,notte incompleta,249
+C,EURDKK,2018,notte incompleta,249
+A,EURDKK,2024,operazione,167
+A,EURDKK,2023,operazione,161
+A,EURDKK,2019,notte incompleta,149
+B,EURDKK,2019,notte incompleta,149
+C,EURDKK,2019,notte incompleta,149
+A,EURDKK,2021,notte incompleta,149
+B,EURDKK,2021,notte incompleta,149
+C,EURDKK,2021,notte incompleta,149
+A,EURDKK,2022,notte incompleta,134
+B,EURDKK,2022,notte incompleta,134
+C,EURDKK,2022,notte incompleta,134
+B,EURDKK,2023,notte non stretta,106
+C,EURDKK,2023,notte non stretta,106
+B,EURDKK,2024,operazione,105
+B,EURDKK,2023,operazione,103
+B,EURDKK,2024,notte non stretta,101
+C,EURDKK,2024,notte non stretta,101
+A,EURDKK,2020,notte incompleta,98
+B,EURDKK,2020,notte incompleta,98
+C,EURDKK,2020,notte incompleta,98
+C,EURDKK,2024,operazione,84
+C,EURDKK,2023,operazione,83
+A,EURDKK,2020,operazione,82
+A,EURDKK,2022,operazione,76
+A,EURDKK,2019,operazione,75
+A,EURDKK,2023,nessuna rottura,74
+A,EURDKK,2024,nessuna rottura,62
+B,EURDKK,2022,notte non stretta,57
+C,EURDKK,2022,notte non stretta,57
+A,EURDKK,2021,nessuna rottura,56
+B,EURDKK,2020,notte non stretta,53
+C,EURDKK,2020,notte non stretta,53
+B,EURDKK,2020,operazione,53
+A,EURDKK,2020,nessuna rottura,50
+B,EURDKK,2019,operazione,48
+C,EURDKK,2023,nessuna rottura,46
+C,EURDKK,2020,operazione,44
+C,EURDKK,2024,nessuna rottura,44
+A,EURDKK,2022,nessuna rottura,43
+B,EURDKK,2019,notte non stretta,42
+C,EURDKK,2019,notte non stretta,42
+B,EURDKK,2022,operazione,41
+A,EURDKK,2021,operazione,39
+C,EURDKK,2021,nessuna rottura,38
+C,EURDKK,2019,operazione,37
+C,EURDKK,2020,nessuna rottura,36
+B,EURDKK,2021,notte non stretta,33
+C,EURDKK,2021,notte non stretta,33
+B,EURDKK,2021,operazione,32
+B,EURDKK,2021,nessuna rottura,30
+C,EURDKK,2022,operazione,30
+C,EURDKK,2022,nessuna rottura,30
+A,EURDKK,2020,filtro di base,29
+B,EURDKK,2020,filtro di base,29
+C,EURDKK,2020,filtro di base,29
+B,EURDKK,2023,nessuna rottura,27
+A,EURDKK,2019,nessuna rottura,26
+B,EURDKK,2020,nessuna rottura,26
+C,EURDKK,2021,operazione,25
+B,EURDKK,2024,nessuna rottura,24
+B,EURDKK,2022,nessuna rottura,21
+C,EURDKK,2019,nessuna rottura,20
+A,EURDKK,2023,filtro di base,20
+B,EURDKK,2023,filtro di base,20
+C,EURDKK,2023,filtro di base,20
+A,EURDKK,2024,filtro di base,20
+B,EURDKK,2024,filtro di base,20
+C,EURDKK,2024,filtro di base,20
+A,EURDKK,2021,filtro di base,15
+B,EURDKK,2021,filtro di base,15
+C,EURDKK,2021,filtro di base,15
+A,EURDKK,2024,notte incompleta,10
+B,EURDKK,2024,notte incompleta,10
+C,EURDKK,2024,notte incompleta,10
+B,EURDKK,2018,meno di 15 notti per la mediana,9
+C,EURDKK,2018,meno di 15 notti per la mediana,9
+B,EURDKK,2019,nessuna rottura,9
+A,EURDKK,2019,filtro di base,9
+B,EURDKK,2019,filtro di base,9
+C,EURDKK,2019,filtro di base,9
+A,EURDKK,2018,operazione,7
+A,EURDKK,2022,filtro di base,6
+B,EURDKK,2022,filtro di base,6
+C,EURDKK,2022,filtro di base,6
+A,EURDKK,2016,ampiezza non calcolabile,3
+B,EURDKK,2016,ampiezza non calcolabile,3
+C,EURDKK,2016,ampiezza non calcolabile,3
+C,EURDKK,2022,buco all'entrata,3
+A,EURDKK,2023,notte incompleta,3
+B,EURDKK,2023,notte incompleta,3
+C,EURDKK,2023,notte incompleta,3
+B,EURDKK,2019,meno di 15 notti per la mediana,2
+C,EURDKK,2019,meno di 15 notti per la mediana,2
+A,EURDKK,2018,filtro di base,1
+B,EURDKK,2018,filtro di base,1
+C,EURDKK,2018,filtro di base,1
+A,EURDKK,2018,nessuna rottura,1
+A,EURDKK,2018,buco all'entrata,1
+A,EURDKK,2020,buco all'entrata,1
+B,EURDKK,2020,buco all'entrata,1
+A,EURDKK,2021,buco all'entrata,1
+B,EURDKK,2021,buco all'entrata,1
+A,EURDKK,2022,buco all'entrata,1
+B,EURDKK,2022,buco all'entrata,1
+C,EURDKK,2023,buco all'entrata,1
+A,EURDKK,2023,buco all'entrata,1
+C,EURDKK,2024,buco all'entrata,1
+A,EURDKK,2024,buco all'entrata,1
+A,EURGBP,2017,operazione,242
+A,EURGBP,2018,operazione,242
+A,EURGBP,2021,operazione,242
+A,EURGBP,2019,operazione,239
+A,EURGBP,2022,operazione,239
+A,EURGBP,2020,operazione,238
+A,EURGBP,2024,operazione,230
+A,EURGBP,2023,operazione,228
+A,EURGBP,2016,operazione,215
+B,EURGBP,2021,operazione,134
+B,EURGBP,2022,operazione,133
+B,EURGBP,2023,operazione,131
+B,EURGBP,2018,operazione,130
+B,EURGBP,2020,operazione,129
+C,EURGBP,2018,operazione,128
+B,EURGBP,2017,operazione,127
+B,EURGBP,2019,operazione,126
+C,EURGBP,2020,operazione,126
+C,EURGBP,2023,operazione,126
+C,EURGBP,2022,operazione,125
+B,EURGBP,2018,notte non stretta,124
+C,EURGBP,2018,notte non stretta,124
+C,EURGBP,2021,operazione,124
+B,EURGBP,2016,operazione,123
+C,EURGBP,2017,operazione,123
+B,EURGBP,2024,notte non stretta,123
+C,EURGBP,2024,notte non stretta,123
+B,EURGBP,2017,notte non stretta,122
+C,EURGBP,2017,notte non stretta,122
+B,EURGBP,2019,notte non stretta,122
+C,EURGBP,2019,notte non stretta,122
+B,EURGBP,2024,operazione,121
+C,EURGBP,2019,operazione,119
+C,EURGBP,2016,operazione,118
+B,EURGBP,2022,notte non stretta,117
+C,EURGBP,2022,notte non stretta,117
+B,EURGBP,2021,notte non stretta,116
+C,EURGBP,2021,notte non stretta,116
+B,EURGBP,2023,notte non stretta,116
+C,EURGBP,2023,notte non stretta,116
+B,EURGBP,2020,notte non stretta,115
+C,EURGBP,2020,notte non stretta,115
+C,EURGBP,2024,operazione,112
+B,EURGBP,2016,notte non stretta,103
+C,EURGBP,2016,notte non stretta,103
+A,EURGBP,2023,nessuna rottura,23
+A,EURGBP,2016,ampiezza non calcolabile,20
+B,EURGBP,2016,ampiezza non calcolabile,20
+C,EURGBP,2016,ampiezza non calcolabile,20
+A,EURGBP,2024,nessuna rottura,19
+A,EURGBP,2016,nessuna rottura,17
+C,EURGBP,2024,nessuna rottura,14
+A,EURGBP,2018,nessuna rottura,13
+A,EURGBP,2022,nessuna rottura,13
+A,EURGBP,2020,filtro di base,12
+B,EURGBP,2020,filtro di base,12
+C,EURGBP,2020,filtro di base,12
+C,EURGBP,2021,nessuna rottura,12
+C,EURGBP,2016,nessuna rottura,11
+A,EURGBP,2017,nessuna rottura,11
+A,EURGBP,2019,nessuna rottura,11
+A,EURGBP,2024,filtro di base,11
+B,EURGBP,2024,filtro di base,11
+C,EURGBP,2024,filtro di base,11
+A,EURGBP,2020,nessuna rottura,10
+A,EURGBP,2021,nessuna rottura,10
+C,EURGBP,2022,nessuna rottura,10
+C,EURGBP,2019,nessuna rottura,9
+A,EURGBP,2016,filtro di base,8
+B,EURGBP,2016,filtro di base,8
+C,EURGBP,2016,filtro di base,8
+C,EURGBP,2017,nessuna rottura,8
+A,EURGBP,2019,filtro di base,8
+B,EURGBP,2019,filtro di base,8
+C,EURGBP,2019,filtro di base,8
+A,EURGBP,2022,filtro di base,8
+B,EURGBP,2022,filtro di base,8
+C,EURGBP,2022,filtro di base,8
+C,EURGBP,2023,nessuna rottura,8
+C,EURGBP,2020,nessuna rottura,7
+A,EURGBP,2021,filtro di base,7
+B,EURGBP,2021,filtro di base,7
+C,EURGBP,2021,filtro di base,7
+A,EURGBP,2023,filtro di base,7
+B,EURGBP,2023,filtro di base,7
+C,EURGBP,2023,filtro di base,7
+B,EURGBP,2016,nessuna rottura,6
+A,EURGBP,2017,filtro di base,5
+B,EURGBP,2017,filtro di base,5
+C,EURGBP,2017,filtro di base,5
+B,EURGBP,2024,nessuna rottura,5
+B,EURGBP,2017,nessuna rottura,4
+A,EURGBP,2018,filtro di base,4
+B,EURGBP,2018,filtro di base,4
+C,EURGBP,2018,filtro di base,4
+B,EURGBP,2020,nessuna rottura,4
+B,EURGBP,2023,nessuna rottura,4
+C,EURGBP,2018,nessuna rottura,3
+B,EURGBP,2019,nessuna rottura,2
+B,EURGBP,2021,nessuna rottura,2
+B,EURGBP,2022,nessuna rottura,2
+A,EURGBP,2017,notte incompleta,1
+B,EURGBP,2017,notte incompleta,1
+C,EURGBP,2017,notte incompleta,1
+B,EURGBP,2018,nessuna rottura,1
+A,EURGBP,2019,notte incompleta,1
+B,EURGBP,2019,notte incompleta,1
+C,EURGBP,2019,notte incompleta,1
+A,EURGBP,2021,notte incompleta,1
+B,EURGBP,2021,notte incompleta,1
+C,EURGBP,2021,notte incompleta,1
+A,EURGBP,2023,notte incompleta,1
+B,EURGBP,2023,notte incompleta,1
+C,EURGBP,2023,notte incompleta,1
+C,EURGBP,2023,buco all'entrata,1
+A,EURHUF,2020,notte incompleta,260
+B,EURHUF,2020,notte incompleta,260
+C,EURHUF,2020,notte incompleta,260
+A,EURHUF,2021,notte incompleta,260
+B,EURHUF,2021,notte incompleta,260
+C,EURHUF,2021,notte incompleta,260
+A,EURHUF,2022,notte incompleta,260
+B,EURHUF,2022,notte incompleta,260
+C,EURHUF,2022,notte incompleta,260
+A,EURHUF,2024,notte incompleta,260
+B,EURHUF,2024,notte incompleta,260
+C,EURHUF,2024,notte incompleta,260
+A,EURHUF,2019,notte incompleta,259
+B,EURHUF,2019,notte incompleta,259
+C,EURHUF,2019,notte incompleta,259
+A,EURHUF,2023,notte incompleta,259
+B,EURHUF,2023,notte incompleta,259
+C,EURHUF,2023,notte incompleta,259
+A,EURHUF,2017,operazione,194
+A,EURHUF,2018,operazione,160
+A,EURHUF,2016,operazione,158
+B,EURHUF,2017,operazione,108
+B,EURHUF,2017,notte non stretta,106
+C,EURHUF,2017,notte non stretta,106
+C,EURHUF,2017,operazione,104
+B,EURHUF,2016,operazione,94
+C,EURHUF,2016,operazione,90
+B,EURHUF,2018,operazione,90
+C,EURHUF,2018,operazione,87
+B,EURHUF,2018,notte non stretta,82
+C,EURHUF,2018,notte non stretta,82
+B,EURHUF,2016,notte non stretta,77
+C,EURHUF,2016,notte non stretta,77
+A,EURHUF,2018,notte incompleta,75
+B,EURHUF,2018,notte incompleta,75
+C,EURHUF,2018,notte incompleta,75
+A,EURHUF,2016,notte incompleta,58
+B,EURHUF,2016,notte incompleta,58
+C,EURHUF,2016,notte incompleta,58
+A,EURHUF,2017,notte incompleta,42
+B,EURHUF,2017,notte incompleta,42
+C,EURHUF,2017,notte incompleta,42
+A,EURHUF,2017,nessuna rottura,22
+A,EURHUF,2016,ampiezza non calcolabile,18
+B,EURHUF,2016,ampiezza non calcolabile,18
+C,EURHUF,2016,ampiezza non calcolabile,18
+A,EURHUF,2016,nessuna rottura,18
+A,EURHUF,2018,nessuna rottura,15
+C,EURHUF,2016,nessuna rottura,9
+A,EURHUF,2018,filtro di base,9
+B,EURHUF,2018,filtro di base,9
+C,EURHUF,2018,filtro di base,9
+A,EURHUF,2016,filtro di base,8
+B,EURHUF,2016,filtro di base,8
+C,EURHUF,2016,filtro di base,8
+C,EURHUF,2017,nessuna rottura,6
+C,EURHUF,2018,nessuna rottura,6
+B,EURHUF,2016,nessuna rottura,5
+B,EURHUF,2018,nessuna rottura,3
+B,EURHUF,2017,nessuna rottura,2
+A,EURHUF,2017,filtro di base,1
+B,EURHUF,2017,filtro di base,1
+C,EURHUF,2017,filtro di base,1
+A,EURJPY,2021,operazione,209
+A,EURJPY,2022,operazione,198
+A,EURJPY,2020,operazione,197
+A,EURJPY,2017,operazione,194
+A,EURJPY,2018,operazione,187
+A,EURJPY,2023,operazione,187
+A,EURJPY,2019,operazione,182
+A,EURJPY,2024,operazione,165
+A,EURJPY,2016,operazione,147
+B,EURJPY,2021,operazione,126
+B,EURJPY,2019,operazione,117
+B,EURJPY,2020,operazione,117
+B,EURJPY,2018,operazione,116
+B,EURJPY,2017,operazione,114
+B,EURJPY,2017,notte non stretta,113
+C,EURJPY,2017,notte non stretta,113
+C,EURJPY,2021,operazione,113
+B,EURJPY,2022,operazione,113
+B,EURJPY,2023,operazione,113
+B,EURJPY,2020,notte non stretta,112
+C,EURJPY,2020,notte non stretta,112
+B,EURJPY,2024,operazione,111
+B,EURJPY,2022,notte non stretta,109
+C,EURJPY,2022,notte non stretta,109
+B,EURJPY,2021,notte non stretta,106
+C,EURJPY,2021,notte non stretta,106
+C,EURJPY,2022,operazione,103
+C,EURJPY,2017,operazione,102
+C,EURJPY,2019,operazione,102
+C,EURJPY,2020,operazione,102
+B,EURJPY,2019,notte non stretta,101
+C,EURJPY,2019,notte non stretta,101
+B,EURJPY,2018,notte non stretta,100
+C,EURJPY,2018,notte non stretta,100
+C,EURJPY,2018,operazione,99
+C,EURJPY,2023,operazione,97
+C,EURJPY,2024,operazione,97
+B,EURJPY,2023,notte non stretta,95
+C,EURJPY,2023,notte non stretta,95
+B,EURJPY,2016,operazione,89
+B,EURJPY,2016,notte non stretta,85
+C,EURJPY,2016,notte non stretta,85
+C,EURJPY,2016,operazione,84
+B,EURJPY,2024,notte non stretta,75
+C,EURJPY,2024,notte non stretta,75
+A,EURJPY,2016,nessuna rottura,58
+A,EURJPY,2019,nessuna rottura,53
+A,EURJPY,2024,filtro di base,48
+B,EURJPY,2024,filtro di base,48
+C,EURJPY,2024,filtro di base,48
+A,EURJPY,2024,nessuna rottura,47
+A,EURJPY,2017,nessuna rottura,46
+A,EURJPY,2020,nessuna rottura,46
+A,EURJPY,2018,nessuna rottura,45
+A,EURJPY,2023,nessuna rottura,40
+C,EURJPY,2024,nessuna rottura,40
+A,EURJPY,2022,nessuna rottura,37
+C,EURJPY,2023,nessuna rottura,37
+C,EURJPY,2016,nessuna rottura,36
+A,EURJPY,2016,filtro di base,35
+B,EURJPY,2016,filtro di base,35
+C,EURJPY,2016,filtro di base,35
+C,EURJPY,2018,nessuna rottura,33
+C,EURJPY,2019,nessuna rottura,32
+A,EURJPY,2021,nessuna rottura,32
+B,EURJPY,2016,nessuna rottura,31
+C,EURJPY,2020,nessuna rottura,29
+A,EURJPY,2023,filtro di base,29
+B,EURJPY,2023,filtro di base,29
+C,EURJPY,2023,filtro di base,29
+A,EURJPY,2018,filtro di base,27
+B,EURJPY,2018,filtro di base,27
+C,EURJPY,2018,filtro di base,27
+B,EURJPY,2024,nessuna rottura,26
+C,EURJPY,2017,nessuna rottura,25
+A,EURJPY,2022,filtro di base,25
+B,EURJPY,2022,filtro di base,25
+C,EURJPY,2022,filtro di base,25
+A,EURJPY,2019,filtro di base,23
+B,EURJPY,2019,filtro di base,23
+C,EURJPY,2019,filtro di base,23
+C,EURJPY,2022,nessuna rottura,23
+C,EURJPY,2021,nessuna rottura,22
+A,EURJPY,2016,ampiezza non calcolabile,20
+B,EURJPY,2016,ampiezza non calcolabile,20
+C,EURJPY,2016,ampiezza non calcolabile,20
+B,EURJPY,2023,nessuna rottura,20
+A,EURJPY,2017,filtro di base,18
+B,EURJPY,2017,filtro di base,18
+C,EURJPY,2017,filtro di base,18
+A,EURJPY,2021,filtro di base,18
+B,EURJPY,2021,filtro di base,18
+C,EURJPY,2021,filtro di base,18
+B,EURJPY,2019,nessuna rottura,17
+A,EURJPY,2020,filtro di base,17
+B,EURJPY,2020,filtro di base,17
+C,EURJPY,2020,filtro di base,17
+B,EURJPY,2018,nessuna rottura,16
+B,EURJPY,2020,nessuna rottura,14
+B,EURJPY,2017,nessuna rottura,13
+B,EURJPY,2022,nessuna rottura,13
+B,EURJPY,2021,nessuna rottura,9
+A,EURJPY,2023,buco all'entrata,2
+A,EURJPY,2017,notte incompleta,1
+B,EURJPY,2017,notte incompleta,1
+C,EURJPY,2017,notte incompleta,1
+A,EURJPY,2019,notte incompleta,1
+B,EURJPY,2019,notte incompleta,1
+C,EURJPY,2019,notte incompleta,1
+A,EURJPY,2021,notte incompleta,1
+B,EURJPY,2021,notte incompleta,1
+C,EURJPY,2021,notte incompleta,1
+B,EURJPY,2023,buco all'entrata,1
+A,EURJPY,2023,notte incompleta,1
+B,EURJPY,2023,notte incompleta,1
+C,EURJPY,2023,notte incompleta,1
+A,EURNOK,2017,operazione,229
+A,EURNOK,2023,operazione,228
+A,EURNOK,2021,operazione,227
+A,EURNOK,2019,operazione,226
+A,EURNOK,2024,operazione,226
+A,EURNOK,2016,operazione,224
+A,EURNOK,2022,operazione,223
+A,EURNOK,2018,operazione,204
+A,EURNOK,2020,operazione,201
+B,EURNOK,2016,operazione,133
+B,EURNOK,2023,operazione,132
+B,EURNOK,2019,operazione,131
+B,EURNOK,2021,operazione,128
+B,EURNOK,2024,notte non stretta,127
+C,EURNOK,2024,notte non stretta,127
+C,EURNOK,2016,operazione,125
+B,EURNOK,2022,operazione,125
+B,EURNOK,2024,operazione,125
+B,EURNOK,2017,operazione,123
+C,EURNOK,2017,operazione,122
+B,EURNOK,2020,operazione,122
+C,EURNOK,2019,operazione,121
+B,EURNOK,2018,operazione,119
+C,EURNOK,2022,operazione,119
+B,EURNOK,2017,notte non stretta,118
+C,EURNOK,2017,notte non stretta,118
+C,EURNOK,2021,operazione,117
+C,EURNOK,2024,operazione,117
+C,EURNOK,2023,operazione,116
+C,EURNOK,2018,operazione,113
+B,EURNOK,2021,notte non stretta,113
+C,EURNOK,2021,notte non stretta,113
+B,EURNOK,2022,notte non stretta,113
+C,EURNOK,2022,notte non stretta,113
+B,EURNOK,2023,notte non stretta,113
+C,EURNOK,2023,notte non stretta,113
+B,EURNOK,2019,notte non stretta,110
+C,EURNOK,2019,notte non stretta,110
+C,EURNOK,2020,operazione,108
+B,EURNOK,2020,notte non stretta,102
+C,EURNOK,2020,notte non stretta,102
+B,EURNOK,2016,notte non stretta,100
+C,EURNOK,2016,notte non stretta,100
+B,EURNOK,2018,notte non stretta,99
+C,EURNOK,2018,notte non stretta,99
+A,EURNOK,2024,nessuna rottura,30
+A,EURNOK,2020,nessuna rottura,29
+A,EURNOK,2020,filtro di base,28
+B,EURNOK,2020,filtro di base,28
+C,EURNOK,2020,filtro di base,28
+A,EURNOK,2021,nessuna rottura,24
+A,EURNOK,2018,notte incompleta,22
+B,EURNOK,2018,notte incompleta,22
+C,EURNOK,2018,notte incompleta,22
+A,EURNOK,2022,nessuna rottura,22
+A,EURNOK,2023,nessuna rottura,22
+C,EURNOK,2021,nessuna rottura,21
+A,EURNOK,2016,ampiezza non calcolabile,20
+B,EURNOK,2016,ampiezza non calcolabile,20
+C,EURNOK,2016,ampiezza non calcolabile,20
+C,EURNOK,2020,nessuna rottura,20
+A,EURNOK,2018,filtro di base,19
+B,EURNOK,2018,filtro di base,19
+C,EURNOK,2018,filtro di base,19
+A,EURNOK,2019,nessuna rottura,19
+C,EURNOK,2023,nessuna rottura,19
+A,EURNOK,2017,nessuna rottura,16
+A,EURNOK,2022,filtro di base,15
+B,EURNOK,2022,filtro di base,15
+C,EURNOK,2022,filtro di base,15
+A,EURNOK,2018,nessuna rottura,14
+C,EURNOK,2019,nessuna rottura,14
+A,EURNOK,2017,filtro di base,13
+B,EURNOK,2017,filtro di base,13
+C,EURNOK,2017,filtro di base,13
+A,EURNOK,2019,filtro di base,13
+B,EURNOK,2019,filtro di base,13
+C,EURNOK,2019,filtro di base,13
+C,EURNOK,2022,nessuna rottura,13
+A,EURNOK,2016,nessuna rottura,12
+C,EURNOK,2024,nessuna rottura,12
+C,EURNOK,2016,nessuna rottura,11
+B,EURNOK,2021,nessuna rottura,10
+A,EURNOK,2023,filtro di base,8
+B,EURNOK,2023,filtro di base,8
+C,EURNOK,2023,filtro di base,8
+A,EURNOK,2021,filtro di base,7
+B,EURNOK,2021,filtro di base,7
+C,EURNOK,2021,filtro di base,7
+B,EURNOK,2022,nessuna rottura,7
+C,EURNOK,2018,nessuna rottura,6
+B,EURNOK,2020,nessuna rottura,6
+C,EURNOK,2017,nessuna rottura,5
+B,EURNOK,2023,nessuna rottura,5
+B,EURNOK,2017,nessuna rottura,4
+B,EURNOK,2019,nessuna rottura,4
+B,EURNOK,2024,nessuna rottura,4
+A,EURNOK,2024,filtro di base,4
+B,EURNOK,2024,filtro di base,4
+C,EURNOK,2024,filtro di base,4
+B,EURNOK,2016,nessuna rottura,3
+A,EURNOK,2016,filtro di base,3
+B,EURNOK,2016,filtro di base,3
+C,EURNOK,2016,filtro di base,3
+A,EURNOK,2020,notte incompleta,2
+B,EURNOK,2020,notte incompleta,2
+C,EURNOK,2020,notte incompleta,2
+A,EURNOK,2021,notte incompleta,2
+B,EURNOK,2021,notte incompleta,2
+C,EURNOK,2021,notte incompleta,2
+C,EURNOK,2023,buco all'entrata,2
+A,EURNOK,2016,notte incompleta,1
+B,EURNOK,2016,notte incompleta,1
+C,EURNOK,2016,notte incompleta,1
+A,EURNOK,2017,notte incompleta,1
+B,EURNOK,2017,notte incompleta,1
+C,EURNOK,2017,notte incompleta,1
+A,EURNOK,2019,notte incompleta,1
+B,EURNOK,2019,notte incompleta,1
+C,EURNOK,2019,notte incompleta,1
+A,EURNOK,2023,notte incompleta,1
+B,EURNOK,2023,notte incompleta,1
+C,EURNOK,2023,notte incompleta,1
+A,EURNZD,2022,operazione,198
+A,EURNZD,2020,operazione,194
+A,EURNZD,2021,operazione,187
+A,EURNZD,2017,operazione,180
+A,EURNZD,2018,operazione,174
+A,EURNZD,2023,operazione,168
+A,EURNZD,2019,operazione,164
+A,EURNZD,2016,operazione,158
+A,EURNZD,2024,operazione,158
+B,EURNZD,2020,operazione,118
+B,EURNZD,2022,notte non stretta,116
+C,EURNZD,2022,notte non stretta,116
+B,EURNZD,2023,operazione,116
+B,EURNZD,2017,operazione,113
+B,EURNZD,2019,operazione,112
+B,EURNZD,2021,operazione,112
+B,EURNZD,2018,operazione,111
+B,EURNZD,2022,operazione,109
+B,EURNZD,2021,notte non stretta,108
+C,EURNZD,2021,notte non stretta,108
+C,EURNZD,2020,operazione,107
+B,EURNZD,2017,notte non stretta,104
+C,EURNZD,2017,notte non stretta,104
+C,EURNZD,2022,operazione,103
+B,EURNZD,2024,operazione,102
+C,EURNZD,2018,operazione,101
+B,EURNZD,2016,operazione,100
+B,EURNZD,2018,notte non stretta,99
+C,EURNZD,2018,notte non stretta,99
+C,EURNZD,2017,operazione,97
+B,EURNZD,2019,notte non stretta,96
+C,EURNZD,2019,notte non stretta,96
+C,EURNZD,2019,operazione,96
+C,EURNZD,2023,operazione,95
+C,EURNZD,2021,operazione,94
+B,EURNZD,2020,notte non stretta,93
+C,EURNZD,2020,notte non stretta,93
+C,EURNZD,2024,operazione,93
+B,EURNZD,2016,notte non stretta,90
+C,EURNZD,2016,notte non stretta,90
+B,EURNZD,2023,notte non stretta,86
+C,EURNZD,2023,notte non stretta,86
+B,EURNZD,2024,notte non stretta,86
+C,EURNZD,2024,notte non stretta,86
+C,EURNZD,2016,operazione,84
+A,EURNZD,2019,nessuna rottura,69
+A,EURNZD,2024,nessuna rottura,64
+A,EURNZD,2016,nessuna rottura,61
+A,EURNZD,2018,nessuna rottura,58
+A,EURNZD,2017,nessuna rottura,54
+A,EURNZD,2023,nessuna rottura,52
+A,EURNZD,2021,nessuna rottura,51
+C,EURNZD,2016,nessuna rottura,45
+C,EURNZD,2024,nessuna rottura,43
+C,EURNZD,2019,nessuna rottura,41
+A,EURNZD,2020,nessuna rottura,40
+A,EURNZD,2022,nessuna rottura,38
+C,EURNZD,2023,nessuna rottura,38
+A,EURNZD,2024,filtro di base,38
+B,EURNZD,2024,filtro di base,38
+C,EURNZD,2024,filtro di base,38
+A,EURNZD,2023,filtro di base,37
+B,EURNZD,2023,filtro di base,37
+C,EURNZD,2023,filtro di base,37
+C,EURNZD,2021,nessuna rottura,36
+C,EURNZD,2020,nessuna rottura,34
+B,EURNZD,2024,nessuna rottura,34
+C,EURNZD,2017,nessuna rottura,33
+C,EURNZD,2018,nessuna rottura,32
+B,EURNZD,2016,nessuna rottura,29
+A,EURNZD,2018,filtro di base,27
+B,EURNZD,2018,filtro di base,27
+C,EURNZD,2018,filtro di base,27
+A,EURNZD,2019,filtro di base,26
+B,EURNZD,2019,filtro di base,26
+C,EURNZD,2019,filtro di base,26
+A,EURNZD,2020,filtro di base,26
+B,EURNZD,2020,filtro di base,26
+C,EURNZD,2020,filtro di base,26
+B,EURNZD,2019,nessuna rottura,25
+A,EURNZD,2017,filtro di base,24
+B,EURNZD,2017,filtro di base,24
+C,EURNZD,2017,filtro di base,24
+A,EURNZD,2022,filtro di base,24
+B,EURNZD,2022,filtro di base,24
+C,EURNZD,2022,filtro di base,24
+B,EURNZD,2020,nessuna rottura,23
+B,EURNZD,2018,nessuna rottura,22
+A,EURNZD,2021,filtro di base,22
+B,EURNZD,2021,filtro di base,22
+C,EURNZD,2021,filtro di base,22
+A,EURNZD,2016,filtro di base,21
+B,EURNZD,2016,filtro di base,21
+C,EURNZD,2016,filtro di base,21
+A,EURNZD,2016,ampiezza non calcolabile,20
+B,EURNZD,2016,ampiezza non calcolabile,20
+C,EURNZD,2016,ampiezza non calcolabile,20
+B,EURNZD,2021,nessuna rottura,18
+B,EURNZD,2023,nessuna rottura,18
+B,EURNZD,2017,nessuna rottura,17
+C,EURNZD,2022,nessuna rottura,17
+B,EURNZD,2022,nessuna rottura,11
+A,EURNZD,2023,notte incompleta,2
+B,EURNZD,2023,notte incompleta,2
+C,EURNZD,2023,notte incompleta,2
+A,EURNZD,2017,notte incompleta,1
+B,EURNZD,2017,notte incompleta,1
+C,EURNZD,2017,notte incompleta,1
+C,EURNZD,2023,buco all'entrata,1
+A,EURPLN,2019,operazione,241
+A,EURPLN,2024,operazione,226
+A,EURPLN,2023,operazione,216
+A,EURPLN,2022,operazione,211
+A,EURPLN,2018,operazione,208
+A,EURPLN,2016,operazione,207
+A,EURPLN,2020,operazione,193
+A,EURPLN,2021,operazione,190
+A,EURPLN,2017,operazione,150
+B,EURPLN,2019,operazione,128
+B,EURPLN,2024,operazione,128
+B,EURPLN,2019,notte non stretta,126
+C,EURPLN,2019,notte non stretta,126
+B,EURPLN,2023,operazione,126
+C,EURPLN,2024,operazione,124
+C,EURPLN,2019,operazione,123
+B,EURPLN,2016,operazione,117
+C,EURPLN,2023,operazione,116
+B,EURPLN,2022,operazione,115
+B,EURPLN,2018,operazione,114
+C,EURPLN,2018,operazione,110
+C,EURPLN,2022,operazione,110
+B,EURPLN,2020,operazione,109
+B,EURPLN,2022,notte non stretta,109
+C,EURPLN,2022,notte non stretta,109
+B,EURPLN,2024,notte non stretta,109
+C,EURPLN,2024,notte non stretta,109
+C,EURPLN,2016,operazione,107
+B,EURPLN,2023,notte non stretta,107
+C,EURPLN,2023,notte non stretta,107
+B,EURPLN,2020,notte non stretta,106
+C,EURPLN,2020,notte non stretta,106
+B,EURPLN,2018,notte non stretta,105
+C,EURPLN,2018,notte non stretta,105
+B,EURPLN,2016,notte non stretta,103
+C,EURPLN,2016,notte non stretta,103
+B,EURPLN,2021,operazione,103
+C,EURPLN,2020,operazione,102
+C,EURPLN,2021,operazione,100
+B,EURPLN,2021,notte non stretta,95
+C,EURPLN,2021,notte non stretta,95
+A,EURPLN,2017,notte incompleta,93
+B,EURPLN,2017,notte incompleta,93
+C,EURPLN,2017,notte incompleta,93
+B,EURPLN,2017,operazione,92
+C,EURPLN,2017,operazione,86
+B,EURPLN,2017,notte non stretta,69
+C,EURPLN,2017,notte non stretta,69
+A,EURPLN,2021,notte incompleta,49
+B,EURPLN,2021,notte incompleta,49
+C,EURPLN,2021,notte incompleta,49
+A,EURPLN,2018,notte incompleta,29
+B,EURPLN,2018,notte incompleta,29
+C,EURPLN,2018,notte incompleta,29
+A,EURPLN,2020,nessuna rottura,28
+A,EURPLN,2020,filtro di base,23
+B,EURPLN,2020,filtro di base,23
+C,EURPLN,2020,filtro di base,23
+A,EURPLN,2022,notte incompleta,20
+B,EURPLN,2022,notte incompleta,20
+C,EURPLN,2022,notte incompleta,20
+A,EURPLN,2016,ampiezza non calcolabile,19
+B,EURPLN,2016,ampiezza non calcolabile,19
+C,EURPLN,2016,ampiezza non calcolabile,19
+A,EURPLN,2023,nessuna rottura,17
+A,EURPLN,2020,notte incompleta,16
+B,EURPLN,2020,notte incompleta,16
+C,EURPLN,2020,notte incompleta,16
+A,EURPLN,2016,nessuna rottura,15
+A,EURPLN,2019,nessuna rottura,15
+A,EURPLN,2022,nessuna rottura,15
+A,EURPLN,2018,nessuna rottura,14
+C,EURPLN,2020,nessuna rottura,13
+A,EURPLN,2022,filtro di base,13
+B,EURPLN,2022,filtro di base,13
+C,EURPLN,2022,filtro di base,13
+A,EURPLN,2023,notte incompleta,13
+B,EURPLN,2023,notte incompleta,13
+C,EURPLN,2023,notte incompleta,13
+A,EURPLN,2023,filtro di base,13
+B,EURPLN,2023,filtro di base,13
+C,EURPLN,2023,filtro di base,13
+C,EURPLN,2016,nessuna rottura,12
+A,EURPLN,2017,nessuna rottura,12
+A,EURPLN,2021,nessuna rottura,12
+A,EURPLN,2024,notte incompleta,12
+B,EURPLN,2024,notte incompleta,12
+C,EURPLN,2024,notte incompleta,12
+A,EURPLN,2016,notte incompleta,11
+B,EURPLN,2016,notte incompleta,11
+C,EURPLN,2016,notte incompleta,11
+A,EURPLN,2024,nessuna rottura,11
+A,EURPLN,2024,filtro di base,11
+B,EURPLN,2024,filtro di base,11
+C,EURPLN,2024,filtro di base,11
+A,EURPLN,2021,filtro di base,9
+B,EURPLN,2021,filtro di base,9
+C,EURPLN,2021,filtro di base,9
+A,EURPLN,2016,filtro di base,8
+B,EURPLN,2016,filtro di base,8
+C,EURPLN,2016,filtro di base,8
+A,EURPLN,2018,filtro di base,8
+B,EURPLN,2018,filtro di base,8
+C,EURPLN,2018,filtro di base,8
+C,EURPLN,2022,nessuna rottura,8
+C,EURPLN,2017,nessuna rottura,7
+C,EURPLN,2018,nessuna rottura,7
+C,EURPLN,2019,nessuna rottura,7
+C,EURPLN,2021,nessuna rottura,7
+C,EURPLN,2023,nessuna rottura,7
+B,EURPLN,2020,nessuna rottura,6
+A,EURPLN,2017,filtro di base,4
+B,EURPLN,2017,filtro di base,4
+C,EURPLN,2017,filtro di base,4
+B,EURPLN,2021,nessuna rottura,4
+C,EURPLN,2024,nessuna rottura,4
+B,EURPLN,2018,nessuna rottura,3
+B,EURPLN,2022,nessuna rottura,3
+C,EURPLN,2023,buco all'entrata,3
+B,EURPLN,2016,nessuna rottura,2
+A,EURPLN,2019,filtro di base,2
+B,EURPLN,2019,filtro di base,2
+C,EURPLN,2019,filtro di base,2
+B,EURPLN,2019,nessuna rottura,2
+B,EURPLN,2017,nessuna rottura,1
+A,EURPLN,2019,notte incompleta,1
+B,EURPLN,2019,notte incompleta,1
+C,EURPLN,2019,notte incompleta,1
+A,EURPLN,2022,buco all'entrata,1
+A,EURSEK,2017,operazione,243
+A,EURSEK,2019,operazione,237
+A,EURSEK,2021,operazione,235
+A,EURSEK,2024,operazione,234
+A,EURSEK,2023,operazione,231
+A,EURSEK,2016,operazione,226
+A,EURSEK,2018,operazione,226
+A,EURSEK,2022,operazione,222
+A,EURSEK,2020,operazione,221
+B,EURSEK,2017,operazione,132
+B,EURSEK,2024,operazione,132
+B,EURSEK,2023,operazione,129
+C,EURSEK,2017,operazione,126
+B,EURSEK,2019,operazione,126
+B,EURSEK,2021,operazione,126
+C,EURSEK,2024,operazione,126
+B,EURSEK,2016,operazione,125
+B,EURSEK,2022,operazione,125
+B,EURSEK,2020,operazione,124
+B,EURSEK,2019,notte non stretta,122
+C,EURSEK,2019,notte non stretta,122
+C,EURSEK,2019,operazione,121
+B,EURSEK,2017,notte non stretta,120
+C,EURSEK,2017,notte non stretta,120
+B,EURSEK,2018,operazione,120
+B,EURSEK,2018,notte non stretta,120
+C,EURSEK,2018,notte non stretta,120
+B,EURSEK,2022,notte non stretta,119
+C,EURSEK,2022,notte non stretta,119
+C,EURSEK,2023,operazione,119
+B,EURSEK,2024,notte non stretta,119
+C,EURSEK,2024,notte non stretta,119
+C,EURSEK,2016,operazione,118
+B,EURSEK,2021,notte non stretta,118
+C,EURSEK,2021,notte non stretta,118
+C,EURSEK,2021,operazione,118
+B,EURSEK,2023,notte non stretta,118
+C,EURSEK,2023,notte non stretta,118
+C,EURSEK,2022,operazione,117
+C,EURSEK,2020,operazione,116
+C,EURSEK,2018,operazione,115
+B,EURSEK,2020,notte non stretta,110
+C,EURSEK,2020,notte non stretta,110
+B,EURSEK,2016,notte non stretta,106
+C,EURSEK,2016,notte non stretta,106
+A,EURSEK,2022,nessuna rottura,27
+A,EURSEK,2023,nessuna rottura,22
+A,EURSEK,2024,nessuna rottura,21
+A,EURSEK,2016,ampiezza non calcolabile,20
+B,EURSEK,2016,ampiezza non calcolabile,20
+C,EURSEK,2016,ampiezza non calcolabile,20
+A,EURSEK,2020,nessuna rottura,20
+A,EURSEK,2020,filtro di base,18
+B,EURSEK,2020,filtro di base,18
+C,EURSEK,2020,filtro di base,18
+A,EURSEK,2018,nessuna rottura,16
+C,EURSEK,2020,nessuna rottura,15
+C,EURSEK,2023,nessuna rottura,15
+A,EURSEK,2019,nessuna rottura,14
+A,EURSEK,2018,notte incompleta,13
+B,EURSEK,2018,notte incompleta,13
+C,EURSEK,2018,notte incompleta,13
+A,EURSEK,2021,nessuna rottura,13
+C,EURSEK,2022,nessuna rottura,13
+C,EURSEK,2021,nessuna rottura,12
+A,EURSEK,2022,filtro di base,11
+B,EURSEK,2022,filtro di base,11
+C,EURSEK,2022,filtro di base,11
+A,EURSEK,2017,nessuna rottura,10
+C,EURSEK,2024,nessuna rottura,10
+C,EURSEK,2019,nessuna rottura,8
+C,EURSEK,2016,nessuna rottura,7
+C,EURSEK,2017,nessuna rottura,7
+C,EURSEK,2018,nessuna rottura,7
+A,EURSEK,2019,filtro di base,7
+B,EURSEK,2019,filtro di base,7
+C,EURSEK,2019,filtro di base,7
+B,EURSEK,2020,nessuna rottura,7
+A,EURSEK,2016,filtro di base,6
+B,EURSEK,2016,filtro di base,6
+C,EURSEK,2016,filtro di base,6
+A,EURSEK,2021,filtro di base,6
+B,EURSEK,2021,filtro di base,6
+C,EURSEK,2021,filtro di base,6
+A,EURSEK,2021,notte incompleta,6
+B,EURSEK,2021,notte incompleta,6
+C,EURSEK,2021,notte incompleta,6
+B,EURSEK,2023,nessuna rottura,6
+A,EURSEK,2016,nessuna rottura,5
+B,EURSEK,2022,nessuna rottura,5
+A,EURSEK,2023,filtro di base,5
+B,EURSEK,2023,filtro di base,5
+C,EURSEK,2023,filtro di base,5
+A,EURSEK,2024,filtro di base,5
+B,EURSEK,2024,filtro di base,5
+C,EURSEK,2024,filtro di base,5
+A,EURSEK,2018,filtro di base,4
+B,EURSEK,2018,filtro di base,4
+C,EURSEK,2018,filtro di base,4
+B,EURSEK,2021,nessuna rottura,4
+B,EURSEK,2024,nessuna rottura,4
+A,EURSEK,2016,notte incompleta,3
+B,EURSEK,2016,notte incompleta,3
+C,EURSEK,2016,notte incompleta,3
+A,EURSEK,2017,notte incompleta,3
+B,EURSEK,2017,notte incompleta,3
+C,EURSEK,2017,notte incompleta,3
+A,EURSEK,2017,filtro di base,3
+B,EURSEK,2017,filtro di base,3
+C,EURSEK,2017,filtro di base,3
+B,EURSEK,2019,nessuna rottura,3
+B,EURSEK,2018,nessuna rottura,2
+B,EURSEK,2017,nessuna rottura,1
+A,EURSEK,2019,notte incompleta,1
+B,EURSEK,2019,notte incompleta,1
+C,EURSEK,2019,notte incompleta,1
+A,EURSEK,2020,notte incompleta,1
+B,EURSEK,2020,notte incompleta,1
+C,EURSEK,2020,notte incompleta,1
+A,EURSEK,2023,notte incompleta,1
+B,EURSEK,2023,notte incompleta,1
+C,EURSEK,2023,notte incompleta,1
+C,EURSEK,2023,buco all'entrata,1
+A,EURTRY,2017,operazione,211
+A,EURTRY,2019,operazione,206
+A,EURTRY,2016,operazione,193
+A,EURTRY,2018,operazione,188
+A,EURTRY,2021,notte incompleta,187
+B,EURTRY,2021,notte incompleta,187
+C,EURTRY,2021,notte incompleta,187
+A,EURTRY,2024,notte incompleta,181
+B,EURTRY,2024,notte incompleta,181
+C,EURTRY,2024,notte incompleta,181
+A,EURTRY,2022,operazione,172
+A,EURTRY,2023,notte incompleta,138
+B,EURTRY,2023,notte incompleta,138
+C,EURTRY,2023,notte incompleta,138
+B,EURTRY,2019,operazione,135
+C,EURTRY,2019,operazione,123
+B,EURTRY,2017,operazione,117
+A,EURTRY,2020,operazione,115
+B,EURTRY,2016,operazione,112
+B,EURTRY,2017,notte non stretta,112
+C,EURTRY,2017,notte non stretta,112
+B,EURTRY,2018,operazione,110
+A,EURTRY,2020,notte incompleta,106
+B,EURTRY,2020,notte incompleta,106
+C,EURTRY,2020,notte incompleta,106
+B,EURTRY,2016,notte non stretta,105
+C,EURTRY,2016,notte non stretta,105
+B,EURTRY,2018,notte non stretta,105
+C,EURTRY,2018,notte non stretta,105
+B,EURTRY,2022,notte non stretta,102
+C,EURTRY,2022,notte non stretta,102
+C,EURTRY,2017,operazione,101
+C,EURTRY,2016,operazione,98
+B,EURTRY,2022,operazione,98
+A,EURTRY,2023,operazione,98
+C,EURTRY,2018,operazione,97
+B,EURTRY,2019,notte non stretta,88
+C,EURTRY,2019,notte non stretta,88
+C,EURTRY,2022,operazione,80
+B,EURTRY,2020,operazione,68
+A,EURTRY,2024,operazione,68
+B,EURTRY,2020,notte non stretta,67
+C,EURTRY,2020,notte non stretta,67
+C,EURTRY,2020,operazione,59
+B,EURTRY,2023,operazione,58
+B,EURTRY,2023,notte non stretta,56
+C,EURTRY,2023,notte non stretta,56
+A,EURTRY,2021,operazione,55
+C,EURTRY,2023,operazione,49
+A,EURTRY,2018,nessuna rottura,48
+A,EURTRY,2022,nessuna rottura,44
+B,EURTRY,2021,notte non stretta,37
+C,EURTRY,2021,notte non stretta,37
+A,EURTRY,2016,nessuna rottura,36
+B,EURTRY,2024,notte non stretta,35
+C,EURTRY,2024,notte non stretta,35
+B,EURTRY,2024,operazione,35
+C,EURTRY,2018,nessuna rottura,34
+C,EURTRY,2022,nessuna rottura,34
+C,EURTRY,2024,operazione,33
+A,EURTRY,2017,nessuna rottura,30
+A,EURTRY,2022,notte incompleta,30
+B,EURTRY,2022,notte incompleta,30
+C,EURTRY,2022,notte incompleta,30
+B,EURTRY,2021,operazione,29
+C,EURTRY,2017,nessuna rottura,28
+A,EURTRY,2019,nessuna rottura,28
+C,EURTRY,2016,nessuna rottura,26
+C,EURTRY,2021,operazione,25
+A,EURTRY,2019,filtro di base,23
+B,EURTRY,2019,filtro di base,23
+C,EURTRY,2019,filtro di base,23
+C,EURTRY,2019,nessuna rottura,23
+A,EURTRY,2020,nessuna rottura,23
+B,EURTRY,2018,nessuna rottura,21
+A,EURTRY,2016,ampiezza non calcolabile,20
+B,EURTRY,2016,ampiezza non calcolabile,20
+C,EURTRY,2016,ampiezza non calcolabile,20
+A,EURTRY,2018,filtro di base,19
+B,EURTRY,2018,filtro di base,19
+C,EURTRY,2018,filtro di base,19
+A,EURTRY,2023,nessuna rottura,18
+A,EURTRY,2020,filtro di base,16
+B,EURTRY,2020,filtro di base,16
+C,EURTRY,2020,filtro di base,16
+B,EURTRY,2022,nessuna rottura,16
+A,EURTRY,2022,filtro di base,14
+B,EURTRY,2022,filtro di base,14
+C,EURTRY,2022,filtro di base,14
+B,EURTRY,2016,nessuna rottura,12
+B,EURTRY,2017,nessuna rottura,12
+A,EURTRY,2017,filtro di base,12
+B,EURTRY,2017,filtro di base,12
+C,EURTRY,2017,filtro di base,12
+C,EURTRY,2020,nessuna rottura,12
+A,EURTRY,2021,nessuna rottura,12
+B,EURTRY,2019,nessuna rottura,11
+C,EURTRY,2023,nessuna rottura,11
+A,EURTRY,2016,filtro di base,10
+B,EURTRY,2016,filtro di base,10
+C,EURTRY,2016,filtro di base,10
+A,EURTRY,2024,nessuna rottura,7
+C,EURTRY,2024,nessuna rottura,7
+A,EURTRY,2017,notte incompleta,6
+B,EURTRY,2017,notte incompleta,6
+C,EURTRY,2017,notte incompleta,6
+A,EURTRY,2021,filtro di base,6
+B,EURTRY,2021,filtro di base,6
+C,EURTRY,2021,filtro di base,6
+C,EURTRY,2021,nessuna rottura,5
+B,EURTRY,2024,nessuna rottura,5
+A,EURTRY,2018,notte incompleta,4
+B,EURTRY,2018,notte incompleta,4
+C,EURTRY,2018,notte incompleta,4
+A,EURTRY,2023,filtro di base,4
+B,EURTRY,2023,filtro di base,4
+C,EURTRY,2023,filtro di base,4
+A,EURTRY,2024,filtro di base,4
+B,EURTRY,2024,filtro di base,4
+C,EURTRY,2024,filtro di base,4
+B,EURTRY,2020,nessuna rottura,3
+A,EURTRY,2019,notte incompleta,2
+B,EURTRY,2019,notte incompleta,2
+C,EURTRY,2019,notte incompleta,2
+B,EURTRY,2023,nessuna rottura,2
+A,EURTRY,2016,notte incompleta,1
+B,EURTRY,2016,notte incompleta,1
+C,EURTRY,2016,notte incompleta,1
+B,EURTRY,2021,nessuna rottura,1
+C,EURTRY,2023,buco all'entrata,1
+A,EURTRY,2023,buco all'entrata,1
+B,EURTRY,2023,buco all'entrata,1
+A,EURUSD,2019,operazione,234
+A,EURUSD,2021,operazione,231
+A,EURUSD,2024,operazione,228
+A,EURUSD,2017,operazione,227
+A,EURUSD,2020,operazione,225
+A,EURUSD,2023,operazione,222
+A,EURUSD,2018,operazione,220
+A,EURUSD,2022,operazione,218
+A,EURUSD,2016,operazione,212
+B,EURUSD,2019,operazione,133
+B,EURUSD,2021,operazione,131
+B,EURUSD,2017,operazione,130
+C,EURUSD,2019,operazione,128
+B,EURUSD,2022,notte non stretta,127
+C,EURUSD,2022,notte non stretta,127
+B,EURUSD,2023,operazione,127
+B,EURUSD,2018,operazione,126
+B,EURUSD,2024,operazione,125
+B,EURUSD,2020,notte non stretta,123
+C,EURUSD,2020,notte non stretta,123
+B,EURUSD,2024,notte non stretta,123
+C,EURUSD,2024,notte non stretta,123
+C,EURUSD,2021,operazione,122
+B,EURUSD,2020,operazione,121
+B,EURUSD,2017,notte non stretta,119
+C,EURUSD,2017,notte non stretta,119
+B,EURUSD,2021,notte non stretta,119
+C,EURUSD,2021,notte non stretta,119
+B,EURUSD,2023,notte non stretta,119
+C,EURUSD,2023,notte non stretta,119
+B,EURUSD,2018,notte non stretta,118
+C,EURUSD,2018,notte non stretta,118
+C,EURUSD,2017,operazione,116
+B,EURUSD,2019,notte non stretta,116
+C,EURUSD,2019,notte non stretta,116
+C,EURUSD,2018,operazione,115
+B,EURUSD,2022,operazione,115
+C,EURUSD,2023,operazione,115
+B,EURUSD,2016,notte non stretta,114
+C,EURUSD,2016,notte non stretta,114
+C,EURUSD,2024,operazione,113
+B,EURUSD,2016,operazione,112
+C,EURUSD,2020,operazione,112
+C,EURUSD,2016,operazione,106
+C,EURUSD,2022,operazione,102
+A,EURUSD,2022,nessuna rottura,31
+A,EURUSD,2023,nessuna rottura,31
+A,EURUSD,2017,nessuna rottura,28
+A,EURUSD,2018,nessuna rottura,28
+A,EURUSD,2024,nessuna rottura,26
+A,EURUSD,2016,nessuna rottura,25
+A,EURUSD,2020,nessuna rottura,23
+A,EURUSD,2021,nessuna rottura,22
+A,EURUSD,2019,nessuna rottura,21
+A,EURUSD,2016,ampiezza non calcolabile,20
+B,EURUSD,2016,ampiezza non calcolabile,20
+C,EURUSD,2016,ampiezza non calcolabile,20
+C,EURUSD,2017,nessuna rottura,20
+C,EURUSD,2022,nessuna rottura,20
+C,EURUSD,2024,nessuna rottura,18
+C,EURUSD,2016,nessuna rottura,17
+C,EURUSD,2023,nessuna rottura,17
+C,EURUSD,2018,nessuna rottura,15
+C,EURUSD,2020,nessuna rottura,13
+A,EURUSD,2020,filtro di base,12
+B,EURUSD,2020,filtro di base,12
+C,EURUSD,2020,filtro di base,12
+C,EURUSD,2021,nessuna rottura,12
+B,EURUSD,2016,nessuna rottura,11
+A,EURUSD,2018,filtro di base,11
+B,EURUSD,2018,filtro di base,11
+C,EURUSD,2018,filtro di base,11
+C,EURUSD,2019,nessuna rottura,11
+A,EURUSD,2022,filtro di base,11
+B,EURUSD,2022,filtro di base,11
+C,EURUSD,2022,filtro di base,11
+B,EURUSD,2022,nessuna rottura,7
+B,EURUSD,2023,nessuna rottura,7
+B,EURUSD,2017,nessuna rottura,6
+B,EURUSD,2019,nessuna rottura,6
+A,EURUSD,2021,filtro di base,6
+B,EURUSD,2021,filtro di base,6
+C,EURUSD,2021,filtro di base,6
+B,EURUSD,2024,nessuna rottura,6
+A,EURUSD,2024,filtro di base,6
+B,EURUSD,2024,filtro di base,6
+C,EURUSD,2024,filtro di base,6
+A,EURUSD,2023,filtro di base,5
+B,EURUSD,2023,filtro di base,5
+C,EURUSD,2023,filtro di base,5
+B,EURUSD,2018,nessuna rottura,4
+B,EURUSD,2020,nessuna rottura,4
+A,EURUSD,2016,filtro di base,3
+B,EURUSD,2016,filtro di base,3
+C,EURUSD,2016,filtro di base,3
+A,EURUSD,2017,filtro di base,3
+B,EURUSD,2017,filtro di base,3
+C,EURUSD,2017,filtro di base,3
+A,EURUSD,2019,filtro di base,3
+B,EURUSD,2019,filtro di base,3
+C,EURUSD,2019,filtro di base,3
+B,EURUSD,2021,nessuna rottura,3
+C,EURUSD,2023,buco all'entrata,2
+A,EURUSD,2017,notte incompleta,1
+B,EURUSD,2017,notte incompleta,1
+C,EURUSD,2017,notte incompleta,1
+A,EURUSD,2019,notte incompleta,1
+B,EURUSD,2019,notte incompleta,1
+C,EURUSD,2019,notte incompleta,1
+A,EURUSD,2021,notte incompleta,1
+B,EURUSD,2021,notte incompleta,1
+C,EURUSD,2021,notte incompleta,1
+A,EURUSD,2023,notte incompleta,1
+B,EURUSD,2023,notte incompleta,1
+C,EURUSD,2023,notte incompleta,1
+A,GBPAUD,2020,operazione,207
+A,GBPAUD,2017,operazione,204
+A,GBPAUD,2018,operazione,201
+A,GBPAUD,2019,operazione,196
+A,GBPAUD,2022,operazione,193
+A,GBPAUD,2021,operazione,192
+A,GBPAUD,2016,operazione,175
+A,GBPAUD,2024,operazione,146
+A,GBPAUD,2023,operazione,145
+B,GBPAUD,2017,operazione,130
+B,GBPAUD,2019,operazione,121
+B,GBPAUD,2018,operazione,119
+B,GBPAUD,2021,operazione,119
+B,GBPAUD,2020,operazione,114
+B,GBPAUD,2022,operazione,114
+C,GBPAUD,2017,operazione,113
+B,GBPAUD,2016,operazione,110
+B,GBPAUD,2020,notte non stretta,110
+C,GBPAUD,2020,notte non stretta,110
+C,GBPAUD,2019,operazione,108
+B,GBPAUD,2022,notte non stretta,108
+C,GBPAUD,2022,notte non stretta,108
+C,GBPAUD,2018,operazione,107
+B,GBPAUD,2018,notte non stretta,106
+C,GBPAUD,2018,notte non stretta,106
+C,GBPAUD,2021,operazione,106
+C,GBPAUD,2022,operazione,105
+C,GBPAUD,2020,operazione,104
+B,GBPAUD,2023,operazione,104
+B,GBPAUD,2024,operazione,102
+B,GBPAUD,2019,notte non stretta,101
+C,GBPAUD,2019,notte non stretta,101
+B,GBPAUD,2021,notte non stretta,101
+C,GBPAUD,2021,notte non stretta,101
+B,GBPAUD,2017,notte non stretta,99
+C,GBPAUD,2017,notte non stretta,99
+C,GBPAUD,2016,operazione,93
+B,GBPAUD,2016,notte non stretta,93
+C,GBPAUD,2016,notte non stretta,93
+C,GBPAUD,2023,operazione,93
+C,GBPAUD,2024,operazione,88
+B,GBPAUD,2024,notte non stretta,74
+C,GBPAUD,2024,notte non stretta,74
+B,GBPAUD,2023,notte non stretta,72
+C,GBPAUD,2023,notte non stretta,72
+A,GBPAUD,2024,nessuna rottura,67
+A,GBPAUD,2023,nessuna rottura,59
+A,GBPAUD,2023,filtro di base,53
+B,GBPAUD,2023,filtro di base,53
+C,GBPAUD,2023,filtro di base,53
+C,GBPAUD,2024,nessuna rottura,51
+A,GBPAUD,2024,filtro di base,47
+B,GBPAUD,2024,filtro di base,47
+C,GBPAUD,2024,filtro di base,47
+A,GBPAUD,2016,nessuna rottura,46
+A,GBPAUD,2022,nessuna rottura,45
+A,GBPAUD,2021,nessuna rottura,43
+A,GBPAUD,2019,nessuna rottura,41
+C,GBPAUD,2023,nessuna rottura,39
+B,GBPAUD,2024,nessuna rottura,37
+C,GBPAUD,2016,nessuna rottura,35
+A,GBPAUD,2018,nessuna rottura,35
+A,GBPAUD,2017,nessuna rottura,30
+C,GBPAUD,2019,nessuna rottura,28
+A,GBPAUD,2020,nessuna rottura,28
+C,GBPAUD,2021,nessuna rottura,28
+B,GBPAUD,2023,nessuna rottura,28
+A,GBPAUD,2020,filtro di base,25
+B,GBPAUD,2020,filtro di base,25
+C,GBPAUD,2020,filtro di base,25
+A,GBPAUD,2021,filtro di base,25
+B,GBPAUD,2021,filtro di base,25
+C,GBPAUD,2021,filtro di base,25
+C,GBPAUD,2022,nessuna rottura,25
+A,GBPAUD,2017,filtro di base,24
+B,GBPAUD,2017,filtro di base,24
+C,GBPAUD,2017,filtro di base,24
+C,GBPAUD,2018,nessuna rottura,23
+C,GBPAUD,2017,nessuna rottura,22
+A,GBPAUD,2018,filtro di base,22
+B,GBPAUD,2018,filtro di base,22
+C,GBPAUD,2018,filtro di base,22
+A,GBPAUD,2022,filtro di base,22
+B,GBPAUD,2022,filtro di base,22
+C,GBPAUD,2022,filtro di base,22
+A,GBPAUD,2019,filtro di base,21
+B,GBPAUD,2019,filtro di base,21
+C,GBPAUD,2019,filtro di base,21
+C,GBPAUD,2020,nessuna rottura,21
+A,GBPAUD,2016,ampiezza non calcolabile,20
+B,GBPAUD,2016,ampiezza non calcolabile,20
+C,GBPAUD,2016,ampiezza non calcolabile,20
+A,GBPAUD,2016,filtro di base,19
+B,GBPAUD,2016,filtro di base,19
+C,GBPAUD,2016,filtro di base,19
+B,GBPAUD,2016,nessuna rottura,18
+B,GBPAUD,2022,nessuna rottura,16
+B,GBPAUD,2019,nessuna rottura,15
+B,GBPAUD,2021,nessuna rottura,15
+B,GBPAUD,2018,nessuna rottura,11
+B,GBPAUD,2020,nessuna rottura,11
+B,GBPAUD,2017,nessuna rottura,5
+A,GBPAUD,2023,notte incompleta,2
+B,GBPAUD,2023,notte incompleta,2
+C,GBPAUD,2023,notte incompleta,2
+A,GBPAUD,2017,notte incompleta,1
+B,GBPAUD,2017,notte incompleta,1
+C,GBPAUD,2017,notte incompleta,1
+A,GBPAUD,2018,notte incompleta,1
+B,GBPAUD,2018,notte incompleta,1
+C,GBPAUD,2018,notte incompleta,1
+A,GBPAUD,2019,notte incompleta,1
+B,GBPAUD,2019,notte incompleta,1
+C,GBPAUD,2019,notte incompleta,1
+A,GBPCAD,2018,operazione,247
+A,GBPCAD,2017,operazione,238
+A,GBPCAD,2021,operazione,238
+A,GBPCAD,2022,operazione,237
+A,GBPCAD,2019,operazione,236
+A,GBPCAD,2020,operazione,236
+A,GBPCAD,2024,operazione,232
+A,GBPCAD,2023,operazione,226
+A,GBPCAD,2016,operazione,213
+B,GBPCAD,2021,operazione,134
+C,GBPCAD,2021,operazione,134
+B,GBPCAD,2024,operazione,134
+B,GBPCAD,2023,operazione,133
+B,GBPCAD,2022,notte non stretta,132
+C,GBPCAD,2022,notte non stretta,132
+C,GBPCAD,2024,operazione,131
+B,GBPCAD,2018,notte non stretta,130
+C,GBPCAD,2018,notte non stretta,130
+C,GBPCAD,2023,operazione,130
+B,GBPCAD,2020,operazione,129
+B,GBPCAD,2016,operazione,128
+B,GBPCAD,2018,operazione,127
+B,GBPCAD,2017,operazione,126
+B,GBPCAD,2019,operazione,125
+C,GBPCAD,2020,operazione,124
+B,GBPCAD,2017,notte non stretta,123
+C,GBPCAD,2017,notte non stretta,123
+C,GBPCAD,2017,operazione,123
+B,GBPCAD,2019,notte non stretta,123
+C,GBPCAD,2019,notte non stretta,123
+C,GBPCAD,2016,operazione,121
+C,GBPCAD,2018,operazione,121
+C,GBPCAD,2019,operazione,120
+B,GBPCAD,2022,operazione,120
+B,GBPCAD,2020,notte non stretta,119
+C,GBPCAD,2020,notte non stretta,119
+C,GBPCAD,2022,operazione,118
+B,GBPCAD,2024,notte non stretta,117
+C,GBPCAD,2024,notte non stretta,117
+B,GBPCAD,2021,notte non stretta,116
+C,GBPCAD,2021,notte non stretta,116
+B,GBPCAD,2023,notte non stretta,116
+C,GBPCAD,2023,notte non stretta,116
+B,GBPCAD,2016,notte non stretta,104
+C,GBPCAD,2016,notte non stretta,104
+A,GBPCAD,2023,nessuna rottura,25
+A,GBPCAD,2016,nessuna rottura,21
+A,GBPCAD,2016,ampiezza non calcolabile,20
+B,GBPCAD,2016,ampiezza non calcolabile,20
+C,GBPCAD,2016,ampiezza non calcolabile,20
+A,GBPCAD,2024,nessuna rottura,20
+A,GBPCAD,2022,nessuna rottura,19
+A,GBPCAD,2019,nessuna rottura,16
+A,GBPCAD,2020,nessuna rottura,16
+A,GBPCAD,2021,nessuna rottura,14
+A,GBPCAD,2017,nessuna rottura,13
+A,GBPCAD,2018,nessuna rottura,11
+C,GBPCAD,2016,nessuna rottura,9
+C,GBPCAD,2019,nessuna rottura,9
+C,GBPCAD,2020,nessuna rottura,9
+A,GBPCAD,2020,filtro di base,8
+B,GBPCAD,2020,filtro di base,8
+C,GBPCAD,2020,filtro di base,8
+A,GBPCAD,2021,filtro di base,8
+B,GBPCAD,2021,filtro di base,8
+C,GBPCAD,2021,filtro di base,8
+A,GBPCAD,2024,filtro di base,8
+B,GBPCAD,2024,filtro di base,8
+C,GBPCAD,2024,filtro di base,8
+A,GBPCAD,2017,filtro di base,7
+B,GBPCAD,2017,filtro di base,7
+C,GBPCAD,2017,filtro di base,7
+C,GBPCAD,2018,nessuna rottura,7
+A,GBPCAD,2016,filtro di base,6
+B,GBPCAD,2016,filtro di base,6
+C,GBPCAD,2016,filtro di base,6
+C,GBPCAD,2022,nessuna rottura,6
+C,GBPCAD,2017,nessuna rottura,5
+A,GBPCAD,2019,filtro di base,5
+B,GBPCAD,2019,filtro di base,5
+C,GBPCAD,2019,filtro di base,5
+A,GBPCAD,2023,filtro di base,5
+B,GBPCAD,2023,filtro di base,5
+C,GBPCAD,2023,filtro di base,5
+C,GBPCAD,2023,nessuna rottura,5
+B,GBPCAD,2019,nessuna rottura,4
+B,GBPCAD,2020,nessuna rottura,4
+B,GBPCAD,2022,nessuna rottura,4
+A,GBPCAD,2022,filtro di base,4
+B,GBPCAD,2022,filtro di base,4
+C,GBPCAD,2022,filtro di base,4
+C,GBPCAD,2024,nessuna rottura,4
+A,GBPCAD,2023,notte incompleta,3
+B,GBPCAD,2023,notte incompleta,3
+C,GBPCAD,2023,notte incompleta,3
+B,GBPCAD,2016,nessuna rottura,2
+B,GBPCAD,2017,nessuna rottura,2
+A,GBPCAD,2019,notte incompleta,2
+B,GBPCAD,2019,notte incompleta,2
+C,GBPCAD,2019,notte incompleta,2
+B,GBPCAD,2021,nessuna rottura,2
+C,GBPCAD,2021,nessuna rottura,2
+B,GBPCAD,2023,nessuna rottura,2
+A,GBPCAD,2017,notte incompleta,1
+B,GBPCAD,2017,notte incompleta,1
+C,GBPCAD,2017,notte incompleta,1
+B,GBPCAD,2018,nessuna rottura,1
+A,GBPCAD,2018,filtro di base,1
+B,GBPCAD,2018,filtro di base,1
+C,GBPCAD,2018,filtro di base,1
+B,GBPCAD,2024,nessuna rottura,1
+A,GBPCHF,2018,operazione,251
+A,GBPCHF,2021,operazione,244
+A,GBPCHF,2019,operazione,242
+A,GBPCHF,2017,operazione,240
+A,GBPCHF,2020,operazione,240
+A,GBPCHF,2022,operazione,235
+A,GBPCHF,2023,operazione,235
+A,GBPCHF,2024,operazione,227
+A,GBPCHF,2016,operazione,219
+B,GBPCHF,2021,operazione,135
+B,GBPCHF,2024,operazione,133
+B,GBPCHF,2019,operazione,132
+B,GBPCHF,2017,operazione,131
+B,GBPCHF,2020,operazione,131
+C,GBPCHF,2021,operazione,131
+B,GBPCHF,2018,notte non stretta,128
+C,GBPCHF,2018,notte non stretta,128
+B,GBPCHF,2022,operazione,128
+C,GBPCHF,2024,operazione,128
+B,GBPCHF,2016,operazione,127
+B,GBPCHF,2018,operazione,127
+B,GBPCHF,2023,notte non stretta,127
+C,GBPCHF,2023,notte non stretta,127
+C,GBPCHF,2019,operazione,126
+C,GBPCHF,2017,operazione,125
+C,GBPCHF,2020,operazione,125
+B,GBPCHF,2023,operazione,124
+C,GBPCHF,2016,operazione,123
+C,GBPCHF,2018,operazione,122
+C,GBPCHF,2022,operazione,122
+C,GBPCHF,2023,operazione,120
+B,GBPCHF,2017,notte non stretta,119
+C,GBPCHF,2017,notte non stretta,119
+B,GBPCHF,2019,notte non stretta,119
+C,GBPCHF,2019,notte non stretta,119
+B,GBPCHF,2022,notte non stretta,119
+C,GBPCHF,2022,notte non stretta,119
+B,GBPCHF,2021,notte non stretta,118
+C,GBPCHF,2021,notte non stretta,118
+B,GBPCHF,2020,notte non stretta,114
+C,GBPCHF,2020,notte non stretta,114
+B,GBPCHF,2024,notte non stretta,112
+C,GBPCHF,2024,notte non stretta,112
+B,GBPCHF,2016,notte non stretta,103
+C,GBPCHF,2016,notte non stretta,103
+A,GBPCHF,2016,ampiezza non calcolabile,20
+B,GBPCHF,2016,ampiezza non calcolabile,20
+C,GBPCHF,2016,ampiezza non calcolabile,20
+A,GBPCHF,2024,nessuna rottura,19
+A,GBPCHF,2023,nessuna rottura,17
+A,GBPCHF,2022,nessuna rottura,15
+A,GBPCHF,2024,filtro di base,14
+B,GBPCHF,2024,filtro di base,14
+C,GBPCHF,2024,filtro di base,14
+A,GBPCHF,2016,nessuna rottura,13
+A,GBPCHF,2020,filtro di base,11
+B,GBPCHF,2020,filtro di base,11
+C,GBPCHF,2020,filtro di base,11
+A,GBPCHF,2017,nessuna rottura,10
+A,GBPCHF,2021,nessuna rottura,10
+A,GBPCHF,2022,filtro di base,10
+B,GBPCHF,2022,filtro di base,10
+C,GBPCHF,2022,filtro di base,10
+A,GBPCHF,2019,nessuna rottura,9
+C,GBPCHF,2020,nessuna rottura,9
+C,GBPCHF,2022,nessuna rottura,9
+A,GBPCHF,2016,filtro di base,8
+B,GBPCHF,2016,filtro di base,8
+C,GBPCHF,2016,filtro di base,8
+A,GBPCHF,2017,filtro di base,8
+B,GBPCHF,2017,filtro di base,8
+C,GBPCHF,2017,filtro di base,8
+A,GBPCHF,2020,nessuna rottura,8
+A,GBPCHF,2019,filtro di base,7
+B,GBPCHF,2019,filtro di base,7
+C,GBPCHF,2019,filtro di base,7
+C,GBPCHF,2016,nessuna rottura,6
+C,GBPCHF,2017,nessuna rottura,6
+C,GBPCHF,2018,nessuna rottura,6
+C,GBPCHF,2019,nessuna rottura,6
+A,GBPCHF,2023,filtro di base,6
+B,GBPCHF,2023,filtro di base,6
+C,GBPCHF,2023,filtro di base,6
+C,GBPCHF,2024,nessuna rottura,6
+A,GBPCHF,2018,nessuna rottura,5
+C,GBPCHF,2021,nessuna rottura,5
+A,GBPCHF,2021,filtro di base,5
+B,GBPCHF,2021,filtro di base,5
+C,GBPCHF,2021,filtro di base,5
+C,GBPCHF,2023,nessuna rottura,5
+A,GBPCHF,2018,filtro di base,3
+B,GBPCHF,2018,filtro di base,3
+C,GBPCHF,2018,filtro di base,3
+B,GBPCHF,2020,nessuna rottura,3
+B,GBPCHF,2022,nessuna rottura,3
+B,GBPCHF,2016,nessuna rottura,2
+A,GBPCHF,2017,notte incompleta,1
+B,GBPCHF,2017,notte incompleta,1
+C,GBPCHF,2017,notte incompleta,1
+B,GBPCHF,2018,nessuna rottura,1
+A,GBPCHF,2019,notte incompleta,1
+B,GBPCHF,2019,notte incompleta,1
+C,GBPCHF,2019,notte incompleta,1
+A,GBPCHF,2020,notte incompleta,1
+B,GBPCHF,2020,notte incompleta,1
+C,GBPCHF,2020,notte incompleta,1
+B,GBPCHF,2021,nessuna rottura,1
+A,GBPCHF,2021,notte incompleta,1
+B,GBPCHF,2021,notte incompleta,1
+C,GBPCHF,2021,notte incompleta,1
+B,GBPCHF,2023,nessuna rottura,1
+A,GBPCHF,2023,notte incompleta,1
+B,GBPCHF,2023,notte incompleta,1
+C,GBPCHF,2023,notte incompleta,1
+B,GBPCHF,2024,nessuna rottura,1
+A,GBPJPY,2021,operazione,217
+A,GBPJPY,2017,operazione,212
+A,GBPJPY,2019,operazione,212
+A,GBPJPY,2018,operazione,211
+A,GBPJPY,2020,operazione,210
+A,GBPJPY,2023,operazione,198
+A,GBPJPY,2022,operazione,195
+A,GBPJPY,2024,operazione,175
+A,GBPJPY,2016,operazione,171
+B,GBPJPY,2017,operazione,130
+B,GBPJPY,2021,operazione,130
+B,GBPJPY,2019,operazione,129
+B,GBPJPY,2022,operazione,124
+B,GBPJPY,2020,operazione,123
+C,GBPJPY,2017,operazione,119
+C,GBPJPY,2021,operazione,119
+B,GBPJPY,2023,operazione,118
+B,GBPJPY,2018,notte non stretta,117
+C,GBPJPY,2018,notte non stretta,117
+B,GBPJPY,2024,operazione,117
+B,GBPJPY,2018,operazione,115
+C,GBPJPY,2020,operazione,115
+C,GBPJPY,2022,operazione,113
+B,GBPJPY,2017,notte non stretta,111
+C,GBPJPY,2017,notte non stretta,111
+C,GBPJPY,2018,operazione,109
+C,GBPJPY,2023,operazione,108
+B,GBPJPY,2020,notte non stretta,107
+C,GBPJPY,2020,notte non stretta,107
+B,GBPJPY,2021,notte non stretta,107
+C,GBPJPY,2021,notte non stretta,107
+B,GBPJPY,2016,operazione,106
+C,GBPJPY,2019,operazione,106
+B,GBPJPY,2023,notte non stretta,106
+C,GBPJPY,2023,notte non stretta,106
+B,GBPJPY,2019,notte non stretta,104
+C,GBPJPY,2019,notte non stretta,104
+C,GBPJPY,2024,operazione,102
+B,GBPJPY,2022,notte non stretta,98
+C,GBPJPY,2022,notte non stretta,98
+C,GBPJPY,2016,operazione,96
+B,GBPJPY,2016,notte non stretta,86
+C,GBPJPY,2016,notte non stretta,86
+B,GBPJPY,2024,notte non stretta,83
+C,GBPJPY,2024,notte non stretta,83
+A,GBPJPY,2016,nessuna rottura,45
+A,GBPJPY,2024,nessuna rottura,43
+A,GBPJPY,2024,filtro di base,42
+B,GBPJPY,2024,filtro di base,42
+C,GBPJPY,2024,filtro di base,42
+A,GBPJPY,2017,nessuna rottura,35
+A,GBPJPY,2022,nessuna rottura,35
+A,GBPJPY,2023,nessuna rottura,35
+C,GBPJPY,2016,nessuna rottura,34
+C,GBPJPY,2024,nessuna rottura,33
+A,GBPJPY,2020,nessuna rottura,31
+A,GBPJPY,2018,nessuna rottura,30
+A,GBPJPY,2022,filtro di base,30
+B,GBPJPY,2022,filtro di base,30
+C,GBPJPY,2022,filtro di base,30
+C,GBPJPY,2019,nessuna rottura,29
+A,GBPJPY,2021,nessuna rottura,28
+A,GBPJPY,2019,nessuna rottura,27
+B,GBPJPY,2016,nessuna rottura,24
+A,GBPJPY,2016,filtro di base,24
+B,GBPJPY,2016,filtro di base,24
+C,GBPJPY,2016,filtro di base,24
+A,GBPJPY,2023,filtro di base,22
+B,GBPJPY,2023,filtro di base,22
+C,GBPJPY,2023,filtro di base,22
+A,GBPJPY,2016,ampiezza non calcolabile,20
+B,GBPJPY,2016,ampiezza non calcolabile,20
+C,GBPJPY,2016,ampiezza non calcolabile,20
+C,GBPJPY,2023,nessuna rottura,20
+A,GBPJPY,2019,filtro di base,19
+B,GBPJPY,2019,filtro di base,19
+C,GBPJPY,2019,filtro di base,19
+A,GBPJPY,2020,filtro di base,19
+B,GBPJPY,2020,filtro di base,19
+C,GBPJPY,2020,filtro di base,19
+C,GBPJPY,2020,nessuna rottura,19
+C,GBPJPY,2021,nessuna rottura,19
+C,GBPJPY,2022,nessuna rottura,19
+A,GBPJPY,2018,filtro di base,18
+B,GBPJPY,2018,filtro di base,18
+C,GBPJPY,2018,filtro di base,18
+B,GBPJPY,2024,nessuna rottura,18
+C,GBPJPY,2017,nessuna rottura,17
+C,GBPJPY,2018,nessuna rottura,15
+A,GBPJPY,2021,filtro di base,15
+B,GBPJPY,2021,filtro di base,15
+C,GBPJPY,2021,filtro di base,15
+A,GBPJPY,2017,filtro di base,11
+B,GBPJPY,2017,filtro di base,11
+C,GBPJPY,2017,filtro di base,11
+B,GBPJPY,2020,nessuna rottura,11
+B,GBPJPY,2023,nessuna rottura,11
+B,GBPJPY,2018,nessuna rottura,9
+B,GBPJPY,2021,nessuna rottura,8
+B,GBPJPY,2022,nessuna rottura,8
+B,GBPJPY,2017,nessuna rottura,6
+B,GBPJPY,2019,nessuna rottura,6
+A,GBPJPY,2023,buco all'entrata,3
+C,GBPJPY,2023,buco all'entrata,2
+A,GBPJPY,2017,notte incompleta,1
+B,GBPJPY,2017,notte incompleta,1
+C,GBPJPY,2017,notte incompleta,1
+A,GBPJPY,2019,notte incompleta,1
+B,GBPJPY,2019,notte incompleta,1
+C,GBPJPY,2019,notte incompleta,1
+A,GBPJPY,2023,notte incompleta,1
+B,GBPJPY,2023,notte incompleta,1
+C,GBPJPY,2023,notte incompleta,1
+B,GBPJPY,2023,buco all'entrata,1
+A,GBPNZD,2021,operazione,209
+A,GBPNZD,2020,operazione,208
+A,GBPNZD,2017,operazione,207
+A,GBPNZD,2018,operazione,205
+A,GBPNZD,2019,operazione,196
+A,GBPNZD,2022,operazione,189
+A,GBPNZD,2016,operazione,174
+A,GBPNZD,2023,operazione,162
+A,GBPNZD,2024,operazione,152
+B,GBPNZD,2020,operazione,127
+B,GBPNZD,2018,notte non stretta,125
+C,GBPNZD,2018,notte non stretta,125
+B,GBPNZD,2021,operazione,125
+B,GBPNZD,2019,operazione,119
+B,GBPNZD,2017,operazione,116
+C,GBPNZD,2020,operazione,115
+C,GBPNZD,2017,operazione,112
+B,GBPNZD,2023,operazione,112
+B,GBPNZD,2022,notte non stretta,110
+C,GBPNZD,2022,notte non stretta,110
+B,GBPNZD,2016,operazione,109
+B,GBPNZD,2017,notte non stretta,109
+C,GBPNZD,2017,notte non stretta,109
+B,GBPNZD,2018,operazione,109
+B,GBPNZD,2019,notte non stretta,109
+C,GBPNZD,2019,notte non stretta,109
+B,GBPNZD,2022,operazione,109
+C,GBPNZD,2021,operazione,108
+B,GBPNZD,2021,notte non stretta,106
+C,GBPNZD,2021,notte non stretta,106
+C,GBPNZD,2019,operazione,104
+B,GBPNZD,2024,operazione,102
+C,GBPNZD,2018,operazione,101
+C,GBPNZD,2016,operazione,100
+B,GBPNZD,2020,notte non stretta,99
+C,GBPNZD,2020,notte non stretta,99
+C,GBPNZD,2023,operazione,99
+C,GBPNZD,2022,operazione,95
+B,GBPNZD,2016,notte non stretta,92
+C,GBPNZD,2016,notte non stretta,92
+C,GBPNZD,2024,operazione,91
+B,GBPNZD,2024,notte non stretta,84
+C,GBPNZD,2024,notte non stretta,84
+B,GBPNZD,2023,notte non stretta,81
+C,GBPNZD,2023,notte non stretta,81
+A,GBPNZD,2024,nessuna rottura,65
+A,GBPNZD,2023,nessuna rottura,56
+A,GBPNZD,2016,nessuna rottura,53
+A,GBPNZD,2022,nessuna rottura,46
+A,GBPNZD,2019,nessuna rottura,43
+A,GBPNZD,2024,filtro di base,43
+B,GBPNZD,2024,filtro di base,43
+C,GBPNZD,2024,filtro di base,43
+C,GBPNZD,2024,nessuna rottura,42
+A,GBPNZD,2018,nessuna rottura,40
+A,GBPNZD,2023,filtro di base,37
+B,GBPNZD,2023,filtro di base,37
+C,GBPNZD,2023,filtro di base,37
+C,GBPNZD,2023,nessuna rottura,37
+C,GBPNZD,2016,nessuna rottura,35
+A,GBPNZD,2021,nessuna rottura,33
+B,GBPNZD,2024,nessuna rottura,31
+A,GBPNZD,2017,nessuna rottura,30
+C,GBPNZD,2022,nessuna rottura,30
+A,GBPNZD,2020,nessuna rottura,28
+C,GBPNZD,2021,nessuna rottura,28
+B,GBPNZD,2016,nessuna rottura,26
+C,GBPNZD,2019,nessuna rottura,26
+B,GBPNZD,2023,nessuna rottura,26
+A,GBPNZD,2020,filtro di base,24
+B,GBPNZD,2020,filtro di base,24
+C,GBPNZD,2020,filtro di base,24
+A,GBPNZD,2022,filtro di base,24
+B,GBPNZD,2022,filtro di base,24
+C,GBPNZD,2022,filtro di base,24
+C,GBPNZD,2020,nessuna rottura,22
+A,GBPNZD,2017,filtro di base,21
+B,GBPNZD,2017,filtro di base,21
+C,GBPNZD,2017,filtro di base,21
+A,GBPNZD,2016,ampiezza non calcolabile,20
+B,GBPNZD,2016,ampiezza non calcolabile,20
+C,GBPNZD,2016,ampiezza non calcolabile,20
+C,GBPNZD,2018,nessuna rottura,19
+A,GBPNZD,2019,filtro di base,19
+B,GBPNZD,2019,filtro di base,19
+C,GBPNZD,2019,filtro di base,19
+A,GBPNZD,2021,filtro di base,18
+B,GBPNZD,2021,filtro di base,18
+C,GBPNZD,2021,filtro di base,18
+C,GBPNZD,2017,nessuna rottura,16
+B,GBPNZD,2022,nessuna rottura,16
+A,GBPNZD,2018,filtro di base,14
+B,GBPNZD,2018,filtro di base,14
+C,GBPNZD,2018,filtro di base,14
+A,GBPNZD,2016,filtro di base,13
+B,GBPNZD,2016,filtro di base,13
+C,GBPNZD,2016,filtro di base,13
+B,GBPNZD,2017,nessuna rottura,12
+B,GBPNZD,2018,nessuna rottura,11
+B,GBPNZD,2019,nessuna rottura,11
+B,GBPNZD,2021,nessuna rottura,11
+B,GBPNZD,2020,nessuna rottura,10
+C,GBPNZD,2023,buco all'entrata,3
+A,GBPNZD,2023,notte incompleta,2
+B,GBPNZD,2023,notte incompleta,2
+C,GBPNZD,2023,notte incompleta,2
+A,GBPNZD,2023,buco all'entrata,2
+A,GBPNZD,2017,notte incompleta,1
+B,GBPNZD,2017,notte incompleta,1
+C,GBPNZD,2017,notte incompleta,1
+A,GBPNZD,2019,notte incompleta,1
+B,GBPNZD,2019,notte incompleta,1
+C,GBPNZD,2019,notte incompleta,1
+A,GBPNZD,2022,notte incompleta,1
+B,GBPNZD,2022,notte incompleta,1
+C,GBPNZD,2022,notte incompleta,1
+B,GBPNZD,2023,buco all'entrata,1
+A,GBPUSD,2018,operazione,243
+A,GBPUSD,2019,operazione,232
+A,GBPUSD,2017,operazione,231
+A,GBPUSD,2023,operazione,230
+A,GBPUSD,2020,operazione,229
+A,GBPUSD,2021,operazione,229
+A,GBPUSD,2022,operazione,223
+A,GBPUSD,2024,operazione,221
+A,GBPUSD,2016,operazione,211
+B,GBPUSD,2021,operazione,134
+B,GBPUSD,2020,operazione,131
+B,GBPUSD,2023,operazione,130
+B,GBPUSD,2018,operazione,128
+B,GBPUSD,2016,operazione,127
+B,GBPUSD,2024,operazione,127
+C,GBPUSD,2021,operazione,124
+C,GBPUSD,2016,operazione,123
+B,GBPUSD,2017,operazione,123
+C,GBPUSD,2018,operazione,123
+B,GBPUSD,2018,notte non stretta,123
+C,GBPUSD,2018,notte non stretta,123
+B,GBPUSD,2019,notte non stretta,123
+C,GBPUSD,2019,notte non stretta,123
+B,GBPUSD,2023,notte non stretta,123
+C,GBPUSD,2023,notte non stretta,123
+B,GBPUSD,2017,notte non stretta,122
+C,GBPUSD,2017,notte non stretta,122
+B,GBPUSD,2019,operazione,122
+C,GBPUSD,2019,operazione,122
+C,GBPUSD,2020,operazione,121
+B,GBPUSD,2022,notte non stretta,121
+C,GBPUSD,2022,notte non stretta,121
+B,GBPUSD,2022,operazione,119
+C,GBPUSD,2023,operazione,118
+C,GBPUSD,2017,operazione,116
+B,GBPUSD,2021,notte non stretta,115
+C,GBPUSD,2021,notte non stretta,115
+B,GBPUSD,2024,notte non stretta,115
+C,GBPUSD,2024,notte non stretta,115
+C,GBPUSD,2024,operazione,114
+B,GBPUSD,2020,notte non stretta,109
+C,GBPUSD,2020,notte non stretta,109
+C,GBPUSD,2022,operazione,109
+B,GBPUSD,2016,notte non stretta,101
+C,GBPUSD,2016,notte non stretta,101
+A,GBPUSD,2024,nessuna rottura,30
+A,GBPUSD,2022,nessuna rottura,25
+A,GBPUSD,2023,nessuna rottura,25
+A,GBPUSD,2021,nessuna rottura,23
+C,GBPUSD,2024,nessuna rottura,22
+A,GBPUSD,2016,ampiezza non calcolabile,20
+B,GBPUSD,2016,ampiezza non calcolabile,20
+C,GBPUSD,2016,ampiezza non calcolabile,20
+A,GBPUSD,2016,nessuna rottura,20
+A,GBPUSD,2019,nessuna rottura,19
+A,GBPUSD,2020,nessuna rottura,19
+A,GBPUSD,2017,nessuna rottura,18
+C,GBPUSD,2020,nessuna rottura,18
+C,GBPUSD,2022,nessuna rottura,18
+C,GBPUSD,2021,nessuna rottura,13
+A,GBPUSD,2020,filtro di base,12
+B,GBPUSD,2020,filtro di base,12
+C,GBPUSD,2020,filtro di base,12
+A,GBPUSD,2022,filtro di base,12
+B,GBPUSD,2022,filtro di base,12
+C,GBPUSD,2022,filtro di base,12
+C,GBPUSD,2023,nessuna rottura,12
+C,GBPUSD,2017,nessuna rottura,11
+A,GBPUSD,2018,nessuna rottura,11
+A,GBPUSD,2016,filtro di base,9
+B,GBPUSD,2016,filtro di base,9
+C,GBPUSD,2016,filtro di base,9
+A,GBPUSD,2017,filtro di base,9
+B,GBPUSD,2017,filtro di base,9
+C,GBPUSD,2017,filtro di base,9
+B,GBPUSD,2024,nessuna rottura,9
+A,GBPUSD,2024,filtro di base,9
+B,GBPUSD,2024,filtro di base,9
+C,GBPUSD,2024,filtro di base,9
+C,GBPUSD,2018,nessuna rottura,8
+B,GBPUSD,2020,nessuna rottura,8
+B,GBPUSD,2022,nessuna rottura,8
+C,GBPUSD,2016,nessuna rottura,7
+A,GBPUSD,2019,filtro di base,7
+B,GBPUSD,2019,filtro di base,7
+C,GBPUSD,2019,filtro di base,7
+A,GBPUSD,2021,filtro di base,7
+B,GBPUSD,2021,filtro di base,7
+C,GBPUSD,2021,filtro di base,7
+B,GBPUSD,2019,nessuna rottura,6
+C,GBPUSD,2019,nessuna rottura,6
+A,GBPUSD,2018,filtro di base,5
+B,GBPUSD,2018,filtro di base,5
+C,GBPUSD,2018,filtro di base,5
+B,GBPUSD,2017,nessuna rottura,4
+B,GBPUSD,2016,nessuna rottura,3
+B,GBPUSD,2018,nessuna rottura,3
+B,GBPUSD,2021,nessuna rottura,3
+A,GBPUSD,2023,filtro di base,3
+B,GBPUSD,2023,filtro di base,3
+C,GBPUSD,2023,filtro di base,3
+B,GBPUSD,2023,nessuna rottura,2
+C,GBPUSD,2023,buco all'entrata,2
+A,GBPUSD,2017,notte incompleta,1
+B,GBPUSD,2017,notte incompleta,1
+C,GBPUSD,2017,notte incompleta,1
+A,GBPUSD,2019,notte incompleta,1
+B,GBPUSD,2019,notte incompleta,1
+C,GBPUSD,2019,notte incompleta,1
+A,GBPUSD,2021,notte incompleta,1
+B,GBPUSD,2021,notte incompleta,1
+C,GBPUSD,2021,notte incompleta,1
+A,GBPUSD,2023,notte incompleta,1
+B,GBPUSD,2023,notte incompleta,1
+C,GBPUSD,2023,notte incompleta,1
+A,NZDCAD,2021,operazione,198
+A,NZDCAD,2018,operazione,183
+A,NZDCAD,2020,operazione,180
+A,NZDCAD,2022,operazione,178
+A,NZDCAD,2017,operazione,166
+A,NZDCAD,2023,operazione,159
+A,NZDCAD,2024,operazione,158
+A,NZDCAD,2019,operazione,156
+A,NZDCAD,2016,operazione,151
+B,NZDCAD,2021,operazione,120
+B,NZDCAD,2018,notte non stretta,118
+C,NZDCAD,2018,notte non stretta,118
+B,NZDCAD,2022,notte non stretta,114
+C,NZDCAD,2022,notte non stretta,114
+B,NZDCAD,2019,operazione,112
+B,NZDCAD,2017,notte non stretta,110
+C,NZDCAD,2017,notte non stretta,110
+B,NZDCAD,2020,operazione,109
+B,NZDCAD,2021,notte non stretta,109
+C,NZDCAD,2021,notte non stretta,109
+B,NZDCAD,2022,operazione,109
+B,NZDCAD,2018,operazione,108
+B,NZDCAD,2023,notte non stretta,107
+C,NZDCAD,2023,notte non stretta,107
+C,NZDCAD,2019,operazione,106
+B,NZDCAD,2017,operazione,104
+B,NZDCAD,2020,notte non stretta,104
+C,NZDCAD,2020,notte non stretta,104
+B,NZDCAD,2024,operazione,102
+C,NZDCAD,2021,operazione,100
+B,NZDCAD,2024,notte non stretta,100
+C,NZDCAD,2024,notte non stretta,100
+C,NZDCAD,2022,operazione,99
+B,NZDCAD,2023,operazione,99
+B,NZDCAD,2016,notte non stretta,98
+C,NZDCAD,2016,notte non stretta,98
+B,NZDCAD,2019,notte non stretta,95
+C,NZDCAD,2019,notte non stretta,95
+C,NZDCAD,2020,operazione,94
+B,NZDCAD,2016,operazione,93
+C,NZDCAD,2017,operazione,90
+C,NZDCAD,2018,operazione,90
+C,NZDCAD,2024,operazione,89
+C,NZDCAD,2023,operazione,84
+A,NZDCAD,2019,nessuna rottura,79
+C,NZDCAD,2016,operazione,78
+A,NZDCAD,2024,nessuna rottura,78
+A,NZDCAD,2023,nessuna rottura,77
+A,NZDCAD,2016,nessuna rottura,73
+A,NZDCAD,2017,nessuna rottura,71
+A,NZDCAD,2022,nessuna rottura,61
+A,NZDCAD,2018,nessuna rottura,56
+A,NZDCAD,2020,nessuna rottura,53
+C,NZDCAD,2016,nessuna rottura,48
+C,NZDCAD,2024,nessuna rottura,47
+C,NZDCAD,2023,nessuna rottura,46
+A,NZDCAD,2021,nessuna rottura,43
+C,NZDCAD,2017,nessuna rottura,37
+C,NZDCAD,2020,nessuna rottura,35
+C,NZDCAD,2019,nessuna rottura,34
+B,NZDCAD,2024,nessuna rottura,34
+B,NZDCAD,2016,nessuna rottura,33
+C,NZDCAD,2021,nessuna rottura,32
+C,NZDCAD,2018,nessuna rottura,31
+B,NZDCAD,2023,nessuna rottura,30
+B,NZDCAD,2019,nessuna rottura,28
+A,NZDCAD,2020,filtro di base,27
+B,NZDCAD,2020,filtro di base,27
+C,NZDCAD,2020,filtro di base,27
+C,NZDCAD,2022,nessuna rottura,26
+A,NZDCAD,2019,filtro di base,24
+B,NZDCAD,2019,filtro di base,24
+C,NZDCAD,2019,filtro di base,24
+A,NZDCAD,2024,filtro di base,24
+B,NZDCAD,2024,filtro di base,24
+C,NZDCAD,2024,filtro di base,24
+B,NZDCAD,2017,nessuna rottura,23
+A,NZDCAD,2017,filtro di base,21
+B,NZDCAD,2017,filtro di base,21
+C,NZDCAD,2017,filtro di base,21
+A,NZDCAD,2022,filtro di base,21
+B,NZDCAD,2022,filtro di base,21
+C,NZDCAD,2022,filtro di base,21
+A,NZDCAD,2016,ampiezza non calcolabile,20
+B,NZDCAD,2016,ampiezza non calcolabile,20
+C,NZDCAD,2016,ampiezza non calcolabile,20
+A,NZDCAD,2018,filtro di base,20
+B,NZDCAD,2018,filtro di base,20
+C,NZDCAD,2018,filtro di base,20
+B,NZDCAD,2020,nessuna rottura,20
+A,NZDCAD,2023,filtro di base,20
+B,NZDCAD,2023,filtro di base,20
+C,NZDCAD,2023,filtro di base,20
+A,NZDCAD,2021,filtro di base,18
+B,NZDCAD,2021,filtro di base,18
+C,NZDCAD,2021,filtro di base,18
+A,NZDCAD,2016,filtro di base,16
+B,NZDCAD,2016,filtro di base,16
+C,NZDCAD,2016,filtro di base,16
+B,NZDCAD,2022,nessuna rottura,16
+B,NZDCAD,2018,nessuna rottura,13
+B,NZDCAD,2021,nessuna rottura,12
+A,NZDCAD,2023,notte incompleta,2
+B,NZDCAD,2023,notte incompleta,2
+C,NZDCAD,2023,notte incompleta,2
+A,NZDCAD,2017,notte incompleta,1
+B,NZDCAD,2017,notte incompleta,1
+C,NZDCAD,2017,notte incompleta,1
+A,NZDCAD,2021,notte incompleta,1
+B,NZDCAD,2021,notte incompleta,1
+C,NZDCAD,2021,notte incompleta,1
+A,NZDCAD,2023,buco all'entrata,1
+B,NZDCAD,2023,buco all'entrata,1
+A,NZDCHF,2021,operazione,212
+A,NZDCHF,2022,operazione,188
+A,NZDCHF,2023,operazione,187
+A,NZDCHF,2020,operazione,186
+A,NZDCHF,2018,operazione,181
+A,NZDCHF,2017,operazione,180
+A,NZDCHF,2024,operazione,175
+A,NZDCHF,2019,operazione,164
+A,NZDCHF,2016,operazione,162
+B,NZDCHF,2021,operazione,123
+B,NZDCHF,2023,operazione,117
+B,NZDCHF,2017,operazione,116
+B,NZDCHF,2018,operazione,116
+C,NZDCHF,2021,operazione,114
+B,NZDCHF,2019,operazione,113
+B,NZDCHF,2020,operazione,113
+B,NZDCHF,2022,operazione,112
+B,NZDCHF,2022,notte non stretta,109
+C,NZDCHF,2022,notte non stretta,109
+B,NZDCHF,2024,operazione,108
+B,NZDCHF,2024,notte non stretta,107
+C,NZDCHF,2024,notte non stretta,107
+C,NZDCHF,2018,operazione,105
+C,NZDCHF,2020,operazione,105
+B,NZDCHF,2021,notte non stretta,105
+C,NZDCHF,2021,notte non stretta,105
+C,NZDCHF,2019,operazione,104
+B,NZDCHF,2023,notte non stretta,104
+C,NZDCHF,2023,notte non stretta,104
+B,NZDCHF,2018,notte non stretta,102
+C,NZDCHF,2018,notte non stretta,102
+B,NZDCHF,2020,notte non stretta,102
+C,NZDCHF,2020,notte non stretta,102
+B,NZDCHF,2016,operazione,101
+C,NZDCHF,2017,operazione,101
+B,NZDCHF,2016,notte non stretta,100
+C,NZDCHF,2016,notte non stretta,100
+B,NZDCHF,2017,notte non stretta,100
+C,NZDCHF,2017,notte non stretta,100
+B,NZDCHF,2019,notte non stretta,99
+C,NZDCHF,2019,notte non stretta,99
+C,NZDCHF,2023,operazione,99
+C,NZDCHF,2024,operazione,96
+C,NZDCHF,2022,operazione,94
+C,NZDCHF,2016,operazione,86
+A,NZDCHF,2019,nessuna rottura,70
+A,NZDCHF,2024,nessuna rottura,65
+A,NZDCHF,2016,nessuna rottura,61
+A,NZDCHF,2020,nessuna rottura,52
+A,NZDCHF,2017,nessuna rottura,51
+A,NZDCHF,2018,nessuna rottura,51
+A,NZDCHF,2023,nessuna rottura,51
+A,NZDCHF,2022,nessuna rottura,48
+C,NZDCHF,2016,nessuna rottura,37
+C,NZDCHF,2024,nessuna rottura,37
+C,NZDCHF,2023,nessuna rottura,35
+C,NZDCHF,2022,nessuna rottura,33
+C,NZDCHF,2019,nessuna rottura,31
+C,NZDCHF,2020,nessuna rottura,31
+C,NZDCHF,2017,nessuna rottura,30
+A,NZDCHF,2021,nessuna rottura,28
+A,NZDCHF,2017,filtro di base,27
+B,NZDCHF,2017,filtro di base,27
+C,NZDCHF,2017,filtro di base,27
+A,NZDCHF,2018,filtro di base,27
+B,NZDCHF,2018,filtro di base,27
+C,NZDCHF,2018,filtro di base,27
+C,NZDCHF,2018,nessuna rottura,25
+A,NZDCHF,2019,filtro di base,25
+B,NZDCHF,2019,filtro di base,25
+C,NZDCHF,2019,filtro di base,25
+B,NZDCHF,2024,nessuna rottura,25
+A,NZDCHF,2022,filtro di base,24
+B,NZDCHF,2022,filtro di base,24
+C,NZDCHF,2022,filtro di base,24
+B,NZDCHF,2020,nessuna rottura,23
+B,NZDCHF,2016,nessuna rottura,22
+B,NZDCHF,2019,nessuna rottura,22
+A,NZDCHF,2020,filtro di base,22
+B,NZDCHF,2020,filtro di base,22
+C,NZDCHF,2020,filtro di base,22
+C,NZDCHF,2021,nessuna rottura,21
+A,NZDCHF,2016,ampiezza non calcolabile,20
+B,NZDCHF,2016,ampiezza non calcolabile,20
+C,NZDCHF,2016,ampiezza non calcolabile,20
+A,NZDCHF,2021,filtro di base,20
+B,NZDCHF,2021,filtro di base,20
+C,NZDCHF,2021,filtro di base,20
+A,NZDCHF,2024,filtro di base,20
+B,NZDCHF,2024,filtro di base,20
+C,NZDCHF,2024,filtro di base,20
+A,NZDCHF,2023,filtro di base,19
+B,NZDCHF,2023,filtro di base,19
+C,NZDCHF,2023,filtro di base,19
+A,NZDCHF,2016,filtro di base,17
+B,NZDCHF,2016,filtro di base,17
+C,NZDCHF,2016,filtro di base,17
+B,NZDCHF,2023,nessuna rottura,17
+B,NZDCHF,2017,nessuna rottura,15
+B,NZDCHF,2022,nessuna rottura,15
+B,NZDCHF,2018,nessuna rottura,14
+B,NZDCHF,2021,nessuna rottura,12
+A,NZDCHF,2023,notte incompleta,2
+B,NZDCHF,2023,notte incompleta,2
+C,NZDCHF,2023,notte incompleta,2
+A,NZDCHF,2017,notte incompleta,1
+B,NZDCHF,2017,notte incompleta,1
+C,NZDCHF,2017,notte incompleta,1
+A,NZDJPY,2021,operazione,168
+A,NZDJPY,2022,operazione,159
+A,NZDJPY,2020,operazione,156
+A,NZDJPY,2023,operazione,146
+A,NZDJPY,2016,operazione,142
+A,NZDJPY,2018,operazione,142
+A,NZDJPY,2017,operazione,141
+A,NZDJPY,2019,operazione,137
+A,NZDJPY,2024,operazione,122
+B,NZDJPY,2021,operazione,105
+B,NZDJPY,2021,notte non stretta,101
+C,NZDJPY,2021,notte non stretta,101
+B,NZDJPY,2022,operazione,101
+B,NZDJPY,2023,operazione,100
+B,NZDJPY,2020,operazione,95
+B,NZDJPY,2017,notte non stretta,94
+C,NZDJPY,2017,notte non stretta,94
+B,NZDJPY,2019,operazione,94
+B,NZDJPY,2022,notte non stretta,94
+C,NZDJPY,2022,notte non stretta,94
+C,NZDJPY,2021,operazione,93
+B,NZDJPY,2018,operazione,92
+B,NZDJPY,2018,notte non stretta,91
+C,NZDJPY,2018,notte non stretta,91
+B,NZDJPY,2017,operazione,89
+B,NZDJPY,2020,notte non stretta,89
+C,NZDJPY,2020,notte non stretta,89
+B,NZDJPY,2024,operazione,88
+B,NZDJPY,2016,notte non stretta,87
+C,NZDJPY,2016,notte non stretta,87
+B,NZDJPY,2016,operazione,85
+C,NZDJPY,2023,operazione,85
+A,NZDJPY,2024,nessuna rottura,85
+C,NZDJPY,2020,operazione,84
+C,NZDJPY,2022,operazione,84
+B,NZDJPY,2019,notte non stretta,82
+C,NZDJPY,2019,notte non stretta,82
+B,NZDJPY,2023,notte non stretta,82
+C,NZDJPY,2023,notte non stretta,82
+C,NZDJPY,2019,operazione,80
+A,NZDJPY,2019,nessuna rottura,79
+C,NZDJPY,2016,operazione,78
+C,NZDJPY,2018,operazione,78
+C,NZDJPY,2017,operazione,77
+C,NZDJPY,2024,operazione,77
+A,NZDJPY,2017,nessuna rottura,76
+A,NZDJPY,2018,nessuna rottura,74
+A,NZDJPY,2016,nessuna rottura,71
+B,NZDJPY,2024,notte non stretta,68
+C,NZDJPY,2024,notte non stretta,68
+A,NZDJPY,2023,nessuna rottura,67
+A,NZDJPY,2020,nessuna rottura,66
+A,NZDJPY,2021,nessuna rottura,63
+C,NZDJPY,2024,nessuna rottura,62
+A,NZDJPY,2022,nessuna rottura,60
+C,NZDJPY,2019,nessuna rottura,54
+A,NZDJPY,2024,filtro di base,53
+B,NZDJPY,2024,filtro di base,53
+C,NZDJPY,2024,filtro di base,53
+B,NZDJPY,2024,nessuna rottura,51
+C,NZDJPY,2020,nessuna rottura,49
+C,NZDJPY,2016,nessuna rottura,48
+C,NZDJPY,2018,nessuna rottura,47
+C,NZDJPY,2023,nessuna rottura,47
+C,NZDJPY,2017,nessuna rottura,46
+A,NZDJPY,2018,filtro di base,43
+B,NZDJPY,2018,filtro di base,43
+C,NZDJPY,2018,filtro di base,43
+A,NZDJPY,2023,filtro di base,43
+B,NZDJPY,2023,filtro di base,43
+C,NZDJPY,2023,filtro di base,43
+A,NZDJPY,2019,filtro di base,42
+B,NZDJPY,2019,filtro di base,42
+C,NZDJPY,2019,filtro di base,42
+B,NZDJPY,2016,nessuna rottura,41
+A,NZDJPY,2017,filtro di base,41
+B,NZDJPY,2017,filtro di base,41
+C,NZDJPY,2017,filtro di base,41
+A,NZDJPY,2022,filtro di base,41
+B,NZDJPY,2022,filtro di base,41
+C,NZDJPY,2022,filtro di base,41
+C,NZDJPY,2022,nessuna rottura,41
+B,NZDJPY,2019,nessuna rottura,40
+A,NZDJPY,2020,filtro di base,38
+B,NZDJPY,2020,filtro di base,38
+C,NZDJPY,2020,filtro di base,38
+B,NZDJPY,2020,nessuna rottura,38
+C,NZDJPY,2021,nessuna rottura,37
+B,NZDJPY,2017,nessuna rottura,34
+B,NZDJPY,2018,nessuna rottura,33
+B,NZDJPY,2023,nessuna rottura,31
+A,NZDJPY,2021,filtro di base,29
+B,NZDJPY,2021,filtro di base,29
+C,NZDJPY,2021,filtro di base,29
+A,NZDJPY,2016,filtro di base,27
+B,NZDJPY,2016,filtro di base,27
+C,NZDJPY,2016,filtro di base,27
+B,NZDJPY,2021,nessuna rottura,25
+B,NZDJPY,2022,nessuna rottura,24
+A,NZDJPY,2016,ampiezza non calcolabile,20
+B,NZDJPY,2016,ampiezza non calcolabile,20
+C,NZDJPY,2016,ampiezza non calcolabile,20
+A,NZDJPY,2023,notte incompleta,2
+B,NZDJPY,2023,notte incompleta,2
+C,NZDJPY,2023,notte incompleta,2
+A,NZDJPY,2017,notte incompleta,1
+B,NZDJPY,2017,notte incompleta,1
+C,NZDJPY,2017,notte incompleta,1
+A,NZDJPY,2019,notte incompleta,1
+B,NZDJPY,2019,notte incompleta,1
+C,NZDJPY,2019,notte incompleta,1
+A,NZDJPY,2023,buco all'entrata,1
+B,NZDJPY,2023,buco all'entrata,1
+A,NZDUSD,2021,operazione,182
+A,NZDUSD,2022,operazione,178
+A,NZDUSD,2020,operazione,177
+A,NZDUSD,2023,operazione,161
+A,NZDUSD,2018,operazione,159
+A,NZDUSD,2019,operazione,154
+A,NZDUSD,2024,operazione,153
+A,NZDUSD,2017,operazione,145
+A,NZDUSD,2016,operazione,132
+B,NZDUSD,2022,notte non stretta,116
+C,NZDUSD,2022,notte non stretta,116
+B,NZDUSD,2021,operazione,112
+B,NZDUSD,2023,operazione,111
+B,NZDUSD,2020,operazione,108
+B,NZDUSD,2019,operazione,107
+B,NZDUSD,2022,operazione,105
+B,NZDUSD,2020,notte non stretta,102
+C,NZDUSD,2020,notte non stretta,102
+B,NZDUSD,2024,operazione,102
+B,NZDUSD,2024,notte non stretta,102
+C,NZDUSD,2024,notte non stretta,102
+C,NZDUSD,2021,operazione,100
+B,NZDUSD,2018,notte non stretta,99
+C,NZDUSD,2018,notte non stretta,99
+B,NZDUSD,2021,notte non stretta,99
+C,NZDUSD,2021,notte non stretta,99
+B,NZDUSD,2018,operazione,97
+C,NZDUSD,2020,operazione,97
+B,NZDUSD,2023,notte non stretta,96
+C,NZDUSD,2023,notte non stretta,96
+B,NZDUSD,2017,notte non stretta,95
+C,NZDUSD,2017,notte non stretta,95
+B,NZDUSD,2017,operazione,94
+C,NZDUSD,2019,operazione,94
+B,NZDUSD,2019,notte non stretta,92
+C,NZDUSD,2019,notte non stretta,92
+C,NZDUSD,2022,operazione,90
+C,NZDUSD,2018,operazione,88
+B,NZDUSD,2016,operazione,86
+B,NZDUSD,2016,notte non stretta,86
+C,NZDUSD,2016,notte non stretta,86
+C,NZDUSD,2023,operazione,85
+A,NZDUSD,2016,nessuna rottura,84
+A,NZDUSD,2017,nessuna rottura,81
+A,NZDUSD,2024,nessuna rottura,81
+C,NZDUSD,2024,operazione,78
+C,NZDUSD,2017,operazione,73
+A,NZDUSD,2019,nessuna rottura,73
+C,NZDUSD,2016,operazione,70
+A,NZDUSD,2023,nessuna rottura,70
+A,NZDUSD,2018,nessuna rottura,67
+A,NZDUSD,2022,nessuna rottura,64
+C,NZDUSD,2016,nessuna rottura,60
+C,NZDUSD,2017,nessuna rottura,58
+A,NZDUSD,2020,nessuna rottura,54
+A,NZDUSD,2021,nessuna rottura,54
+C,NZDUSD,2024,nessuna rottura,54
+C,NZDUSD,2023,nessuna rottura,50
+B,NZDUSD,2016,nessuna rottura,44
+C,NZDUSD,2019,nessuna rottura,41
+C,NZDUSD,2018,nessuna rottura,39
+B,NZDUSD,2017,nessuna rottura,37
+C,NZDUSD,2021,nessuna rottura,37
+C,NZDUSD,2022,nessuna rottura,36
+A,NZDUSD,2018,filtro di base,33
+B,NZDUSD,2018,filtro di base,33
+C,NZDUSD,2018,filtro di base,33
+A,NZDUSD,2017,filtro di base,32
+B,NZDUSD,2017,filtro di base,32
+C,NZDUSD,2017,filtro di base,32
+C,NZDUSD,2020,nessuna rottura,32
+A,NZDUSD,2019,filtro di base,31
+B,NZDUSD,2019,filtro di base,31
+C,NZDUSD,2019,filtro di base,31
+B,NZDUSD,2018,nessuna rottura,30
+B,NZDUSD,2024,nessuna rottura,30
+A,NZDUSD,2020,filtro di base,29
+B,NZDUSD,2020,filtro di base,29
+C,NZDUSD,2020,filtro di base,29
+B,NZDUSD,2019,nessuna rottura,28
+A,NZDUSD,2023,filtro di base,26
+B,NZDUSD,2023,filtro di base,26
+C,NZDUSD,2023,filtro di base,26
+A,NZDUSD,2024,filtro di base,26
+B,NZDUSD,2024,filtro di base,26
+C,NZDUSD,2024,filtro di base,26
+B,NZDUSD,2021,nessuna rottura,25
+A,NZDUSD,2016,filtro di base,24
+B,NZDUSD,2016,filtro di base,24
+C,NZDUSD,2016,filtro di base,24
+B,NZDUSD,2023,nessuna rottura,24
+A,NZDUSD,2021,filtro di base,23
+B,NZDUSD,2021,filtro di base,23
+C,NZDUSD,2021,filtro di base,23
+B,NZDUSD,2020,nessuna rottura,21
+B,NZDUSD,2022,nessuna rottura,21
+A,NZDUSD,2016,ampiezza non calcolabile,20
+B,NZDUSD,2016,ampiezza non calcolabile,20
+C,NZDUSD,2016,ampiezza non calcolabile,20
+A,NZDUSD,2022,filtro di base,17
+B,NZDUSD,2022,filtro di base,17
+C,NZDUSD,2022,filtro di base,17
+A,NZDUSD,2023,notte incompleta,2
+B,NZDUSD,2023,notte incompleta,2
+C,NZDUSD,2023,notte incompleta,2
+A,NZDUSD,2017,notte incompleta,1
+B,NZDUSD,2017,notte incompleta,1
+C,NZDUSD,2017,notte incompleta,1
+A,NZDUSD,2019,notte incompleta,1
+B,NZDUSD,2019,notte incompleta,1
+C,NZDUSD,2019,notte incompleta,1
+A,NZDUSD,2021,notte incompleta,1
+B,NZDUSD,2021,notte incompleta,1
+C,NZDUSD,2021,notte incompleta,1
+A,NZDUSD,2022,notte incompleta,1
+B,NZDUSD,2022,notte incompleta,1
+C,NZDUSD,2022,notte incompleta,1
+A,SGDJPY,2023,operazione,164
+A,SGDJPY,2021,operazione,162
+A,SGDJPY,2020,operazione,149
+A,SGDJPY,2024,operazione,147
+A,SGDJPY,2017,operazione,146
+A,SGDJPY,2022,operazione,144
+A,SGDJPY,2018,operazione,126
+A,SGDJPY,2019,operazione,124
+A,SGDJPY,2016,operazione,118
+B,SGDJPY,2023,operazione,103
+B,SGDJPY,2021,notte non stretta,101
+C,SGDJPY,2021,notte non stretta,101
+B,SGDJPY,2024,operazione,101
+B,SGDJPY,2017,notte non stretta,98
+C,SGDJPY,2017,notte non stretta,98
+B,SGDJPY,2020,notte non stretta,98
+C,SGDJPY,2020,notte non stretta,98
+B,SGDJPY,2021,operazione,98
+B,SGDJPY,2017,operazione,97
+A,SGDJPY,2019,nessuna rottura,95
+B,SGDJPY,2022,operazione,94
+B,SGDJPY,2018,notte non stretta,91
+C,SGDJPY,2018,notte non stretta,91
+A,SGDJPY,2017,nessuna rottura,89
+A,SGDJPY,2018,nessuna rottura,89
+C,SGDJPY,2021,operazione,89
+B,SGDJPY,2023,notte non stretta,89
+C,SGDJPY,2023,notte non stretta,89
+C,SGDJPY,2017,operazione,85
+B,SGDJPY,2020,operazione,85
+B,SGDJPY,2022,notte non stretta,85
+C,SGDJPY,2022,notte non stretta,85
+B,SGDJPY,2019,notte non stretta,84
+C,SGDJPY,2019,notte non stretta,84
+B,SGDJPY,2019,operazione,82
+B,SGDJPY,2024,notte non stretta,80
+C,SGDJPY,2024,notte non stretta,80
+A,SGDJPY,2016,nessuna rottura,79
+B,SGDJPY,2016,operazione,79
+B,SGDJPY,2018,operazione,79
+C,SGDJPY,2024,operazione,79
+A,SGDJPY,2020,nessuna rottura,77
+C,SGDJPY,2023,operazione,77
+B,SGDJPY,2016,notte non stretta,76
+C,SGDJPY,2016,notte non stretta,76
+C,SGDJPY,2022,operazione,74
+C,SGDJPY,2019,nessuna rottura,70
+A,SGDJPY,2021,nessuna rottura,69
+A,SGDJPY,2022,nessuna rottura,69
+A,SGDJPY,2024,nessuna rottura,69
+C,SGDJPY,2018,operazione,67
+C,SGDJPY,2020,operazione,67
+C,SGDJPY,2019,operazione,65
+C,SGDJPY,2016,nessuna rottura,61
+C,SGDJPY,2020,nessuna rottura,61
+A,SGDJPY,2023,nessuna rottura,61
+C,SGDJPY,2016,operazione,60
+C,SGDJPY,2023,nessuna rottura,58
+C,SGDJPY,2018,nessuna rottura,57
+C,SGDJPY,2024,nessuna rottura,57
+C,SGDJPY,2022,nessuna rottura,54
+B,SGDJPY,2019,nessuna rottura,53
+C,SGDJPY,2017,nessuna rottura,52
+A,SGDJPY,2022,filtro di base,47
+B,SGDJPY,2022,filtro di base,47
+C,SGDJPY,2022,filtro di base,47
+B,SGDJPY,2018,nessuna rottura,45
+A,SGDJPY,2018,filtro di base,44
+B,SGDJPY,2018,filtro di base,44
+C,SGDJPY,2018,filtro di base,44
+A,SGDJPY,2024,filtro di base,44
+B,SGDJPY,2024,filtro di base,44
+C,SGDJPY,2024,filtro di base,44
+A,SGDJPY,2016,filtro di base,43
+B,SGDJPY,2016,filtro di base,43
+C,SGDJPY,2016,filtro di base,43
+B,SGDJPY,2020,nessuna rottura,43
+B,SGDJPY,2016,nessuna rottura,42
+C,SGDJPY,2021,nessuna rottura,41
+B,SGDJPY,2017,nessuna rottura,40
+A,SGDJPY,2019,filtro di base,40
+B,SGDJPY,2019,filtro di base,40
+C,SGDJPY,2019,filtro di base,40
+B,SGDJPY,2024,nessuna rottura,35
+A,SGDJPY,2020,filtro di base,34
+B,SGDJPY,2020,filtro di base,34
+C,SGDJPY,2020,filtro di base,34
+B,SGDJPY,2022,nessuna rottura,34
+B,SGDJPY,2023,nessuna rottura,33
+B,SGDJPY,2021,nessuna rottura,32
+A,SGDJPY,2023,filtro di base,32
+B,SGDJPY,2023,filtro di base,32
+C,SGDJPY,2023,filtro di base,32
+A,SGDJPY,2021,filtro di base,28
+B,SGDJPY,2021,filtro di base,28
+C,SGDJPY,2021,filtro di base,28
+A,SGDJPY,2017,filtro di base,23
+B,SGDJPY,2017,filtro di base,23
+C,SGDJPY,2017,filtro di base,23
+A,SGDJPY,2016,ampiezza non calcolabile,20
+B,SGDJPY,2016,ampiezza non calcolabile,20
+C,SGDJPY,2016,ampiezza non calcolabile,20
+A,SGDJPY,2023,notte incompleta,2
+B,SGDJPY,2023,notte incompleta,2
+C,SGDJPY,2023,notte incompleta,2
+A,SGDJPY,2017,notte incompleta,1
+B,SGDJPY,2017,notte incompleta,1
+C,SGDJPY,2017,notte incompleta,1
+A,SGDJPY,2021,notte incompleta,1
+B,SGDJPY,2021,notte incompleta,1
+C,SGDJPY,2021,notte incompleta,1
+C,SGDJPY,2023,buco all'entrata,1
+A,USDCAD,2018,operazione,219
+A,USDCAD,2017,operazione,213
+A,USDCAD,2022,operazione,211
+A,USDCAD,2023,operazione,204
+A,USDCAD,2016,operazione,202
+A,USDCAD,2021,operazione,198
+A,USDCAD,2020,operazione,196
+A,USDCAD,2024,operazione,196
+A,USDCAD,2019,operazione,190
+B,USDCAD,2024,notte non stretta,126
+C,USDCAD,2024,notte non stretta,126
+B,USDCAD,2018,notte non stretta,125
+C,USDCAD,2018,notte non stretta,125
+B,USDCAD,2017,notte non stretta,124
+C,USDCAD,2017,notte non stretta,124
+B,USDCAD,2022,operazione,124
+B,USDCAD,2020,notte non stretta,122
+C,USDCAD,2020,notte non stretta,122
+B,USDCAD,2017,operazione,121
+B,USDCAD,2021,operazione,121
+B,USDCAD,2023,notte non stretta,121
+C,USDCAD,2023,notte non stretta,121
+B,USDCAD,2018,operazione,120
+B,USDCAD,2022,notte non stretta,119
+C,USDCAD,2022,notte non stretta,119
+B,USDCAD,2016,operazione,118
+B,USDCAD,2019,notte non stretta,115
+C,USDCAD,2019,notte non stretta,115
+B,USDCAD,2023,operazione,115
+C,USDCAD,2022,operazione,114
+B,USDCAD,2021,notte non stretta,113
+C,USDCAD,2021,notte non stretta,113
+C,USDCAD,2017,operazione,112
+B,USDCAD,2024,operazione,112
+B,USDCAD,2019,operazione,109
+B,USDCAD,2020,operazione,107
+C,USDCAD,2021,operazione,107
+C,USDCAD,2016,operazione,103
+C,USDCAD,2018,operazione,103
+C,USDCAD,2019,operazione,103
+B,USDCAD,2016,notte non stretta,102
+C,USDCAD,2016,notte non stretta,102
+C,USDCAD,2024,operazione,101
+C,USDCAD,2020,operazione,99
+C,USDCAD,2023,operazione,96
+A,USDCAD,2019,nessuna rottura,62
+A,USDCAD,2024,nessuna rottura,58
+A,USDCAD,2021,nessuna rottura,56
+A,USDCAD,2023,nessuna rottura,52
+A,USDCAD,2020,nessuna rottura,50
+A,USDCAD,2022,nessuna rottura,46
+A,USDCAD,2017,nessuna rottura,42
+C,USDCAD,2023,nessuna rottura,38
+A,USDCAD,2018,nessuna rottura,37
+A,USDCAD,2016,nessuna rottura,35
+C,USDCAD,2019,nessuna rottura,34
+C,USDCAD,2021,nessuna rottura,34
+C,USDCAD,2016,nessuna rottura,32
+C,USDCAD,2018,nessuna rottura,28
+B,USDCAD,2019,nessuna rottura,28
+C,USDCAD,2024,nessuna rottura,27
+C,USDCAD,2020,nessuna rottura,25
+C,USDCAD,2022,nessuna rottura,24
+A,USDCAD,2016,ampiezza non calcolabile,20
+B,USDCAD,2016,ampiezza non calcolabile,20
+C,USDCAD,2016,ampiezza non calcolabile,20
+B,USDCAD,2021,nessuna rottura,20
+B,USDCAD,2023,nessuna rottura,20
+C,USDCAD,2017,nessuna rottura,19
+B,USDCAD,2016,nessuna rottura,17
+B,USDCAD,2020,nessuna rottura,17
+B,USDCAD,2024,nessuna rottura,16
+B,USDCAD,2022,nessuna rottura,14
+A,USDCAD,2020,filtro di base,13
+B,USDCAD,2020,filtro di base,13
+C,USDCAD,2020,filtro di base,13
+B,USDCAD,2018,nessuna rottura,11
+B,USDCAD,2017,nessuna rottura,10
+A,USDCAD,2019,filtro di base,6
+B,USDCAD,2019,filtro di base,6
+C,USDCAD,2019,filtro di base,6
+A,USDCAD,2024,filtro di base,6
+B,USDCAD,2024,filtro di base,6
+C,USDCAD,2024,filtro di base,6
+A,USDCAD,2021,filtro di base,5
+B,USDCAD,2021,filtro di base,5
+C,USDCAD,2021,filtro di base,5
+A,USDCAD,2016,filtro di base,3
+B,USDCAD,2016,filtro di base,3
+C,USDCAD,2016,filtro di base,3
+A,USDCAD,2017,filtro di base,3
+B,USDCAD,2017,filtro di base,3
+C,USDCAD,2017,filtro di base,3
+A,USDCAD,2018,filtro di base,3
+B,USDCAD,2018,filtro di base,3
+C,USDCAD,2018,filtro di base,3
+A,USDCAD,2022,filtro di base,3
+B,USDCAD,2022,filtro di base,3
+C,USDCAD,2022,filtro di base,3
+A,USDCAD,2023,filtro di base,2
+B,USDCAD,2023,filtro di base,2
+C,USDCAD,2023,filtro di base,2
+A,USDCAD,2017,notte incompleta,1
+B,USDCAD,2017,notte incompleta,1
+C,USDCAD,2017,notte incompleta,1
+A,USDCAD,2019,notte incompleta,1
+B,USDCAD,2019,notte incompleta,1
+C,USDCAD,2019,notte incompleta,1
+A,USDCAD,2020,notte incompleta,1
+B,USDCAD,2020,notte incompleta,1
+C,USDCAD,2020,notte incompleta,1
+A,USDCAD,2021,notte incompleta,1
+B,USDCAD,2021,notte incompleta,1
+C,USDCAD,2021,notte incompleta,1
+A,USDCAD,2023,notte incompleta,1
+B,USDCAD,2023,notte incompleta,1
+C,USDCAD,2023,notte incompleta,1
+C,USDCAD,2023,buco all'entrata,1
+A,USDCHF,2022,operazione,244
+A,USDCHF,2021,operazione,242
+A,USDCHF,2019,operazione,232
+A,USDCHF,2020,operazione,231
+A,USDCHF,2018,operazione,227
+A,USDCHF,2023,operazione,223
+A,USDCHF,2017,operazione,220
+A,USDCHF,2024,operazione,220
+A,USDCHF,2016,operazione,214
+B,USDCHF,2022,notte non stretta,136
+C,USDCHF,2022,notte non stretta,136
+B,USDCHF,2017,operazione,132
+B,USDCHF,2020,operazione,132
+B,USDCHF,2021,operazione,130
+B,USDCHF,2024,operazione,130
+B,USDCHF,2019,operazione,128
+B,USDCHF,2018,notte non stretta,125
+C,USDCHF,2018,notte non stretta,125
+C,USDCHF,2020,operazione,125
+B,USDCHF,2018,operazione,124
+C,USDCHF,2021,operazione,124
+B,USDCHF,2023,operazione,123
+B,USDCHF,2021,notte non stretta,122
+C,USDCHF,2021,notte non stretta,122
+B,USDCHF,2023,notte non stretta,122
+C,USDCHF,2023,notte non stretta,122
+C,USDCHF,2017,operazione,121
+C,USDCHF,2019,operazione,121
+B,USDCHF,2022,operazione,121
+C,USDCHF,2018,operazione,119
+B,USDCHF,2016,operazione,116
+B,USDCHF,2019,notte non stretta,116
+C,USDCHF,2019,notte non stretta,116
+C,USDCHF,2024,operazione,116
+C,USDCHF,2023,operazione,115
+B,USDCHF,2016,notte non stretta,114
+C,USDCHF,2016,notte non stretta,114
+C,USDCHF,2022,operazione,114
+B,USDCHF,2020,notte non stretta,113
+C,USDCHF,2020,notte non stretta,113
+B,USDCHF,2024,notte non stretta,113
+C,USDCHF,2024,notte non stretta,113
+C,USDCHF,2016,operazione,111
+B,USDCHF,2017,notte non stretta,108
+C,USDCHF,2017,notte non stretta,108
+A,USDCHF,2017,nessuna rottura,31
+A,USDCHF,2024,nessuna rottura,29
+A,USDCHF,2023,nessuna rottura,28
+A,USDCHF,2018,nessuna rottura,26
+C,USDCHF,2017,nessuna rottura,22
+A,USDCHF,2016,ampiezza non calcolabile,20
+B,USDCHF,2016,ampiezza non calcolabile,20
+C,USDCHF,2016,ampiezza non calcolabile,20
+A,USDCHF,2016,nessuna rottura,20
+C,USDCHF,2024,nessuna rottura,20
+A,USDCHF,2019,nessuna rottura,18
+A,USDCHF,2020,nessuna rottura,15
+A,USDCHF,2021,nessuna rottura,14
+A,USDCHF,2022,nessuna rottura,14
+C,USDCHF,2023,nessuna rottura,14
+C,USDCHF,2019,nessuna rottura,13
+A,USDCHF,2020,filtro di base,13
+B,USDCHF,2020,filtro di base,13
+C,USDCHF,2020,filtro di base,13
+B,USDCHF,2017,nessuna rottura,11
+A,USDCHF,2024,filtro di base,11
+B,USDCHF,2024,filtro di base,11
+C,USDCHF,2024,filtro di base,11
+C,USDCHF,2021,nessuna rottura,10
+C,USDCHF,2016,nessuna rottura,9
+C,USDCHF,2018,nessuna rottura,9
+A,USDCHF,2019,filtro di base,8
+B,USDCHF,2019,filtro di base,8
+C,USDCHF,2019,filtro di base,8
+C,USDCHF,2020,nessuna rottura,8
+C,USDCHF,2022,nessuna rottura,8
+A,USDCHF,2017,filtro di base,7
+B,USDCHF,2017,filtro di base,7
+C,USDCHF,2017,filtro di base,7
+A,USDCHF,2023,filtro di base,7
+B,USDCHF,2023,filtro di base,7
+C,USDCHF,2023,filtro di base,7
+A,USDCHF,2016,filtro di base,6
+B,USDCHF,2016,filtro di base,6
+C,USDCHF,2016,filtro di base,6
+A,USDCHF,2018,filtro di base,6
+B,USDCHF,2018,filtro di base,6
+C,USDCHF,2018,filtro di base,6
+B,USDCHF,2019,nessuna rottura,6
+B,USDCHF,2023,nessuna rottura,6
+B,USDCHF,2024,nessuna rottura,6
+B,USDCHF,2016,nessuna rottura,4
+B,USDCHF,2018,nessuna rottura,4
+B,USDCHF,2021,nessuna rottura,4
+A,USDCHF,2021,filtro di base,3
+B,USDCHF,2021,filtro di base,3
+C,USDCHF,2021,filtro di base,3
+A,USDCHF,2022,filtro di base,2
+B,USDCHF,2022,filtro di base,2
+C,USDCHF,2022,filtro di base,2
+A,USDCHF,2017,notte incompleta,1
+B,USDCHF,2017,notte incompleta,1
+C,USDCHF,2017,notte incompleta,1
+A,USDCHF,2019,notte incompleta,1
+B,USDCHF,2019,notte incompleta,1
+C,USDCHF,2019,notte incompleta,1
+B,USDCHF,2020,nessuna rottura,1
+A,USDCHF,2020,notte incompleta,1
+B,USDCHF,2020,notte incompleta,1
+C,USDCHF,2020,notte incompleta,1
+A,USDCHF,2021,notte incompleta,1
+B,USDCHF,2021,notte incompleta,1
+C,USDCHF,2021,notte incompleta,1
+B,USDCHF,2022,nessuna rottura,1
+A,USDCHF,2023,notte incompleta,1
+B,USDCHF,2023,notte incompleta,1
+C,USDCHF,2023,notte incompleta,1
+A,USDCZK,2024,operazione,239
+A,USDCZK,2021,operazione,237
+A,USDCZK,2017,operazione,231
+A,USDCZK,2020,operazione,230
+A,USDCZK,2018,operazione,227
+A,USDCZK,2019,operazione,226
+A,USDCZK,2022,operazione,221
+A,USDCZK,2023,operazione,217
+A,USDCZK,2016,operazione,204
+B,USDCZK,2021,operazione,134
+B,USDCZK,2018,operazione,133
+B,USDCZK,2017,operazione,132
+B,USDCZK,2019,operazione,131
+B,USDCZK,2024,notte non stretta,130
+C,USDCZK,2024,notte non stretta,130
+B,USDCZK,2022,notte non stretta,127
+C,USDCZK,2022,notte non stretta,127
+B,USDCZK,2020,operazione,125
+C,USDCZK,2018,operazione,124
+C,USDCZK,2021,operazione,124
+B,USDCZK,2024,operazione,123
+C,USDCZK,2019,operazione,122
+B,USDCZK,2023,notte non stretta,121
+C,USDCZK,2023,notte non stretta,121
+B,USDCZK,2023,operazione,121
+C,USDCZK,2017,operazione,120
+C,USDCZK,2020,operazione,119
+B,USDCZK,2021,notte non stretta,119
+C,USDCZK,2021,notte non stretta,119
+B,USDCZK,2022,operazione,119
+B,USDCZK,2019,notte non stretta,117
+C,USDCZK,2019,notte non stretta,117
+C,USDCZK,2024,operazione,116
+B,USDCZK,2020,notte non stretta,114
+C,USDCZK,2020,notte non stretta,114
+B,USDCZK,2016,notte non stretta,113
+C,USDCZK,2016,notte non stretta,113
+C,USDCZK,2023,operazione,112
+B,USDCZK,2016,operazione,111
+B,USDCZK,2018,notte non stretta,111
+C,USDCZK,2018,notte non stretta,111
+C,USDCZK,2022,operazione,111
+B,USDCZK,2017,notte non stretta,110
+C,USDCZK,2017,notte non stretta,110
+C,USDCZK,2016,operazione,102
+A,USDCZK,2023,nessuna rottura,35
+A,USDCZK,2022,nessuna rottura,33
+A,USDCZK,2016,nessuna rottura,32
+A,USDCZK,2019,nessuna rottura,29
+A,USDCZK,2018,nessuna rottura,22
+C,USDCZK,2016,nessuna rottura,21
+A,USDCZK,2016,ampiezza non calcolabile,20
+B,USDCZK,2016,ampiezza non calcolabile,20
+C,USDCZK,2016,ampiezza non calcolabile,20
+C,USDCZK,2017,nessuna rottura,19
+A,USDCZK,2017,nessuna rottura,18
+C,USDCZK,2023,nessuna rottura,18
+A,USDCZK,2024,nessuna rottura,18
+C,USDCZK,2019,nessuna rottura,16
+A,USDCZK,2020,nessuna rottura,16
+A,USDCZK,2021,nessuna rottura,16
+C,USDCZK,2022,nessuna rottura,16
+C,USDCZK,2018,nessuna rottura,14
+C,USDCZK,2020,nessuna rottura,13
+B,USDCZK,2016,nessuna rottura,12
+A,USDCZK,2020,filtro di base,11
+B,USDCZK,2020,filtro di base,11
+C,USDCZK,2020,filtro di base,11
+C,USDCZK,2024,nessuna rottura,11
+A,USDCZK,2018,filtro di base,10
+B,USDCZK,2018,filtro di base,10
+C,USDCZK,2018,filtro di base,10
+C,USDCZK,2021,nessuna rottura,10
+B,USDCZK,2023,nessuna rottura,10
+B,USDCZK,2022,nessuna rottura,8
+B,USDCZK,2017,nessuna rottura,7
+B,USDCZK,2019,nessuna rottura,7
+B,USDCZK,2020,nessuna rottura,7
+A,USDCZK,2017,notte incompleta,6
+B,USDCZK,2017,notte incompleta,6
+C,USDCZK,2017,notte incompleta,6
+A,USDCZK,2021,filtro di base,6
+B,USDCZK,2021,filtro di base,6
+C,USDCZK,2021,filtro di base,6
+A,USDCZK,2022,filtro di base,6
+B,USDCZK,2022,filtro di base,6
+C,USDCZK,2022,filtro di base,6
+B,USDCZK,2018,nessuna rottura,5
+A,USDCZK,2023,filtro di base,5
+B,USDCZK,2023,filtro di base,5
+C,USDCZK,2023,filtro di base,5
+A,USDCZK,2017,filtro di base,4
+B,USDCZK,2017,filtro di base,4
+C,USDCZK,2017,filtro di base,4
+B,USDCZK,2024,nessuna rottura,4
+A,USDCZK,2016,filtro di base,3
+B,USDCZK,2016,filtro di base,3
+C,USDCZK,2016,filtro di base,3
+A,USDCZK,2019,filtro di base,3
+B,USDCZK,2019,filtro di base,3
+C,USDCZK,2019,filtro di base,3
+A,USDCZK,2020,notte incompleta,3
+B,USDCZK,2020,notte incompleta,3
+C,USDCZK,2020,notte incompleta,3
+A,USDCZK,2024,filtro di base,3
+B,USDCZK,2024,filtro di base,3
+C,USDCZK,2024,filtro di base,3
+A,USDCZK,2023,notte incompleta,2
+B,USDCZK,2023,notte incompleta,2
+C,USDCZK,2023,notte incompleta,2
+A,USDCZK,2016,notte incompleta,1
+B,USDCZK,2016,notte incompleta,1
+C,USDCZK,2016,notte incompleta,1
+A,USDCZK,2019,notte incompleta,1
+B,USDCZK,2019,notte incompleta,1
+C,USDCZK,2019,notte incompleta,1
+A,USDCZK,2021,notte incompleta,1
+B,USDCZK,2021,notte incompleta,1
+C,USDCZK,2021,notte incompleta,1
+C,USDCZK,2023,buco all'entrata,1
+A,USDDKK,2019,operazione,234
+A,USDDKK,2021,operazione,231
+A,USDDKK,2024,operazione,229
+A,USDDKK,2017,operazione,227
+A,USDDKK,2020,operazione,226
+A,USDDKK,2018,operazione,223
+A,USDDKK,2023,operazione,222
+A,USDDKK,2022,operazione,218
+A,USDDKK,2016,operazione,209
+B,USDDKK,2019,operazione,132
+B,USDDKK,2021,operazione,132
+B,USDDKK,2017,operazione,129
+B,USDDKK,2022,notte non stretta,129
+C,USDDKK,2022,notte non stretta,129
+B,USDDKK,2023,operazione,127
+B,USDDKK,2018,notte non stretta,126
+C,USDDKK,2018,notte non stretta,126
+B,USDDKK,2020,operazione,126
+B,USDDKK,2024,notte non stretta,126
+C,USDDKK,2024,notte non stretta,126
+C,USDDKK,2019,operazione,123
+C,USDDKK,2021,operazione,123
+B,USDDKK,2024,operazione,122
+B,USDDKK,2018,operazione,121
+B,USDDKK,2017,notte non stretta,120
+C,USDDKK,2017,notte non stretta,120
+B,USDDKK,2020,notte non stretta,119
+C,USDDKK,2020,notte non stretta,119
+B,USDDKK,2019,notte non stretta,118
+C,USDDKK,2019,notte non stretta,118
+C,USDDKK,2020,operazione,118
+B,USDDKK,2021,notte non stretta,118
+C,USDDKK,2021,notte non stretta,118
+B,USDDKK,2023,notte non stretta,118
+C,USDDKK,2023,notte non stretta,118
+C,USDDKK,2017,operazione,116
+B,USDDKK,2022,operazione,114
+B,USDDKK,2016,notte non stretta,113
+C,USDDKK,2016,notte non stretta,113
+C,USDDKK,2023,operazione,113
+B,USDDKK,2016,operazione,112
+C,USDDKK,2018,operazione,112
+C,USDDKK,2024,operazione,111
+C,USDDKK,2022,operazione,105
+C,USDDKK,2016,operazione,103
+A,USDDKK,2022,nessuna rottura,33
+A,USDDKK,2023,nessuna rottura,31
+A,USDDKK,2017,nessuna rottura,29
+A,USDDKK,2018,nessuna rottura,28
+A,USDDKK,2016,nessuna rottura,26
+A,USDDKK,2024,nessuna rottura,25
+A,USDDKK,2020,nessuna rottura,23
+A,USDDKK,2019,nessuna rottura,22
+A,USDDKK,2021,nessuna rottura,22
+C,USDDKK,2023,nessuna rottura,22
+A,USDDKK,2016,ampiezza non calcolabile,20
+B,USDDKK,2016,ampiezza non calcolabile,20
+C,USDDKK,2016,ampiezza non calcolabile,20
+C,USDDKK,2017,nessuna rottura,20
+C,USDDKK,2016,nessuna rottura,19
+C,USDDKK,2022,nessuna rottura,17
+C,USDDKK,2024,nessuna rottura,17
+C,USDDKK,2019,nessuna rottura,15
+C,USDDKK,2018,nessuna rottura,13
+C,USDDKK,2020,nessuna rottura,12
+C,USDDKK,2021,nessuna rottura,12
+A,USDDKK,2020,filtro di base,11
+B,USDDKK,2020,filtro di base,11
+C,USDDKK,2020,filtro di base,11
+B,USDDKK,2016,nessuna rottura,10
+A,USDDKK,2022,filtro di base,9
+B,USDDKK,2022,filtro di base,9
+C,USDDKK,2022,filtro di base,9
+A,USDDKK,2018,filtro di base,8
+B,USDDKK,2018,filtro di base,8
+C,USDDKK,2018,filtro di base,8
+B,USDDKK,2022,nessuna rottura,8
+B,USDDKK,2023,nessuna rottura,8
+B,USDDKK,2017,nessuna rottura,7
+B,USDDKK,2019,nessuna rottura,6
+A,USDDKK,2021,filtro di base,6
+B,USDDKK,2021,filtro di base,6
+C,USDDKK,2021,filtro di base,6
+B,USDDKK,2024,nessuna rottura,6
+A,USDDKK,2024,filtro di base,6
+B,USDDKK,2024,filtro di base,6
+C,USDDKK,2024,filtro di base,6
+A,USDDKK,2016,filtro di base,5
+B,USDDKK,2016,filtro di base,5
+C,USDDKK,2016,filtro di base,5
+B,USDDKK,2018,nessuna rottura,4
+B,USDDKK,2020,nessuna rottura,4
+A,USDDKK,2023,filtro di base,4
+B,USDDKK,2023,filtro di base,4
+C,USDDKK,2023,filtro di base,4
+A,USDDKK,2019,filtro di base,3
+B,USDDKK,2019,filtro di base,3
+C,USDDKK,2019,filtro di base,3
+B,USDDKK,2021,nessuna rottura,3
+A,USDDKK,2017,filtro di base,2
+B,USDDKK,2017,filtro di base,2
+C,USDDKK,2017,filtro di base,2
+A,USDDKK,2023,notte incompleta,2
+B,USDDKK,2023,notte incompleta,2
+C,USDDKK,2023,notte incompleta,2
+A,USDDKK,2017,notte incompleta,1
+B,USDDKK,2017,notte incompleta,1
+C,USDDKK,2017,notte incompleta,1
+A,USDDKK,2021,notte incompleta,1
+B,USDDKK,2021,notte incompleta,1
+C,USDDKK,2021,notte incompleta,1
+A,USDHKD,2016,notte incompleta,211
+B,USDHKD,2016,notte incompleta,211
+C,USDHKD,2016,notte incompleta,211
+A,USDHKD,2018,notte incompleta,152
+B,USDHKD,2018,notte incompleta,152
+C,USDHKD,2018,notte incompleta,152
+A,USDHKD,2021,operazione,127
+A,USDHKD,2022,operazione,121
+A,USDHKD,2020,operazione,114
+A,USDHKD,2024,operazione,113
+A,USDHKD,2023,operazione,108
+A,USDHKD,2020,nessuna rottura,106
+A,USDHKD,2017,notte incompleta,103
+B,USDHKD,2017,notte incompleta,103
+C,USDHKD,2017,notte incompleta,103
+C,USDHKD,2020,nessuna rottura,101
+B,USDHKD,2022,operazione,98
+A,USDHKD,2019,operazione,94
+A,USDHKD,2023,filtro di base,92
+B,USDHKD,2023,filtro di base,92
+C,USDHKD,2023,filtro di base,92
+B,USDHKD,2024,operazione,89
+B,USDHKD,2023,operazione,88
+B,USDHKD,2021,operazione,83
+B,USDHKD,2019,operazione,80
+A,USDHKD,2019,filtro di base,79
+B,USDHKD,2019,filtro di base,79
+C,USDHKD,2019,filtro di base,79
+A,USDHKD,2024,nessuna rottura,79
+B,USDHKD,2020,nessuna rottura,78
+C,USDHKD,2022,nessuna rottura,77
+A,USDHKD,2019,nessuna rottura,76
+A,USDHKD,2022,filtro di base,76
+B,USDHKD,2022,filtro di base,76
+C,USDHKD,2022,filtro di base,76
+C,USDHKD,2024,operazione,76
+B,USDHKD,2021,notte non stretta,75
+C,USDHKD,2021,notte non stretta,75
+B,USDHKD,2020,operazione,74
+A,USDHKD,2021,nessuna rottura,73
+C,USDHKD,2023,operazione,73
+C,USDHKD,2021,operazione,71
+C,USDHKD,2019,nessuna rottura,68
+B,USDHKD,2020,notte non stretta,68
+C,USDHKD,2020,notte non stretta,68
+C,USDHKD,2019,operazione,67
+A,USDHKD,2024,filtro di base,67
+B,USDHKD,2024,filtro di base,67
+C,USDHKD,2024,filtro di base,67
+C,USDHKD,2024,nessuna rottura,67
+C,USDHKD,2022,operazione,66
+A,USDHKD,2022,nessuna rottura,63
+A,USDHKD,2017,operazione,60
+A,USDHKD,2021,filtro di base,58
+B,USDHKD,2021,filtro di base,58
+C,USDHKD,2021,filtro di base,58
+B,USDHKD,2019,nessuna rottura,55
+C,USDHKD,2021,nessuna rottura,54
+C,USDHKD,2023,nessuna rottura,54
+B,USDHKD,2024,nessuna rottura,54
+A,USDHKD,2017,filtro di base,51
+B,USDHKD,2017,filtro di base,51
+C,USDHKD,2017,filtro di base,51
+A,USDHKD,2018,operazione,51
+C,USDHKD,2020,operazione,51
+A,USDHKD,2023,nessuna rottura,50
+B,USDHKD,2017,operazione,49
+B,USDHKD,2024,notte non stretta,49
+C,USDHKD,2024,notte non stretta,49
+A,USDHKD,2017,nessuna rottura,45
+B,USDHKD,2022,nessuna rottura,45
+B,USDHKD,2021,nessuna rottura,42
+B,USDHKD,2022,notte non stretta,41
+C,USDHKD,2022,notte non stretta,41
+C,USDHKD,2017,operazione,40
+A,USDHKD,2020,filtro di base,39
+B,USDHKD,2020,filtro di base,39
+C,USDHKD,2020,filtro di base,39
+B,USDHKD,2023,nessuna rottura,38
+B,USDHKD,2018,operazione,36
+B,USDHKD,2019,notte non stretta,35
+C,USDHKD,2019,notte non stretta,35
+C,USDHKD,2017,nessuna rottura,33
+B,USDHKD,2017,notte non stretta,32
+C,USDHKD,2017,notte non stretta,32
+B,USDHKD,2023,notte non stretta,32
+C,USDHKD,2023,notte non stretta,32
+A,USDHKD,2018,nessuna rottura,31
+C,USDHKD,2018,operazione,30
+B,USDHKD,2018,notte non stretta,26
+C,USDHKD,2018,notte non stretta,26
+C,USDHKD,2018,nessuna rottura,26
+A,USDHKD,2018,filtro di base,25
+B,USDHKD,2018,filtro di base,25
+C,USDHKD,2018,filtro di base,25
+B,USDHKD,2017,nessuna rottura,24
+A,USDHKD,2016,operazione,20
+B,USDHKD,2018,nessuna rottura,20
+B,USDHKD,2016,operazione,17
+A,USDHKD,2016,ampiezza non calcolabile,16
+B,USDHKD,2016,ampiezza non calcolabile,16
+C,USDHKD,2016,ampiezza non calcolabile,16
+C,USDHKD,2016,operazione,14
+A,USDHKD,2016,filtro di base,11
+B,USDHKD,2016,filtro di base,11
+C,USDHKD,2016,filtro di base,11
+A,USDHKD,2019,notte incompleta,10
+B,USDHKD,2019,notte incompleta,10
+C,USDHKD,2019,notte incompleta,10
+A,USDHKD,2023,notte incompleta,8
+B,USDHKD,2023,notte incompleta,8
+C,USDHKD,2023,notte incompleta,8
+C,USDHKD,2016,nessuna rottura,5
+B,USDHKD,2016,notte non stretta,3
+C,USDHKD,2016,notte non stretta,3
+A,USDHKD,2016,nessuna rottura,2
+B,USDHKD,2016,nessuna rottura,2
+A,USDHKD,2021,notte incompleta,2
+B,USDHKD,2021,notte incompleta,2
+C,USDHKD,2021,notte incompleta,2
+A,USDHKD,2020,notte incompleta,1
+B,USDHKD,2020,notte incompleta,1
+C,USDHKD,2020,notte incompleta,1
+A,USDHKD,2023,buco all'entrata,1
+B,USDHKD,2023,buco all'entrata,1
+A,USDHKD,2024,notte incompleta,1
+B,USDHKD,2024,notte incompleta,1
+C,USDHKD,2024,notte incompleta,1
+A,USDHUF,2021,operazione,242
+A,USDHUF,2019,operazione,234
+A,USDHUF,2022,operazione,234
+A,USDHUF,2024,operazione,233
+A,USDHUF,2017,operazione,232
+A,USDHUF,2018,operazione,232
+A,USDHUF,2023,operazione,231
+A,USDHUF,2020,operazione,221
+A,USDHUF,2016,operazione,204
+B,USDHUF,2021,operazione,134
+B,USDHUF,2023,operazione,133
+B,USDHUF,2017,operazione,132
+B,USDHUF,2024,operazione,129
+C,USDHUF,2021,operazione,128
+B,USDHUF,2019,operazione,127
+B,USDHUF,2019,notte non stretta,126
+C,USDHUF,2019,notte non stretta,126
+B,USDHUF,2020,notte non stretta,126
+C,USDHUF,2020,notte non stretta,126
+C,USDHUF,2017,operazione,125
+C,USDHUF,2023,operazione,124
+B,USDHUF,2022,notte non stretta,123
+C,USDHUF,2022,notte non stretta,123
+B,USDHUF,2018,notte non stretta,122
+C,USDHUF,2018,notte non stretta,122
+B,USDHUF,2018,operazione,122
+B,USDHUF,2022,operazione,122
+C,USDHUF,2024,operazione,122
+C,USDHUF,2019,operazione,121
+B,USDHUF,2024,notte non stretta,120
+C,USDHUF,2024,notte non stretta,120
+B,USDHUF,2017,notte non stretta,116
+C,USDHUF,2017,notte non stretta,116
+B,USDHUF,2023,notte non stretta,116
+C,USDHUF,2023,notte non stretta,116
+B,USDHUF,2020,operazione,115
+C,USDHUF,2022,operazione,115
+C,USDHUF,2018,operazione,114
+B,USDHUF,2021,notte non stretta,114
+C,USDHUF,2021,notte non stretta,114
+B,USDHUF,2016,notte non stretta,112
+C,USDHUF,2016,notte non stretta,112
+C,USDHUF,2020,operazione,111
+B,USDHUF,2016,operazione,110
+C,USDHUF,2016,operazione,103
+A,USDHUF,2016,nessuna rottura,25
+A,USDHUF,2019,nessuna rottura,22
+A,USDHUF,2020,nessuna rottura,22
+A,USDHUF,2016,ampiezza non calcolabile,20
+B,USDHUF,2016,ampiezza non calcolabile,20
+C,USDHUF,2016,ampiezza non calcolabile,20
+A,USDHUF,2023,nessuna rottura,20
+A,USDHUF,2017,nessuna rottura,19
+A,USDHUF,2024,nessuna rottura,19
+A,USDHUF,2018,nessuna rottura,16
+A,USDHUF,2022,nessuna rottura,15
+C,USDHUF,2016,nessuna rottura,14
+C,USDHUF,2018,nessuna rottura,12
+C,USDHUF,2022,nessuna rottura,11
+C,USDHUF,2017,nessuna rottura,10
+A,USDHUF,2018,filtro di base,10
+B,USDHUF,2018,filtro di base,10
+C,USDHUF,2018,filtro di base,10
+A,USDHUF,2020,notte incompleta,10
+B,USDHUF,2020,notte incompleta,10
+C,USDHUF,2020,notte incompleta,10
+C,USDHUF,2023,nessuna rottura,10
+C,USDHUF,2024,nessuna rottura,10
+C,USDHUF,2019,nessuna rottura,9
+A,USDHUF,2021,nessuna rottura,9
+C,USDHUF,2021,nessuna rottura,9
+A,USDHUF,2021,filtro di base,8
+B,USDHUF,2021,filtro di base,8
+C,USDHUF,2021,filtro di base,8
+A,USDHUF,2024,filtro di base,8
+B,USDHUF,2024,filtro di base,8
+C,USDHUF,2024,filtro di base,8
+B,USDHUF,2016,nessuna rottura,7
+A,USDHUF,2020,filtro di base,7
+B,USDHUF,2020,filtro di base,7
+C,USDHUF,2020,filtro di base,7
+A,USDHUF,2022,filtro di base,7
+B,USDHUF,2022,filtro di base,7
+C,USDHUF,2022,filtro di base,7
+A,USDHUF,2023,filtro di base,7
+B,USDHUF,2023,filtro di base,7
+C,USDHUF,2023,filtro di base,7
+A,USDHUF,2016,filtro di base,6
+B,USDHUF,2016,filtro di base,6
+C,USDHUF,2016,filtro di base,6
+A,USDHUF,2017,notte incompleta,6
+B,USDHUF,2017,notte incompleta,6
+C,USDHUF,2017,notte incompleta,6
+C,USDHUF,2020,nessuna rottura,6
+A,USDHUF,2016,notte incompleta,5
+B,USDHUF,2016,notte incompleta,5
+C,USDHUF,2016,notte incompleta,5
+B,USDHUF,2018,nessuna rottura,4
+A,USDHUF,2022,notte incompleta,4
+B,USDHUF,2022,notte incompleta,4
+C,USDHUF,2022,notte incompleta,4
+B,USDHUF,2022,nessuna rottura,4
+B,USDHUF,2017,nessuna rottura,3
+B,USDHUF,2019,nessuna rottura,3
+B,USDHUF,2021,nessuna rottura,3
+B,USDHUF,2024,nessuna rottura,3
+A,USDHUF,2017,filtro di base,2
+B,USDHUF,2017,filtro di base,2
+C,USDHUF,2017,filtro di base,2
+A,USDHUF,2019,notte incompleta,2
+B,USDHUF,2019,notte incompleta,2
+C,USDHUF,2019,notte incompleta,2
+B,USDHUF,2020,nessuna rottura,2
+B,USDHUF,2023,nessuna rottura,2
+A,USDHUF,2018,notte incompleta,1
+B,USDHUF,2018,notte incompleta,1
+C,USDHUF,2018,notte incompleta,1
+A,USDHUF,2019,filtro di base,1
+B,USDHUF,2019,filtro di base,1
+C,USDHUF,2019,filtro di base,1
+A,USDHUF,2021,notte incompleta,1
+B,USDHUF,2021,notte incompleta,1
+C,USDHUF,2021,notte incompleta,1
+A,USDHUF,2023,notte incompleta,1
+B,USDHUF,2023,notte incompleta,1
+C,USDHUF,2023,notte incompleta,1
+C,USDHUF,2023,buco all'entrata,1
+A,USDJPY,2021,operazione,168
+A,USDJPY,2017,operazione,162
+A,USDJPY,2020,operazione,153
+A,USDJPY,2022,operazione,147
+A,USDJPY,2024,operazione,147
+A,USDJPY,2023,operazione,144
+A,USDJPY,2019,operazione,138
+A,USDJPY,2018,operazione,132
+A,USDJPY,2016,operazione,118
+B,USDJPY,2017,operazione,112
+B,USDJPY,2021,operazione,103
+B,USDJPY,2020,operazione,99
+B,USDJPY,2021,notte non stretta,99
+C,USDJPY,2021,notte non stretta,99
+B,USDJPY,2022,notte non stretta,98
+C,USDJPY,2022,notte non stretta,98
+B,USDJPY,2017,notte non stretta,96
+C,USDJPY,2017,notte non stretta,96
+B,USDJPY,2018,notte non stretta,95
+C,USDJPY,2018,notte non stretta,95
+B,USDJPY,2023,notte non stretta,95
+C,USDJPY,2023,notte non stretta,95
+B,USDJPY,2024,operazione,95
+A,USDJPY,2018,nessuna rottura,94
+B,USDJPY,2019,operazione,93
+B,USDJPY,2020,notte non stretta,91
+C,USDJPY,2020,notte non stretta,91
+B,USDJPY,2022,operazione,91
+C,USDJPY,2017,operazione,90
+C,USDJPY,2020,operazione,90
+C,USDJPY,2021,operazione,90
+B,USDJPY,2019,notte non stretta,89
+C,USDJPY,2019,notte non stretta,89
+A,USDJPY,2019,nessuna rottura,89
+A,USDJPY,2016,nessuna rottura,86
+B,USDJPY,2018,operazione,84
+B,USDJPY,2023,operazione,84
+B,USDJPY,2016,notte non stretta,82
+C,USDJPY,2016,notte non stretta,82
+A,USDJPY,2023,nessuna rottura,81
+B,USDJPY,2016,operazione,79
+C,USDJPY,2024,operazione,79
+B,USDJPY,2024,notte non stretta,79
+C,USDJPY,2024,notte non stretta,79
+A,USDJPY,2017,nessuna rottura,77
+C,USDJPY,2022,operazione,74
+C,USDJPY,2019,operazione,73
+A,USDJPY,2020,nessuna rottura,73
+A,USDJPY,2024,nessuna rottura,72
+A,USDJPY,2022,nessuna rottura,71
+C,USDJPY,2018,operazione,68
+A,USDJPY,2021,nessuna rottura,66
+C,USDJPY,2023,operazione,66
+C,USDJPY,2019,nessuna rottura,65
+C,USDJPY,2016,operazione,63
+C,USDJPY,2018,nessuna rottura,63
+C,USDJPY,2023,nessuna rottura,63
+C,USDJPY,2024,nessuna rottura,61
+C,USDJPY,2016,nessuna rottura,59
+C,USDJPY,2017,nessuna rottura,53
+B,USDJPY,2018,nessuna rottura,47
+C,USDJPY,2022,nessuna rottura,46
+B,USDJPY,2023,nessuna rottura,46
+B,USDJPY,2019,nessuna rottura,45
+C,USDJPY,2020,nessuna rottura,45
+C,USDJPY,2021,nessuna rottura,45
+B,USDJPY,2024,nessuna rottura,45
+B,USDJPY,2016,nessuna rottura,43
+A,USDJPY,2022,filtro di base,42
+B,USDJPY,2022,filtro di base,42
+C,USDJPY,2022,filtro di base,42
+A,USDJPY,2024,filtro di base,41
+B,USDJPY,2024,filtro di base,41
+C,USDJPY,2024,filtro di base,41
+A,USDJPY,2016,filtro di base,36
+B,USDJPY,2016,filtro di base,36
+C,USDJPY,2016,filtro di base,36
+B,USDJPY,2020,nessuna rottura,36
+A,USDJPY,2020,filtro di base,34
+B,USDJPY,2020,filtro di base,34
+C,USDJPY,2020,filtro di base,34
+A,USDJPY,2018,filtro di base,33
+B,USDJPY,2018,filtro di base,33
+C,USDJPY,2018,filtro di base,33
+A,USDJPY,2023,filtro di base,33
+B,USDJPY,2023,filtro di base,33
+C,USDJPY,2023,filtro di base,33
+A,USDJPY,2019,filtro di base,32
+B,USDJPY,2019,filtro di base,32
+C,USDJPY,2019,filtro di base,32
+B,USDJPY,2021,nessuna rottura,32
+B,USDJPY,2017,nessuna rottura,31
+B,USDJPY,2022,nessuna rottura,29
+A,USDJPY,2021,filtro di base,25
+B,USDJPY,2021,filtro di base,25
+C,USDJPY,2021,filtro di base,25
+A,USDJPY,2016,ampiezza non calcolabile,20
+B,USDJPY,2016,ampiezza non calcolabile,20
+C,USDJPY,2016,ampiezza non calcolabile,20
+A,USDJPY,2017,filtro di base,19
+B,USDJPY,2017,filtro di base,19
+C,USDJPY,2017,filtro di base,19
+A,USDJPY,2017,notte incompleta,1
+B,USDJPY,2017,notte incompleta,1
+C,USDJPY,2017,notte incompleta,1
+A,USDJPY,2021,notte incompleta,1
+B,USDJPY,2021,notte incompleta,1
+C,USDJPY,2021,notte incompleta,1
+A,USDJPY,2023,notte incompleta,1
+B,USDJPY,2023,notte incompleta,1
+C,USDJPY,2023,notte incompleta,1
+C,USDJPY,2023,buco all'entrata,1
+A,USDMXN,2023,operazione,238
+A,USDMXN,2017,operazione,237
+A,USDMXN,2018,operazione,231
+A,USDMXN,2024,operazione,229
+A,USDMXN,2022,operazione,225
+A,USDMXN,2019,operazione,224
+A,USDMXN,2021,operazione,223
+A,USDMXN,2016,operazione,217
+A,USDMXN,2020,operazione,199
+B,USDMXN,2023,operazione,135
+B,USDMXN,2022,notte non stretta,132
+C,USDMXN,2022,notte non stretta,132
+B,USDMXN,2016,operazione,130
+B,USDMXN,2019,operazione,128
+B,USDMXN,2021,operazione,128
+B,USDMXN,2017,operazione,125
+C,USDMXN,2019,operazione,125
+C,USDMXN,2023,operazione,125
+B,USDMXN,2018,operazione,123
+B,USDMXN,2024,operazione,123
+C,USDMXN,2016,operazione,122
+B,USDMXN,2018,notte non stretta,122
+C,USDMXN,2018,notte non stretta,122
+C,USDMXN,2018,operazione,121
+C,USDMXN,2021,operazione,120
+B,USDMXN,2017,notte non stretta,119
+C,USDMXN,2017,notte non stretta,119
+B,USDMXN,2020,operazione,118
+C,USDMXN,2017,operazione,117
+B,USDMXN,2022,operazione,117
+C,USDMXN,2024,operazione,116
+B,USDMXN,2024,notte non stretta,116
+C,USDMXN,2024,notte non stretta,116
+B,USDMXN,2021,notte non stretta,115
+C,USDMXN,2021,notte non stretta,115
+C,USDMXN,2022,operazione,112
+B,USDMXN,2019,notte non stretta,110
+C,USDMXN,2019,notte non stretta,110
+B,USDMXN,2023,notte non stretta,110
+C,USDMXN,2023,notte non stretta,110
+C,USDMXN,2020,operazione,108
+B,USDMXN,2020,notte non stretta,104
+C,USDMXN,2020,notte non stretta,104
+B,USDMXN,2016,notte non stretta,94
+C,USDMXN,2016,notte non stretta,94
+A,USDMXN,2020,nessuna rottura,37
+A,USDMXN,2021,nessuna rottura,28
+A,USDMXN,2022,nessuna rottura,28
+A,USDMXN,2019,nessuna rottura,27
+C,USDMXN,2020,nessuna rottura,24
+A,USDMXN,2016,ampiezza non calcolabile,20
+B,USDMXN,2016,ampiezza non calcolabile,20
+C,USDMXN,2016,ampiezza non calcolabile,20
+A,USDMXN,2020,filtro di base,20
+B,USDMXN,2020,filtro di base,20
+C,USDMXN,2020,filtro di base,20
+A,USDMXN,2018,nessuna rottura,18
+C,USDMXN,2019,nessuna rottura,16
+C,USDMXN,2021,nessuna rottura,16
+A,USDMXN,2024,filtro di base,16
+B,USDMXN,2024,filtro di base,16
+C,USDMXN,2024,filtro di base,16
+C,USDMXN,2016,nessuna rottura,15
+A,USDMXN,2024,nessuna rottura,15
+A,USDMXN,2016,nessuna rottura,14
+B,USDMXN,2020,nessuna rottura,14
+C,USDMXN,2023,nessuna rottura,14
+B,USDMXN,2019,nessuna rottura,13
+C,USDMXN,2024,nessuna rottura,12
+A,USDMXN,2023,nessuna rottura,11
+C,USDMXN,2017,nessuna rottura,10
+A,USDMXN,2018,filtro di base,10
+B,USDMXN,2018,filtro di base,10
+C,USDMXN,2018,filtro di base,10
+A,USDMXN,2017,nessuna rottura,9
+C,USDMXN,2022,nessuna rottura,9
+A,USDMXN,2017,notte incompleta,8
+B,USDMXN,2017,notte incompleta,8
+C,USDMXN,2017,notte incompleta,8
+A,USDMXN,2021,filtro di base,8
+B,USDMXN,2021,filtro di base,8
+C,USDMXN,2021,filtro di base,8
+B,USDMXN,2021,nessuna rottura,8
+A,USDMXN,2023,filtro di base,8
+B,USDMXN,2023,filtro di base,8
+C,USDMXN,2023,filtro di base,8
+B,USDMXN,2016,nessuna rottura,7
+A,USDMXN,2016,filtro di base,7
+B,USDMXN,2016,filtro di base,7
+C,USDMXN,2016,filtro di base,7
+A,USDMXN,2019,filtro di base,7
+B,USDMXN,2019,filtro di base,7
+C,USDMXN,2019,filtro di base,7
+C,USDMXN,2018,nessuna rottura,6
+A,USDMXN,2022,filtro di base,6
+B,USDMXN,2022,filtro di base,6
+C,USDMXN,2022,filtro di base,6
+A,USDMXN,2017,filtro di base,5
+B,USDMXN,2017,filtro di base,5
+C,USDMXN,2017,filtro di base,5
+B,USDMXN,2024,nessuna rottura,5
+B,USDMXN,2018,nessuna rottura,4
+A,USDMXN,2020,notte incompleta,4
+B,USDMXN,2020,notte incompleta,4
+C,USDMXN,2020,notte incompleta,4
+B,USDMXN,2022,nessuna rottura,4
+B,USDMXN,2023,nessuna rottura,4
+A,USDMXN,2016,notte incompleta,2
+B,USDMXN,2016,notte incompleta,2
+C,USDMXN,2016,notte incompleta,2
+B,USDMXN,2017,nessuna rottura,2
+A,USDMXN,2023,notte incompleta,2
+B,USDMXN,2023,notte incompleta,2
+C,USDMXN,2023,notte incompleta,2
+A,USDMXN,2019,notte incompleta,1
+B,USDMXN,2019,notte incompleta,1
+C,USDMXN,2019,notte incompleta,1
+A,USDMXN,2021,notte incompleta,1
+B,USDMXN,2021,notte incompleta,1
+C,USDMXN,2021,notte incompleta,1
+A,USDMXN,2022,notte incompleta,1
+B,USDMXN,2022,notte incompleta,1
+C,USDMXN,2022,notte incompleta,1
+A,USDNOK,2024,operazione,236
+A,USDNOK,2017,operazione,231
+A,USDNOK,2021,operazione,231
+A,USDNOK,2019,operazione,228
+A,USDNOK,2023,operazione,226
+A,USDNOK,2018,operazione,221
+A,USDNOK,2022,operazione,217
+A,USDNOK,2016,operazione,216
+A,USDNOK,2020,operazione,196
+B,USDNOK,2024,notte non stretta,128
+C,USDNOK,2024,notte non stretta,128
+B,USDNOK,2017,operazione,127
+B,USDNOK,2019,operazione,127
+B,USDNOK,2021,operazione,127
+B,USDNOK,2023,notte non stretta,126
+C,USDNOK,2023,notte non stretta,126
+C,USDNOK,2017,operazione,123
+B,USDNOK,2022,operazione,123
+B,USDNOK,2023,operazione,123
+B,USDNOK,2024,operazione,123
+B,USDNOK,2018,operazione,122
+B,USDNOK,2017,notte non stretta,120
+C,USDNOK,2017,notte non stretta,120
+B,USDNOK,2021,notte non stretta,118
+C,USDNOK,2021,notte non stretta,118
+B,USDNOK,2016,notte non stretta,117
+C,USDNOK,2016,notte non stretta,117
+C,USDNOK,2021,operazione,117
+C,USDNOK,2022,operazione,117
+B,USDNOK,2016,operazione,116
+B,USDNOK,2018,notte non stretta,116
+C,USDNOK,2018,notte non stretta,116
+B,USDNOK,2019,notte non stretta,116
+C,USDNOK,2019,notte non stretta,116
+C,USDNOK,2019,operazione,116
+C,USDNOK,2024,operazione,116
+C,USDNOK,2018,operazione,113
+B,USDNOK,2022,notte non stretta,113
+C,USDNOK,2022,notte non stretta,113
+C,USDNOK,2023,operazione,113
+B,USDNOK,2020,operazione,111
+B,USDNOK,2020,notte non stretta,109
+C,USDNOK,2020,notte non stretta,109
+C,USDNOK,2016,operazione,107
+C,USDNOK,2020,operazione,99
+A,USDNOK,2020,nessuna rottura,37
+A,USDNOK,2022,nessuna rottura,33
+A,USDNOK,2023,nessuna rottura,28
+A,USDNOK,2019,nessuna rottura,25
+A,USDNOK,2020,filtro di base,25
+B,USDNOK,2020,filtro di base,25
+C,USDNOK,2020,filtro di base,25
+C,USDNOK,2020,nessuna rottura,25
+A,USDNOK,2018,nessuna rottura,22
+A,USDNOK,2016,nessuna rottura,21
+C,USDNOK,2019,nessuna rottura,21
+A,USDNOK,2021,nessuna rottura,21
+A,USDNOK,2016,ampiezza non calcolabile,20
+B,USDNOK,2016,ampiezza non calcolabile,20
+C,USDNOK,2016,ampiezza non calcolabile,20
+A,USDNOK,2017,nessuna rottura,20
+C,USDNOK,2022,nessuna rottura,20
+A,USDNOK,2024,nessuna rottura,19
+C,USDNOK,2021,nessuna rottura,17
+A,USDNOK,2018,filtro di base,16
+B,USDNOK,2018,filtro di base,16
+C,USDNOK,2018,filtro di base,16
+C,USDNOK,2018,nessuna rottura,14
+B,USDNOK,2022,nessuna rottura,14
+C,USDNOK,2016,nessuna rottura,13
+B,USDNOK,2020,nessuna rottura,13
+C,USDNOK,2023,nessuna rottura,13
+C,USDNOK,2024,nessuna rottura,11
+B,USDNOK,2019,nessuna rottura,10
+A,USDNOK,2022,filtro di base,10
+B,USDNOK,2022,filtro di base,10
+C,USDNOK,2022,filtro di base,10
+C,USDNOK,2017,nessuna rottura,8
+A,USDNOK,2017,filtro di base,7
+B,USDNOK,2017,filtro di base,7
+C,USDNOK,2017,filtro di base,7
+B,USDNOK,2021,nessuna rottura,7
+A,USDNOK,2021,filtro di base,7
+B,USDNOK,2021,filtro di base,7
+C,USDNOK,2021,filtro di base,7
+A,USDNOK,2019,filtro di base,6
+B,USDNOK,2019,filtro di base,6
+C,USDNOK,2019,filtro di base,6
+B,USDNOK,2018,nessuna rottura,5
+B,USDNOK,2023,nessuna rottura,5
+A,USDNOK,2024,filtro di base,5
+B,USDNOK,2024,filtro di base,5
+C,USDNOK,2024,filtro di base,5
+B,USDNOK,2016,nessuna rottura,4
+B,USDNOK,2017,nessuna rottura,4
+A,USDNOK,2023,filtro di base,4
+B,USDNOK,2023,filtro di base,4
+C,USDNOK,2023,filtro di base,4
+B,USDNOK,2024,nessuna rottura,4
+A,USDNOK,2016,filtro di base,3
+B,USDNOK,2016,filtro di base,3
+C,USDNOK,2016,filtro di base,3
+A,USDNOK,2020,notte incompleta,2
+B,USDNOK,2020,notte incompleta,2
+C,USDNOK,2020,notte incompleta,2
+C,USDNOK,2023,buco all'entrata,2
+A,USDNOK,2017,notte incompleta,1
+B,USDNOK,2017,notte incompleta,1
+C,USDNOK,2017,notte incompleta,1
+A,USDNOK,2021,notte incompleta,1
+B,USDNOK,2021,notte incompleta,1
+C,USDNOK,2021,notte incompleta,1
+A,USDNOK,2023,notte incompleta,1
+B,USDNOK,2023,notte incompleta,1
+C,USDNOK,2023,notte incompleta,1
+A,USDPLN,2019,operazione,240
+A,USDPLN,2024,operazione,237
+A,USDPLN,2021,operazione,235
+A,USDPLN,2017,operazione,230
+A,USDPLN,2023,operazione,230
+A,USDPLN,2022,operazione,225
+A,USDPLN,2020,operazione,223
+A,USDPLN,2018,operazione,222
+A,USDPLN,2016,operazione,207
+B,USDPLN,2021,operazione,138
+B,USDPLN,2023,operazione,138
+B,USDPLN,2017,operazione,130
+B,USDPLN,2019,operazione,130
+C,USDPLN,2021,operazione,128
+B,USDPLN,2024,notte non stretta,128
+C,USDPLN,2024,notte non stretta,128
+C,USDPLN,2023,operazione,127
+B,USDPLN,2020,notte non stretta,125
+C,USDPLN,2020,notte non stretta,125
+B,USDPLN,2019,notte non stretta,124
+C,USDPLN,2019,notte non stretta,124
+C,USDPLN,2019,operazione,123
+B,USDPLN,2018,notte non stretta,122
+C,USDPLN,2018,notte non stretta,122
+B,USDPLN,2024,operazione,122
+C,USDPLN,2017,operazione,121
+B,USDPLN,2022,operazione,121
+B,USDPLN,2018,operazione,120
+B,USDPLN,2022,notte non stretta,120
+C,USDPLN,2022,notte non stretta,120
+B,USDPLN,2017,notte non stretta,117
+C,USDPLN,2017,notte non stretta,117
+B,USDPLN,2020,operazione,115
+C,USDPLN,2022,operazione,114
+C,USDPLN,2024,operazione,113
+B,USDPLN,2016,notte non stretta,112
+C,USDPLN,2016,notte non stretta,112
+B,USDPLN,2016,operazione,112
+C,USDPLN,2018,operazione,112
+B,USDPLN,2021,notte non stretta,112
+C,USDPLN,2021,notte non stretta,112
+C,USDPLN,2020,operazione,111
+B,USDPLN,2023,notte non stretta,110
+C,USDPLN,2023,notte non stretta,110
+C,USDPLN,2016,operazione,99
+A,USDPLN,2022,nessuna rottura,25
+A,USDPLN,2018,nessuna rottura,24
+A,USDPLN,2016,nessuna rottura,23
+A,USDPLN,2023,nessuna rottura,22
+A,USDPLN,2017,nessuna rottura,21
+A,USDPLN,2016,ampiezza non calcolabile,20
+B,USDPLN,2016,ampiezza non calcolabile,20
+C,USDPLN,2016,ampiezza non calcolabile,20
+A,USDPLN,2020,nessuna rottura,20
+A,USDPLN,2021,nessuna rottura,20
+C,USDPLN,2016,nessuna rottura,19
+A,USDPLN,2019,nessuna rottura,16
+A,USDPLN,2020,filtro di base,16
+B,USDPLN,2020,filtro di base,16
+C,USDPLN,2020,filtro di base,16
+C,USDPLN,2022,nessuna rottura,16
+C,USDPLN,2023,nessuna rottura,16
+C,USDPLN,2021,nessuna rottura,15
+A,USDPLN,2024,nessuna rottura,14
+C,USDPLN,2017,nessuna rottura,13
+A,USDPLN,2018,filtro di base,13
+B,USDPLN,2018,filtro di base,13
+C,USDPLN,2018,filtro di base,13
+C,USDPLN,2018,nessuna rottura,12
+A,USDPLN,2016,filtro di base,10
+B,USDPLN,2016,filtro di base,10
+C,USDPLN,2016,filtro di base,10
+C,USDPLN,2024,nessuna rottura,10
+C,USDPLN,2019,nessuna rottura,9
+B,USDPLN,2022,nessuna rottura,9
+A,USDPLN,2022,filtro di base,8
+B,USDPLN,2022,filtro di base,8
+C,USDPLN,2022,filtro di base,8
+A,USDPLN,2024,filtro di base,8
+B,USDPLN,2024,filtro di base,8
+C,USDPLN,2024,filtro di base,8
+C,USDPLN,2020,nessuna rottura,7
+B,USDPLN,2016,nessuna rottura,6
+A,USDPLN,2017,notte incompleta,6
+B,USDPLN,2017,notte incompleta,6
+C,USDPLN,2017,notte incompleta,6
+B,USDPLN,2021,nessuna rottura,5
+B,USDPLN,2023,nessuna rottura,5
+B,USDPLN,2017,nessuna rottura,4
+B,USDPLN,2018,nessuna rottura,4
+A,USDPLN,2021,filtro di base,4
+B,USDPLN,2021,filtro di base,4
+C,USDPLN,2021,filtro di base,4
+A,USDPLN,2023,filtro di base,4
+B,USDPLN,2023,filtro di base,4
+C,USDPLN,2023,filtro di base,4
+B,USDPLN,2020,nessuna rottura,3
+A,USDPLN,2017,filtro di base,2
+B,USDPLN,2017,filtro di base,2
+C,USDPLN,2017,filtro di base,2
+B,USDPLN,2019,nessuna rottura,2
+A,USDPLN,2019,filtro di base,2
+B,USDPLN,2019,filtro di base,2
+C,USDPLN,2019,filtro di base,2
+A,USDPLN,2022,notte incompleta,2
+B,USDPLN,2022,notte incompleta,2
+C,USDPLN,2022,notte incompleta,2
+A,USDPLN,2023,notte incompleta,2
+B,USDPLN,2023,notte incompleta,2
+C,USDPLN,2023,notte incompleta,2
+A,USDPLN,2019,notte incompleta,1
+B,USDPLN,2019,notte incompleta,1
+C,USDPLN,2019,notte incompleta,1
+A,USDPLN,2020,notte incompleta,1
+B,USDPLN,2020,notte incompleta,1
+C,USDPLN,2020,notte incompleta,1
+A,USDPLN,2021,notte incompleta,1
+B,USDPLN,2021,notte incompleta,1
+C,USDPLN,2021,notte incompleta,1
+A,USDPLN,2023,buco all'entrata,1
+A,USDPLN,2024,notte incompleta,1
+B,USDPLN,2024,notte incompleta,1
+C,USDPLN,2024,notte incompleta,1
+B,USDPLN,2024,nessuna rottura,1
+A,USDSEK,2017,operazione,242
+A,USDSEK,2021,operazione,242
+A,USDSEK,2018,operazione,238
+A,USDSEK,2019,operazione,236
+A,USDSEK,2024,operazione,228
+A,USDSEK,2023,operazione,225
+A,USDSEK,2020,operazione,223
+A,USDSEK,2016,operazione,222
+A,USDSEK,2022,operazione,214
+B,USDSEK,2024,operazione,133
+B,USDSEK,2017,operazione,131
+B,USDSEK,2021,operazione,131
+B,USDSEK,2022,notte non stretta,131
+C,USDSEK,2022,notte non stretta,131
+B,USDSEK,2018,operazione,130
+B,USDSEK,2019,operazione,130
+B,USDSEK,2020,operazione,129
+C,USDSEK,2018,operazione,126
+B,USDSEK,2023,operazione,126
+C,USDSEK,2021,operazione,125
+B,USDSEK,2017,notte non stretta,124
+C,USDSEK,2017,notte non stretta,124
+C,USDSEK,2024,operazione,124
+C,USDSEK,2017,operazione,123
+C,USDSEK,2019,operazione,123
+B,USDSEK,2021,notte non stretta,122
+C,USDSEK,2021,notte non stretta,122
+B,USDSEK,2023,notte non stretta,122
+C,USDSEK,2023,notte non stretta,122
+B,USDSEK,2018,notte non stretta,119
+C,USDSEK,2018,notte non stretta,119
+B,USDSEK,2024,notte non stretta,119
+C,USDSEK,2024,notte non stretta,119
+B,USDSEK,2016,operazione,118
+B,USDSEK,2019,notte non stretta,117
+C,USDSEK,2019,notte non stretta,117
+B,USDSEK,2016,notte non stretta,116
+C,USDSEK,2016,notte non stretta,116
+C,USDSEK,2023,operazione,115
+B,USDSEK,2020,notte non stretta,112
+C,USDSEK,2020,notte non stretta,112
+C,USDSEK,2020,operazione,112
+B,USDSEK,2022,operazione,110
+C,USDSEK,2016,operazione,109
+C,USDSEK,2022,operazione,101
+A,USDSEK,2022,nessuna rottura,36
+A,USDSEK,2023,nessuna rottura,32
+A,USDSEK,2024,nessuna rottura,27
+A,USDSEK,2020,nessuna rottura,22
+C,USDSEK,2020,nessuna rottura,21
+A,USDSEK,2016,ampiezza non calcolabile,20
+B,USDSEK,2016,ampiezza non calcolabile,20
+C,USDSEK,2016,ampiezza non calcolabile,20
+C,USDSEK,2023,nessuna rottura,20
+C,USDSEK,2022,nessuna rottura,18
+A,USDSEK,2019,nessuna rottura,17
+A,USDSEK,2016,nessuna rottura,15
+A,USDSEK,2017,nessuna rottura,14
+A,USDSEK,2020,filtro di base,14
+B,USDSEK,2020,filtro di base,14
+C,USDSEK,2020,filtro di base,14
+C,USDSEK,2019,nessuna rottura,13
+A,USDSEK,2021,nessuna rottura,13
+C,USDSEK,2016,nessuna rottura,12
+A,USDSEK,2018,nessuna rottura,12
+C,USDSEK,2024,nessuna rottura,12
+C,USDSEK,2017,nessuna rottura,9
+A,USDSEK,2018,filtro di base,9
+B,USDSEK,2018,filtro di base,9
+C,USDSEK,2018,filtro di base,9
+B,USDSEK,2022,nessuna rottura,9
+B,USDSEK,2023,nessuna rottura,9
+C,USDSEK,2021,nessuna rottura,8
+B,USDSEK,2019,nessuna rottura,6
+A,USDSEK,2022,filtro di base,6
+B,USDSEK,2022,filtro di base,6
+C,USDSEK,2022,filtro di base,6
+C,USDSEK,2018,nessuna rottura,5
+A,USDSEK,2019,filtro di base,5
+B,USDSEK,2019,filtro di base,5
+C,USDSEK,2019,filtro di base,5
+B,USDSEK,2020,nessuna rottura,4
+A,USDSEK,2021,filtro di base,4
+B,USDSEK,2021,filtro di base,4
+C,USDSEK,2021,filtro di base,4
+A,USDSEK,2022,notte incompleta,4
+B,USDSEK,2022,notte incompleta,4
+C,USDSEK,2022,notte incompleta,4
+A,USDSEK,2024,filtro di base,4
+B,USDSEK,2024,filtro di base,4
+C,USDSEK,2024,filtro di base,4
+A,USDSEK,2016,filtro di base,3
+B,USDSEK,2016,filtro di base,3
+C,USDSEK,2016,filtro di base,3
+B,USDSEK,2016,nessuna rottura,3
+B,USDSEK,2024,nessuna rottura,3
+A,USDSEK,2017,filtro di base,2
+B,USDSEK,2017,filtro di base,2
+C,USDSEK,2017,filtro di base,2
+B,USDSEK,2021,nessuna rottura,2
+A,USDSEK,2017,notte incompleta,1
+B,USDSEK,2017,notte incompleta,1
+C,USDSEK,2017,notte incompleta,1
+B,USDSEK,2017,nessuna rottura,1
+B,USDSEK,2018,nessuna rottura,1
+A,USDSEK,2019,notte incompleta,1
+B,USDSEK,2019,notte incompleta,1
+C,USDSEK,2019,notte incompleta,1
+A,USDSEK,2020,notte incompleta,1
+B,USDSEK,2020,notte incompleta,1
+C,USDSEK,2020,notte incompleta,1
+A,USDSEK,2021,notte incompleta,1
+B,USDSEK,2021,notte incompleta,1
+C,USDSEK,2021,notte incompleta,1
+A,USDSEK,2023,notte incompleta,1
+B,USDSEK,2023,notte incompleta,1
+C,USDSEK,2023,notte incompleta,1
+A,USDSEK,2023,filtro di base,1
+B,USDSEK,2023,filtro di base,1
+C,USDSEK,2023,filtro di base,1
+A,USDSEK,2024,notte incompleta,1
+B,USDSEK,2024,notte incompleta,1
+C,USDSEK,2024,notte incompleta,1
+A,USDSGD,2021,operazione,168
+A,USDSGD,2017,operazione,166
+A,USDSGD,2023,operazione,161
+A,USDSGD,2024,operazione,159
+A,USDSGD,2022,operazione,158
+A,USDSGD,2018,operazione,156
+A,USDSGD,2020,operazione,150
+A,USDSGD,2019,operazione,129
+A,USDSGD,2016,operazione,126
+B,USDSGD,2024,notte non stretta,111
+C,USDSGD,2024,notte non stretta,111
+B,USDSGD,2021,operazione,107
+B,USDSGD,2017,operazione,106
+B,USDSGD,2022,notte non stretta,105
+C,USDSGD,2022,notte non stretta,105
+B,USDSGD,2017,notte non stretta,102
+C,USDSGD,2017,notte non stretta,102
+B,USDSGD,2022,operazione,102
+B,USDSGD,2023,operazione,100
+B,USDSGD,2020,operazione,98
+B,USDSGD,2021,notte non stretta,98
+C,USDSGD,2021,notte non stretta,98
+B,USDSGD,2023,notte non stretta,98
+C,USDSGD,2023,notte non stretta,98
+B,USDSGD,2024,operazione,98
+B,USDSGD,2018,operazione,97
+C,USDSGD,2022,operazione,93
+C,USDSGD,2021,operazione,90
+C,USDSGD,2017,operazione,89
+A,USDSGD,2019,nessuna rottura,89
+C,USDSGD,2018,operazione,86
+B,USDSGD,2018,notte non stretta,85
+C,USDSGD,2018,notte non stretta,85
+B,USDSGD,2019,operazione,85
+C,USDSGD,2020,operazione,85
+B,USDSGD,2016,operazione,84
+C,USDSGD,2024,operazione,84
+A,USDSGD,2024,nessuna rottura,84
+A,USDSGD,2016,nessuna rottura,83
+B,USDSGD,2019,notte non stretta,83
+C,USDSGD,2019,notte non stretta,83
+B,USDSGD,2020,notte non stretta,81
+C,USDSGD,2020,notte non stretta,81
+C,USDSGD,2023,operazione,81
+B,USDSGD,2016,notte non stretta,78
+C,USDSGD,2016,notte non stretta,78
+C,USDSGD,2019,operazione,76
+A,USDSGD,2017,nessuna rottura,74
+A,USDSGD,2022,nessuna rottura,74
+A,USDSGD,2023,nessuna rottura,74
+C,USDSGD,2016,operazione,73
+A,USDSGD,2021,nessuna rottura,62
+A,USDSGD,2020,nessuna rottura,60
+A,USDSGD,2018,nessuna rottura,59
+C,USDSGD,2019,nessuna rottura,59
+C,USDSGD,2016,nessuna rottura,58
+C,USDSGD,2023,nessuna rottura,52
+B,USDSGD,2019,nessuna rottura,50
+C,USDSGD,2017,nessuna rottura,49
+A,USDSGD,2020,filtro di base,49
+B,USDSGD,2020,filtro di base,49
+C,USDSGD,2020,filtro di base,49
+C,USDSGD,2024,nessuna rottura,48
+B,USDSGD,2016,nessuna rottura,47
+A,USDSGD,2018,filtro di base,44
+B,USDSGD,2018,filtro di base,44
+C,USDSGD,2018,filtro di base,44
+C,USDSGD,2018,nessuna rottura,44
+C,USDSGD,2020,nessuna rottura,44
+C,USDSGD,2021,nessuna rottura,42
+A,USDSGD,2019,filtro di base,41
+B,USDSGD,2019,filtro di base,41
+C,USDSGD,2019,filtro di base,41
+B,USDSGD,2023,nessuna rottura,37
+C,USDSGD,2022,nessuna rottura,34
+B,USDSGD,2024,nessuna rottura,34
+B,USDSGD,2018,nessuna rottura,33
+B,USDSGD,2017,nessuna rottura,32
+A,USDSGD,2016,filtro di base,31
+B,USDSGD,2016,filtro di base,31
+C,USDSGD,2016,filtro di base,31
+B,USDSGD,2020,nessuna rottura,31
+A,USDSGD,2021,filtro di base,29
+B,USDSGD,2021,filtro di base,29
+C,USDSGD,2021,filtro di base,29
+A,USDSGD,2022,filtro di base,28
+B,USDSGD,2022,filtro di base,28
+C,USDSGD,2022,filtro di base,28
+B,USDSGD,2021,nessuna rottura,25
+B,USDSGD,2022,nessuna rottura,25
+A,USDSGD,2023,filtro di base,23
+B,USDSGD,2023,filtro di base,23
+C,USDSGD,2023,filtro di base,23
+A,USDSGD,2016,ampiezza non calcolabile,20
+B,USDSGD,2016,ampiezza non calcolabile,20
+C,USDSGD,2016,ampiezza non calcolabile,20
+A,USDSGD,2017,filtro di base,17
+B,USDSGD,2017,filtro di base,17
+C,USDSGD,2017,filtro di base,17
+A,USDSGD,2024,filtro di base,17
+B,USDSGD,2024,filtro di base,17
+C,USDSGD,2024,filtro di base,17
+C,USDSGD,2023,buco all'entrata,4
+A,USDSGD,2017,notte incompleta,2
+B,USDSGD,2017,notte incompleta,2
+C,USDSGD,2017,notte incompleta,2
+A,USDSGD,2020,notte incompleta,1
+B,USDSGD,2020,notte incompleta,1
+C,USDSGD,2020,notte incompleta,1
+A,USDSGD,2021,notte incompleta,1
+B,USDSGD,2021,notte incompleta,1
+C,USDSGD,2021,notte incompleta,1
+A,USDSGD,2023,notte incompleta,1
+B,USDSGD,2023,notte incompleta,1
+C,USDSGD,2023,notte incompleta,1
+A,USDTRY,2021,notte incompleta,221
+B,USDTRY,2021,notte incompleta,221
+C,USDTRY,2021,notte incompleta,221
+A,USDTRY,2017,operazione,204
+A,USDTRY,2019,operazione,197
+A,USDTRY,2016,operazione,188
+A,USDTRY,2018,operazione,187
+A,USDTRY,2022,operazione,156
+B,USDTRY,2019,operazione,127
+B,USDTRY,2017,operazione,123
+C,USDTRY,2019,operazione,113
+C,USDTRY,2017,operazione,109
+B,USDTRY,2018,notte non stretta,108
+C,USDTRY,2018,notte non stretta,108
+B,USDTRY,2016,operazione,107
+B,USDTRY,2017,notte non stretta,107
+C,USDTRY,2017,notte non stretta,107
+A,USDTRY,2020,operazione,106
+B,USDTRY,2016,notte non stretta,102
+C,USDTRY,2016,notte non stretta,102
+A,USDTRY,2020,notte incompleta,101
+B,USDTRY,2020,notte incompleta,101
+C,USDTRY,2020,notte incompleta,101
+B,USDTRY,2018,operazione,99
+B,USDTRY,2022,operazione,99
+C,USDTRY,2016,operazione,98
+C,USDTRY,2018,operazione,92
+B,USDTRY,2019,notte non stretta,91
+C,USDTRY,2019,notte non stretta,91
+B,USDTRY,2022,notte non stretta,88
+C,USDTRY,2022,notte non stretta,88
+A,USDTRY,2023,notte incompleta,87
+B,USDTRY,2023,notte incompleta,87
+C,USDTRY,2023,notte incompleta,87
+C,USDTRY,2022,operazione,81
+A,USDTRY,2024,operazione,80
+A,USDTRY,2024,notte incompleta,79
+B,USDTRY,2024,notte incompleta,79
+C,USDTRY,2024,notte incompleta,79
+A,USDTRY,2023,operazione,72
+A,USDTRY,2024,nessuna rottura,68
+A,USDTRY,2022,nessuna rottura,65
+A,USDTRY,2023,nessuna rottura,65
+B,USDTRY,2024,notte non stretta,64
+C,USDTRY,2024,notte non stretta,64
+B,USDTRY,2020,operazione,63
+B,USDTRY,2020,notte non stretta,55
+C,USDTRY,2020,notte non stretta,55
+C,USDTRY,2020,operazione,54
+B,USDTRY,2023,notte non stretta,54
+C,USDTRY,2023,notte non stretta,54
+C,USDTRY,2022,nessuna rottura,52
+B,USDTRY,2023,operazione,50
+C,USDTRY,2023,nessuna rottura,49
+C,USDTRY,2024,nessuna rottura,49
+B,USDTRY,2024,operazione,46
+A,USDTRY,2018,nessuna rottura,41
+B,USDTRY,2024,nessuna rottura,38
+A,USDTRY,2019,nessuna rottura,37
+C,USDTRY,2023,operazione,35
+C,USDTRY,2024,operazione,35
+B,USDTRY,2022,nessuna rottura,34
+A,USDTRY,2023,filtro di base,34
+B,USDTRY,2023,filtro di base,34
+C,USDTRY,2023,filtro di base,34
+A,USDTRY,2017,nessuna rottura,33
+B,USDTRY,2023,nessuna rottura,33
+A,USDTRY,2024,filtro di base,33
+B,USDTRY,2024,filtro di base,33
+C,USDTRY,2024,filtro di base,33
+A,USDTRY,2016,nessuna rottura,32
+A,USDTRY,2022,filtro di base,31
+B,USDTRY,2022,filtro di base,31
+C,USDTRY,2022,filtro di base,31
+C,USDTRY,2019,nessuna rottura,30
+A,USDTRY,2021,operazione,29
+C,USDTRY,2018,nessuna rottura,28
+A,USDTRY,2020,filtro di base,27
+B,USDTRY,2020,filtro di base,27
+C,USDTRY,2020,filtro di base,27
+A,USDTRY,2020,nessuna rottura,26
+A,USDTRY,2019,filtro di base,24
+B,USDTRY,2019,filtro di base,24
+C,USDTRY,2019,filtro di base,24
+C,USDTRY,2020,nessuna rottura,23
+C,USDTRY,2017,nessuna rottura,21
+A,USDTRY,2018,filtro di base,21
+B,USDTRY,2018,filtro di base,21
+C,USDTRY,2018,filtro di base,21
+B,USDTRY,2018,nessuna rottura,21
+A,USDTRY,2016,ampiezza non calcolabile,20
+B,USDTRY,2016,ampiezza non calcolabile,20
+C,USDTRY,2016,ampiezza non calcolabile,20
+C,USDTRY,2016,nessuna rottura,20
+B,USDTRY,2021,operazione,17
+B,USDTRY,2019,nessuna rottura,16
+B,USDTRY,2021,notte non stretta,16
+C,USDTRY,2021,notte non stretta,16
+B,USDTRY,2020,nessuna rottura,14
+A,USDTRY,2016,filtro di base,13
+B,USDTRY,2016,filtro di base,13
+C,USDTRY,2016,filtro di base,13
+C,USDTRY,2021,operazione,13
+A,USDTRY,2017,filtro di base,12
+B,USDTRY,2017,filtro di base,12
+C,USDTRY,2017,filtro di base,12
+B,USDTRY,2016,nessuna rottura,11
+A,USDTRY,2017,notte incompleta,10
+B,USDTRY,2017,notte incompleta,10
+C,USDTRY,2017,notte incompleta,10
+A,USDTRY,2018,notte incompleta,10
+B,USDTRY,2018,notte incompleta,10
+C,USDTRY,2018,notte incompleta,10
+A,USDTRY,2022,notte incompleta,8
+B,USDTRY,2022,notte incompleta,8
+C,USDTRY,2022,notte incompleta,8
+A,USDTRY,2016,notte incompleta,7
+B,USDTRY,2016,notte incompleta,7
+C,USDTRY,2016,notte incompleta,7
+B,USDTRY,2017,nessuna rottura,7
+A,USDTRY,2021,nessuna rottura,6
+C,USDTRY,2021,nessuna rottura,6
+A,USDTRY,2021,filtro di base,4
+B,USDTRY,2021,filtro di base,4
+C,USDTRY,2021,filtro di base,4
+B,USDTRY,2021,nessuna rottura,2
+A,USDTRY,2019,notte incompleta,1
+B,USDTRY,2019,notte incompleta,1
+C,USDTRY,2019,notte incompleta,1
+A,USDTRY,2023,buco all'entrata,1
+B,USDTRY,2023,buco all'entrata,1
+A,USDZAR,2023,operazione,232
+A,USDZAR,2024,operazione,227
+A,USDZAR,2019,operazione,226
+A,USDZAR,2022,operazione,225
+A,USDZAR,2021,operazione,224
+A,USDZAR,2016,operazione,217
+A,USDZAR,2020,operazione,213
+A,USDZAR,2018,operazione,208
+A,USDZAR,2017,operazione,196
+B,USDZAR,2019,operazione,134
+B,USDZAR,2022,notte non stretta,131
+C,USDZAR,2022,notte non stretta,131
+B,USDZAR,2021,operazione,130
+B,USDZAR,2023,operazione,126
+B,USDZAR,2024,operazione,126
+B,USDZAR,2020,operazione,124
+B,USDZAR,2016,operazione,123
+C,USDZAR,2023,operazione,123
+C,USDZAR,2019,operazione,122
+C,USDZAR,2020,operazione,122
+C,USDZAR,2021,operazione,122
+B,USDZAR,2023,notte non stretta,122
+C,USDZAR,2023,notte non stretta,122
+B,USDZAR,2018,operazione,119
+B,USDZAR,2024,notte non stretta,118
+C,USDZAR,2024,notte non stretta,118
+C,USDZAR,2024,operazione,118
+B,USDZAR,2021,notte non stretta,117
+C,USDZAR,2021,notte non stretta,117
+C,USDZAR,2018,operazione,113
+C,USDZAR,2016,operazione,112
+B,USDZAR,2022,operazione,111
+B,USDZAR,2017,operazione,110
+B,USDZAR,2020,notte non stretta,110
+C,USDZAR,2020,notte non stretta,110
+B,USDZAR,2019,notte non stretta,108
+C,USDZAR,2019,notte non stretta,108
+B,USDZAR,2018,notte non stretta,106
+C,USDZAR,2018,notte non stretta,106
+B,USDZAR,2016,notte non stretta,105
+C,USDZAR,2016,notte non stretta,105
+C,USDZAR,2022,operazione,104
+B,USDZAR,2017,notte non stretta,100
+C,USDZAR,2017,notte non stretta,100
+C,USDZAR,2017,operazione,99
+A,USDZAR,2017,notte incompleta,30
+B,USDZAR,2017,notte incompleta,30
+C,USDZAR,2017,notte incompleta,30
+A,USDZAR,2018,nessuna rottura,27
+A,USDZAR,2021,nessuna rottura,27
+A,USDZAR,2022,nessuna rottura,27
+A,USDZAR,2019,nessuna rottura,26
+A,USDZAR,2020,nessuna rottura,25
+A,USDZAR,2024,nessuna rottura,24
+A,USDZAR,2017,nessuna rottura,23
+C,USDZAR,2019,nessuna rottura,22
+A,USDZAR,2023,nessuna rottura,22
+A,USDZAR,2016,ampiezza non calcolabile,20
+B,USDZAR,2016,ampiezza non calcolabile,20
+C,USDZAR,2016,ampiezza non calcolabile,20
+C,USDZAR,2017,nessuna rottura,20
+C,USDZAR,2022,nessuna rottura,18
+C,USDZAR,2016,nessuna rottura,16
+A,USDZAR,2016,nessuna rottura,16
+C,USDZAR,2018,nessuna rottura,16
+A,USDZAR,2018,notte incompleta,15
+B,USDZAR,2018,notte incompleta,15
+C,USDZAR,2018,notte incompleta,15
+C,USDZAR,2024,nessuna rottura,15
+A,USDZAR,2020,filtro di base,13
+B,USDZAR,2020,filtro di base,13
+C,USDZAR,2020,filtro di base,13
+C,USDZAR,2021,nessuna rottura,12
+A,USDZAR,2017,filtro di base,10
+B,USDZAR,2017,filtro di base,10
+C,USDZAR,2017,filtro di base,10
+B,USDZAR,2018,nessuna rottura,10
+B,USDZAR,2019,nessuna rottura,10
+B,USDZAR,2022,nessuna rottura,10
+B,USDZAR,2017,nessuna rottura,9
+A,USDZAR,2018,filtro di base,9
+B,USDZAR,2018,filtro di base,9
+C,USDZAR,2018,filtro di base,9
+A,USDZAR,2020,notte incompleta,9
+B,USDZAR,2020,notte incompleta,9
+C,USDZAR,2020,notte incompleta,9
+A,USDZAR,2021,filtro di base,9
+B,USDZAR,2021,filtro di base,9
+C,USDZAR,2021,filtro di base,9
+A,USDZAR,2024,filtro di base,9
+B,USDZAR,2024,filtro di base,9
+C,USDZAR,2024,filtro di base,9
+A,USDZAR,2019,filtro di base,7
+B,USDZAR,2019,filtro di base,7
+C,USDZAR,2019,filtro di base,7
+C,USDZAR,2023,nessuna rottura,7
+B,USDZAR,2024,nessuna rottura,7
+A,USDZAR,2016,filtro di base,6
+B,USDZAR,2016,filtro di base,6
+C,USDZAR,2016,filtro di base,6
+C,USDZAR,2020,nessuna rottura,6
+A,USDZAR,2022,filtro di base,6
+B,USDZAR,2022,filtro di base,6
+C,USDZAR,2022,filtro di base,6
+B,USDZAR,2023,nessuna rottura,6
+B,USDZAR,2016,nessuna rottura,5
+B,USDZAR,2020,nessuna rottura,4
+B,USDZAR,2021,nessuna rottura,4
+A,USDZAR,2023,filtro di base,3
+B,USDZAR,2023,filtro di base,3
+C,USDZAR,2023,filtro di base,3
+A,USDZAR,2023,notte incompleta,2
+B,USDZAR,2023,notte incompleta,2
+C,USDZAR,2023,notte incompleta,2
+C,USDZAR,2023,buco all'entrata,2
+A,USDZAR,2016,notte incompleta,1
+B,USDZAR,2016,notte incompleta,1
+C,USDZAR,2016,notte incompleta,1
+A,USDZAR,2022,buco all'entrata,1
+B,USDZAR,2022,buco all'entrata,1
+A,USDZAR,2022,notte incompleta,1
+B,USDZAR,2022,notte incompleta,1
+C,USDZAR,2022,notte incompleta,1
+A,ZARJPY,2023,operazione,217
+A,ZARJPY,2018,operazione,214
+A,ZARJPY,2020,operazione,212
+A,ZARJPY,2017,operazione,209
+A,ZARJPY,2021,operazione,209
+A,ZARJPY,2019,operazione,203
+A,ZARJPY,2024,operazione,202
+A,ZARJPY,2022,operazione,201
+A,ZARJPY,2016,operazione,195
+B,ZARJPY,2024,operazione,128
+B,ZARJPY,2018,operazione,124
+B,ZARJPY,2019,operazione,124
+B,ZARJPY,2017,operazione,123
+B,ZARJPY,2023,operazione,122
+B,ZARJPY,2020,operazione,120
+C,ZARJPY,2024,operazione,119
+B,ZARJPY,2021,notte non stretta,118
+C,ZARJPY,2021,notte non stretta,118
+B,ZARJPY,2021,operazione,118
+C,ZARJPY,2018,operazione,117
+B,ZARJPY,2016,operazione,116
+C,ZARJPY,2019,operazione,116
+B,ZARJPY,2020,notte non stretta,116
+C,ZARJPY,2020,notte non stretta,116
+B,ZARJPY,2022,operazione,116
+B,ZARJPY,2023,notte non stretta,114
+C,ZARJPY,2023,notte non stretta,114
+B,ZARJPY,2022,notte non stretta,113
+C,ZARJPY,2022,notte non stretta,113
+B,ZARJPY,2018,notte non stretta,111
+C,ZARJPY,2018,notte non stretta,111
+C,ZARJPY,2020,operazione,111
+C,ZARJPY,2021,operazione,111
+B,ZARJPY,2017,notte non stretta,110
+C,ZARJPY,2017,notte non stretta,110
+C,ZARJPY,2017,operazione,109
+C,ZARJPY,2023,operazione,108
+C,ZARJPY,2016,operazione,104
+B,ZARJPY,2016,notte non stretta,103
+C,ZARJPY,2016,notte non stretta,103
+C,ZARJPY,2022,operazione,100
+B,ZARJPY,2019,notte non stretta,99
+C,ZARJPY,2019,notte non stretta,99
+B,ZARJPY,2024,notte non stretta,99
+C,ZARJPY,2024,notte non stretta,99
+A,ZARJPY,2022,nessuna rottura,39
+A,ZARJPY,2021,nessuna rottura,37
+A,ZARJPY,2019,nessuna rottura,36
+A,ZARJPY,2024,nessuna rottura,34
+A,ZARJPY,2017,nessuna rottura,33
+A,ZARJPY,2016,nessuna rottura,31
+A,ZARJPY,2020,nessuna rottura,29
+C,ZARJPY,2022,nessuna rottura,27
+A,ZARJPY,2018,nessuna rottura,26
+C,ZARJPY,2019,nessuna rottura,24
+A,ZARJPY,2023,nessuna rottura,24
+C,ZARJPY,2017,nessuna rottura,23
+A,ZARJPY,2024,filtro di base,23
+B,ZARJPY,2024,filtro di base,23
+C,ZARJPY,2024,filtro di base,23
+A,ZARJPY,2016,ampiezza non calcolabile,20
+B,ZARJPY,2016,ampiezza non calcolabile,20
+C,ZARJPY,2016,ampiezza non calcolabile,20
+A,ZARJPY,2022,filtro di base,20
+B,ZARJPY,2022,filtro di base,20
+C,ZARJPY,2022,filtro di base,20
+C,ZARJPY,2023,nessuna rottura,20
+C,ZARJPY,2016,nessuna rottura,19
+A,ZARJPY,2020,filtro di base,18
+B,ZARJPY,2020,filtro di base,18
+C,ZARJPY,2020,filtro di base,18
+C,ZARJPY,2024,nessuna rottura,18
+C,ZARJPY,2021,nessuna rottura,17
+A,ZARJPY,2018,filtro di base,16
+B,ZARJPY,2018,filtro di base,16
+C,ZARJPY,2018,filtro di base,16
+B,ZARJPY,2019,nessuna rottura,16
+C,ZARJPY,2020,nessuna rottura,14
+A,ZARJPY,2023,filtro di base,14
+B,ZARJPY,2023,filtro di base,14
+C,ZARJPY,2023,filtro di base,14
+A,ZARJPY,2016,filtro di base,13
+B,ZARJPY,2016,filtro di base,13
+C,ZARJPY,2016,filtro di base,13
+C,ZARJPY,2018,nessuna rottura,12
+A,ZARJPY,2019,filtro di base,12
+B,ZARJPY,2019,filtro di base,12
+C,ZARJPY,2019,filtro di base,12
+B,ZARJPY,2022,nessuna rottura,11
+B,ZARJPY,2021,nessuna rottura,10
+A,ZARJPY,2017,notte incompleta,9
+B,ZARJPY,2017,notte incompleta,9
+C,ZARJPY,2017,notte incompleta,9
+B,ZARJPY,2017,nessuna rottura,9
+B,ZARJPY,2024,nessuna rottura,9
+A,ZARJPY,2017,filtro di base,8
+B,ZARJPY,2017,filtro di base,8
+C,ZARJPY,2017,filtro di base,8
+A,ZARJPY,2019,notte incompleta,8
+B,ZARJPY,2019,notte incompleta,8
+C,ZARJPY,2019,notte incompleta,8
+A,ZARJPY,2021,filtro di base,8
+B,ZARJPY,2021,filtro di base,8
+C,ZARJPY,2021,filtro di base,8
+B,ZARJPY,2016,nessuna rottura,7
+A,ZARJPY,2021,notte incompleta,6
+B,ZARJPY,2021,notte incompleta,6
+C,ZARJPY,2021,notte incompleta,6
+B,ZARJPY,2023,nessuna rottura,6
+B,ZARJPY,2018,nessuna rottura,5
+B,ZARJPY,2020,nessuna rottura,5
+A,ZARJPY,2018,notte incompleta,3
+B,ZARJPY,2018,notte incompleta,3
+C,ZARJPY,2018,notte incompleta,3
+A,ZARJPY,2023,buco all'entrata,3
+B,ZARJPY,2023,buco all'entrata,2
+C,ZARJPY,2023,buco all'entrata,2
+A,ZARJPY,2016,notte incompleta,1
+B,ZARJPY,2016,notte incompleta,1
+C,ZARJPY,2016,notte incompleta,1
+A,ZARJPY,2020,notte incompleta,1
+B,ZARJPY,2020,notte incompleta,1
+C,ZARJPY,2020,notte incompleta,1
+A,ZARJPY,2023,notte incompleta,1
+B,ZARJPY,2023,notte incompleta,1
+C,ZARJPY,2023,notte incompleta,1
+A,ZARJPY,2024,notte incompleta,1
+B,ZARJPY,2024,notte incompleta,1
+C,ZARJPY,2024,notte incompleta,1

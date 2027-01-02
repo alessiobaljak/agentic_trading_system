@@ -86,7 +86,7 @@ console.log(JSON.stringify(casi.map((t) => M.exports.eventiDi([1, 'abcdef0', t, 
 def test_vercel_costruisce_quando_c_e_qualcosa_da_pubblicare(tmp_path):
     """Un commit della dashboard rifiutato da Vercel va online con il primo commit accettato dopo, anche se tocca altro (backlog P51)."""
     script = DASH / "strumenti" / "da_pubblicare.sh"
-    assert json.loads((DASH / "vercel.json").read_text(encoding="utf-8")) == {"ignoreCommand": "bash strumenti/da_pubblicare.sh"}
+    assert json.loads((DASH / "vercel.json").read_text(encoding="utf-8"))["ignoreCommand"] == "bash strumenti/da_pubblicare.sh"
     g = lambda *a, dove=tmp_path / "casa": subprocess.run(["git", "-c", "user.name=x", "-c", "user.email=x@x", *a], cwd=dove, capture_output=True, text=True, check=True).stdout.strip()
     (tmp_path / "casa" / "dashboard").mkdir(parents=True)
     g("init", "-q", "-b", "ramo")

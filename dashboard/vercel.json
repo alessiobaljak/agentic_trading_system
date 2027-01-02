@@ -1,3 +1,6 @@
 {
-  "ignoreCommand": "bash strumenti/da_pubblicare.sh"
+  "ignoreCommand": "bash strumenti/da_pubblicare.sh",
+  "git": {
+    "deploymentEnabled": false
+  }
 }
