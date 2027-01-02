@@ -1,0 +1,56 @@
+{
+ "A_F5": {
+  "1_esame": true,
+  "2_rendimento_95": true,
+  "3_discesa_e_stop": true,
+  "4_mesi_e_anni": true,
+  "5_lordo_300": true,
+  "6_senza_2021_300": true,
+  "passa": true
+ },
+ "B_F5": {
+  "1_esame": true,
+  "2_rendimento_95": true,
+  "3_discesa_e_stop": true,
+  "4_mesi_e_anni": true,
+  "5_lordo_300": true,
+  "6_senza_2021_300": true,
+  "passa": true
+ },
+ "C_F5": {
+  "1_esame": true,
+  "2_rendimento_95": true,
+  "3_discesa_e_stop": true,
+  "4_mesi_e_anni": true,
+  "5_lordo_300": true,
+  "6_senza_2021_300": true,
+  "passa": true
+ },
+ "A_F5TB": {
+  "1_esame": true,
+  "2_rendimento_95": true,
+  "3_discesa_e_stop": true,
+  "4_mesi_e_anni": true,
+  "5_lordo_300": true,
+  "6_senza_2021_300": true,
+  "passa": true
+ },
+ "B_F5TB": {
+  "1_esame": true,
+  "2_rendimento_95": true,
+  "3_discesa_e_stop": true,
+  "4_mesi_e_anni": true,
+  "5_lordo_300": true,
+  "6_senza_2021_300": true,
+  "passa": true
+ },
+ "C_F5TB": {
+  "1_esame": true,
+  "2_rendimento_95": true,
+  "3_discesa_e_stop": true,
+  "4_mesi_e_anni": false,
+  "5_lordo_300": true,
+  "6_senza_2021_300": false,
+  "passa": false
+ }
+}

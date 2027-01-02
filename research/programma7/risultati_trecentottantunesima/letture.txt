@@ -1,0 +1,40 @@
+solo_ore A F5 punti 2-6 tutti si
+solo_ore B F5 punti 2-6 tutti si
+solo_ore C F5 punti 2-6 tutti si
+solo_ore A F5TB punti 2-6 tutti si
+solo_ore B F5TB punti 2-6 tutti si
+solo_ore C F5TB non passa i punti 4,6
+ripartenza_275 A F5 punti 2-6 tutti si
+ripartenza_275 B F5 punti 2-6 tutti si
+ripartenza_275 C F5 punti 2-6 tutti si
+ripartenza_275 A F5TB punti 2-6 tutti si
+ripartenza_275 B F5TB punti 2-6 tutti si
+ripartenza_275 C F5TB non passa i punti 4,6
+ritardo_un_ora A F5 punti 2-6 tutti si
+ritardo_un_ora B F5 punti 2-6 tutti si
+ritardo_un_ora C F5 non passa i punti 2
+ritardo_un_ora A F5TB punti 2-6 tutti si
+ritardo_un_ora B F5TB punti 2-6 tutti si
+ritardo_un_ora C F5TB non passa i punti 4
+spese_ritocchi_triple A F5 punti 2-6 tutti si
+spese_ritocchi_triple B F5 punti 2-6 tutti si
+spese_ritocchi_triple C F5 non passa i punti 2
+spese_ritocchi_triple A F5TB punti 2-6 tutti si
+spese_ritocchi_triple B F5TB punti 2-6 tutti si
+spese_ritocchi_triple C F5TB non passa i punti 4,6
+F5 300 orig stop ore ['2021-02-13 03:--', '2024-01-12 14:--'] anni {'2021': '392%', '2022': '53%', '2023': '38%', '2024': '147%'} funding/anno -30.5% spese 4.8% manca 13%
+F5 300 A stop ore ['2024-03-18 01:--'] anni {'2021': '403%', '2022': '53%', '2023': '38%', '2024': '151%'} funding/anno -30.4% spese 4.8% manca 22%
+F5 300 B stop ore ['2024-01-12 14:--'] anni {'2021': '411%', '2022': '53%', '2023': '38%', '2024': '153%'} funding/anno -30.2% spese 4.8% manca 22%
+F5 300 C stop ore ['2024-03-22 06:--'] anni {'2021': '386%', '2022': '51%', '2023': '50%', '2024': '154%'} funding/anno -29.4% spese 5.2% manca 23%
+F5 200 orig stop ore [] anni {'2021': '223%', '2022': '34%', '2023': '34%', '2024': '87%'} funding/anno -20.5% spese 3.1% manca 22%
+F5 200 A stop ore [] anni {'2021': '209%', '2022': '34%', '2023': '34%', '2024': '88%'} funding/anno -20.2% spese 3.2% manca 34%
+F5 200 B stop ore [] anni {'2021': '214%', '2022': '34%', '2023': '34%', '2024': '88%'} funding/anno -20.1% spese 3.2% manca 34%
+F5 200 C stop ore [] anni {'2021': '203%', '2022': '33%', '2023': '33%', '2024': '87%'} funding/anno -19.8% spese 3.4% manca 37%
+F5TB 300 orig stop ore ['2021-02-13 03:--', '2021-09-02 21:--', '2024-05-29 16:--'] anni {'2021': '251%', '2022': '141%', '2023': '206%', '2024': '245%'} funding/anno -37.7% spese 6.9% manca 13%
+F5TB 300 A stop ore ['2021-09-02 21:--', '2024-05-29 16:--'] anni {'2021': '292%', '2022': '141%', '2023': '206%', '2024': '239%'} funding/anno -37.7% spese 6.9% manca 22%
+F5TB 300 B stop ore ['2021-09-02 21:--', '2024-05-29 16:--'] anni {'2021': '294%', '2022': '141%', '2023': '206%', '2024': '238%'} funding/anno -37.6% spese 6.9% manca 22%
+F5TB 300 C stop ore ['2024-05-31 23:--'] anni {'2021': '281%', '2022': '138%', '2023': '194%', '2024': '227%'} funding/anno -36.7% spese 7.3% manca 23%
+F5TB 200 orig stop ore [] anni {'2021': '165%', '2022': '84%', '2023': '117%', '2024': '141%'} funding/anno -25.4% spese 4.5% manca 22%
+F5TB 200 A stop ore [] anni {'2021': '166%', '2022': '84%', '2023': '117%', '2024': '141%'} funding/anno -25.2% spese 4.6% manca 34%
+F5TB 200 B stop ore [] anni {'2021': '168%', '2022': '84%', '2023': '117%', '2024': '141%'} funding/anno -25.1% spese 4.6% manca 34%
+F5TB 200 C stop ore [] anni {'2021': '159%', '2022': '83%', '2023': '112%', '2024': '133%'} funding/anno -24.6% spese 4.8% manca 37%

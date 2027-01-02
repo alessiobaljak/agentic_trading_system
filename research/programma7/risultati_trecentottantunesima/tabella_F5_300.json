@@ -1,0 +1,931 @@
+{
+ "orig": {
+  "principale": {
+   "finale": 25632.551974045364,
+   "annuo": 1.2550986162552618,
+   "annuo_2022": 0.7349981021589405,
+   "per_anno": {
+    "2021": 3.9153047362650666,
+    "2022": 0.5329067717525284,
+    "2023": 0.3800854648368097,
+    "2024": 1.4650156101400276
+   },
+   "anni_positivi": 4,
+   "mesi_positivi": 32,
+   "mesi": 48,
+   "discesa_ora": -0.46393737630619025,
+   "discesa": -0.46443964413588523,
+   "discesa_2022": -0.46443964413588523,
+   "discesa_2022_ora": -0.46393737630619025,
+   "stop": [
+    "2021-02-13 03:18",
+    "2023-12-31 20:25"
+   ],
+   "spese_anno": 0.048015217404290905,
+   "spese_ritocchi_anno": 0.0,
+   "funding_anno": -0.3046328592153991,
+   "spese_per_anno": {
+    "2021": 0.042879393422489996,
+    "2022": 0.04937485319373278,
+    "2023": 0.044740369814516796,
+    "2024": 0.055066253186424025
+   },
+   "funding_per_anno": {
+    "2021": -0.42732753850770866,
+    "2022": -0.32162505124751023,
+    "2023": -0.26050995706952373,
+    "2024": -0.20906889003685372
+   },
+   "manca_al_mantenimento_ora_peggiore": 0.13038381935838106,
+   "lordo_max": 6.435676533948335,
+   "lordo_max_quando": "2021-02-13 03",
+   "lordo_max_minuto": 6.4356765339483335,
+   "ore_oltre_4": 147,
+   "ore_oltre_5": 9,
+   "saltati_minimo": 0,
+   "saltati_senza_candela": 0,
+   "ordini_ritocco": 0,
+   "valore_saltato": 0.0,
+   "ore_al_minuto": 298,
+   "moneta_ore_minuto": 11124,
+   "moneta_ore_minuto_mancanti": 1129,
+   "fermo_per_sempre": null,
+   "ritocchi_settimane": 0
+  },
+  "solo_ore": {
+   "finale": 27137.048168097663,
+   "annuo": 1.2875744701738698,
+   "annuo_2022": 0.7737553362168532,
+   "per_anno": {
+    "2021": 3.8703857611658634,
+    "2022": 0.5329067717525313,
+    "2023": 0.5204806357215201,
+    "2024": 1.3905762920785563
+   },
+   "anni_positivi": 4,
+   "mesi_positivi": 32,
+   "mesi": 48,
+   "discesa_ora": -0.42723908583702497,
+   "discesa": -0.42723908583702497,
+   "discesa_2022": -0.42723908583702497,
+   "discesa_2022_ora": -0.42723908583702497,
+   "stop": [
+    "2021-02-13 03:--",
+    "2024-01-12 14:--"
+   ],
+   "spese_anno": 0.04775902496030449,
+   "spese_ritocchi_anno": 0.0,
+   "funding_anno": -0.30438606796377143,
+   "spese_per_anno": {
+    "2021": 0.042894720415561145,
+    "2022": 0.04937485319373277,
+    "2023": 0.04252153297211394,
+    "2024": 0.0562449932598101
+   },
+   "funding_per_anno": {
+    "2021": -0.42732753850770866,
+    "2022": -0.32162505124751023,
+    "2023": -0.2598046363726832,
+    "2024": -0.20878704572718357
+   },
+   "manca_al_mantenimento_ora_peggiore": 0.12827439784789213,
+   "lordo_max": 6.524246802080993,
+   "lordo_max_quando": "2021-02-13 03",
+   "lordo_max_minuto": 0.0,
+   "ore_oltre_4": 147,
+   "ore_oltre_5": 9,
+   "saltati_minimo": 0,
+   "saltati_senza_candela": 0,
+   "ordini_ritocco": 0,
+   "valore_saltato": 0.0,
+   "ore_al_minuto": 0,
+   "moneta_ore_minuto": 0,
+   "moneta_ore_minuto_mancanti": 0,
+   "fermo_per_sempre": null,
+   "ritocchi_settimane": 0
+  },
+  "ripartenza_275": {
+   "finale": 28787.683851676542,
+   "annuo": 1.3216881438072878,
+   "annuo_2022": 0.7542630422251944,
+   "per_anno": {
+    "2021": 4.340615786768396,
+    "2022": 0.5329067717525326,
+    "2023": 0.3800854648368106,
+    "2024": 1.547966212846137
+   },
+   "anni_positivi": 4,
+   "mesi_positivi": 33,
+   "mesi": 48,
+   "discesa_ora": -0.4458982541437596,
+   "discesa": -0.446417423862036,
+   "discesa_2022": -0.446417423862036,
+   "discesa_2022_ora": -0.4458982541437596,
+   "stop": [
+    "2021-02-13 03:18",
+    "2023-12-31 20:25"
+   ],
+   "spese_anno": 0.04741436479045978,
+   "spese_ritocchi_anno": 0.0,
+   "funding_anno": -0.29993868800647894,
+   "spese_per_anno": {
+    "2021": 0.04230933625000683,
+    "2022": 0.04937485319373277,
+    "2023": 0.04474036981451679,
+    "2024": 0.05323289990358274
+   },
+   "funding_per_anno": {
+    "2021": -0.4141718192482064,
+    "2022": -0.32162505124751023,
+    "2023": -0.26050995706952373,
+    "2024": -0.2034479244606751
+   },
+   "manca_al_mantenimento_ora_peggiore": 0.13038381935838106,
+   "lordo_max": 6.435676533948335,
+   "lordo_max_quando": "2021-02-13 03",
+   "lordo_max_minuto": 6.4356765339483335,
+   "ore_oltre_4": 147,
+   "ore_oltre_5": 9,
+   "saltati_minimo": 0,
+   "saltati_senza_candela": 0,
+   "ordini_ritocco": 0,
+   "valore_saltato": 0.0,
+   "ore_al_minuto": 298,
+   "moneta_ore_minuto": 11124,
+   "moneta_ore_minuto_mancanti": 1129,
+   "fermo_per_sempre": null,
+   "ritocchi_settimane": 0
+  }
+ },
+ "A": {
+  "principale": {
+   "finale": 26698.128130400928,
+   "annuo": 1.278242394240642,
+   "annuo_2022": 0.7451658862727091,
+   "per_anno": {
+    "2021": 4.030755774216463,
+    "2022": 0.5329067717525293,
+    "2023": 0.38144338892958407,
+    "2024": 1.5061020025253309
+   },
+   "anni_positivi": 4,
+   "mesi_positivi": 32,
+   "mesi": 48,
+   "discesa_ora": -0.44973062904786376,
+   "discesa": -0.44973062904786376,
+   "discesa_2022": -0.44973062904786376,
+   "discesa_2022_ora": -0.44973062904786376,
+   "stop": [
+    "2023-12-31 20:25"
+   ],
+   "spese_anno": 0.048298846512467686,
+   "spese_ritocchi_anno": 0.0012978092490682042,
+   "funding_anno": -0.30358439191472836,
+   "spese_per_anno": {
+    "2021": 0.04259666596390386,
+    "2022": 0.049374853193732776,
+    "2023": 0.045033564215039436,
+    "2024": 0.05619030267719469
+   },
+   "funding_per_anno": {
+    "2021": -0.4246099041119996,
+    "2022": -0.32162505124751023,
+    "2023": -0.2603383874119434,
+    "2024": -0.20776422488746016
+   },
+   "manca_al_mantenimento_ora_peggiore": 0.21768683735785901,
+   "lordo_max": 4.120536617836545,
+   "lordo_max_quando": "2021-02-13 01",
+   "lordo_max_minuto": 4.136859499779959,
+   "ore_oltre_4": 8,
+   "ore_oltre_5": 0,
+   "saltati_minimo": 3,
+   "saltati_senza_candela": 0,
+   "ordini_ritocco": 280,
+   "valore_saltato": 0.08240433328988488,
+   "ore_al_minuto": 151,
+   "moneta_ore_minuto": 5502,
+   "moneta_ore_minuto_mancanti": 316,
+   "fermo_per_sempre": null,
+   "ritocchi_settimane": 7
+  },
+  "solo_ore": {
+   "finale": 30863.661008248902,
+   "annuo": 1.3625708009246886,
+   "annuo_2022": 0.8316596408494139,
+   "per_anno": {
+    "2021": 4.030755774216463,
+    "2022": 0.5329067717525293,
+    "2023": 0.5219306697048387,
+    "2024": 1.6296841829753452
+   },
+   "anni_positivi": 4,
+   "mesi_positivi": 33,
+   "mesi": 48,
+   "discesa_ora": -0.3638560218508978,
+   "discesa": -0.3638560218508978,
+   "discesa_2022": -0.3638560218508978,
+   "discesa_2022_ora": -0.3638560218508978,
+   "stop": [
+    "2024-03-18 01:--"
+   ],
+   "spese_anno": 0.04795715377914523,
+   "spese_ritocchi_anno": 0.0012979059212687325,
+   "funding_anno": -0.302780456843434,
+   "spese_per_anno": {
+    "2021": 0.04259666596390386,
+    "2022": 0.049374853193732776,
+    "2023": 0.04281472737263658,
+    "2024": 0.0570423685863077
+   },
+   "funding_per_anno": {
+    "2021": -0.4246099041119996,
+    "2022": -0.32162505124751023,
+    "2023": -0.25963306671510283,
+    "2024": -0.20525380529912352
+   },
+   "manca_al_mantenimento_ora_peggiore": 0.21768683735785901,
+   "lordo_max": 4.120536617836545,
+   "lordo_max_quando": "2021-02-13 01",
+   "lordo_max_minuto": 0.0,
+   "ore_oltre_4": 8,
+   "ore_oltre_5": 0,
+   "saltati_minimo": 3,
+   "saltati_senza_candela": 0,
+   "ordini_ritocco": 280,
+   "valore_saltato": 0.08240433328988488,
+   "ore_al_minuto": 0,
+   "moneta_ore_minuto": 0,
+   "moneta_ore_minuto_mancanti": 0,
+   "fermo_per_sempre": null,
+   "ritocchi_settimane": 7
+  },
+  "ripartenza_275": {
+   "finale": 27595.034635635126,
+   "annuo": 1.2971921184404849,
+   "annuo_2022": 0.764511382329528,
+   "per_anno": {
+    "2021": 4.030755774216463,
+    "2022": 0.5329067717525293,
+    "2023": 0.38144338892958407,
+    "2024": 1.5902928932824243
+   },
+   "anni_positivi": 4,
+   "mesi_positivi": 33,
+   "mesi": 48,
+   "discesa_ora": -0.4312118785724277,
+   "discesa": -0.4312118785724277,
+   "discesa_2022": -0.4312118785724277,
+   "discesa_2022_ora": -0.4312118785724277,
+   "stop": [
+    "2023-12-31 20:25"
+   ],
+   "spese_anno": 0.047840901263087356,
+   "spese_ritocchi_anno": 0.0012984644833590288,
+   "funding_anno": -0.30218152511338403,
+   "spese_per_anno": {
+    "2021": 0.04259666596390386,
+    "2022": 0.049374853193732776,
+    "2023": 0.045033564215039436,
+    "2024": 0.05435852167967336
+   },
+   "funding_per_anno": {
+    "2021": -0.4246099041119996,
+    "2022": -0.32162505124751023,
+    "2023": -0.2603383874119434,
+    "2024": -0.2021527576820829
+   },
+   "manca_al_mantenimento_ora_peggiore": 0.21768683735785901,
+   "lordo_max": 4.120536617836545,
+   "lordo_max_quando": "2021-02-13 01",
+   "lordo_max_minuto": 4.136859499779959,
+   "ore_oltre_4": 8,
+   "ore_oltre_5": 0,
+   "saltati_minimo": 3,
+   "saltati_senza_candela": 0,
+   "ordini_ritocco": 280,
+   "valore_saltato": 0.08240433328988488,
+   "ore_al_minuto": 151,
+   "moneta_ore_minuto": 5502,
+   "moneta_ore_minuto_mancanti": 316,
+   "fermo_per_sempre": null,
+   "ritocchi_settimane": 7
+  },
+  "ritardo_un_ora": {
+   "finale": 26609.434815321958,
+   "annuo": 1.276342704202528,
+   "annuo_2022": 0.7508722067461342,
+   "per_anno": {
+    "2021": 3.965222952926675,
+    "2022": 0.5329067717525253,
+    "2023": 0.3919683914801635,
+    "2024": 1.5116075482851539
+   },
+   "anni_positivi": 4,
+   "mesi_positivi": 32,
+   "mesi": 48,
+   "discesa_ora": -0.4454527346135345,
+   "discesa": -0.4454527346135345,
+   "discesa_2022": -0.4454527346135345,
+   "discesa_2022_ora": -0.4454527346135345,
+   "stop": [
+    "2023-12-31 20:24"
+   ],
+   "spese_anno": 0.04815701608298619,
+   "spese_ritocchi_anno": 0.0011376906678557833,
+   "funding_anno": -0.3037694100066756,
+   "spese_per_anno": {
+    "2021": 0.042035181478045594,
+    "2022": 0.049374853193732776,
+    "2023": 0.04502608681517385,
+    "2024": 0.056191942844992515
+   },
+   "funding_per_anno": {
+    "2021": -0.42534665670666616,
+    "2022": -0.32162505124751023,
+    "2023": -0.26033803692538654,
+    "2024": -0.2077678951471394
+   },
+   "manca_al_mantenimento_ora_peggiore": 0.20443464131924913,
+   "lordo_max": 4.358539731620301,
+   "lordo_max_quando": "2021-02-11 08",
+   "lordo_max_minuto": 4.469936485978764,
+   "ore_oltre_4": 15,
+   "ore_oltre_5": 0,
+   "saltati_minimo": 2,
+   "saltati_senza_candela": 0,
+   "ordini_ritocco": 232,
+   "valore_saltato": 0.07207980512840073,
+   "ore_al_minuto": 186,
+   "moneta_ore_minuto": 6318,
+   "moneta_ore_minuto_mancanti": 341,
+   "fermo_per_sempre": null,
+   "ritocchi_settimane": 6
+  },
+  "spese_ritocchi_triple": {
+   "finale": 26573.958926713356,
+   "annuo": 1.275581530439616,
+   "annuo_2022": 0.742602019005157,
+   "per_anno": {
+    "2021": 4.029472499205651,
+    "2022": 0.5329067717525331,
+    "2023": 0.3795117096691649,
+    "2024": 1.4985767108650054
+   },
+   "anni_positivi": 4,
+   "mesi_positivi": 32,
+   "mesi": 48,
+   "discesa_ora": -0.45133603352484564,
+   "discesa": -0.45133603352484564,
+   "discesa_2022": -0.45133603352484564,
+   "discesa_2022_ora": -0.45133603352484564,
+   "stop": [
+    "2023-12-31 20:25"
+   ],
+   "spese_anno": 0.050857172714343334,
+   "spese_ritocchi_anno": 0.003853730936810878,
+   "funding_anno": -0.3036421191069618,
+   "spese_per_anno": {
+    "2021": 0.04900352088568171,
+    "2022": 0.04937485319373277,
+    "2023": 0.04621563373465734,
+    "2024": 0.05883468304330151
+   },
+   "funding_per_anno": {
+    "2021": -0.4248418243956079,
+    "2022": -0.32162505124751023,
+    "2023": -0.26033834748097257,
+    "2024": -0.2077632533037565
+   },
+   "manca_al_mantenimento_ora_peggiore": 0.21955021971208388,
+   "lordo_max": 4.0891396506506075,
+   "lordo_max_quando": "2021-02-11 07",
+   "lordo_max_minuto": 4.13685999538588,
+   "ore_oltre_4": 8,
+   "ore_oltre_5": 0,
+   "saltati_minimo": 3,
+   "saltati_senza_candela": 0,
+   "ordini_ritocco": 280,
+   "valore_saltato": 0.07615793327950837,
+   "ore_al_minuto": 148,
+   "moneta_ore_minuto": 5474,
+   "moneta_ore_minuto_mancanti": 324,
+   "fermo_per_sempre": null,
+   "ritocchi_settimane": 7
+  }
+ },
+ "B": {
+  "principale": {
+   "finale": 27310.71920213328,
+   "annuo": 1.2912357491944704,
+   "annuo_2022": 0.748840463789179,
+   "per_anno": {
+    "2021": 4.113845776510365,
+    "2022": 0.5329067717525309,
+    "2023": 0.37958499504295196,
+    "2024": 1.525348419412004
+   },
+   "anni_positivi": 4,
+   "mesi_positivi": 32,
+   "mesi": 48,
+   "discesa_ora": -0.446065823784618,
+   "discesa": -0.446065823784618,
+   "discesa_2022": -0.446065823784618,
+   "discesa_2022_ora": -0.446065823784618,
+   "stop": [
+    "2023-12-31 20:25"
+   ],
+   "spese_anno": 0.04828939622625006,
+   "spese_ritocchi_anno": 0.001296271666578004,
+   "funding_anno": -0.30249659828973,
+   "spese_per_anno": {
+    "2021": 0.0425859987849618,
+    "2022": 0.049374853193732776,
+    "2023": 0.04500761507055001,
+    "2024": 0.05618911785575564
+   },
+   "funding_per_anno": {
+    "2021": -0.42094148309729584,
+    "2022": -0.32162505124751023,
+    "2023": -0.26024404820200125,
+    "2024": -0.20717581061211252
+   },
+   "manca_al_mantenimento_ora_peggiore": 0.21887002591066412,
+   "lordo_max": 4.100544936860448,
+   "lordo_max_quando": "2021-02-13 01",
+   "lordo_max_minuto": 4.136854898037955,
+   "ore_oltre_4": 8,
+   "ore_oltre_5": 0,
+   "saltati_minimo": 3,
+   "saltati_senza_candela": 0,
+   "ordini_ritocco": 280,
+   "valore_saltato": 0.07380096856450509,
+   "ore_al_minuto": 146,
+   "moneta_ore_minuto": 5302,
+   "moneta_ore_minuto_mancanti": 282,
+   "fermo_per_sempre": null,
+   "ritocchi_settimane": 7
+  },
+  "solo_ore": {
+   "finale": 29180.72721394805,
+   "annuo": 1.3295941927552493,
+   "annuo_2022": 0.7879139584291053,
+   "per_anno": {
+    "2021": 4.113845776510365,
+    "2022": 0.5329067717525309,
+    "2023": 0.5198793451743178,
+    "2024": 1.4491964907863344
+   },
+   "anni_positivi": 4,
+   "mesi_positivi": 32,
+   "mesi": 48,
+   "discesa_ora": -0.4081393910676756,
+   "discesa": -0.4081393910676756,
+   "discesa_2022": -0.4081393910676756,
+   "discesa_2022_ora": -0.4081393910676756,
+   "stop": [
+    "2024-01-12 14:--"
+   ],
+   "spese_anno": 0.048029637246579535,
+   "spese_ritocchi_anno": 0.0012962505077605917,
+   "funding_anno": -0.30224700681057903,
+   "spese_per_anno": {
+    "2021": 0.0425859987849618,
+    "2022": 0.049374853193732776,
+    "2023": 0.04278877822814716,
+    "2024": 0.0573689187794764
+   },
+   "funding_per_anno": {
+    "2021": -0.42094148309729584,
+    "2022": -0.32162505124751023,
+    "2023": -0.2595387275051607,
+    "2024": -0.206882765392349
+   },
+   "manca_al_mantenimento_ora_peggiore": 0.21887002591066412,
+   "lordo_max": 4.100544936860448,
+   "lordo_max_quando": "2021-02-13 01",
+   "lordo_max_minuto": 0.0,
+   "ore_oltre_4": 8,
+   "ore_oltre_5": 0,
+   "saltati_minimo": 3,
+   "saltati_senza_candela": 0,
+   "ordini_ritocco": 280,
+   "valore_saltato": 0.07380096856450509,
+   "ore_al_minuto": 0,
+   "moneta_ore_minuto": 0,
+   "moneta_ore_minuto_mancanti": 0,
+   "fermo_per_sempre": null,
+   "ritocchi_settimane": 7
+  },
+  "ripartenza_275": {
+   "finale": 28232.02379898177,
+   "annuo": 1.3103718883572641,
+   "annuo_2022": 0.768306493069127,
+   "per_anno": {
+    "2021": 4.113845776510365,
+    "2022": 0.5329067717525309,
+    "2023": 0.37958499504295196,
+    "2024": 1.6105389663993654
+   },
+   "anni_positivi": 4,
+   "mesi_positivi": 33,
+   "mesi": 48,
+   "discesa_ora": -0.4274208804877435,
+   "discesa": -0.4274208804877435,
+   "discesa_2022": -0.4274208804877435,
+   "discesa_2022_ora": -0.4274208804877435,
+   "stop": [
+    "2023-12-31 20:25"
+   ],
+   "spese_anno": 0.047831316265753626,
+   "spese_ritocchi_anno": 0.001296464935900929,
+   "funding_anno": -0.3010898224125811,
+   "spese_per_anno": {
+    "2021": 0.0425859987849618,
+    "2022": 0.049374853193732776,
+    "2023": 0.04500761507055001,
+    "2024": 0.05435679801376991
+   },
+   "funding_per_anno": {
+    "2021": -0.42094148309729584,
+    "2022": -0.32162505124751023,
+    "2023": -0.26024404820200125,
+    "2024": -0.20154870710351686
+   },
+   "manca_al_mantenimento_ora_peggiore": 0.21887002591066412,
+   "lordo_max": 4.100544936860448,
+   "lordo_max_quando": "2021-02-13 01",
+   "lordo_max_minuto": 4.136854898037955,
+   "ore_oltre_4": 8,
+   "ore_oltre_5": 0,
+   "saltati_minimo": 3,
+   "saltati_senza_candela": 0,
+   "ordini_ritocco": 280,
+   "valore_saltato": 0.07380096856450509,
+   "ore_al_minuto": 146,
+   "moneta_ore_minuto": 5302,
+   "moneta_ore_minuto_mancanti": 282,
+   "fermo_per_sempre": null,
+   "ritocchi_settimane": 7
+  },
+  "ritardo_un_ora": {
+   "finale": 27154.405168531914,
+   "annuo": 1.2879411734202204,
+   "annuo_2022": 0.7545404599744407,
+   "per_anno": {
+    "2021": 4.035227203124007,
+    "2022": 0.5329067717525324,
+    "2023": 0.39044427170822593,
+    "2024": 1.5301827580173555
+   },
+   "anni_positivi": 4,
+   "mesi_positivi": 32,
+   "mesi": 48,
+   "discesa_ora": -0.44177989280545527,
+   "discesa": -0.44177989280545527,
+   "discesa_2022": -0.44177989280545527,
+   "discesa_2022_ora": -0.44177989280545527,
+   "stop": [
+    "2023-12-31 20:23"
+   ],
+   "spese_anno": 0.04814797223931962,
+   "spese_ritocchi_anno": 0.0011352026855935996,
+   "funding_anno": -0.3027286710109659,
+   "spese_per_anno": {
+    "2021": 0.04202602687515709,
+    "2022": 0.049374853193732776,
+    "2023": 0.045000034101839656,
+    "2024": 0.05619097478654895
+   },
+   "funding_per_anno": {
+    "2021": -0.4218881779825802,
+    "2022": -0.32162505124751023,
+    "2023": -0.2602439467223739,
+    "2024": -0.20715750809139916
+   },
+   "manca_al_mantenimento_ora_peggiore": 0.20443491610551148,
+   "lordo_max": 4.358534511548036,
+   "lordo_max_quando": "2021-02-11 08",
+   "lordo_max_minuto": 4.469936485978767,
+   "ore_oltre_4": 15,
+   "ore_oltre_5": 0,
+   "saltati_minimo": 2,
+   "saltati_senza_candela": 0,
+   "ordini_ritocco": 232,
+   "valore_saltato": 0.0652682623227942,
+   "ore_al_minuto": 183,
+   "moneta_ore_minuto": 6228,
+   "moneta_ore_minuto_mancanti": 319,
+   "fermo_per_sempre": null,
+   "ritocchi_settimane": 6
+  },
+  "spese_ritocchi_triple": {
+   "finale": 27011.788784442033,
+   "annuo": 1.2849228774714194,
+   "annuo_2022": 0.7463995912777746,
+   "per_anno": {
+    "2021": 4.079089774025854,
+    "2022": 0.5329067717525302,
+    "2023": 0.37777392292674716,
+    "2024": 1.5181045202144943
+   },
+   "anni_positivi": 4,
+   "mesi_positivi": 32,
+   "mesi": 48,
+   "discesa_ora": -0.4476102326918673,
+   "discesa": -0.4476102326918673,
+   "discesa_2022": -0.4476102326918673,
+   "discesa_2022_ora": -0.4476102326918673,
+   "stop": [
+    "2023-12-31 20:25"
+   ],
+   "spese_anno": 0.05088329330361986,
+   "spese_ritocchi_anno": 0.0038896563244918887,
+   "funding_anno": -0.3024892449287662,
+   "spese_per_anno": {
+    "2021": 0.04913421379284796,
+    "2022": 0.04937485319373277,
+    "2023": 0.04618715879783792,
+    "2024": 0.058836947430060786
+   },
+   "funding_per_anno": {
+    "2021": -0.42093132824295865,
+    "2022": -0.3216250512475102,
+    "2023": -0.260243858302905,
+    "2024": -0.20715674192169098
+   },
+   "manca_al_mantenimento_ora_peggiore": 0.2184378565323067,
+   "lordo_max": 4.107824535775477,
+   "lordo_max_quando": "2021-02-13 01",
+   "lordo_max_minuto": 4.136855587556701,
+   "ore_oltre_4": 8,
+   "ore_oltre_5": 0,
+   "saltati_minimo": 3,
+   "saltati_senza_candela": 0,
+   "ordini_ritocco": 280,
+   "valore_saltato": 0.07419126138097519,
+   "ore_al_minuto": 155,
+   "moneta_ore_minuto": 5514,
+   "moneta_ore_minuto_mancanti": 291,
+   "fermo_per_sempre": null,
+   "ritocchi_settimane": 7
+  }
+ },
+ "C": {
+  "principale": {
+   "finale": 28066.994457679968,
+   "annuo": 1.306978872673532,
+   "annuo_2022": 0.7947525233000658,
+   "per_anno": {
+    "2021": 3.862706909088513,
+    "2022": 0.5128855647282962,
+    "2023": 0.504190478125635,
+    "2024": 1.5363483497390558
+   },
+   "anni_positivi": 4,
+   "mesi_positivi": 33,
+   "mesi": 48,
+   "discesa_ora": -0.36196582244553344,
+   "discesa": -0.36196582244553344,
+   "discesa_2022": -0.36196582244553344,
+   "discesa_2022_ora": -0.36196582244553344,
+   "stop": [
+    "2024-03-22 04:23"
+   ],
+   "spese_anno": 0.05214243696268486,
+   "spese_ritocchi_anno": 0.006596366937080813,
+   "funding_anno": -0.29394903468553674,
+   "spese_per_anno": {
+    "2021": 0.046720208088238464,
+    "2022": 0.05369759557133657,
+    "2023": 0.046891759028533805,
+    "2024": 0.061260185162630626
+   },
+   "funding_per_anno": {
+    "2021": -0.4072887572815782,
+    "2022": -0.31575189769600776,
+    "2023": -0.25269741203682394,
+    "2024": -0.2000580717277369
+   },
+   "manca_al_mantenimento_ora_peggiore": 0.231619184853359,
+   "lordo_max": 3.8968247856115443,
+   "lordo_max_quando": "2021-02-11 14",
+   "lordo_max_minuto": 4.102547519788089,
+   "ore_oltre_4": 0,
+   "ore_oltre_5": 0,
+   "saltati_minimo": 7041,
+   "saltati_senza_candela": 71,
+   "ordini_ritocco": 13247,
+   "valore_saltato": 5.469821597645837,
+   "ore_al_minuto": 448,
+   "moneta_ore_minuto": 23329,
+   "moneta_ore_minuto_mancanti": 3845,
+   "fermo_per_sempre": null,
+   "ritocchi_settimane": 153
+  },
+  "solo_ore": {
+   "finale": 27957.56578210076,
+   "annuo": 1.304720759486501,
+   "annuo_2022": 0.7924148685888146,
+   "per_anno": {
+    "2021": 3.862706909088513,
+    "2022": 0.5128855647282962,
+    "2023": 0.504190478125635,
+    "2024": 1.5264595374140284
+   },
+   "anni_positivi": 4,
+   "mesi_positivi": 33,
+   "mesi": 48,
+   "discesa_ora": -0.3644118473752084,
+   "discesa": -0.3644118473752084,
+   "discesa_2022": -0.3644118473752084,
+   "discesa_2022_ora": -0.3644118473752084,
+   "stop": [
+    "2024-03-22 06:--"
+   ],
+   "spese_anno": 0.052146922922015254,
+   "spese_ritocchi_anno": 0.006596400566738051,
+   "funding_anno": -0.2939490053673252,
+   "spese_per_anno": {
+    "2021": 0.046720208088238464,
+    "2022": 0.05369759557133657,
+    "2023": 0.046891759028533805,
+    "2024": 0.06127812899995219
+   },
+   "funding_per_anno": {
+    "2021": -0.4072887572815782,
+    "2022": -0.31575189769600776,
+    "2023": -0.25269741203682394,
+    "2024": -0.2000579544548908
+   },
+   "manca_al_mantenimento_ora_peggiore": 0.231619184853359,
+   "lordo_max": 3.8968247856115443,
+   "lordo_max_quando": "2021-02-11 14",
+   "lordo_max_minuto": 0.0,
+   "ore_oltre_4": 0,
+   "ore_oltre_5": 0,
+   "saltati_minimo": 7046,
+   "saltati_senza_candela": 71,
+   "ordini_ritocco": 13242,
+   "valore_saltato": 5.471239592116377,
+   "ore_al_minuto": 0,
+   "moneta_ore_minuto": 0,
+   "moneta_ore_minuto_mancanti": 0,
+   "fermo_per_sempre": null,
+   "ritocchi_settimane": 153
+  },
+  "ripartenza_275": {
+   "finale": 28066.994457679968,
+   "annuo": 1.306978872673532,
+   "annuo_2022": 0.7947525233000658,
+   "per_anno": {
+    "2021": 3.862706909088513,
+    "2022": 0.5128855647282962,
+    "2023": 0.504190478125635,
+    "2024": 1.5363483497390558
+   },
+   "anni_positivi": 4,
+   "mesi_positivi": 33,
+   "mesi": 48,
+   "discesa_ora": -0.36196582244553344,
+   "discesa": -0.36196582244553344,
+   "discesa_2022": -0.36196582244553344,
+   "discesa_2022_ora": -0.36196582244553344,
+   "stop": [
+    "2024-03-22 04:23"
+   ],
+   "spese_anno": 0.05214243696268486,
+   "spese_ritocchi_anno": 0.006596366937080813,
+   "funding_anno": -0.29394903468553674,
+   "spese_per_anno": {
+    "2021": 0.046720208088238464,
+    "2022": 0.05369759557133657,
+    "2023": 0.046891759028533805,
+    "2024": 0.061260185162630626
+   },
+   "funding_per_anno": {
+    "2021": -0.4072887572815782,
+    "2022": -0.31575189769600776,
+    "2023": -0.25269741203682394,
+    "2024": -0.2000580717277369
+   },
+   "manca_al_mantenimento_ora_peggiore": 0.231619184853359,
+   "lordo_max": 3.8968247856115443,
+   "lordo_max_quando": "2021-02-11 14",
+   "lordo_max_minuto": 4.102547519788089,
+   "ore_oltre_4": 0,
+   "ore_oltre_5": 0,
+   "saltati_minimo": 7041,
+   "saltati_senza_candela": 71,
+   "ordini_ritocco": 13247,
+   "valore_saltato": 5.469821597645837,
+   "ore_al_minuto": 448,
+   "moneta_ore_minuto": 23329,
+   "moneta_ore_minuto_mancanti": 3845,
+   "fermo_per_sempre": null,
+   "ritocchi_settimane": 153
+  },
+  "ritardo_un_ora": {
+   "finale": 27333.66733257981,
+   "annuo": 1.2917182285825728,
+   "annuo_2022": 0.7965294003095422,
+   "per_anno": {
+    "2021": 3.7216305079434626,
+    "2022": 0.5099091693828688,
+    "2023": 0.5054481544744789,
+    "2024": 1.5467673886338207
+   },
+   "anni_positivi": 4,
+   "mesi_positivi": 33,
+   "mesi": 48,
+   "discesa_ora": -0.36177915383875625,
+   "discesa": -0.36177915383875625,
+   "discesa_2022": -0.36177915383875625,
+   "discesa_2022_ora": -0.36177915383875625,
+   "stop": [
+    "2024-03-20 21:28"
+   ],
+   "spese_anno": 0.05213749912821607,
+   "spese_ritocchi_anno": 0.006609096293381035,
+   "funding_anno": -0.293898976555106,
+   "spese_per_anno": {
+    "2021": 0.0467053975615298,
+    "2022": 0.053704378566586664,
+    "2023": 0.04688435156179589,
+    "2024": 0.061255868822951885
+   },
+   "funding_per_anno": {
+    "2021": -0.40745250059142385,
+    "2022": -0.31577526153469404,
+    "2023": -0.2528204463061712,
+    "2024": -0.19954769778813483
+   },
+   "manca_al_mantenimento_ora_peggiore": 0.21393243380917212,
+   "lordo_max": 4.185283613687495,
+   "lordo_max_quando": "2021-01-07 00",
+   "lordo_max_minuto": 4.185283883110638,
+   "ore_oltre_4": 1,
+   "ore_oltre_5": 0,
+   "saltati_minimo": 7168,
+   "saltati_senza_candela": 71,
+   "ordini_ritocco": 13120,
+   "valore_saltato": 5.673483736559433,
+   "ore_al_minuto": 477,
+   "moneta_ore_minuto": 24379,
+   "moneta_ore_minuto_mancanti": 4049,
+   "fermo_per_sempre": null,
+   "ritocchi_settimane": 152
+  },
+  "spese_ritocchi_triple": {
+   "finale": 26831.530179776655,
+   "annuo": 1.2810907989400686,
+   "annuo_2022": 0.7785262101223718,
+   "per_anno": {
+    "2021": 3.7769393592070664,
+    "2022": 0.4975302531339949,
+    "2023": 0.4889440663765712,
+    "2024": 1.5190786348007905
+   },
+   "anni_positivi": 4,
+   "mesi_positivi": 33,
+   "mesi": 48,
+   "discesa_ora": -0.3621743716104775,
+   "discesa": -0.3621743716104775,
+   "discesa_2022": -0.3621743716104775,
+   "discesa_2022_ora": -0.3621743716104775,
+   "stop": [
+    "2024-03-22 02:13"
+   ],
+   "spese_anno": 0.065351189196512,
+   "spese_ritocchi_anno": 0.01980512506904434,
+   "funding_anno": -0.2940013013668404,
+   "spese_per_anno": {
+    "2021": 0.06497241581313933,
+    "2022": 0.06392998759903835,
+    "2023": 0.057673515543123104,
+    "2024": 0.0748288378307472
+   },
+   "funding_per_anno": {
+    "2021": -0.4074132517905397,
+    "2022": -0.31574422190360824,
+    "2023": -0.252797058923293,
+    "2024": -0.20005067284992054
+   },
+   "manca_al_mantenimento_ora_peggiore": 0.2316060109752552,
+   "lordo_max": 3.8970248444274795,
+   "lordo_max_quando": "2021-02-11 14",
+   "lordo_max_minuto": 4.103204962145154,
+   "ore_oltre_4": 0,
+   "ore_oltre_5": 0,
+   "saltati_minimo": 7122,
+   "saltati_senza_candela": 71,
+   "ordini_ritocco": 13166,
+   "valore_saltato": 5.607019969118681,
+   "ore_al_minuto": 495,
+   "moneta_ore_minuto": 25614,
+   "moneta_ore_minuto_mancanti": 4239,
+   "fermo_per_sempre": null,
+   "ritocchi_settimane": 153
+  }
+ }
+}

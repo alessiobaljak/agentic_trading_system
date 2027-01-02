@@ -702,7 +702,7 @@ def serie_programma7() -> dict:
             continue
         cartella = p7 / f"risultati_{regole.stem.lower()}"
         for v in ("A", "B", "C"):
-            f = next((x for x in (cartella / f"settimane_{v}.csv.gz", cartella / f"settimane_{v}.csv") if x.exists()), None)
+            f = next((x for x in (cartella / f"settimane_{v}.csv.gz", cartella / f"settimane_{v}.csv", cartella / f"settimane_{v}_F5_300.csv") if x.exists()), None)      # l'ultimo: le varianti di F5 (381)
             if f:
                 x = pd.read_csv(f, index_col=0)
                 out[f"{m[1]} {v}"] = x["netto"] if "netto" in x else x.iloc[:, 0]

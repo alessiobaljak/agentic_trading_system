@@ -1,0 +1,290 @@
+{
+ "orig_F5_300": {
+  "probabilita": 0.998829744738347,
+  "t": 3.1624754462353457,
+  "settimane_efficaci": 135,
+  "settimane_usate": "efficaci (Newey e West, 4 settimane di ritardo)",
+  "rapporto": 0.6501624114838792,
+  "ritardi": 4,
+  "t_semplice": 3.9220780640845683,
+  "altre_prove": "non contano (29 dicembre 2026)",
+  "per_anno": {
+   "2021": 1.827764174513125,
+   "2022": 0.46637141352672334,
+   "2023": 0.3965917015581344,
+   "2024": 1.0195421660759945
+  },
+  "ogni_anno_positivo": true,
+  "esito": "PROMETTENTE"
+ },
+ "A_F5_300": {
+  "probabilita": 0.9994879250085124,
+  "t": 3.252342004914934,
+  "settimane_efficaci": 129,
+  "settimane_usate": "efficaci (Newey e West, 4 settimane di ritardo)",
+  "rapporto": 0.6197728304892633,
+  "ritardi": 4,
+  "t_semplice": 4.131235393420198,
+  "altre_prove": "non contano (29 dicembre 2026)",
+  "per_anno": {
+   "2021": 1.8048288296240318,
+   "2022": 0.46637141352672523,
+   "2023": 0.39744370342727287,
+   "2024": 1.0310749812608393
+  },
+  "ogni_anno_positivo": true,
+  "esito": "PROMETTENTE"
+ },
+ "B_F5_300": {
+  "probabilita": 0.9995399781320587,
+  "t": 3.26718061476693,
+  "settimane_efficaci": 129,
+  "settimane_usate": "efficaci (Newey e West, 4 settimane di ritardo)",
+  "rapporto": 0.6184874613318987,
+  "ritardi": 4,
+  "t_semplice": 4.15439410975629,
+  "altre_prove": "non contano (29 dicembre 2026)",
+  "per_anno": {
+   "2021": 1.82298354238561,
+   "2022": 0.4663714135267253,
+   "2023": 0.3963092692634913,
+   "2024": 1.0371812265850209
+  },
+  "ogni_anno_positivo": true,
+  "esito": "PROMETTENTE"
+ },
+ "C_F5_300": {
+  "probabilita": 0.9998383786003873,
+  "t": 3.4940622995592925,
+  "settimane_efficaci": 135,
+  "settimane_usate": "efficaci (Newey e West, 4 settimane di ritardo)",
+  "rapporto": 0.6510649383669802,
+  "ritardi": 4,
+  "t_semplice": 4.3303050375740675,
+  "altre_prove": "non contano (29 dicembre 2026)",
+  "per_anno": {
+   "2021": 1.757389347274188,
+   "2022": 0.4507836707113698,
+   "2023": 0.47436526328506357,
+   "2024": 1.0342066329231934
+  },
+  "ogni_anno_positivo": true,
+  "esito": "PROMETTENTE"
+ },
+ "orig_F5_200": {
+  "probabilita": 0.9996611377626496,
+  "t": 3.4161014473825815,
+  "settimane_efficaci": 136,
+  "settimane_usate": "efficaci (Newey e West, 4 settimane di ritardo)",
+  "rapporto": 0.6561887624866198,
+  "ritardi": 4,
+  "t_semplice": 4.217123940719326,
+  "altre_prove": "non contano (29 dicembre 2026)",
+  "per_anno": {
+   "2021": 1.2689125862649253,
+   "2022": 0.31093721179453027,
+   "2023": 0.3262183094601469,
+   "2024": 0.6805812234883898
+  },
+  "ogni_anno_positivo": true,
+  "esito": "PROMETTENTE"
+ },
+ "A_F5_200": {
+  "probabilita": 0.9996795793222677,
+  "t": 3.4139189836506327,
+  "settimane_efficaci": 134,
+  "settimane_usate": "efficaci (Newey e West, 4 settimane di ritardo)",
+  "rapporto": 0.6450042334205965,
+  "ritardi": 4,
+  "t_semplice": 4.250812294747377,
+  "altre_prove": "non contano (29 dicembre 2026)",
+  "per_anno": {
+   "2021": 1.213510123605555,
+   "2022": 0.31093721179453193,
+   "2023": 0.3262183094601404,
+   "2024": 0.6799927886495268
+  },
+  "ogni_anno_positivo": true,
+  "esito": "PROMETTENTE"
+ },
+ "B_F5_200": {
+  "probabilita": 0.9997219602469016,
+  "t": 3.4374293009225205,
+  "settimane_efficaci": 134,
+  "settimane_usate": "efficaci (Newey e West, 4 settimane di ritardo)",
+  "rapporto": 0.6439043838536955,
+  "ritardi": 4,
+  "t_semplice": 4.283739803226478,
+  "altre_prove": "non contano (29 dicembre 2026)",
+  "per_anno": {
+   "2021": 1.2311098514058625,
+   "2022": 0.3109372117945304,
+   "2023": 0.3262183094601456,
+   "2024": 0.6830002014563487
+  },
+  "ogni_anno_positivo": true,
+  "esito": "PROMETTENTE"
+ },
+ "C_F5_200": {
+  "probabilita": 0.999826398449322,
+  "t": 3.47772252819263,
+  "settimane_efficaci": 136,
+  "settimane_usate": "efficaci (Newey e West, 4 settimane di ritardo)",
+  "rapporto": 0.6520380136749362,
+  "ritardi": 4,
+  "t_semplice": 4.306837350662749,
+  "altre_prove": "non contano (29 dicembre 2026)",
+  "per_anno": {
+   "2021": 1.1889875757724107,
+   "2022": 0.2977400184703055,
+   "2023": 0.31865227652768663,
+   "2024": 0.6745428827352854
+  },
+  "ogni_anno_positivo": true,
+  "esito": "PROMETTENTE"
+ },
+ "orig_F5TB_300": {
+  "probabilita": 0.9999857181979628,
+  "t": 3.864572205561486,
+  "settimane_efficaci": 166,
+  "settimane_usate": "efficaci (Newey e West, 4 settimane di ritardo)",
+  "rapporto": 0.7962661893020212,
+  "ritardi": 4,
+  "t_semplice": 4.330841486845688,
+  "altre_prove": "non contano (29 dicembre 2026)",
+  "per_anno": {
+   "2021": 1.5438470561975643,
+   "2022": 0.9857933097575896,
+   "2023": 1.2714457667521635,
+   "2024": 1.4247843927848567
+  },
+  "ogni_anno_positivo": true,
+  "esito": "PROMETTENTE"
+ },
+ "A_F5TB_300": {
+  "probabilita": 0.9999949101531296,
+  "t": 3.9239754240085576,
+  "settimane_efficaci": 161,
+  "settimane_usate": "efficaci (Newey e West, 4 settimane di ritardo)",
+  "rapporto": 0.7753739748232128,
+  "ritardi": 4,
+  "t_semplice": 4.456261508002584,
+  "altre_prove": "non contano (29 dicembre 2026)",
+  "per_anno": {
+   "2021": 1.6260474404684209,
+   "2022": 0.9857933097575876,
+   "2023": 1.2714457667521628,
+   "2024": 1.4066508222872416
+  },
+  "ogni_anno_positivo": true,
+  "esito": "PROMETTENTE"
+ },
+ "B_F5TB_300": {
+  "probabilita": 0.9999949832680134,
+  "t": 3.924637810698848,
+  "settimane_efficaci": 161,
+  "settimane_usate": "efficaci (Newey e West, 4 settimane di ritardo)",
+  "rapporto": 0.7747026670554091,
+  "ritardi": 4,
+  "t_semplice": 4.458944410573671,
+  "altre_prove": "non contano (29 dicembre 2026)",
+  "per_anno": {
+   "2021": 1.6314506361651113,
+   "2022": 0.9857933097575886,
+   "2023": 1.2714457667521648,
+   "2024": 1.403754703156519
+  },
+  "ogni_anno_positivo": true,
+  "esito": "PROMETTENTE"
+ },
+ "C_F5TB_300": {
+  "probabilita": 0.9999967966879326,
+  "t": 3.9703417549568334,
+  "settimane_efficaci": 164,
+  "settimane_usate": "efficaci (Newey e West, 4 settimane di ritardo)",
+  "rapporto": 0.7906783650898276,
+  "ritardi": 4,
+  "t_semplice": 4.465066828316863,
+  "altre_prove": "non contano (29 dicembre 2026)",
+  "per_anno": {
+   "2021": 1.5729554919766793,
+   "2022": 0.971022857614847,
+   "2023": 1.2255118250785246,
+   "2024": 1.3639068989382832
+  },
+  "ogni_anno_positivo": true,
+  "esito": "PROMETTENTE"
+ },
+ "orig_F5TB_200": {
+  "probabilita": 0.9999959113072766,
+  "t": 3.9791056166541074,
+  "settimane_efficaci": 163,
+  "settimane_usate": "efficaci (Newey e West, 4 settimane di ritardo)",
+  "rapporto": 0.7819595378135364,
+  "ritardi": 4,
+  "t_semplice": 4.499801188470767,
+  "altre_prove": "non contano (29 dicembre 2026)",
+  "per_anno": {
+   "2021": 1.0939194955505867,
+   "2022": 0.6571623806560721,
+   "2023": 0.8475977402142182,
+   "2024": 0.9614317690141448
+  },
+  "ogni_anno_positivo": true,
+  "esito": "PROMETTENTE"
+ },
+ "A_F5TB_200": {
+  "probabilita": 0.9999968004818328,
+  "t": 3.99106651438621,
+  "settimane_efficaci": 163,
+  "settimane_usate": "efficaci (Newey e West, 4 settimane di ritardo)",
+  "rapporto": 0.7815747946118516,
+  "ritardi": 4,
+  "t_semplice": 4.514438002206399,
+  "altre_prove": "non contano (29 dicembre 2026)",
+  "per_anno": {
+   "2021": 1.0968949044874379,
+   "2022": 0.6571623806560742,
+   "2023": 0.8475977402142157,
+   "2024": 0.9614317690141408
+  },
+  "ogni_anno_positivo": true,
+  "esito": "PROMETTENTE"
+ },
+ "B_F5TB_200": {
+  "probabilita": 0.9999969542119103,
+  "t": 4.0003165286879305,
+  "settimane_efficaci": 163,
+  "settimane_usate": "efficaci (Newey e West, 4 settimane di ritardo)",
+  "rapporto": 0.7820308973779303,
+  "ritardi": 4,
+  "t_semplice": 4.523581305800208,
+  "altre_prove": "non contano (29 dicembre 2026)",
+  "per_anno": {
+   "2021": 1.1036544516049056,
+   "2022": 0.6571623806560734,
+   "2023": 0.8475977402142143,
+   "2024": 0.9614317690141378
+  },
+  "ogni_anno_positivo": true,
+  "esito": "PROMETTENTE"
+ },
+ "C_F5TB_200": {
+  "probabilita": 0.9999976415225407,
+  "t": 4.02357125029523,
+  "settimane_efficaci": 165,
+  "settimane_usate": "efficaci (Newey e West, 4 settimane di ritardo)",
+  "rapporto": 0.7922312546386349,
+  "ritardi": 4,
+  "t_semplice": 4.520492055644407,
+  "altre_prove": "non contano (29 dicembre 2026)",
+  "per_anno": {
+   "2021": 1.0589936510321662,
+   "2022": 0.6514630424992433,
+   "2023": 0.8207608515823582,
+   "2024": 0.9274215345374012
+  },
+  "ogni_anno_positivo": true,
+  "esito": "PROMETTENTE"
+ }
+}

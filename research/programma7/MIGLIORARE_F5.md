@@ -190,3 +190,8 @@ Script `research/miglioramenti/misure_f5/dati_freschi.py` (elenco in `dati_fresc
 Fatto di partenza: F5 al 300% arriva a posizioni per 7,19 volte il conto, 53 ore oltre 5 volte (`audits/repro/lordo_soglie_2027-01-01.txt`). Regole in `research/programma7/TRECENTOTTANTUNESIMA.md`
 (A limite a 4/3 del nominale tutto in proporzione, B prima il lato più grosso, C ogni giorno solo in giù; basi F5 e F5TB, 300% e 200%). Nessun calcolo. Prova non vergine (357, 287): scritto nel file.
 Da committare e far verificare prima del calcolo.
+
+### Prova 381 calcolata sul 2021-2024 (2 gennaio 2027, prima di ogni revisione)
+Cancello zero esatto. Punti di «Quando passa»: A e B tutti sì su F5 e F5TB; C tutti sì su F5, no su F5TB (punti 4 e 6). Secondo le regole vale A. Al 300%: F5 125,5% contro 127,8% l'anno con A, discesa −46,4% contro −45,0%,
+stop 2 contro 1, lordo massimo 6,44 contro 4,12; F5TB 208,3% contro 215,5%, discesa −42,0% contro −37,2%, stop 3 contro 2. Quasi tutto nella settimana dell'8 febbraio 2021. Minuti del prezzo scambiato, non del mark.
+File: `research/programma7/risultati_trecentottantunesima/` (`tabella.txt`, `punti.json`, `episodi.json`, `letture.txt`). Serve il revisore; il 2025-2026 è chiuso.
