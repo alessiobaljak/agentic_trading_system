@@ -36,4 +36,16 @@ L'esame del forex su tutto il 2016-2024: guadagno netto positivo, nessun anno in
 Stesso programma: guadagno netto positivo, Sharpe almeno la metà di quello del 2021-2024, discesa non oltre 1,5 volte.
 
 ## Ricette congelate
-Le scrive la sessione principale dopo la ricerca, prima del giudizio.
+Congelate il 2 gennaio 2027, prima che qualcuno legga il 2021-2024 e prima di scaricare le offerte di quegli anni. Valgono per intero le regole scritte in testa a `ricette.py`; i file che contano sono quattro, `ricette.py`, `motore84.py`, `segnale84.py` e `base.py`, e non si cambiano più. Comando: `FOREX_GIUDIZIO=84 PYTHONPATH=. python3 -m forex.ricerca.prova_084.ricette N`.
+
+1. **Ricetta 1**: media dei punti della 2 e della 3, sette valute (i due dollari oceanici con metà dei punti della 3).
+2. **Ricetta 2**: i minuti poco liquidi li sceglie il voto delle offerte di euro-dollaro e sterlina-dollaro; euro, sterlina, yen, franco, dollaro canadese.
+3. **Ricetta 3**: solo orologio, dalle 15:00 alle 20:00 di New York con il mercato di casa della valuta chiuso; sette valute; non usa le offerte.
+
+Un'idea sola: quando le offerte sono poche, sottili e distanti il prezzo si sposta e torna indietro nei due giorni dopo.
+* **Segnale**: ogni giorno alle 19:00 di New York, quanto si è mossa ogni valuta contro la media delle otto principali nei soli minuti poco liquidi delle ultime 48 e 72 ore di mercato; si sta dalla parte opposta.
+* **Ordini**: all'apertura del minuto delle 19:01, rifatti ogni giorno, per le coppie che costano meno, a lotti di 1.000 unità.
+* **Quote**: 1,25% del conto per punto (punti fra -3 e +3), diviso il movimento tipico di un giorno e la radice del numero di valute; al massimo 1,5 volte il conto per valuta e 5 in tutto.
+* **Senza offerte** nelle ultime 24 ore le ricette 1 e 2 chiudono tutto e aspettano.
+
+Il numero di ricette contate nell'esame è 3.

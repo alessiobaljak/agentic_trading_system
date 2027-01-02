@@ -1,0 +1,34 @@
+famiglia o ricetta,programma,versioni,che cosa cambia,che cosa si vede (2016-2020)
+"Offerte di un mercato solo, da 5 minuti a 5 giorni",esplora1.py,648,"2 mercati, 9 segnali, 6 finestre, 6 durate","meno di 0,1 punti base a 5-15 minuti contro una spesa di 1,6-1,8: niente da guadagnare"
+Mappa larga: 84 segnali delle offerte per ora del giorno,esplora2.py,713664,"5 mercati, 14 segnali, 6 finestre, 24 ore, 6 durate, 11-12 coppie","casi oltre t 3: come con i segnali spostati di giorni, per tutti e cinque i mercati (euro 0,36 su 100 contro 0,24; yen 0,29/0,30; oro 0,23/0,32; argento 1,27/1,29; sterlina 0,18/0,19)"
+"Rendimento passato per ora, 4 gruppi di coppie",esplora3.py,6912,"finestra, ora, durata",i movimenti delle 15-19 di New York tornano indietro in ogni anno
+"Contro i movimenti della sera, soglie e uscite",esplora4.py,1620,"finestra, entrata, uscita, soglia","cresce con la grandezza del movimento; t netto fino a 2,7"
+"Movimenti grandi a tutte le ore, seguire o contro",esplora5.py,57600,"3 gruppi, 8 finestre, 24 ore, 10 durate, 5 soglie, 2 versi","t netto oltre 1,5: 97 veri contro 25 mescolati sulle 28 coppie, quasi tutti contro il movimento della sera e della notte"
+Quali ore tornano indietro,esplora6.py esplora7.py esplora8.py,834,"ogni ora e mezz'ora, durate, gruppi","tutte le mezz'ore dalle 15 alle 19 tornano indietro; anche quella prima delle 16 di Londra, ma meno della spesa"
+Le offerte dividono i movimenti che tornano?,esplora9.py,256,"8 misure, 2 mercati, 4 gruppi, 4 casi","sera con molte offerte: tornano di piu (t 2,9-3,6 fra primo e ultimo terzo)"
+"Alberi su giorno, ora e coppia",modello1.py,6,"con e senza offerte, 3 durate",un anno fuori alla volta: netto negativo o poche operazioni
+"La sera: finestra, entrata, uscita, gruppo, pesi",sera1.py sera2.py sera3.py,5554,regole con spese,"t netto fino a 2,9; cinque anni su cinque in 380 forme su 4.480"
+Il cambio di Londra delle 16,londra1.py,2160,"finestra, entrata, uscita, soglia, gruppo","t netto fino a 2,1; cinque minuti di ritardo ne tolgono meta"
+Comprare o vendere a ore fisse ogni giorno,ore1.py,22632,"37 coppie, ogni coppia di ore, due versi",nessuna sopra t 2 dopo le spese
+"Ogni finestra del giorno, contro o a favore",mappa1.py mappa2.py,2788,"ora, lunghezza, soglia, durata","contro: solo le finestre che finiscono alle 18-20; a favore: niente sopra t 1,7"
+Movimenti divisi per quantita di offerte,attivita1.py attivita2.py,477,"7 misure, quinti, 4 ore di entrata","tornano quelli fatti con poche offerte, quantita piccole, prezzi distanti (t -4,2); gli altri no"
+"Contro i movimenti poco liquidi, coppia per coppia",liquidita1.py,216,"soglia, memoria, durata","t netto fino a 3,0"
+"Lo stesso a livello di valute, posizioni che si compensano",valute1.py valute2.py valute3.py valute4.py,239,"peso, memoria, tenuta, ora, scala, banda","t netto 4,0 con sette valute; senza il salto del fine settimana va meglio"
+Altre otto valute,valute5.py valute6.py,147,"gruppo, ora, tenuta","14 valute su 15 positive prima delle spese, ma le altre otto costano piu di quanto rendono"
+Cinque e sette valute: pianoro delle scelte,valute7.py valute8.py valute9.py,154,"soglia, larghezza, memoria, lisciatura, misure, mercato del voto","t netto fra 2,4 e 4,7 per quasi tutte le scelte; il voto dell'oro non serve, quello della sterlina si"
+Segnali da aggiungere,altri1.py unioni1.py borsa1.py,135,"borsa, oro, interessi, flussi, altre ore",la borsa della mattina aggiunge poco e cambia segno dopo due giorni: lasciata fuori
+La stessa ricerca su anni scelti e su segnali mescolati,mescola1.py,350,"misure, soglia, memoria, 5 o 7 valute","vera: migliore t 4,7; venti ricerche su segnali spostati: migliore t in media 0,4, massimo 2,1"
+"Voto di oggi, voto medio, orologio",profilo1.py profilo2.py insiemi1.py,128,come si riconoscono i minuti poco liquidi,"voto di oggi 4,6; voto medio 3,1-3,9; orologio 17-20 3,7"
+Ora del ribilanciamento e forma dei pesi,orari1.py rischio1.py,45,"18 ore, forme, matrice dei legami",positivo in ogni anno a qualunque ora; la matrice dei legami peggiora
+"Parte spiegata da borsa e oro, flusso, grandezza dei passi",residui1.py,14,,"nessun miglioramento; non dipende dai salti (passi tagliati a 5 punti base: t 4,3)"
+Rette che imparano da sole,retta1.py cammina1.py,48,"tutte le ore, freno, solo passato","trovano da sole le ore 15-19 e un anno fuori alla volta fanno t 2,2; col voto 4,9; camminando solo sul passato t 1,9-3,7"
+Scosse nelle ore piene secondo lo stato delle offerte,scosse1.py,412,"3 mercati, finestre, durate, 5 misure",13 casi su 412 oltre t 2: caso
+Sette valute con il pomeriggio,sette1.py,71,"ore, memoria, peso","t netto 4,0-5,2; non congelata, piu complicata"
+Casa e fuori casa,casa1.py casa2.py,77,"ore di casa, fascia, memoria, voto","15-20 a casa chiusa: le sette valute tutte positive, t lordo 5,8"
+"All'apertura del mercato di casa; zloty, fiorino, corona ceca",apertura1.py est1.py,516,"gruppo, soglia, tenuta, copertura","fino a t 2,6 da soli, ma accanto alla ricetta 1 la peggiorano"
+Il cambio di Londra secondo lo stato delle offerte,londra2.py,336,"6 filtri dalle offerte, fine mese, finestra, soglia, uscita","t netto fino a 2,8 ma meno di 4 punti l'anno: troppo piccolo"
+Alberi sopra i pezzi del segnale,alberi2.py,6,"due tipi di alberi, da soli o come peso; un anno fuori alla volta","t 3,8-5,1 contro 5,2 della somma semplice: non servono"
+Forme sul motore intero,prova_motore.py candidate.py candidate2.py candidate3.py candidate4.py candidate5.py verifica6.py,74,"rischio, strade, lotti, ora, tetto, insiemi","t netto fra 3,8 e 5,7"
+"RICETTA 1 (offerte e orologio, sette valute)",ricette.py 1,1,congelata,"50,5 punti l'anno; 87,0 24,9 34,4 79,7 36,1; t robusto 5,29; discesa -9,7"
+"RICETTA 2 (solo offerte, cinque valute)",ricette.py 2,1,congelata,"47,2 punti l'anno; 86,6 23,4 24,7 73,0 38,5; t robusto 4,67; discesa -10,5"
+"RICETTA 3 (solo orologio, sette valute)",ricette.py 3,1,congelata,"48,3 punti l'anno; 75,8 23,5 29,9 78,7 41,7; t robusto 4,68; discesa -12,6"
