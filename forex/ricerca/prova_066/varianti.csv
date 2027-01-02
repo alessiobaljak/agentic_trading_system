@@ -1,0 +1,12 @@
+ora_utc,nome,tipo,stato,netto,rendimento_annuo,sharpe,t_robusto,probabilita,discesa,anni_in_perdita,esito
+2027-01-02 09:58,A,controllo motore contro seconda scrittura (EURUSD e USDJPY fino a giugno 2016),eseguito,,,,,,,,nessun rendimento letto
+2027-01-02 10:02,A e B,controllo su prezzo finto a caso senza spese (200 serie),eseguito,,,,,,,,nessun dato vero
+2027-01-02 10:05,"A, B, C, A_doppie, A_48, A_sole",calcolo intero con le ore delle banche centrali vecchie,interrotto dopo il 2020 e rifatto da capo,,,,,,,,file banche_centrali.csv corretto dalla sessione principale; nessun rendimento letto
+2027-01-02 10:11,A,versione fissata,eseguita 2016-2024,-0.219236,-0.027169,-0.118642,-0.355620,0.326071,-0.521740,2017 2020 2023 2024,"esame intero: no (netto non positivo; anni in perdita 2017, 2020, 2023, 2024; t robusto -0.36 sotto 3; probabilità 0.33 sotto 0,80)"
+2027-01-02 10:11,B,versione,eseguita 2016-2024,-0.377880,-0.051455,-0.063580,-0.190495,0.387423,-0.761074,2017 2020 2022 2023 2024,"esame intero: no (netto non positivo; anni in perdita 2017, 2020, 2022, 2023, 2024; t robusto -0.19 sotto 3; probabilità 0.39 sotto 0,80)"
+2027-01-02 10:11,C,versione,eseguita 2016-2024,-0.052541,-0.005989,-0.135292,-0.405529,0.308369,-0.163274,2017 2020 2023 2024,"esame intero: no (netto non positivo; anni in perdita 2017, 2020, 2023, 2024; t robusto -0.41 sotto 3; probabilità 0.31 sotto 0,80)"
+2027-01-02 10:11,A_doppie,controllo spese doppie (non è una versione),eseguita 2016-2024,-0.324826,-0.042776,-0.252531,-0.756944,0.197643,-0.536636,2017 2020 2023 2024,"esame intero: no (netto non positivo; anni in perdita 2017, 2020, 2023, 2024; t robusto -0.76 sotto 3; probabilità 0.20 sotto 0,80)"
+2027-01-02 10:11,A_48,"accanto, 48 coppie (non decide)",eseguita 2016-2024,0.322219,0.031576,0.276767,0.812546,0.762834,-0.457484,2017 2020 2021 2023,"esame intero: no (anni in perdita 2017, 2020, 2021, 2023; t robusto 0.81 sotto 3; probabilità 0.76 sotto 0,80)"
+2027-01-02 10:11,A_sole,"accanto, 48 coppie da sole (non decide)",eseguita 2016-2024,,,,,,,,passano 0 su 48; in guadagno 28 su 48
+2027-01-02 10:11,A,"conto a parte EURCHF e USDCHF 2014 - gennaio 2015, senza interessi (accanto, non decide)",eseguito,,,,,,,,giorni speciali
+2027-01-02 10:21,"A, B, C, A_doppie, A_48, A_sole",calcolo intero rifatto due volte solo per aggiungere misure (leva dopo le aperture; riempimenti a livello superato),eseguito,,,,,,,,totali e serie identici al primo calcolo
