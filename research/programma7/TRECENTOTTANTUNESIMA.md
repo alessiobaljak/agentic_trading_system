@@ -71,3 +71,14 @@ Se passano più versioni: A; se A non passa, quella con il rendimento più alto 
 * `demo_binance.py` e conto vero: controllo del lordo sulle posizioni vere insieme allo stop (ogni minuto; qui la ricerca guarda ogni ora, la differenza va misurata o il bot deve guardare a ore), ordini a mercato
   di **sola riduzione**, senza che il giro dopo rimetta le quantità del lunedì; ripresa corretta dopo un riavvio; ordini rifiutati o parziali.
 * Per C basta un passo giornaliero in più, con le stesse cautele. Un conto paper nuovo accanto. Tutto passa da live-path-reviewer e il riavvio dal proprietario.
+
+## Dopo la revisione (sessione principale, 2 gennaio 2027, ore 09:15 UTC; `audits/reports/2027-01-02-PROVA_381.md`; il 2025-2026 non è stato letto)
+1. **Ferma finché il proprietario non risponde** (domanda `freno-leva`): le regole citano numeri della stessa famiglia, e un conteggio di ore che arriva al dicembre 2026. Per una strategia nuova è vietato; per la variante di una strategia in corso non c'è una riga che lo permetta. Decide lui.
+2. **Criterio nuovo per il 2025-2026, scritto prima di aprire** (quello di prima chiedeva un lordo più basso di un quarto, impossibile se l'originale non supera mai 5,3 volte). Solo **A**, solo **al 300%**, su F5 e su F5 con la tendenza e il tetto, contro il suo originale con lo stesso motore, letto come il bot:
+   * conto composto positivo e almeno il 95% del guadagno dell'originale;
+   * discesa non peggiore (tolleranza 0,5 punti) e stop non di più;
+   * nessuna ora oltre 5 volte il conto e lordo massimo a fine ora non oltre 4,5.
+   Se il freno non scatta mai, le due serie sono uguali: si scrive «non misurato», non «passa».
+   Se scatta in meno di tre settimane si scrive «pochi casi» accanto all'esito.
+3. **Al 200% non si porta avanti**: lì lo stop non scatta mai e su F5 il freno costa 2 punti l'anno.
+4. Se passa: conto paper accanto agli originali, mai al posto loro; nel codice dei demo, non in `f5.py`; dopo il freno si aggiornano gli obiettivi, altrimenti il bot rimette le quantità del lunedì; se freno e stop cadono nello stesso minuto vale solo lo stop.

@@ -1,6 +1,6 @@
 {
  "nota": "Le domande della sessione crypto per il proprietario, mostrate in dashboard («Domande per te»). Regole in domande/README.md.",
- "aggiornato": "2027-01-02T08:40:00Z",
+ "aggiornato": "2027-01-02T09:20:00Z",
  "domande": [
   {
    "id": "leva-conto-vero",
@@ -21,6 +21,25 @@
     "300% da subito"
    ],
    "quandoVuoi": false
+  },
+  {
+   "id": "freno-leva",
+   "titolo": "Per migliorare una strategia già in corso si possono usare i suoi numeri?",
+   "del": "2027-01-02",
+   "testo": "La tua regola di pietra vieta di guardare i risultati quando si scrive una strategia nuova. Il revisore ha fermato per questo il freno alla leva di F5, che però migliora una strategia che c'è già. Decidi tu se qui vale.",
+   "punti": [
+    "Il freno: quando le posizioni di F5 superano 4 volte il conto, le riporta a 3.",
+    "2021-2024 al 300%: guadagno uguale o poco più alto (F5 127,8% l'anno contro 125,5%; con la tendenza e il tetto 215,5% contro 208,3%).",
+    "Nel minuto peggiore la chiusura forzata è lontana il 22% invece del 13%: come F5 al 200% senza freno.",
+    "Quasi tutto il vantaggio viene da una settimana, febbraio 2021: è una protezione, non un guadagno in più."
+   ],
+   "consiglio": "Sì per le varianti di strategie in corso, con l'obbligo di dichiararlo. Poi apro il 2025-2026 e, se passa, il freno entra nel paper accanto a F5.",
+   "seNo": "Il freno resta fermo.",
+   "opzioni": [
+    "Sì, per migliorare quelle in corso si può",
+    "No, la regola vale sempre"
+   ],
+   "quandoVuoi": true
   },
   {
    "id": "coinbase-quasi",
